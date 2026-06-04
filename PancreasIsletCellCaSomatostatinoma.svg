@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1668.503px" height="1148.442px" viewBox="312 12 1668.503 1148.442"
+	 enable-background="new 312 12 1668.503 1148.442" xml:space="preserve">
+<script  type="text/ecmascript">
+	<![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    
+		]]>
+</script>
+<a id="map-matrix" xlink:href="/PancreasIsletCellCaSomatostatinoma.php"  transform="matrix(1.5 0 0 1.5 0 0)" xlink:show="new">
+	<g>
+		<path fill="none" stroke="#000000" d="M482.591,472.23c-12.06,11.191-27.77,27.642-23.733,45.791
+			c2.727,12.259,13.028,21.156,20.697,30.448c8.38,10.154,13.716,21.473,9.174,34.647c-6.962,20.186-26.011,30.632-43.188,41.038
+			c-15.448,9.36-31.846,21.01-36.659,39.527c-5.073,19.509,6.039,41.304,11.554,59.574"/>
+		<path fill="none" stroke="#000000" d="M520.089,480.495c-12.06,11.193-27.77,27.644-23.733,45.792
+			c2.727,12.258,13.026,21.156,20.695,30.449c8.381,10.152,13.717,21.471,9.174,34.645c-6.962,20.186-26.013,30.631-43.188,41.038
+			c-14.704,8.909-29.378,19.354-35.573,36.141c-6.573,17.813,2.501,38.23,8,55.134"/>
+		<path fill="none" stroke="#000000" d="M502.705,506.066c62.116-10.893,116.011-42.967,176.715-56.721
+			c70.555-15.986,120.587,8.151,182.563,38.148c21.495,10.404,41.81,21.381,64.723,28.573"/>
+		<path fill="#FFFFFF" d="M502.705,506.066c62.116-10.893,116.011-42.967,176.715-56.721
+			c70.555-15.986,120.587,8.151,182.563,38.148c21.495,10.404,41.81,21.381,64.723,28.573"/>
+		<path fill="none" stroke="#000000" d="M499.455,528.252c62.117,10.893,116.013,42.967,176.715,56.721
+			c70.556,15.984,120.587-8.151,182.564-38.148c21.495-10.404,41.809-21.381,64.723-28.574"/>
+		<path fill="#FFFFFF" d="M499.455,528.252c62.117,10.893,116.013,42.967,176.715,56.721
+			c70.556,15.984,120.587-8.151,182.564-38.148c21.495-10.404,41.809-21.381,64.723-28.574"/>
+		<path fill="none" stroke="#000000" stroke-width="5" d="M509.589,519.477c63.456,14.487,206.43,9.19,269.985-6.75"/>
+		<path fill="none" stroke="#000000" stroke-width="5" d="M516.338,519.477c33.709-5.669,79.836-13.653,116.993-20.25"/>
+		<path fill="none" stroke="#000000" d="M808.457,374.721c0,11.223-8.06,20.322-18,20.322H682.457c-9.94,0-18-9.098-18-20.322
+			v-29.355c0-11.223,8.06-20.324,18-20.324h108.001c9.94,0,18,9.099,18,20.324V374.721z"/>
+		<path fill="none" stroke="#000000" d="M655.46,399.06c0,16.838-11.616,30.484-25.938,30.484H473.894
+			c-14.324,0-25.936-13.648-25.936-30.484v-44.031c0-16.837,11.612-30.485,25.936-30.485H629.52
+			c14.322,0,25.938,13.648,25.938,30.485v44.031H655.46z"/>
+		<path fill="none" stroke="#000000" d="M978.457,374.349c0,11.706-8.73,21.193-19.5,21.193h-117c-10.77,0-19.5-9.488-19.5-21.193
+			v-30.612c0-11.706,8.73-21.193,19.5-21.193h117c10.77,0,19.5,9.488,19.5,21.193V374.349z"/>
+		<line fill="none" stroke="#000000" x1="689.457" y1="250.043" x2="630.458" y2="322.042"/>
+		<path d="M624.719,329.044c1.477-4.294,2.74-10.093,2.609-14.436l3.882,6.516l7.152,2.526
+			C634.079,324.374,628.641,326.753,624.719,329.044z"/>
+		<line fill="none" stroke="#000000" x1="709.457" y1="251.043" x2="708.458" y2="315.044"/>
+		<path d="M708.317,324.094c-1.515-4.283-4.128-9.611-6.931-12.93l7.092,2.691l7.171-2.469
+			C712.742,314.619,709.962,319.86,708.317,324.094z"/>
+		<line fill="none" stroke="#000000" x1="725.457" y1="250.043" x2="824.457" y2="310.042"/>
+		<path d="M832.199,314.736c-4.462-0.857-10.38-1.289-14.659-0.545l5.902-4.764l1.491-7.436
+			C826.253,306.13,829.375,311.176,832.199,314.736z"/>
+		<ellipse fill="#FFFFFF" stroke="#000000" cx="502.799" cy="491.241" rx="17.163" ry="11.001"/>
+		<rect x="489.821" y="489.044" fill="none" width="38.637" height="43.254"/>
+		<text transform="matrix(0.5544 0 0 0.6667 489.8202 497.5635)" font-family="'MyriadPro-Regular'" font-size="18">D cells</text>
+		<ellipse fill="#FFFFFF" stroke="#000000" cx="625.083" cy="487.043" rx="18.628" ry="11.001"/>
+		<ellipse fill="#FFFFFF" stroke="#000000" cx="939.459" cy="494.041" rx="18.003" ry="11.001"/>
+		<rect x="925.64" y="491.844" fill="none" width="36.387" height="43.255"/>
+		<text transform="matrix(0.5544 0 0 0.6667 925.6395 500.3643)" font-family="'MyriadPro-Regular'" font-size="18">D cells</text>
+		<path fill="none" stroke="#000000" d="M690.458,394.042c-67.338,43.337-80.945,108.354-48.018,173.865
+			c7.989,15.895,19.386,31.071,31.017,45.135"/>
+		<path d="M679.226,620.019c-3.933-2.275-9.38-4.629-13.667-5.334l7.14-2.557l3.852-6.533
+			C676.439,609.938,677.729,615.729,679.226,620.019z"/>
+		<path fill="none" stroke="#000000" d="M1320.002,718.891c0,6.51-11.564,11.787-25.829,11.787H309.511
+			c-14.264,0-25.829-5.279-25.829-11.787V144.284c0-6.511,11.564-11.787,25.829-11.787h984.663c14.265,0,25.829,5.277,25.829,11.787
+			V718.891z"/>
+		<rect x="958.13" y="191.23" fill="none" width="307.327" height="35.813"/>
+		<text transform="matrix(0.6667 0 0 0.6667 958.1298 216.791)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="54">Somatostatinoma</text>
+		<rect x="672.458" y="332.043" fill="none" width="114" height="43.731"/>
+		<text transform="matrix(0.6667 0 0 0.6667 672.4572 340.5632)" font-family="'MyriadPro-Regular'" font-size="18">Pancreatic Somato</text>
+		<text transform="matrix(0.6667 0 0 0.6667 765.9364 340.5632)" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 672.4572 354.9626)" font-family="'MyriadPro-Regular'" font-size="18">statinoma</text>
+		<text transform="matrix(0.6667 0 0 0.6667 672.4572 369.3627)" font-family="'MyriadPro-Regular'" font-size="18">2/3rds in head</text>
+		<rect x="463.459" y="331.544" fill="none" width="189.001" height="176.619"/>
+		<a xlink:href="/PancreasIsletCellCaSomatostatinoma.php"  xlink:show="new">
+			<text transform="matrix(0.6667 0 0 0.6667 463.4585 340.0635)" font-family="'MyriadPro-Regular'" font-size="18">Duodenal </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 515.2853 340.0635)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Somatostatinoma</text>
+		</a>
+		<text transform="matrix(0.6667 0 0 0.6667 463.4585 354.4629)" font-family="'MyriadPro-Regular'" font-size="18">usually ampullary/ periampullary</text>
+		<text transform="matrix(0.6667 0 0 0.6667 463.4585 368.864)" font-family="'MyriadPro-Regular'" font-size="18">Get psamomma bodies</text>
+		<text transform="matrix(0.6667 0 0 0.6667 463.4585 383.2634)" font-family="'MyriadPro-Regular'" font-size="18">Associated with Von </text>
+		<text transform="matrix(0.6667 0 0 0.6667 463.4585 397.6635)" font-family="'MyriadPro-Regular'" font-size="18">Recklinghausen’s disease; can rarely </text>
+		<text transform="matrix(0.6667 0 0 0.6667 463.4585 412.0635)" font-family="'MyriadPro-Regular'" font-size="18">occur elsewhere</text>
+		<text transform="matrix(0.6667 0 0 0.6667 463.4585 426.4629)" font-family="'MyriadPro-Regular'" font-size="18">Rarely associated with Somato</text>
+		<text transform="matrix(0.6667 0 0 0.6667 615.4716 426.4629)" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 463.4585 440.864)" font-family="'MyriadPro-Regular'" font-size="18">statinoma syndrome</text>
+		<rect x="660.458" y="165.044" fill="none" width="187.999" height="87.043"/>
+		<a xlink:href="/PancreasIsletCellCaSomatostatinoma.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(0.6667 0 0 0.6667 660.4572 173.5635)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Somatostatinoma</text>
+		<text transform="matrix(0.6667 0 0 0.6667 660.4572 187.9629)" font-family="'MyriadPro-Regular'" font-size="18">M=F</text>
+		<text transform="matrix(0.6667 0 0 0.6667 660.4572 202.364)" font-family="'MyriadPro-Regular'" font-size="18">Av age 50</text>
+		<text transform="matrix(0.6667 0 0 0.6667 660.4572 216.7634)" font-family="'MyriadPro-Regular'" font-size="18">Only 10% get the syndrome</text>
+		<text transform="matrix(0.6667 0 0 0.6667 660.4572 231.1634)" font-family="'MyriadPro-Regular'" font-size="18">75% have metastasised by presenta</text>
+		<text transform="matrix(0.6667 0 0 0.6667 838.4728 231.1634)" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 660.4572 245.5635)" font-family="'MyriadPro-Regular'" font-size="18">tion</text>
+		<rect x="829.458" y="331.044" fill="none" width="141" height="31.777"/>
+		<text transform="matrix(0.6667 0 0 0.6667 829.4585 339.5641)" font-family="'MyriadPro-Regular'" font-size="18">Can rarely occur elsewhere </text>
+		<text transform="matrix(0.6667 0 0 0.6667 829.4585 353.9642)" font-family="'MyriadPro-Regular'" font-size="18">(eg colon)</text>
+		<rect x="678.956" y="614.544" fill="none" width="210" height="159.084"/>
+		<a xlink:href="/PancreasIsletCellCaSomatostatinoma.php"  xlink:show="new">
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 678.9559 629.4538)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="31.5">Somatostatinoma</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 842.8361 629.4538)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5"> </text>
+		<a xlink:href="/NutritionDiabetes.php"  xlink:show="new">
+			
+				<text transform="matrix(0.6667 0 0 0.6667 678.9559 654.6556)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5">Syndrome</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 678.9559 683.4538)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18"> Diabetes</text>
+		</a>
+		<text transform="matrix(0.6667 0 0 0.6667 725.5861 683.4538)" font-family="'MyriadPro-Regular'" font-size="18"> mellitus (from inhibited insulin </text>
+		<text transform="matrix(0.6667 0 0 0.6667 678.9559 697.8549)" font-family="'MyriadPro-Regular'" font-size="18">Cholelithiasis (from inhibited CCK)</text>
+		<text transform="matrix(0.6667 0 0 0.6667 678.9559 712.2533)" font-family="'MyriadPro-Regular'" font-size="18">Diarrhea with steatorrhea ( from inhibited </text>
+		<text transform="matrix(0.6667 0 0 0.6667 678.9559 726.6556)" font-family="'MyriadPro-Regular'" font-size="18">pancreatic enzyme and bicarb secretion)</text>
+		<rect x="911.48" y="623.533" fill="none" width="159.977" height="80.51"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 911.4807 638.4434)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5">Diagnosis</text>
+		<text transform="matrix(0.6667 0 0 0.6667 911.4807 667.2429)" font-family="'MyriadPro-Regular'" font-size="18">Somatostatin level &gt;160 pg/mL</text>
+		<text transform="matrix(0.6667 0 0 0.6667 911.4807 681.6452)" font-family="'MyriadPro-Regular'" font-size="18">US/CT/MRI</text>
+		<rect x="1101.705" y="626.285" fill="none" width="210" height="79.327"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 1101.7046 641.1947)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5">Prognosis</text>
+		<text transform="matrix(0.6667 0 0 0.6667 1191.2684 641.1947)" font-family="'MyriadPro-Regular'" font-size="18">— 5-year survival rates </text>
+		<text transform="matrix(0.6667 0 0 0.6667 1101.7046 655.5951)" font-family="'MyriadPro-Regular'" font-size="18">were about 30 and 15 %, respectively, </text>
+		<text transform="matrix(0.6667 0 0 0.6667 1101.7046 669.9942)" font-family="'MyriadPro-Regular'" font-size="18">with better outcomes in patients with </text>
+		<a xlink:href="/PancreasIsletCellCaSomatostatinoma.php"  xlink:show="new">
+			<text transform="matrix(0.6667 0 0 0.6667 1101.7046 684.3959)" font-family="'MyriadPro-Regular'" font-size="18">duodenal </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 1152.2723 684.3959)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Somatostatinoma</text>
+		</a>
+		<text transform="matrix(0.6667 0 0 0.6667 1241.3596 684.3959)" font-family="'MyriadPro-Regular'" font-size="18">s.</text>
+		<rect x="612.888" y="482.594" fill="none" width="48.387" height="43.254"/>
+		<text transform="matrix(0.5544 0 0 0.6667 612.8882 491.1127)" font-family="'MyriadPro-Regular'" font-size="18">D cells</text>
+	</g>
+</a>
+
+</svg>

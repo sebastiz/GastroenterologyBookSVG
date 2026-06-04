@@ -1,0 +1,236 @@
+
++ADwAIQ--- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  --+AD4-
++ADwAIQ-DOCTYPE svg PUBLIC +ACI--//W3C//DTD SVG 1.1//EN+ACI- +ACI-http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd+ACIAPg-
++ADw-svg version+AD0AIg-1.1+ACI- id+AD0AIg-Layer+AF8-1+ACI- xmlns+AD0AIg-http://www.w3.org/2000/svg+ACI- xmlns:xlink+AD0AIg-http://www.w3.org/1999/xlink+ACI- x+AD0AIg-0px+ACI- y+AD0AIg-0px+ACI-
+width+AD0AIg-1800+ACI- height+AD0AIg-1800+ACI-  viewBox+AD0AIg-0 0 800 1200+ACI- 
+	
+    onload+AD0AIg-init(evt)+ACIAPg-
+   
+  +ADw-style+AD4-
+  		.territory:hover+AHs-
+			fill:           +ACM-22aa44+ADs-
+		+AH0-
+  		.compass+AHs-
+  			fill:			+ACM-fff+ADs-
+  			stroke:			+ACM-000+ADs-
+  			stroke-width:	1.5+ADs-
+  		+AH0-
+   		.button+AHs-
+		    fill:           	+ACM-225EA8+ADs-
+			stroke:   			+ACM-0C2C84+ADs-
+			stroke-miterlimit:	6+ADs-
+			stroke-linecap:		round+ADs-
+		+AH0-
+		.button:hover+AHs-
+			stroke-width:   	2+ADs-
+		+AH0-
+		.plus-minus+AHs-
+			fill:	+ACM-fff+ADs-
+			pointer-events: none+ADs-
+		+AH0-
+  +ADw-/style+AD4-
+  
+  +ADw-script type+AD0AIg-text/ecmascript+ACIAPg-
+    +ADwAIQBb-CDATA+AFs-
+		var transMatrix +AD0- +AFs-2,0,0,2,0,0+AF0AOw-
+        
+        function init(evt)
+        +AHs-
+            if ( window.svgDocument +AD0APQ- null )
+            +AHs-
+                svgDoc +AD0- evt.target.ownerDocument+ADs-
+
+            +AH0-
+            mapMatrix +AD0- svgDoc.getElemen+ADw-a xlink:href+AD0gHA-/MiscTB.php+IB0- xlink:show+AD0gHA-new+IB0APg-TB+ADw-/a+AD4-yId(+ACI-map-matrix+ACI-)+ADs-
+            width  +AD0- evt.target.getAttributeNS(null, +ACI-width+ACI-)+ADs-
+            height +AD0- evt.target.getAttributeNS(null, +ACI-height+ACI-)+ADs-
+        +AH0-
+        
+        function pan(dx, dy)
+        +AHs-
+        	
+			transMatrix+AFs-4+AF0- +AD0- dx+ADs-
+			transMatrix+AFs-5+AF0- +AD0- dy+ADs-
+            
+			newMatrix +AD0- +ACI-matrix(+ACI-   transMatrix.join(' ')  +ACI-)+ACIAOw-
+			mapMatrix.setAttributeNS(null, +ACI-transform+ACI-, newMatrix)+ADs-
+        +AH0-
+        
+		function zoom(scale)
+		+AHs-
+			for (var i+AD0-0+ADs- i+ADw-transMatrix.length+ADs- i)
+			+AHs-
+				transMatrix+AFs-i+AF0- +ACoAPQ- scale+ADs-
+			+AH0-
+			transMatrix+AFs-4+AF0- +AD0- (1-scale)+ACo-width/2+ADs-
+			transMatrix+AFs-5+AF0- +AD0- (1-scale)+ACo-height/2+ADs-
+		        
+			newMatrix +AD0- +ACI-matrix(+ACI-   transMatrix.join(' ')  +ACI-)+ACIAOw-
+			mapMatrix.setAttributeNS(null, +ACI-transform+ACI-, newMatrix)+ADs-
+        +AH0-
+    +AF0AXQA+-
+  +ADw-/script+AD4-
+   +ADw-g id+AD0AIg-map-matrix+ACI- transform+AD0AIg-matrix(1.5 0 0 1.5 0 0)+ACIAPg-   
++ADw-rect x+AD0AIg-69.88+ACI- y+AD0AIg-227.75+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-258.01+ACI- height+AD0AIg-120.585+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1.0053 0 0 1 69.8804 244.79)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-24+ACIAPg-Heterotrophic Pancreas+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-11.191+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-9.3258+ACIAPg--+ADw-/tspan+AD4APA-tspan x+AD0AIg-2.863+ACI- y+AD0AIg-11.191+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-anywhere in GI tract (75 +ACU- in stomach or oesophagus)+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-20.791+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- -very occasionally can get CA pancreas+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-30.391+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- -On endoscopy: submucosal nodule central depression+ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-345.427+ACI- y+AD0AIg-230.331+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-447.462+ACI- height+AD0AIg-253.667+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1.0053 0 0 1 345.4272 247.3711)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-24+ACIAPg-Agenesis/ Hypoplasia of the Pancreas+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.6+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-8+ACIAPg- -Agenesis:+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- -Causes total endocrine and exocrine insufficiency+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-28.8+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- -May be caused by intra-uterine infection+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-38.399+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- +ADw-/tspan+AD4APA-tspan x+AD0AIg-1.696+ACI- y+AD0AIg-38.399+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-8+ACIAPg--Hypoplasia:+ADw-/tspan+AD4APA-tspan x+AD0AIg-45.551+ACI- y+AD0AIg-38.399+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-48+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- - Is lipomatous pseudo hypertrophy of the pancreas+ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-272.076+ACI- y+AD0AIg-6.016+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-236.59+ACI- height+AD0AIg-28.316+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1.0053 0 0 1 272.0757 23.0557)+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-24+ACIAPg-Pancreatic +ADw-a xlink:href+AD0gHA-/OesophMinutiae.php+IB0- xlink:show+AD0gHA-new+IB0APg- Minutiae+ADw-/a+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-395.327+ACI- y+AD0AIg-308.022+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-399.314+ACI- height+AD0AIg-91.999+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 395.3267 325.0625)+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-24+ACIAPg-Shwachman-Diamond syndrome +ADw-/text+AD4-
++ADw-rect x+AD0AIg-73.395+ACI- y+AD0AIg-49.667+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-419.164+ACI- height+AD0AIg-175.003+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 73.395 66.707)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-24+ACIAPg-Annular pancreas+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.6+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Rare congenital abnormality characterized by a ring of pancreatic tissue surrounding descending portion of duodenum.+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Due to incomplete rotation of pancreatic ventral bud.+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-36+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg-Epidemiology-+ADw-/tspan+AD4APA-tspan x+AD0AIg-87.652+ACI- y+AD0AIg-36+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-1:10,000+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-52.8+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg-Clin Pres:+ADw-/tspan+AD4APA-tspan x+AD0AIg-55.522+ACI- y+AD0AIg-52.8+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-8+ACIAPg-- +ADw-/tspan+AD4APA-tspan x+AD0AIg-59.57+ACI- y+AD0AIg-52.8+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Symptomatic from any age+ADs- 2/3rds asymptomatic for life+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-62.4+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-If symptomatic +ACY-gt+ADs-2/3 neonates with features of gastric outlet obstruction.+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-72+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Infant association+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-81.6+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Maternal polyhydramnios +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-91.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Congenital abnormalities (Down+ACY-apos+ADs-s syndrome, esophageal/duodenal atresia, imperforate anus, Meckel+ACY-apos+ADs-s diverticulum).+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-110.4+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Adults (usually between 20-50yrs): +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-120+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Gastric outlet obstruction+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-129.6+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Upper GI bleeding (from peptic ulceration)+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-139.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Acute or +ADw-a xlink:href+AD0gHA-/PancChronicPanUNFINISHED.php+IB0- xlink:show+AD0gHA-new+IB0APg-Chronic Pancreatitis+ADw-/a+AD4- (due to fibrotic partial obstruction of pancreatic duct esp in head of pancreas)+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-148.8+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Biliary obstruction (rare)+ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-6.609+ACI- y+AD0AIg-307.208+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-279.556+ACI- height+AD0AIg-277.793+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 324.248)+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-24+ACIAPg-Pancreas divisum+ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1.0053 0 0 1 6.6089 333.8477)+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-8+ACIAPg-Aetiology:+ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1.0053 0 0 1 42.2368 333.8477)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- +ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1.0053 0 0 1 6.6089 343.4482)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Non-fusion of Santorini duct and Wirsung duct so most drainage is via accessory +ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1.0053 0 0 1 6.6089 353.0488)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-duct+ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 21.8418 353.0488)+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-8+ACIAPg- +ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 362.6484)+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-8+ACIAPg-Epdidemiology: +ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 62.1533 362.6484)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-7+ACU- of population (most common pancreatic congenital anomaly)+ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 372.248)+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-8+ACIAPg-Clin Pres: +ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 39.8086 372.248)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-95+ACU- are asymptomatic+ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 381.8477)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Small proportion get recurrent pancreatitis due to remediable papillary narrowing. +ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 391.4482)+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-8+ACIAPg-Diagnosis:+ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 401.0488)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-ERCP/MRCP +ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 410.6484)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-However, a finding of a dilated dorsal duct or isolated changes of chronic pancreat+ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 281.9307 410.6484)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg--+ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 420.248)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACI-+AD4-tis in the dorsal system (ie, with a normal ventral duct) suggests pathologic +ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 429.8477)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-narrowing of the minor papilla. +ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 439.4482)+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-8+ACIAPg-Treatment:+ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 449.0488)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Usually conservative as unclear whether pancreas divisum causing symptoms+ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 458.6484)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-The greatest likelihood of a response occurs in patients with recurrent episodes of +ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 468.248)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-apparently idiopathic acute pancreatitis.+ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 477.8477)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-We generally evaluate the dorsal pancreas and perform minor papilla therapy in +ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 487.4482)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-patients having two or more bouts of pancreatitis or one bout of severe pancreati+ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 277.0742 487.4482)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg--+ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 497.0488)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-tis- sphincterotomy  stent +ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 506.6484)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Treatment of minor papilla narrowing in pancreas divisum has traditionally been +ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 516.248)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-approached surgically. However, similar results are being obtained in experienced +ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 6.6089 525.8477)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-centers with endoscopic approaches.+ADw-/text+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- d+AD0AIg-M1014.23,473.642+ACI-/+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- d+AD0AIg-M1107.98,598.867+ACI-/+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- d+AD0AIg-M308.835,362.85c8.507,10.391,18.226,21.672,19.804,35.552
+	c1.427,12.559-4.47,24.076-8.493,35.587c-4.258,12.182-5.103,23.907-1.274,36.33c3.994,12.961,10.997,25.118,11.559,38.951
+	c0.748,18.457-10.363,34.325-20.262,48.914+ACI-/+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- d+AD0AIg-M337.133,361.85c-8.507,10.391-18.226,21.672-19.804,35.552
+	c-1.427,12.559,4.47,24.076,8.493,35.587c4.258,12.182,5.103,23.907,1.274,36.33c-3.994,12.961-10.997,25.118-11.559,38.951
+	c-0.748,18.457,10.363,34.325,20.262,48.914+ACI-/+AD4-
++ADw-rect x+AD0AIg-314.168+ACI- y+AD0AIg-351.517+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-16.666+ACI- height+AD0AIg-12+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 314.168 360.0361)+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-12+ACIAPg-AR+ADw-/text+AD4-
++ADw-rect x+AD0AIg-322.835+ACI- y+AD0AIg-387.517+ACI- fill+AD0AIgAj-FFFFFF+ACI- width+AD0AIg-70.666+ACI- height+AD0AIg-16.667+ACI-/+AD4-
++ADw-rect x+AD0AIg-322.835+ACI- y+AD0AIg-390.851+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-66.666+ACI- height+AD0AIg-30.667+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 322.8354 396.5303)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- Shwachman-+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Bodian-Diamond +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-syndrome gene+ADw-/tspan+AD4APA-/text+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- d+AD0AIg-M457.845,390.928c11.938-1.73,21.415-0.492,32.101,5.256
+	c9.084,4.887,16.713,8.165,27.178,7.929c-10.123,6.479-20.773,13.607-32.914,15.417c-10.689,1.594-20.616-1.968-30.364-5.935+ACI-/+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- d+AD0AIg-M486.51,405.595c-12.555,3.563-23.415-3.161-35.999-3.334+ACI-/+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- d+AD0AIg-M485.178,403.595c-6.064,0.179-11.832-0.263-17.676-1.411
+	c-2.962-0.582-5.167-1.33-8.267-1.305c-3.043,0.024-5.736-1.338-8.725-1.284+ACI-/+AD4-
++ADw-g+AD4-
+	+ADw-g+AD4-
+		+ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- x1+AD0AIg-405.501+ACI- y1+AD0AIg-408.85+ACI- x2+AD0AIg-436.169+ACI- y2+AD0AIg-406.184+ACI-/+AD4-
+		+ADw-path d+AD0AIg-M442.181,405.661c-2.738,1.296-6.092,3.392-8.104,5.477l1.303-4.886l-2.125-4.588
+			C435.595,403.371,439.261,404.857,442.181,405.661z+ACI-/+AD4-
+	+ADw-/g+AD4-
++ADw-/g+AD4-
++ADw-g+AD4-
+	+ADw-g+AD4-
+		+ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- x1+AD0AIg-398.835+ACI- y1+AD0AIg-417.517+ACI- x2+AD0AIg-441.501+ACI- y2+AD0AIg-448.85+ACI-/+AD4-
+		+ADw-path d+AD0AIg-M446.366,452.422c-2.912-0.832-6.816-1.468-9.703-1.227l4.199-2.814l1.43-4.851
+			C442.925,446.357,444.7,449.892,446.366,452.422z+ACI-/+AD4-
+	+ADw-/g+AD4-
++ADw-/g+AD4-
++ADw-g+AD4-
+	+ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-0.6176+ACI- d+AD0AIg-M471.373,455.499c4.832,0.01,9.781,0.395,14.516,0.447
+		c1.035-2.719,3.461-9.427,6.086-6.33c2.385,2.813-0.213,7.308-1.633,9.467c0.445,1.188,2.408,5.208,1.852,6.735
+		c-0.617,1.691-3.123-0.275-3.926-0.718c-5.32-2.939-10.211-5-15.9-4.992+ACI-/+AD4-
+	+ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-0.6176+ACI- d+AD0AIg-M474.404,455.499c-4.83,0.01-9.78,0.395-14.515,0.447
+		c-1.035-2.719-3.461-9.427-6.086-6.33c-2.385,2.813,0.213,7.308,1.633,9.467c-0.445,1.188-2.408,5.208-1.852,6.735
+		c0.617,1.691,3.123-0.275,3.926-0.718c5.32-2.939,10.212-5,15.901-4.992+ACI-/+AD4-
++ADw-/g+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-FF0000+ACI- stroke-width+AD0AIg-3+ACI- x1+AD0AIg-463.501+ACI- y1+AD0AIg-442.85+ACI- x2+AD0AIg-482.168+ACI- y2+AD0AIg-474.85+ACI-/+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-FF0000+ACI- stroke-width+AD0AIg-3+ACI- x1+AD0AIg-477.502+ACI- y1+AD0AIg-440.85+ACI- x2+AD0AIg-462.835+ACI- y2+AD0AIg-475.517+ACI-/+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-FF0000+ACI- stroke-width+AD0AIg-2.1999+ACI- x1+AD0AIg-489.168+ACI- y1+AD0AIg-502.35+ACI- x2+AD0AIg-489.168+ACI- y2+AD0AIg-528.226+ACI-/+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-FF0000+ACI- stroke-width+AD0AIg-2.1999+ACI- x1+AD0AIg-455.503+ACI- y1+AD0AIg-510.976+ACI- x2+AD0AIg-522.836+ACI- y2+AD0AIg-511.936+ACI-/+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-FF0000+ACI- stroke-width+AD0AIg-2.1999+ACI- x1+AD0AIg-489.168+ACI- y1+AD0AIg-528.226+ACI- x2+AD0AIg-468.967+ACI- y2+AD0AIg-536.851+ACI-/+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-FF0000+ACI- stroke-width+AD0AIg-2.1999+ACI- d+AD0AIg-M511.611,497.079c0,3.441-10.047,6.231-22.443,6.231
+	s-22.445-2.79-22.445-6.231c0-3.438,10.049-6.229,22.445-6.229S511.611,493.641,511.611,497.079z+ACI-/+AD4-
++ADw-ellipse fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-0.5+ACI- cx+AD0AIg-489.996+ACI- cy+AD0AIg-497.81+ACI- rx+AD0AIg-13.75+ACI- ry+AD0AIg-3.75+ACI-/+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-0.5+ACI- x1+AD0AIg-476.246+ACI- y1+AD0AIg-497.81+ACI- x2+AD0AIg-503.746+ACI- y2+AD0AIg-497.81+ACI-/+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-0.5+ACI- x1+AD0AIg-482.496+ACI- y1+AD0AIg-494.811+ACI- x2+AD0AIg-482.496+ACI- y2+AD0AIg-500.903+ACI-/+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-0.5+ACI- x1+AD0AIg-486.246+ACI- y1+AD0AIg-494.435+ACI- x2+AD0AIg-486.246+ACI- y2+AD0AIg-501.185+ACI-/+AD4-
++ADw-line fill+AD0-+ACI-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-0.5+ACI- x1+AD0AIg-489.996+ACI- y1+AD0AIg-494.061+ACI- x2+AD0AIg-489.996+ACI- y2+AD0AIg-501.56+ACI-/+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-0.5+ACI- x1+AD0AIg-493.746+ACI- y1+AD0AIg-494.435+ACI- x2+AD0AIg-493.746+ACI- y2+AD0AIg-500.81+ACI-/+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-0.5+ACI- x1+AD0AIg-497.496+ACI- y1+AD0AIg-494.811+ACI- x2+AD0AIg-497.496+ACI- y2+AD0AIg-501.185+ACI-/+AD4-
++ADw-rect x+AD0AIg-533.836+ACI- y+AD0AIg-479.85+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-116.666+ACI- height+AD0AIg-79.334+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 533.8359 485.5293)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-- Skeletal abnormalities +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-- Short stature +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-- Dental dysplasia+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-28.8+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-- Learning and behavioral +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-38.4+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-difficulties+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-48+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-- Hepatomegaly and inc ALT, early +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-57.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-in life  +ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-518.836+ACI- y+AD0AIg-366.182+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-89.332+ACI- height+AD0AIg-24.666+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 518.8359 371.8613)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-- Exocrine pancreatic +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-insufficiency +ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-518.836+ACI- y+AD0AIg-387.528+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-184.666+ACI- height+AD0AIg-77.32+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 518.8359 393.208)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-- Bone marrow failure with neutropenia is the most +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-frequent abnormality, although anemia and thrombo+ADw-/tspan+AD4APA-tspan x+AD0AIg-177.43+ACI- y+AD0AIg-9.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg--+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-cytopenia also may occur. +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-28.8+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- -A subset of heterozygously-affected patients can +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-38.4+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-develop aplastic anemia+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-48+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- -Cytopenia can be intermittent.+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-57.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-- Increased risk for developing myelodysplastic +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-67.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-syndrome and/or acute myelogenous leukemia +ADw-/tspan+AD4APA-/text+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-FF0000+ACI- stroke-width+AD0AIg-2.1999+ACI- d+AD0AIg-M489.502,528.182c1.75,4.297,4.52,3.635,8.033,1.548
+	c0.375,1.681,0.678,3.255,0.736,5.016c2.104,0.645,3.719-1.263,5.797-1.146c0.07,4.008,2.447,4.571,6,4.016
+	c0.236,1.895,0.867,3.923,0.865,5.812c1.277,0.187,4.525-1.955,5.234-2.578+ACI-/+AD4-
++ADw-path fill+AD0AIgAj-A57C52+ACI- stroke+AD0AIgAj-A57C52+ACI- stroke-width+AD0AIg-0.5706+ACI- d+AD0AIg-M494.836,515.716c-4.637-0.007-9.238,0.071-13.867,0.144
+	c-3.395,0.054-6.652,0.047-9.922-0.258c-0.045-0.052-0.084-0.104-0.115-0.156c-0.697-0.022-1.395-0.02-2.096-0.004
+	c0.223,1.68,0.297,3.394,1.318,5.051c0.445,0.72,1.248,2.08,4.354,2.146c3.41,0.072,6.756-1.282,8.646-1.961
+	c4.268-1.532,7.945-3.215,11.682-4.866+ACI-/+AD4-
++ADw-rect x+AD0AIg-708.671+ACI- y+AD0AIg-351.519+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-108.063+ACI- height+AD0AIg-219.89+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 708.6709 361.458)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg-Diagnosis:+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-The diagnosis of SDS is based +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-upon clinical criteria that +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-28.801+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-demonstrate exocrine +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-38.4+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-pancreatic insufficiency and +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-48+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-bone marrow failure.+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-81.601+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg-Management:+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-91.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-- Hematopoietic stem cells +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-100.801+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-transplantation (HSCT) is the +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-110.4+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-only potential current curative +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-120+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-treatment for bone marrow +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-129.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-failure in patients with SDS, but +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-139.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-data are limited regarding +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-148.801+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-patient outcome of this +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-158.4+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-intervention. In patients with +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-168+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-SDS, HSCT can be considered for +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-177.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-the treatment of acute +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-187.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-myelogenous leukemia.+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-196.801+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- +ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-452.669+ACI- y+AD0AIg-351.85+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-158.494+ACI- height+AD0AIg-11.983+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 452.668 361.7891)+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg-Clinical Presentation:+ADw-/text+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- d+AD0AIg-M307.991,550.056c0,6.071,2.836,10.994,6.335,10.994h507.839
+	c3.498,0,6.334-4.923,6.334-10.994V311.844c0-6.071-2.836-10.994-6.334-10.994H314.326c-3.499,0-6.335,4.923-6.335,10.994V550.056z+ACI-
+	/+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-0.8127+ACI- d+AD0AIg-M0,556.342c0,6.253,1.658,11.323,3.701,11.323h296.776
+	c2.043,0,3.701-5.07,3.701-11.323V311.005c0-6.253-1.658-11.323-3.701-11.323H3.701c-2.043,0-3.701,5.07-3.701,11.323V556.342z+ACI-/+AD4-
++ADw-rect x+AD0AIg-507.893+ACI- y+AD0AIg-44.998+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-272+ACI- height+AD0AIg-188.667+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 507.8926 54.9375)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg-Diagnosis+ADw-/tspan+AD4APA-tspan x+AD0AIg-59.878+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-8+ACIAPg-:+ADw-/tspan+AD4APA-tspan x+AD0AIg-61.958+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg--Any medium that shows gastric outlet obstruction+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.6+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg--ERCP/ EUS/ MRCP may have a role to for HPB obstruction+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-26.4+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg-Classification:+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-36+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Type I (the most common form) in which the annular duct flows directly into the +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-45.6+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-main pancreatic duct+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-55.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Type II (the second most common variant) in which the duct of Wirsung encircles +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-64.8+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-the duodenum but still drains at the major papilla.+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-74.4+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-The other four subtypes are much less common.+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-91.2+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg-Treatment:+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-100.8+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg--Bypass annulus (duodenoduodenostomy (for neonates), gastrojejunostomy, or a +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-110.4+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-duodenojejunostomy (latter 2 for adults))+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-120+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg--Resection of the annulus leads to complications (pancreatitis, pancreatic fistula +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-129.6+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-formation, and incomplete relief of obstruction) so avoid+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-139.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-If obstructive jaundice, biliary bypass with choledochoenterostomy/ internal stent +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-148.8+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-recommended.+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-158.4+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-If pancreatolithiasis or periampullary lesions esp. suspected  malignancy, +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-168+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-pancreaticoduodenectomy.+ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-68.888+ACI- y+AD0AIg-39.329+ACI- fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- width+AD0AIg-712.667+ACI- height+AD0AIg-186.667+ACI-/+AD4-
++ADw-rect x+AD0AIg--1.803+ACI- fill+AD0AIg-none+ACI- stroke+AD0AIgAj-1A171B+ACI- stroke-width+AD0AIg-3+ACI- width+AD0AIg-841.889+ACI- height+AD0AIg-595.275+ACI-/+AD4-
+ +ADw-/g+AD4APA-circle cx+AD0AIg-50+ACI- cy+AD0AIg-50+ACI- r+AD0AIg-42+ACI- fill+AD0AIg-white+ACI- opacity+AD0AIg-0.75+ACI-/+AD4-
++ADw-path class+AD0AIg-button+ACI- onclick+AD0AIg-pan(0,50)+ACI-
+  d+AD0AIg-M50 10 l12 20 a40,70 0 0,0 -24,0z+ACI- /+AD4-
++ADw-path class+AD0AIg-button+ACI- onclick+AD0AIg-pan(50,0)+ACI-
+  d+AD0AIg-M10 50 l20 -12 a70,40 0 0,0 0,24z+ACI- /+AD4-
++ADw-path class+AD0AIg-button+ACI- onclick+AD0AIg-pan(0,-50)+ACI-
+  d+AD0AIg-M50 90 l12 -20 a40,70 0 0,1 -24,0z+ACI- /+AD4-
++ADw-path class+AD0AIg-button+ACI- onclick+AD0AIg-pan(-50,0)+ACI-
+  d+AD0AIg-M90 50 l-20 -12 a70,40 0 0,1 0,24z+ACI- /+AD4-
+  
++ADw-circle class+AD0AIg-compass+ACI- cx+AD0AIg-50+ACI- cy+AD0AIg-50+ACI- r+AD0AIg-20+ACI-/+AD4-
++ADw-circle class+AD0AIg-button+ACI-  cx+AD0AIg-50+ACI- cy+AD0AIg-41+ACI- r+AD0AIg-8+ACI-
+  onclick+AD0AIg-zoom(0.8)+ACI-/+AD4-
++ADw-circle class+AD0AIg-button+ACI-  cx+AD0AIg-50+ACI- cy+AD0AIg-59+ACI- r+AD0AIg-8+ACI-
+  onclick+AD0AIg-zoom(1.25)+ACI-/+AD4-
+
++ADw-rect class+AD0AIg-plus-minus+ACI- x+AD0AIg-46+ACI- y+AD0AIg-39.5+ACI-
+  width+AD0AIg-8+ACI- height+AD0AIg-3+ACI-/+AD4-
++ADw-rect class+AD0AIg-plus-minus+ACI- x+AD0AIg-46+ACI- y+AD0AIg-57.5+ACI-
+  width+AD0AIg-8+ACI- height+AD0AIg-3+ACI-/+AD4-
++ADw-rect class+AD0AIg-plus-minus+ACI- x+AD0AIg-48.5+ACI- y+AD0AIg-55+ACI-
+ width+AD0AIg-3+ACI- height+AD0AIg-8+ACI-/+AD4-
+ +ADw-style+AD4-
+  .compass+AHs-
+    fill:  +ACM-fff+ADs-
+    stroke:  +ACM-000+ADs-
+    stroke-width:  1.5+ADs-
+  +AH0-
+  .button+AHs-
+    fill:  +ACM-225EA8+ADs-
+    stroke:  +ACM-0C2C84+ADs-
+    stroke-miterlimit:	6+ADs-
+    stroke-linecap:  round+ADs-
+  +AH0-
+  .button:hover+AHs-
+    stroke-width:  2+ADs-
+  +AH0-
+  .plus-minus+AHs-
+    fill:  +ACM-fff+ADs-
+    pointer-events: none+ADs-
+  +AH0-
++ADw-/style+AD4-
++ADw-/svg+AD4-
+

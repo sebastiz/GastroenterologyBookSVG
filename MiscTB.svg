@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript">
+    <![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    ]]>
+  </script>
+   <g id="map-matrix" transform="matrix(1.5 0 0 1.5 0 0)">
+
+	<path fill="#FFFF00" stroke="#000000" d="M11.999,0c0-5.799-5.372-10.5-11.999-10.5c-6.627,0-12,4.701-12,10.5s5.372,10.5,12,10.5
+		C6.626,10.5,11.999,5.799,11.999,0z"/>
+
+<path fill="none" stroke="#000000" d="M560.063,451.984c7.755,6.751,14.615,16.56,21.159,24.731"/>
+<rect x="752.892" y="309.638" fill="none" width="90.997" height="100.033"/>
+<text transform="matrix(1 0 0 1 752.8926 319.5781)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Risk Factors</tspan><tspan x="0" y="9.559" font-family="'MyriadPro-Regular'" font-size="7.9658"><a xlink:href="/LiverCirrhosis.php" xlink:show="new" style="fill:orange"> Cirrhosis</a></tspan><tspan x="0" y="19.117" font-family="'MyriadPro-Regular'" font-size="7.9658">HIV infection</tspan><tspan x="0" y="28.676" font-family="'MyriadPro-Regular'" font-size="7.9658"><a xlink:href="/NutritionDiabetes.php" xlink:show="new" style="fill:orange"> Diabetes</a> mellitus</tspan><tspan x="0" y="38.235" font-family="'MyriadPro-Regular'" font-size="7.9658">Underlying malignancy</tspan><tspan x="0" y="47.795" font-family="'MyriadPro-Regular'" font-size="7.9658">Following treatment with </tspan><tspan x="0" y="57.354" font-family="'MyriadPro-Regular'" font-size="7.9658">anti-tumor necrosis factor </tspan><tspan x="0" y="66.912" font-family="'MyriadPro-Regular'" font-size="7.9658">(TNF) agents</tspan><tspan x="0" y="76.471" font-family="'MyriadPro-Regular'" font-size="7.9658">CAPD</tspan><tspan x="0" y="86.029" font-family="'MyriadPro-Regular'" font-size="7.9658">20% have no risk factors</tspan></text>
+<rect x="647.287" y="442.781" fill="none" width="71.997" height="90.279"/>
+<text transform="matrix(1 0 0 1 647.2871 448.4375)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="7.9658">From hematogenous </tspan><tspan x="0" y="9.559" font-family="'MyriadPro-Regular'" font-size="7.9658">spread from a </tspan><tspan x="0" y="19.117" font-family="'MyriadPro-Regular'" font-size="7.9658">primary lung focus </tspan><tspan x="0" y="28.676" font-family="'MyriadPro-Regular'" font-size="7.9658">from latent state or </tspan><tspan x="0" y="38.235" font-family="'MyriadPro-Regular'" font-size="7.9658">from active </tspan><tspan x="0" y="47.794" font-family="'MyriadPro-Regular'" font-size="7.9658">pulmonary or miliary </tspan><tspan x="0" y="57.354" font-family="'MyriadPro-Regular'" font-size="7.9658">TB></tspan></text>
+
+	
+		<path fill="none" stroke="#000000" d="M638.806,470.131c-21.382,12.627-45.496,22.735-74.282,12.34
+			c-14.166-5.118-20.291-16.804-32.328-24.715"/>
+		<path d="M527.152,454.441c2.951,0.679,6.885,1.111,9.754,0.721l-4.049,3.028l-1.174,4.918
+			C530.904,460.319,528.947,456.882,527.152,454.441z"/>
+	
+
+<rect x="444.201" y="432.721" fill="none" width="74.979" height="64.062"/>
+<text transform="matrix(1 0 0 1 444.2012 438.377)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="7.9658">Less likely is spread </tspan><tspan x="0" y="9.559" font-family="'MyriadPro-Regular'" font-size="7.9658">from infected small </tspan><tspan x="0" y="19.117" font-family="'MyriadPro-Regular'" font-size="7.9658">intestine or contigu</tspan><tspan x="65.039" y="19.117" font-family="'MyriadPro-Regular'" font-size="7.9658">-</tspan><tspan x="0" y="28.676" font-family="'MyriadPro-Regular'" font-size="7.9658">ously from tubercu</tspan><tspan x="62.982" y="28.676" font-family="'MyriadPro-Regular'" font-size="7.9658">-</tspan><tspan x="0" y="38.235" font-family="'MyriadPro-Regular'" font-size="7.9658">lous salpingitis</tspan></text>
+
+	
+		<line fill="none" stroke="#000000" x1="522.173" y1="446.303" x2="506.018" y2="419.983"/>
+		<path d="M502.859,414.84c2.384,1.869,5.759,3.932,8.523,4.797l-4.952,1.021l-3.151,3.953
+			C503.758,421.755,503.447,417.812,502.859,414.84z"/>
+	
+
+
+	
+		<line fill="none" stroke="#000000" x1="710.307" y1="294.693" x2="745.475" y2="309.678"/>
+		<path d="M751.026,312.043c-3.025-0.144-6.971,0.129-9.726,1.024l3.445-3.7l0.281-5.049
+			C746.291,306.926,748.827,309.961,751.026,312.043z"/>
+	
+
+
+	
+		<line fill="none" stroke="#000000" x1="467.307" y1="193.693" x2="498.105" y2="200.129"/>
+		<path d="M504.014,201.363c-2.996,0.451-6.813,1.49-9.34,2.906l2.656-4.303l-0.711-5.006
+			C498.368,197.271,501.449,199.751,504.014,201.363z"/>
+	
+
+
+	<path fill="none" stroke="#000000" d="M514.627,242.592c-0.07-21.737-8.186-69.826,27.35-73.086c10.908-1,16.689,2.15,26.363,4.979
+		c12.354,3.612,26.494,6.482,39.649,6.178"/>
+	
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 590.8516 184.0386)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 585.6523 186.9883)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 576.2637 184.0503)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 569.7891 179.1904)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 559.666 172.5518)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 555.9707 178.0327)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 550.8613 171.6426)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 543.8008 172.4785)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 542.4707 179.4175)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 528.1895 179.0444)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 526.0195 185.6045)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 524.5 193.2935)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 522.5957 207.6763)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 520.4121 213.5376)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 519.8789 228.5996)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 520.3887 237.6665)" overflow="visible"/>
+	
+	<path fill="none" stroke="#000000" d="M525.96,258.697c-0.071-21.737-8.188-69.826,27.349-73.086
+		c10.906-1,16.688,2.149,26.363,4.979c12.354,3.611,26.492,6.481,39.648,6.177"/>
+	
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 601.8438 200.6128)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 596.6445 203.5635)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 587.2578 200.6245)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 580.7813 195.7642)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 570.6582 189.1265)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 566.9629 194.6069)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 561.8555 188.2168)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 554.7949 189.0518)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 553.4629 195.9917)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 539.1836 195.6187)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 537.0117 202.1787)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 535.4922 209.8677)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 533.5879 224.2515)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 531.4043 230.1123)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 530.8711 245.1738)" overflow="visible"/>
+		
+			<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.3383 0 0 -0.3128 531.3809 254.2412)" overflow="visible"/>
+	
+
+<rect x="505.484" y="158.142" fill="none" stroke="#000000" width="247.266" height="143.362"/>
+<rect x="280.871" y="158.142" fill="none" stroke="#000000" width="204.153" height="137.827"/>
+<rect x="380.438" y="227.333" fill="none" width="69.697" height="13.938"/>
+<text transform="matrix(1 0 0 1 380.438 232.9888)" font-family="'MyriadPro-Regular'" font-size="7.9658">Visceral peritoneum</text>
+<rect x="375.459" y="193.48" fill="none" width="71.688" height="12.943"/>
+<text transform="matrix(1 0 0 1 375.4595 199.1357)" font-family="'MyriadPro-Regular'" font-size="7.9658">Parietal peritoneum</text>
+<rect x="296.835" y="253.008" fill="none" width="180.394" height="38.571"/>
+<text transform="matrix(1 0 0 1 296.8354 258.6636)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="7.9658">Visceral and parietal peritoneum become increasingly </tspan><tspan x="0" y="9.559" font-family="'MyriadPro-Regular'" font-size="7.9658">studded with tubercles.</tspan></text>
+<path fill="none" stroke="#000000" d="M303.263,199.102c8.014-11.074,24.497-4.909,33.39-1.67c9.673,3.525,19.01,5.055,28.959,5.055
+	"/>
+<path fill="none" stroke="#000000" d="M304.043,224.486c8.013-11.072,24.496-4.907,33.389-1.668
+	c9.672,3.525,19.01,5.054,28.959,5.054"/>
+
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 299.6094 213.8672)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 300.6211 206.0659)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 305.0913 208.5645)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 309.7769 203.4204)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 314.5254 200.9653)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 319.4277 202.4946)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 324.79 205.2334)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 329.1758 213.5166)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 335.3267 212.1924)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 335.8745 201.8887)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 332.7988 205.5)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 342.8145 207.7495)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 351.5288 208.6685)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 355.2388 214.6021)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 359.9346 211.3774)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 366.3735 219.2886)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 371.7705 229.8618)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 372.4365 218.6475)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 370.0137 223.9751)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 365.3579 234.5747)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 360.5718 233.6934)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 348.0225 230.3892)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 335.9873 235.3682)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 338.5068 228.3101)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 334.0278 228.2949)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 321.9424 226.7617)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 314.0718 225.9629)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 307.6289 232.6597)" overflow="visible"/>
+	
+		<use xlink:href="#Tubercle"  width="24.998" height="22" x="-12.5" y="-11" transform="matrix(0.2226 0 0 -0.4231 302.2129 231.6235)" overflow="visible"/>
+
+<rect x="626.285" y="193.65" fill="none" width="69.699" height="13.939"/>
+<text transform="matrix(1 0 0 1 626.2852 199.3066)" font-family="'MyriadPro-Regular'" font-size="7.9658">Visceral peritoneum</text>
+<rect x="621.309" y="178.717" fill="none" width="71.688" height="12.943"/>
+<text transform="matrix(1 0 0 1 621.3086 184.3721)" font-family="'MyriadPro-Regular'" font-size="7.9658">Parietal peritoneum</text>
+<path fill="none" stroke="#000000" d="M585.863,342.944c8.014-11.073,24.497-4.908,33.389-1.669
+	c9.674,3.525,19.012,5.054,28.959,5.054"/>
+<path fill="none" stroke="#000000" d="M586.643,368.331c8.014-11.073,24.497-4.908,33.389-1.669
+	c9.674,3.525,19.012,5.055,28.961,5.055"/>
+<path fill="none" stroke="#000000" d="M592.814,341.438c2.925,2.782,5.623,8.349,5.412,12.512c1.957,0.172,3.941,0.856,5.873,0.764"
+	/>
+<path fill="none" stroke="#000000" d="M615.385,358.033c-6.359-3.076-12.646-2.793-11.949-11.949"/>
+<path fill="none" stroke="#000000" d="M615.385,348.739c-9.201-0.019-13.066,9.59-23.234,7.303"/>
+<path fill="none" stroke="#000000" d="M588.832,355.377c2.875-5.126,8.771-16.707,15.932-10.62"/>
+<path fill="none" stroke="#000000" d="M618.703,353.386c-8.096-0.843-7.969,5.946-13.939,6.639"/>
+<path fill="none" stroke="#000000" d="M606.755,343.429c0.288,4.662,12.667,13.72,17.274,15.28c3.621,1.227,6.676,0.135,9.942,1.979
+	"/>
+<path fill="none" stroke="#000000" d="M624.678,350.067c2.17,1.407,1.668,2.969,2.657,5.096c1.917,4.132,1,3.487,4.015,6.334
+	c1.973,1.864,5.518,4.585,7.932,5.829"/>
+<path fill="none" stroke="#000000" d="M640.609,355.377c-8.146,0.723-11.263,6.339-18.587,7.967"/>
+<path fill="none" stroke="#000000" d="M620.025,346.748c-2.787,13.502,23.344,10.893,28.551,17.26"/>
+<path fill="none" stroke="#000000" d="M647.248,352.059c-4.391,3.485-5.575,16.075-12.613,14.604"/>
+<rect x="570.909" y="317.539" fill="none" width="80.985" height="18.588"/>
+<text transform="matrix(1 0 0 1 570.9102 323.1953)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="7.9658">Fibroadhesive Disease </tspan><tspan x="0" y="9.559" font-family="'MyriadPro-Regular'" font-size="7.9658">(Dry form)</tspan></text>
+<rect x="565.6" y="315.549" fill="none" stroke="#000000" width="102.891" height="73.02"/>
+
+	
+		<line fill="none" stroke="#000000" x1="484.943" y1="295.969" x2="565.307" y2="341.693"/>
+		<path d="M570.552,344.678c-2.989-0.488-6.94-0.668-9.779-0.094l3.846-3.282l0.856-4.983
+			C566.432,339.053,568.605,342.357,570.552,344.678z"/>
+	
+
+<rect x="559.543" y="233.416" fill="none" width="185.932" height="57.2"/>
+<text transform="matrix(1 0 0 1 559.543 239.0718)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="7.9658"><a xlink:href="/LiverAscites.php" xlink:show="new" style="fill:orange"> Ascites</a> develops secondary to &quot;exudation&quot; of proteina</tspan><tspan x="178.851" y="0" font-family="'MyriadPro-Regular'" font-size="7.9658">-</tspan><tspan x="0" y="9.559" font-family="'MyriadPro-Regular'" font-size="7.9658">ceous fluid from the tubercles, similar to the mechanism </tspan><tspan x="0" y="19.118" font-family="'MyriadPro-Regular'" font-size="7.9658">leading to <a xlink:href="/LiverAscites.php" xlink:show="new" style="fill:orange"> Ascites</a> in patients with peritoneal carcinoma</tspan><tspan x="182.976" y="19.118" font-family="'MyriadPro-Regular'" font-size="7.9658">-</tspan><tspan x="0" y="28.677" font-family="'MyriadPro-Regular'" font-size="7.9658">tosis.</tspan><tspan x="0" y="38.236" font-family="'MyriadPro-Regular'" font-size="7.9658">&gt; 90 % of patients with TB> peritonitis have <a xlink:href="/LiverAscites.php" xlink:show="new" style="fill:orange"> Ascites</a> at the </tspan><tspan x="0" y="47.794" font-family="'MyriadPro-Regular'" font-size="7.9658">time of presentation,</tspan></text>
+<path fill="none" stroke="#000000" d="M551.578,214.164c1.014-2.441,3.504-6.28,6.316-6.658c2.811-0.379,4.727,2.561,7.041,3.371
+	c6.178,2.16,7.911-2.393,11.203-6.006"/>
+<path fill="none" stroke="#000000" d="M546.931,220.803c0.001-5.334,11.28-0.727,13.94-2.986"/>
+<path fill="none" stroke="#000000" d="M564.522,216.156c1.521-0.037,3.138-0.172,4.599,0.299c1.392,0.451,2.488,2.109,3.935,1.986
+	c2.75-0.231,4.628-5.173,7.729-5.938"/>
+<path fill="none" stroke="#000000" d="M581.781,225.781c-0.928-2.732-5.516-1.032-7.292-0.256c-3.942,1.72-6.302,1.752-10.63,0.92"
+	/>
+<path fill="none" stroke="#000000" d="M558.88,223.126c-2.199,2.669-5.795,5.438-9.457,5.649c-2.224,0.127-5.394-2.086-5.479,1.652"
+	/>
+<path fill="none" stroke="#000000" d="M543.611,237.729c0.572-4.499,14.441,0.167,15.932-5.642"/>
+<path fill="none" stroke="#000000" d="M545.272,206.863c2.343-7.311,15.335-4.33,21.241-4.315"/>
+<rect x="284.664" y="8.397" fill="none" width="192.565" height="146.274"/>
+<text transform="matrix(1 0 0 1 284.6641 18.3359)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Clinical Manifestations</tspan><tspan x="0" y="9.56" font-family="'MyriadPro-Regular'" font-size="7.9658">Develops within 1 year of developing CAPD</tspan><tspan x="0" y="19.118" font-family="'MyriadPro-Regular'" font-size="7.9658">The most common features were <a xlink:href="/LiverAscites.php" xlink:show="new" style="fill:orange"> Ascites</a> (93 %), </tspan><tspan x="0" y="28.678" font-family="'MyriadPro-Regular'" font-size="7.9658">abdominal pain (73 %), and fever (58 %). </tspan><tspan x="0" y="38.236" font-family="'MyriadPro-Regular'" font-size="7.9658">The salient clinical examination findings reported in </tspan><tspan x="0" y="47.795" font-family="'MyriadPro-Regular'" font-size="7.9658">decreasing order of frequency were abdominal tender</tspan><tspan x="179.274" y="47.795" font-family="'MyriadPro-Regular'" font-size="7.9658">-</tspan><tspan x="0" y="57.354" font-family="'MyriadPro-Regular'" font-size="7.9658">ness, hepatomegaly, and <a xlink:href="/LiverAscites.php" xlink:show="new" style="fill:orange"> Ascites</a>.</tspan><tspan x="0" y="66.913" font-family="'MyriadPro-Regular'" font-size="7.9658">Labs</tspan><tspan x="0" y="76.472" font-family="'MyriadPro-Regular'" font-size="7.9658">Mild to moderate normochromic normocytic anemia in </tspan><tspan x="0" y="86.031" font-family="'MyriadPro-Regular'" font-size="7.9658">most patients (mean hemoglobin concentration 9.9 </tspan><tspan x="0" y="95.59" font-family="'MyriadPro-Regular'" font-size="7.9658">g/dL)- in 50%</tspan><tspan x="0" y="105.148" font-family="'MyriadPro-Regular'" font-size="7.9658">A normal leukocyte count is present in most patients.</tspan><tspan x="0" y="114.708" font-family="'MyriadPro-Regular'" font-size="7.9658">CA-125 not helpful</tspan><tspan x="0" y="124.267" font-family="'MyriadPro-Regular'" font-size="7.9658">Old TB> was visible on chest x-ray in only 33 %. </tspan></text>
+<rect x="280.871" y="6.069" fill="none" stroke="#000000" width="204.153" height="138.432"/>
+<rect x="9.83" y="379.556" fill="none" width="204.447" height="133.789"/>
+<text transform="matrix(1 0 0 1 9.8301 394.7695)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="7.9658">The diagnosis usually requires a targeted peritoneal biopsy </tspan><tspan x="0" y="9.56" font-family="'MyriadPro-Regular'" font-size="7.9658">performed under direct visualization.</tspan><tspan x="0" y="19.119" font-family="'MyriadPro-Regular'" font-size="7.9658">If laparoscopy non-diagnostic, should have a </tspan><tspan x="0" y="28.678" font-family="'MyriadPro-Regular'" font-size="7.9658">mini-laparotomy</tspan><tspan x="0" y="38.236" font-family="'MyriadPro-Regular'" font-size="7.9658">Laparoscopic findings:</tspan><tspan x="0" y="47.795" font-family="'MyriadPro-Regular'" font-size="7.9658">1)visceral and parietal peritoneum is studded with multiple </tspan><tspan x="0" y="57.354" font-family="'MyriadPro-Regular'" font-size="7.9658">whitish nodules or tubercles.</tspan><tspan x="0" y="66.914" font-family="'MyriadPro-Regular'" font-size="7.9658">2) Enlarged lymph nodes, </tspan><tspan x="0" y="76.473" font-family="'MyriadPro-Regular'" font-size="7.9658">3)&quot;Violin-string&quot; fibrinous strands</tspan><tspan x="0" y="86.031" font-family="'MyriadPro-Regular'" font-size="7.9658">4) Omental thickening.</tspan><tspan x="0" y="95.59" font-family="'MyriadPro-Regular'" font-size="7.9658">Targeted biopsies reveal caseating granulomas in up to 100 </tspan><tspan x="0" y="105.148" font-family="'MyriadPro-Regular'" font-size="7.9658">% of patients and are positive for acid fast bacilli in 74 % of </tspan><tspan x="0" y="114.708" font-family="'MyriadPro-Regular'" font-size="7.9658">patients.</tspan></text>
+<rect x="4.641" y="386.038" fill="none" stroke="#000000" width="212.193" height="127.307"/>
+<rect x="6.686" y="8.872" fill="none" width="218.396" height="341.195"/>
+<text transform="matrix(1 0 0 1 6.686 18.812)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Diagnosis</tspan><tspan x="0" y="9.559" font-family="'MyriadPro-Regular'" font-size="7.9658">Gold-standard= culture growth</tspan><tspan x="0" y="19.118" font-family="'MyriadPro-BoldIt'" font-size="7.9658">Tuberculin skin testing with </tspan><tspan x="95.779" y="19.118" font-family="'MyriadPro-Regular'" font-size="7.9658">purified protein derivative (PPD) - </tspan><tspan x="0" y="28.677" font-family="'MyriadPro-Regular'" font-size="7.9658">+ve in 70 % but -ve doesnt exclude.</tspan><tspan x="0" y="38.236" font-family="'MyriadPro-Regular'" font-size="7.9658">Patients with a known previous skin reaction to TB> maybe anergic </tspan><tspan x="0" y="47.795" font-family="'MyriadPro-Regular'" font-size="7.9658">at the time of PPD reading.</tspan><tspan x="0" y="57.354" font-family="'MyriadPro-BoldIt'" font-size="7.9658">Radiologic <a xlink:href="/LiverImaging.php" xlink:show="new" style="fill:orange"> Imaging</a></tspan><tspan x="0" y="66.913" font-family="'MyriadPro-Regular'" font-size="7.9658">Can get: peritoneal thickening, omental caking, and the presence </tspan><tspan x="0" y="76.472" font-family="'MyriadPro-Regular'" font-size="7.9658">of <a xlink:href="/LiverAscites.php" xlink:show="new" style="fill:orange"> Ascites</a> with fine mobile septations on ultrasound and CT </tspan><tspan x="0" y="86.03" font-family="'MyriadPro-Regular'" font-size="7.9658"><a xlink:href="/LiverImaging.php" xlink:show="new" style="fill:orange"> Imaging</a>.</tspan><tspan x="0" y="95.589" font-family="'MyriadPro-BoldIt'" font-size="7.9658">Peritoneal fluid analysis</tspan><tspan x="0" y="105.148" font-family="'MyriadPro-Regular'" font-size="7.9658">Lymphocytic <a xlink:href="/LiverAscites.php" xlink:show="new" style="fill:orange"> Ascites</a> (in CAPD, it may be neutrophilic)</tspan><tspan x="0" y="114.708" font-family="'MyriadPro-Regular'" font-size="7.9658">Exudate with (SAAG) is &lt;1.1 g/dL. unless have <a xlink:href="/LiverCirrhosis.php" xlink:show="new" style="fill:orange"> Cirrhosis</a> when </tspan><tspan x="0" y="124.266" font-family="'MyriadPro-Regular'" font-size="7.9658">SAAG is &gt;1.1g/ dL</tspan><tspan x="0" y="133.825" font-family="'MyriadPro-Regular'" font-size="7.9658">AFB stain sensitivity is 5%</tspan><tspan x="0" y="143.384" font-family="'MyriadPro-Regular'" font-size="7.9658">Culture positive in 20% and takes 6w to come back (50% dead in </tspan><tspan x="0" y="152.943" font-family="'MyriadPro-Regular'" font-size="7.9658">6 weeks of presentation)- increase sensitivty with larger volume </tspan><tspan x="0" y="162.502" font-family="'MyriadPro-Regular'" font-size="7.9658">(&gt;1L) but impractical</tspan><tspan x="0" y="172.061" font-family="'MyriadPro-BoldIt'" font-size="7.9658">Polymerase chain reaction- </tspan><tspan x="94.807" y="172.061" font-family="'MyriadPro-Regular'" font-size="7.9658">may be more useful but sensitivity </tspan><tspan x="0" y="181.62" font-family="'MyriadPro-Regular'" font-size="7.9658">not established</tspan><tspan x="0" y="191.179" font-family="'MyriadPro-BoldIt'" font-size="7.9658">Adenosine deaminase(ADA)</tspan><tspan x="0" y="200.738" font-family="'MyriadPro-Regular'" font-size="7.9658">ADA is a purine-degrading enzyme involved in maturation and </tspan><tspan x="0" y="210.297" font-family="'MyriadPro-Regular'" font-size="7.9658">differentiation of lymphoid cells.</tspan><tspan x="0" y="219.855" font-family="'MyriadPro-Regular'" font-size="7.9658">ADA levels had high sensitivity (100 %) and specificity (97 %) </tspan><tspan x="0" y="229.415" font-family="'MyriadPro-Regular'" font-size="7.9658">using cut-off values from 36 to 40 IU/L; the optimal cut-off value </tspan><tspan x="0" y="238.974" font-family="'MyriadPro-Regular'" font-size="7.9658">was 39 IU/L.</tspan><tspan x="0" y="248.533" font-family="'MyriadPro-Regular'" font-size="7.9658">Lower sensitivity in patients with <a xlink:href="/LiverCirrhosis.php" xlink:show="new" style="fill:orange"> Cirrhosis</a> (30 %) due to the </tspan><tspan x="0" y="258.091" font-family="'MyriadPro-Regular'" font-size="7.9658">characteristically poor humoral and T cell mediated response of </tspan><tspan x="0" y="267.65" font-family="'MyriadPro-Regular'" font-size="7.9658">cirrhotic patients.</tspan><tspan x="0" y="277.209" font-family="'MyriadPro-Regular'" font-size="7.9658">As a result, ADA measurement has its greatest utility in settings </tspan><tspan x="0" y="286.768" font-family="'MyriadPro-Regular'" font-size="7.9658">where TB> peritonitis is suspected in non-cirrhotic patients.</tspan><tspan x="0" y="296.327" font-family="'MyriadPro-BoldIt'" font-size="7.9658">T-cell based testing for mycobacterium TB> (ELISPOT)</tspan><tspan x="0" y="305.886" font-family="'MyriadPro-Regular'" font-size="7.9658">Measures gamma producing T-cell responses to early secreted </tspan><tspan x="0" y="315.446" font-family="'MyriadPro-Regular'" font-size="7.9658">antigenic targets of mycobacterium TB>, has sensitivity and </tspan><tspan x="0" y="325.004" font-family="'MyriadPro-Regular'" font-size="7.9658">specificity for extrapulmonary TB> as 94 and 88 %, respectively.</tspan></text>
+
+	
+		<line fill="none" stroke="#000000" x1="234" y1="61.977" x2="269.875" y2="62.42"/>
+		<path d="M275.91,62.495c-2.853,1.019-6.398,2.772-8.605,4.649l1.778-4.733l-1.661-4.776
+			C269.583,59.564,273.083,61.406,275.91,62.495z"/>
+	
+
+<rect x="3.484" y="6.43" fill="none" stroke="#000000" width="224.823" height="354.263"/>
+<rect x="507.94" y="8.317" fill="none" width="244.81" height="136.184"/>
+<text transform="matrix(1 0 0 1 507.9404 18.2559)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Treatment</tspan><tspan x="0" y="9.56" font-family="'MyriadPro-Regular'" font-size="7.9658">Fever usually resolves within one week of commencing anti-tuberculous </tspan><tspan x="0" y="19.118" font-family="'MyriadPro-Regular'" font-size="7.9658">treatment.</tspan><tspan x="0" y="28.678" font-family="'MyriadPro-Regular'" font-size="7.9658">&gt; 90 % of patients have improvement in abdominal <a xlink:href="/LiverAscites.php" xlink:show="new" style="fill:orange"> Ascites</a> within weeks </tspan><tspan x="0" y="38.236" font-family="'MyriadPro-Regular'" font-size="7.9658">of initiating treatment.</tspan><tspan x="0" y="47.795" font-family="'MyriadPro-Regular'" font-size="7.9658">Role of steroids still not established but may healp in preventing </tspan><tspan x="0" y="57.354" font-family="'MyriadPro-Regular'" font-size="7.9658">adhesions</tspan><tspan x="0" y="74.154" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Prognosis</tspan><tspan x="0" y="83.713" font-family="'MyriadPro-Regular'" font-size="7.9658">Mortality of 25% </tspan><tspan x="0" y="93.272" font-family="'MyriadPro-Regular'" font-size="7.9658">Advanced age, delay in initiating therapy, and underlying <a xlink:href="/LiverCirrhosis.php" xlink:show="new" style="fill:orange"> Cirrhosis</a> have </tspan><tspan x="0" y="102.831" font-family="'MyriadPro-Regular'" font-size="7.9658">been associated with higher mortality rates.</tspan><tspan x="0" y="112.39" font-family="'MyriadPro-Regular'" font-size="7.9658">Some develop complications (such as small bowel obstruction) related to </tspan><tspan x="0" y="121.949" font-family="'MyriadPro-Regular'" font-size="7.9658">adhesions.</tspan></text>
+<rect x="504.033" y="5.339" fill="none" stroke="#000000" width="248.717" height="139.161"/>
+<rect x="13.959" y="551.757" fill="none" width="191.197" height="31.867"/>
+<text transform="matrix(1 0 0 1 13.9585 574.3789)" font-family="'MyriadPro-BoldIt'" font-size="31.8631">TB> Peritonitis</text>
+<path fill="none" stroke="#000000" d="M271.099,487.158c6.329-1.256,12.329-1.256,18.329-3.256c3-1,5-2,8-3c16-3,30-10,45-16
+	c8,2,16,6,24,6c13-2,26-3,40-4c6-1,10-5,14-10c19-24,30-53,58-68c24-5,53-7,73,10c10,15,19,29,34,40c3,2,7,1,10,1c13-3,26-7,39-8
+	c14,0,27,0,41-1c12-2,25-1,34.498-10.509c-7.615-5.672-5.918,6.456,0,0c-7.615-5.672-14.804-11.885-21.984-18.088"/>
+<path fill="none" stroke="#000000" d="M726.122,388.035c5.306,4.867,9.306,9.867,15.306,14.867c12,9,20,20,29,31c7,6,15,10,24,12
+	c8,1,17,0,24.943-1.323"/>
+<path fill="none" stroke="#000000" d="M406.811,504.752c-15.425-2.503-27.531-2.154-43.602-0.501
+	c-7.555,0.776-14.558-1.477-21.103-0.914c-8.069,0.692-12.567,5.601-19.336,8.675c-15.124,6.871-28.283-0.386-44.38,3.006
+	c-15.125,3.188-24.889,8.76-40.951,4.856"/>
+<path fill="none" stroke="#000000" d="M247.332,552.679c19.097,10.224,41.097,4.224,61.097,3.224c25-2,50-2,75-2c18,4,31,18,47,26
+	c9,4,19,4,28,0c18-9,37-10,57-8c26,3,50-10,76-14c5-1,9-3,14-3c29-1,58,3,88,0c18-2,34-8,50-14c8-3,22-9,25,0c4,11-5,20-11,28
+	c-6,6-11,12-16.972,18.192"/>
+<path fill="none" stroke="#000000" d="M781.408,589.843c8.02-12.94,20.02-22.94,26.02-36.94c3-8,6-17,9-25c6-14,21-19,34.617-20.563
+	"/>
+
+	
+		<line fill="none" stroke="#000000" x1="103.329" y1="358.033" x2="103.329" y2="377.214"/>
+		
+			<path d="M103.329,375.419l3.603-2.191l0.082,0.123l-2.334,5.875c-0.45,2.047-0.9,4.094-1.351,6.141
+				c-0.451-2.047-0.9-4.094-1.352-6.141l-2.333-5.875l0.061-0.123L103.329,375.419z"/>
+		
+	
+
+<rect x="-0.478" fill="none" stroke="#1A171B" stroke-width="3" width="841.89" height="595.275"/>
+ 
+</g></svg>
+

@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   <style><rect x="70.539" y="575.214" fill="none" width="96.941" height="26.248"/>
+<text transform="matrix(1 0 0 1 70.5391 585.1538)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Methods</text>
+<path fill="none" stroke="#000000" d="M160.326,201.277c18.684-5.339,22.316-27.7,22.331-44.348"/>
+<path fill="none" stroke="#000000" d="M159.233,199.175c0.715-6.774,4.99-12.842,7.908-18.821c3.247-6.654,4.854-13.997,6.04-21.276
+	"/>
+<rect x="19.855" y="73.203" fill="none" stroke="#000000" stroke-width="1.0104" width="558.855" height="173"/>
+<rect x="410.605" y="662.958" fill="none" width="80.995" height="17.063"/>
+<text transform="matrix(1 0 0 1 410.6055 671.478)" font-family="'MyriadPro-Regular'" font-size="12">3 methods</text>
+<rect x="329.534" y="689.699" fill="none" width="186.188" height="59.508"/>
+<text transform="matrix(1 0 0 1 329.5342 698.2183)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="12">Spark discharge (Dornier system)</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">Piezoelectric elements (Wolf system)</tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="12">Electromagnetic deflection of a </tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">metal membrane (Siemens system)</tspan></text>
+<rect x="329.534" y="589.958" fill="none" width="163.492" height="44.998"/>
+<text transform="matrix(1 0 0 1 329.5342 598.478)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="12">Lithotriptors (concentrated, </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">ultrasound guided shock waves </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">focussed on stones)</tspan></text>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" x1="407.157" y1="640.96" x2="407.758" y2="683.209"/>
+		<path d="M407.844,689.244c-1.094-2.824-2.942-6.321-4.876-8.479l4.778,1.652l4.73-1.787
+			C410.604,682.841,408.856,686.389,407.844,689.244z"/>
+	 <style><ellipse fill="none" stroke="#000000" cx="456.363" cy="367.308" rx="1.862" ry="2.328"/>
+<ellipse fill="none" stroke="#000000" cx="448.913" cy="370.101" rx="1.862" ry="2.329"/>
+<ellipse fill="none" stroke="#000000" cx="444.256" cy="377.553" rx="1.863" ry="2.327"/>
+<g>
+	<ellipse fill="none" stroke="#000000" cx="445.188" cy="370.101" rx="1.863" ry="2.329"/>
+ <style><g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="448.969" y1="379.938" x2="458.747" y2="379.938"/>
+		<path d="M461.765,379.938c-1.42,0.527-3.182,1.426-4.273,2.377l0.859-2.377l-0.859-2.377
+			C458.583,378.513,460.345,379.412,461.765,379.938z"/>
+		<path d="M445.951,379.938c1.42-0.527,3.182-1.426,4.273-2.377l-0.86,2.377l0.86,2.377
+			C449.133,381.364,447.371,380.465,445.951,379.938z"/>
+	 <style><g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="465.417" y1="373.173" x2="464.649" y2="363.425"/>
+		<path d="M464.412,360.417c0.637,1.374,1.672,3.06,2.706,4.074l-2.438-0.671l-2.303,1.044
+			C463.241,363.701,463.999,361.874,464.412,360.417z"/>
+		<path d="M465.654,376.182c-0.637-1.374-1.672-3.06-2.706-4.074l2.438,0.671l2.303-1.044
+			C466.825,372.898,466.067,374.725,465.654,376.182z"/>
+	 <style><rect x="65.427" y="265.765" fill="none" width="497.9" height="224.885"/>
+<text transform="matrix(1 0 0 1 65.4277 275.7051)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Efficacy</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">Pain relief- 70% </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-BoldIt'" font-size="12">Success endpoints</tspan><tspan x="93.525" y="28.8" font-family="'MyriadPro-Regular'" font-size="12"> (overall success rate of fragmentation= 85%):</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="12">-Dec x-ray stone density</tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="12">-Inc stone surface area</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="12">-Heterogeneity of the stone (looks powdered)</tspan><tspan x="0" y="100.8" font-family="'MyriadPro-Regular'" font-size="12">-Relief of ductal obstruction demonstrated</tspan></text>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" x1="197.653" y1="350.084" x2="218.653" y2="350.084"/>
+		<path d="M224.688,350.084c-2.84,1.054-6.363,2.852-8.547,4.755l1.72-4.755l-1.72-4.755
+			C218.325,347.233,221.849,349.031,224.688,350.084z"/>
+		<path d="M191.618,350.084c2.84-1.054,6.363-2.852,8.547-4.755l-1.72,4.755l1.72,4.755
+			C197.981,352.936,194.458,351.138,191.618,350.084z"/>
+	 <style><ellipse fill="none" stroke="#000000" cx="321.903" cy="357.544" rx="2.375" ry="3.125"/>
+<ellipse fill="none" stroke="#000000" cx="307.236" cy="362.803" rx="2.375" ry="3.125"/>
+<g>
+	<ellipse fill="none" stroke="#000000" cx="302.278" cy="365.084" rx="2.375" ry="3.125"/>
+ <style><g>
+	<g>
+		<line fill="none" stroke="#000000" x1="263.329" y1="418.337" x2="262.257" y2="404.714"/>
+		<path d="M261.783,398.698c1.273,2.749,3.342,6.12,5.411,8.147l-4.875-1.341l-4.605,2.087
+			C259.439,405.265,260.956,401.611,261.783,398.698z"/>
+		<path d="M263.803,424.353c-1.273-2.748-3.342-6.12-5.411-8.147l4.875,1.341l4.605-2.087
+			C266.146,417.786,264.63,421.44,263.803,424.353z"/>
+	 <style><g>
+	<ellipse fill="none" stroke="#000000" cx="194.694" cy="338.211" rx="4" ry="5"/>
+ <style><g>
+	<g>
+		<path d="M254.414,660.139c-10.261-1.903-20.565-0.857-29.05,5.604c-5.121,3.899-8.558,10.07-12.036,15.359
+			c-4.12,6.266-8.154,12.556-13.062,18.248c-11.233,13.029-28.304,19.5-43.633,26.293c-12.768,5.659-23.973,12.873-33.712,22.989
+			c0.619-0.089,1.239-0.177,1.858-0.266c-0.708-1.554-1.206-3.021-1.34-4.728c-0.074-0.947,0.867-5.326,3.012-3.733
+			c2.626,1.95-2.406,7.444-3.53,8.727c0.619-0.089,1.239-0.177,1.858-0.266c-6.125-12.662-8.395-26.426-9.137-40.368
+			c-0.029-0.545-1.968-0.168-1.932,0.518c0.742,13.942,3.013,27.706,9.137,40.368c0.294,0.608,1.55,0.086,1.858-0.266
+			c1.214-1.384,7.83-10.758,1.396-10.044c-5.413,0.601-4.978,6.528-3.253,10.31c0.287,0.629,1.545,0.06,1.858-0.266
+			c4.609-4.787,9.621-8.988,15.048-12.812c6.486-4.568,13.571-7.691,20.801-10.881c11.474-5.063,22.796-10.242,33.024-17.592
+			c9.687-6.962,16.006-17.839,22.431-27.609c4-6.083,7.94-12.24,14.313-16.068c6.83-4.103,15.33-3.947,22.889-2.544
+			C253.763,661.215,255.48,660.337,254.414,660.139L254.414,660.139z"/>
+	 <style><g>
+	<g>
+		<path d="M91.605,710.62c-2.425,22.813-4.683,45.66-4.749,68.624c-0.003,0.895,1.939,0.52,1.941-0.205
+			c0.066-22.964,2.324-45.811,4.749-68.624C93.639,709.545,91.683,709.881,91.605,710.62L91.605,710.62z"/>
+	 <style><ellipse fill="none" stroke="#000000" cx="236.015" cy="683.207" rx="15" ry="10.5"/>
+<ellipse fill="none" stroke="#000000" cx="261.087" cy="672.841" rx="7.074" ry="6.135"/>
+<circle fill="none" stroke="#000000" cx="277.263" cy="662.958" r="11.25"/>
+<rect x="68.691" y="602.69" fill="none" width="158.992" height="62.998"/>
+<text transform="matrix(1 0 0 1 68.6914 611.2095)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="12">1. Locate </tspan><tspan x="48.635" y="0" font-family="'MyriadPro-Regular'" font-size="12">(MRCP with secretin </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">or CT. </tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="12">USS not precise enough</tspan></text>
+<rect x="67.514" y="658.668" fill="none" width="153.5" height="49.768"/>
+<text transform="matrix(1 0 0 1 67.5137 667.188)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="12">2. Deliver</tspan><tspan x="48.959" y="0" font-family="'MyriadPro-Regular'" font-size="12"> 3000-5000 SW’s </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">over 50 minutes. Start with </tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="12">most distal first.</tspan></text>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" x1="272.014" y1="615.71" x2="272.014" y2="638.208"/>
+		<path d="M272.014,644.244c-1.054-2.84-2.852-6.363-4.755-8.547l4.755,1.72l4.755-1.72
+			C274.865,637.88,273.067,641.404,272.014,644.244z"/>
+	 <style><rect x="166.268" y="753.214" fill="none" width="115.404" height="54.5"/>
+<text transform="matrix(1 0 0 1 166.2681 761.7339)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="12">3. ERCP</tspan><tspan x="38.724" y="0" font-family="'MyriadPro-Regular'" font-size="12"> Flush whilst </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">moving the basket </tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="12">along duct.</tspan></text>
+<rect x="288.697" y="759.708" fill="none" width="237.891" height="58.497"/>
+<text transform="matrix(1 0 0 1 288.6973 768.2271)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="12">A 6-F nasopancreatic catheter should be left in </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">place for1 or 2 days and perfused with an </tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="12">isotonic saline solution (1L every 24 hours) to </tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">eliminate stone fragments.</tspan></text>
+<line fill="none" stroke="#000000" x1="290.662" y1="679.944" x2="323.28" y2="587.256"/>
+<line fill="none" stroke="#000000" x1="294.722" y1="687.013" x2="323.161" y2="749.129"/>
+<path fill="none" stroke="#000000" d="M517.396,743.89c0,4.289-1.824,7.768-4.073,7.768h-186.34c-2.25,0-4.073-3.479-4.073-7.768
+	V590.476c0-4.289,1.823-7.768,4.073-7.768h186.34c2.249,0,4.073,3.479,4.073,7.768V743.89z"/>
+<circle fill="none" stroke="#000000" cx="324.404" cy="184.614" r="12"/>
+<g>
+	<rect x="405.753" y="162.609" fill="#FFFFFF" stroke="#000000" stroke-miterlimit="10" width="173.89" height="49.65"/>
+	<rect x="408.741" y="165.948" fill="none" width="190.534" height="50.96"/>
+	<text transform="matrix(1 0 0 1 408.7412 175.8882)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Ideal Candidate:</tspan><tspan x="99.201" y="0" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="14"> </tspan><tspan x="102.17" y="0" font-family="'MyriadPro-Regular'" font-size="12">Dilated main </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">pancreatic duct which contains a </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">single stone but has no stricture.</tspan></text>
+ <style><rect x="55.908" y="81.305" fill="none" width="210.534" height="68.914"/>
+<text transform="matrix(1 0 0 1 55.9082 91.2451)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Indications in <a xlink:href="/BiliaryPancreaticStones.php" xlink:show="new" style="fill:orange">Pancreatic Stones</a></tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">Recurrent pancreatic pain with moderate </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">to marked pancreatic duct dilatation and </tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">obstructive ductal stones (calcified or </tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="12">radiolucent). </tspan></text>
+<rect x="403.333" y="81.305" fill="none" width="186.534" height="59.975"/>
+<text transform="matrix(1 0 0 1 403.333 91.2451)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Contraindications</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">Coagulation disorders</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">Bone, calcified aneurysms, or lung </tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">tissue in the SW path.</tspan></text>
+<rect x="281.672" y="453.537" fill="none" width="277.57" height="72.882"/>
+<text transform="matrix(1 0 0 1 281.6719 463.4761)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Other benefits:</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">Prevent fibrosis therefore exocrine insufficiency</tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="12">Improves function in those with exocrine insufficiency</tspan><tspan x="0" y="43.2" font-family="'MyriadPro-BoldIt'" font-size="12">Stone Recurrence Rate: </tspan><tspan x="121.173" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">50%</tspan><tspan x="0" y="57.601" font-family="'MyriadPro-BoldIt'" font-size="12">Complications: </tspan><tspan x="79.788" y="57.601" font-family="'MyriadPro-Regular'" font-size="12">Rare</tspan></text>
+<rect x="65.101" y="397.101" fill="none" width="205.578" height="113.885"/>
+<text transform="matrix(1 0 0 1 65.1011 405.6211)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="12">Factors Associated with Pain Relief:</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">Stones in head of pancreas</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">Smoking cessation or absence.</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-BoldIt'" font-size="12">Factors Not Associated with Pain Relief:</tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="12">The number and location of stones</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="12">Presence of a stricture</tspan><tspan x="0" y="100.8" font-family="'MyriadPro-Regular'" font-size="12">Continued alcohol use </tspan></text>
+<path fill="none" stroke="#000000" d="M581.518,827.33c0,5.167-4.313,9.357-9.633,9.357H26.055c-5.32,0-9.632-4.19-9.632-9.357
+	V262.755c0-5.168,4.312-9.358,9.632-9.358h545.83c5.319,0,9.633,4.19,9.633,9.358V827.33z"/>
+<line fill="none" x1="10.391" y1="559.945" x2="591.485" y2="559.945"/>
+<line fill="none" stroke="#000000" x1="13.304" y1="565.945" x2="585.305" y2="565.945"/>
+<text transform="matrix(1 0 0 1 86.3848 51.7573)" font-family="'MyriadPro-BoldIt'" font-size="36">Pancreatic Stone Therapy</text>
+
+<path fill="none" stroke="#000000" d="M432.15,334.094c0,0-6.829,25.651,3.414,31.549s51.221-11.961,60.223-25.693"/>
+<path fill="none" stroke="#000000" d="M438.669,406.618c0,0,45.012-55.421,61.775-55.494"/>
+<path fill="none" stroke="#000000" d="M413.214,334.828c0,0,0.62,73.034,4.346,74.275"/>
+<g>
+	<g>
+		<path d="M126.255,782.767c6.437-15.58,17.837-28.031,30.327-39.062c12.787-11.293,26.817-23.661,43.504-28.412
+			c14.554-4.143,30.626-3.764,45.584-5.651c12.258-1.547,23.053-6.371,29.251-17.541c0.116-0.209-1.64-0.115-1.901,0.355
+			c-9.37,16.888-29.1,17.208-46.274,18.609c-12.386,1.01-24.572,2.033-36.111,6.998c-13.733,5.908-25.901,17.081-36.991,26.875
+			c-12.114,10.698-23.059,23.103-29.29,38.184C124.239,783.4,126.059,783.241,126.255,782.767L126.255,782.767z"/>
+	 <style><linearGradient id="SVGID_60_" gradientUnits="userSpaceOnUse" x1="183.8374" y1="195.8999" x2="403.6865" y2="195.8999">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#000000"/>
+</linearGradient>
+<path opacity="0.46" fill="url(#SVGID_60_)" stroke="#000000" d="M183.837,186.741c1.337-23.553,21.922-29.91,31.875-9.99
+	c1.789-39.439,58.931-56.03,61.42-13.643c9.409-28.492,48.749-41.548,55.446-3.579c26.01-31.852,42.124,21.519,71.108,22.393
+	c-25.27,13.392-13.864,44.202-49.844,25.61c-14.587,29.07-43.16,58.067-59.574,17.119c-13.508,22.672-47.695,50.867-58.469,11.411
+	c-20.962,15.744-32.81-17-46.274-29.661"/>
+
+	91.138,203.945 125.638,201.569 123.318,203.945 147.138,203.945 "/>
+<g>
+	<g>
+		<path d="M162.05,201.643c1.098,0,1.487-1.396,0.176-1.396C161.128,200.247,160.738,201.643,162.05,201.643L162.05,201.643z"/>
+	 <style><g>
+	<g>
+		<path d="M161.988,201.414c30.548-5.242,59.256-17.057,90.652-16.974c13.464,0.036,26.969-0.211,39.435-5.879
+			c7.077-3.218,13.75-7.139,21.241-9.377c10.079-3.011,20.374-3.29,30.717-1.762c0.534,0.079,2.265-0.797,1.209-0.953
+			c-14.392-2.125-28.54-0.456-41.842,5.545c-7.141,3.221-13.783,7.21-21.42,9.231c-8.688,2.3-17.927,2.226-26.848,2.222
+			c-15.024-0.007-29.442,1.786-44.063,5.237c-16.294,3.847-32.254,8.936-48.782,11.772
+			C161.425,200.624,160.646,201.644,161.988,201.414L161.988,201.414z"/>
+	 <style><g>
+	<g>
+		<path d="M164.274,209.453c16.533-4.515,33.308-7.907,50.275-10.307c17.392-2.459,35.301-4.652,52.867-3.427
+			c27.745,1.936,59.881,14.852,84.827-2.967c1.066-0.762-0.582-1.065-1.211-0.616c-14.309,10.22-29.79,9.301-46.456,7.18
+			c-15.941-2.029-31.722-5.162-47.853-5.146c-15.186,0.015-30.663,2.208-45.663,4.396c-15.874,2.315-31.587,5.646-47.06,9.871
+			C162.84,208.754,163.11,209.771,164.274,209.453L164.274,209.453z"/>
+	 <style><polyline fill="none" stroke="#000000" points="313.005,129.399 332.572,107.943 333.162,132.878 346.698,115.753 345.498,133.783 
+	362.358,117.752 363.713,142.413 378.506,123.07 "/>
+ <style>
+  .compass{
+    fill:  #fff;
+    stroke:  #000;
+    stroke-width:  1.5;
+  }
+  .button{
+    fill:  #225EA8;
+    stroke:  #0C2C84;
+    stroke-miterlimit:	6;
+    stroke-linecap:  round;
+  }
+  .button:hover{
+    stroke-width:  2;
+  }
+  .plus-minus{
+    fill:  #fff;
+    pointer-events: none;
+  }
+</style>
+</svg>

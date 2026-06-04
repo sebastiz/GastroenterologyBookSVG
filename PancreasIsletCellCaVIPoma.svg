@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<ellipse fill="#FFFFFF" stroke="#000000" cx="269.139" cy="202.977" rx="27" ry="25.333"/>
+<rect x="256.472" y="185.106" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="43.155" height="19.205"/>
+<text transform="matrix(1 0 0 1 256.4717 190.7861)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">&gt;3cm </tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">diameter</tspan></text>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" x1="261.472" y1="208.978" x2="278.806" y2="208.978"/>
+		<path d="M284.841,208.978c-2.84,1.054-6.363,2.852-8.547,4.755l1.719-4.755l-1.719-4.755
+			C278.478,206.126,282.001,207.924,284.841,208.978z"/>
+		<path d="M255.437,208.978c2.84-1.054,6.363-2.852,8.547-4.755l-1.719,4.755l1.719,4.755
+			C261.8,211.829,258.276,210.031,255.437,208.978z"/>
+	</g>
+</g>
+<g>
+	<path fill="none" stroke="#000000" d="M58.806,186.644c41.412-7.262,77.34-28.644,117.81-37.813
+		c47.037-10.658,80.391,5.433,121.71,25.432c14.329,6.935,27.872,14.254,43.147,19.048"/>
+</g>
+<g>
+	<path fill="none" stroke="#000000" d="M58.14,210.436c41.412,7.262,77.34,28.644,117.81,37.813
+		c47.037,10.658,80.391-5.433,121.71-25.432c14.329-6.935,27.872-14.254,43.147-19.048"/>
+</g>
+<g>
+	<g>
+		<path fill="none" stroke="#000000" d="M567.566,60.357c-2.779,7.854-0.01,19.165,0.168,27.266
+			c61.088,4.364,59.221,62.03,8.912,77.314c-21.047,6.394-47.207-7.02-62.504,9.425c-26.541,28.538,17.441,22.18,31.287,31.567
+			c34.338,23.282,33.793,31.332,18.775,73.558"/>
+		<path fill="none" stroke="#000000" d="M551.887,63.678c-0.012,10.648,4.537,21.513,8.074,31.86
+			c3.033,9.83,5.055,20.694,0.506,30.524c-11.623,17.072-31.838,21.729-48.516,33.628c-5.559,4.139-10.611,8.277-15.16,13.968
+			c-0.506,1.035-1.516,2.587-2.527,3.622c-5.053,6.208-7.074,15.003-1.082,21.397"/>
+	</g>
+	<path fill="none" stroke="#000000" d="M491.715,199.531c76.68,6.864,24.641,73.169,56.764,103.193
+		c15.842,14.807,13.963,12.057,33.191,4.416"/>
+	<path fill="none" stroke="#000000" d="M564.488,279.204c6.568,7.049,0.383,19.853,18.34,8.657
+		c-4.045-17.811-0.223-44.794-2.971-65.332c0.414-0.344,0.732-0.766,0.955-1.265c39.074,13.547,72.627-15.167,111.906,0.201
+		c-8.627,22.97-6.795,42.801-2.9,70.156"/>
+	<path fill="none" stroke="#000000" d="M582.682,307.141c0.934,0.346,9.723,6.24,14.15,8.332c-0.02-0.158,3.459-1.277,3.889-1.27
+		c-5.557-18.953-0.645-40.995-7.779-59.68c25.346,2.611,45.914,0.922,71.457-6.203c-2.859,29.604,8.047,53.743,31.484,66.065"/>
+</g>
+<g>
+	<g>
+		<path fill="none" stroke="#000000" d="M284.094,176.526c33.454-88.519,108.248,53.452,169.542,68.29"/>
+		<path d="M459.502,246.235c-3.009,0.356-6.856,1.274-9.426,2.61l2.79-4.217l-0.553-5.026
+			C453.987,241.967,456.989,244.543,459.502,246.235z"/>
+	</g>
+</g>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" x1="482.972" y1="256.139" x2="527.638" y2="255.472"/>
+		<path d="M533.672,255.382c-2.823,1.096-6.319,2.946-8.475,4.882l1.648-4.78l-1.79-4.729
+			C527.267,252.626,530.817,254.372,533.672,255.382z"/>
+	</g>
+</g>
+<g>
+	<ellipse fill="none" stroke="#000000" cx="499.972" cy="256.805" rx="37" ry="30"/>
+	<ellipse fill="none" cx="499.638" cy="256.805" rx="37" ry="30"/>
+	<text transform="matrix(0.076 -0.9971 0.9971 0.076 462.5654 256.8081)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">L</tspan><tspan x="3.781" y="-0.025" font-family="'MyriadPro-Regular'" font-size="8" rotate="9.481">u</tspan><tspan x="8.185" y="0.598" font-family="'MyriadPro-Regular'" font-size="8" rotate="21.829">m</tspan><tspan x="14.3" y="3.25" font-family="'MyriadPro-Regular'" font-size="8" rotate="30.605">i</tspan><tspan x="15.965" y="4.159" font-family="'MyriadPro-Regular'" font-size="8" rotate="36.669">n</tspan><tspan x="19.501" y="6.819" font-family="'MyriadPro-Regular'" font-size="8" rotate="43.989">a</tspan><tspan x="22.249" y="9.531" font-family="'MyriadPro-Regular'" font-size="8" rotate="48.76">l</tspan><tspan x="23.492" y="10.952" font-family="'MyriadPro-Regular'" font-size="8" rotate="51.61"> </tspan><tspan x="24.584" y="12.262" font-family="'MyriadPro-Regular'" font-size="8" rotate="55.989">e</tspan><tspan x="26.836" y="15.575" font-family="'MyriadPro-Regular'" font-size="8" rotate="62.213">p</tspan><tspan x="28.919" y="19.643" font-family="'MyriadPro-Regular'" font-size="8" rotate="66.711">i</tspan><tspan x="29.67" y="21.363" font-family="'MyriadPro-Regular'" font-size="8" rotate="69.777">t</tspan><tspan x="30.618" y="23.834" font-family="'MyriadPro-Regular'" font-size="8" rotate="74.448">h</tspan><tspan x="31.798" y="28.117" font-family="'MyriadPro-Regular'" font-size="8" rotate="79.868">e</tspan><tspan x="32.468" y="32.057" font-family="'MyriadPro-Regular'" font-size="8" rotate="83.543">l</tspan><tspan x="32.689" y="33.929" font-family="'MyriadPro-Regular'" font-size="8" rotate="86.394">i</tspan><tspan x="32.859" y="35.795" font-family="'MyriadPro-Regular'" font-size="8" rotate="89.76">u</tspan><tspan x="32.949" y="40.215" font-family="'MyriadPro-Regular'" font-size="8" rotate="96.834">m</tspan><tspan x="32.033" y="46.841" font-family="'MyriadPro-Regular'" font-size="8" rotate="102.4"> </tspan><tspan x="31.673" y="48.484" font-family="'MyriadPro-Regular'" font-size="8" rotate="104.683"> </tspan><tspan x="31.244" y="50.119" font-family="'MyriadPro-Regular'" font-size="8" rotate="107.02"> </tspan><tspan x="30.747" y="51.745" font-family="'MyriadPro-Regular'" font-size="8" rotate="109.413"> </tspan><tspan x="30.178" y="53.359" font-family="'MyriadPro-Regular'" font-size="8" rotate="111.869"> </tspan><tspan x="29.548" y="54.93" font-family="'MyriadPro-Regular'" font-size="8" rotate="114.354"> </tspan><tspan x="28.846" y="56.479" font-family="'MyriadPro-Regular'" font-size="8" rotate="116.912"> </tspan></text>
+</g>
+<path fill="#FFFFFF" stroke="#000000" d="M541.638,287.345c0,9.503-4.552,17.207-10.167,17.207h-64.999
+	c-5.615,0-10.167-7.704-10.167-17.207l0,0c0-9.502,4.552-17.206,10.167-17.206h64.999
+	C537.086,270.139,541.638,277.842,541.638,287.345L541.638,287.345z"/>
+<rect x="460.305" y="272.805" fill="none" width="76" height="30.72"/>
+<text transform="matrix(1 0 0 1 460.3047 278.4854)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Inc cAMP production</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">Net fluid secretion </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">into lumen</tspan></text>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" x1="562.305" y1="209.472" x2="692.972" y2="182.139"/>
+		<path d="M698.879,180.903c-2.563,1.613-5.645,4.094-7.393,6.404l0.71-5.006l-2.656-4.302
+			C692.066,179.415,695.884,180.454,698.879,180.903z"/>
+	</g>
+</g>
+<path fill="none" stroke="#000000" stroke-width="0.8314" d="M833.875,423.512c0,4.58-5.441,8.294-12.154,8.294H25.571
+	c-6.713,0-12.155-3.714-12.155-8.294V64.1c0-4.581,5.442-8.294,12.155-8.294h796.15c6.713,0,12.154,3.713,12.154,8.294V423.512z"/>
+<rect x="24.416" y="73.806" fill="none" width="82" height="24.842"/>
+<text transform="matrix(1 0 0 1 24.4155 90.8457)" font-family="'MyriadPro-BoldIt'" font-size="24"><a xlink:href="/GASTROPHYSIOLVIP.php" xlink:show="new">VIP</a>oma</text>
+<rect x="325.293" y="335.271" fill="none" width="148.667" height="48.759"/>
+<text transform="matrix(1 0 0 1 325.2935 345.21)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Diagnosis</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">[Serum <a xlink:href="/GASTROPHYSIOLVIP.php" xlink:show="new">VIP</a>] &gt; 75 pg/mL (measured by </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">radioimmunoassay.) </tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="8">Repeat if elevated. </tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">CT/ Octreotide scan/ EUS</tspan></text>
+<rect x="704.305" y="175.211" fill="none" width="122" height="79.563"/>
+<text transform="matrix(1 0 0 1 704.3047 180.8916)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8"><a xlink:href="/GASTROPHYSIOLVIP.php" xlink:show="new">VIP</a> SYndrome (pancreatic <a xlink:href="/ColonCholera.php" xlink:show="new" style="fill:orange"> Cholera</a> </tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">syndrome, Verner-Morrison </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">syndrome)=watery diarrhea, </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">hypokalemia, and hypochlorhydria </tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">or achlorhydria (WDHA) syndrome</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">20% get facial flushing</tspan></text>
+<rect x="379.639" y="230.139" fill="none" width="34" height="18.896"/>
+<text transform="matrix(1 0 0 1 379.6387 235.8184)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8"><a xlink:href="/GASTROPHYSIOLVIP.php" xlink:show="new">VIP</a> </tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">secreted</tspan></text>
+<rect x="127.257" y="165.412" fill="none" width="117.974" height="79.114"/>
+<text transform="matrix(1 0 0 1 127.2573 175.3521)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Incidence:</tspan><tspan x="60.997" y="0" font-family="'MyriadPro-Regular'" font-size="8"> </tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">1/10,000,000</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Solitary</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Usually &gt;3cm </tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">Usually in tail</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">Usually have metastasized by dx</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="8">Can occur outside the pancreas</tspan></text>
+<rect x="127.713" y="293.82" fill="none" width="142.009" height="14.331"/>
+<text transform="matrix(1 0 0 1 127.7129 303.7598)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="14">Prognosis </tspan><tspan x="60.325" y="0" font-family="'MyriadPro-Regular'" font-size="8">—5 year survival is 88%</tspan></text>
+
+ </g>
+</svg>
+

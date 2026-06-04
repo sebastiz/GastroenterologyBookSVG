@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="2409.145px" height="1127.326px" viewBox="0 0 2409.145 1127.326"
+	 enable-background="new 0 0 2409.145 1127.326" xml:space="preserve">
+<script  type="text/ecmascript">
+	<![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    
+		
+		
+		
+		]]>
+</script>
+<g>
+	<g id="map-matrix" transform="matrix(1.5 0 0 1.5 0 0)">
+		<rect x="621.434" y="417.275" fill="none" width="556.451" height="320.942"/>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 423.666)" font-family="'MyriadPro-Regular'" font-size="13.5021">Other EIMs</text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 445.2657)" font-family="'MyriadPro-Regular'" font-size="13.5021">Nutritional deficiency - acrodermatitis enteropathica (Zn), purpura (vitamin C &amp;K), glossitis (vitamin B), hair loss and brittle nail (protein) </text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 456.0658)" font-family="'MyriadPro-Regular'" font-size="13.5021">Associated diseases - vitiligo, psoriasis, amyloidosis, epidermolysis bullosa acquisita </text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 477.666)" font-family="'MyriadPro-BoldIt'" font-size="13.5021">Metabolic</text>
+		<text transform="matrix(0.6667 0 0 0.6667 660.2046 477.666)" font-family="'MyriadPro-Regular'" font-size="13.5021"> </text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 488.4649)" font-family="'MyriadPro-Regular'" font-size="13.5021">Growth retardation in children and adolescents, delayed sexual maturation </text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 499.2657)" font-family="'MyriadPro-Regular'" font-size="13.5021">Less common extraintestinal manifestations </text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 520.8653)" font-family="'MyriadPro-BoldIt'" font-size="13.5021">Blood and vascular </text>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+			<text transform="matrix(0.6667 0 0 0.6667 621.4338 531.6661)" font-family="'MyriadPro-Regular'" font-size="13.5021">Anemia due to </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 678.5028 531.6661)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="13.5021">Iron</text>
+		</a>
+		<text transform="matrix(0.6667 0 0 0.6667 693.5327 531.6661)" font-family="'MyriadPro-Regular'" font-size="13.5021">, folate or B12 deficiency or autoimmune hemolytic anemia, thrombocytopenic purpura; leukocytosis and thrombocytosis; </text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 542.4649)" font-family="'MyriadPro-Regular'" font-size="13.5021">thrombophlebitis and thromboembolism, arteritis and arterial occlusion</text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 564.0658)" font-family="'MyriadPro-BoldIt'" font-size="13.5021">Renal and genitourinary tract </text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 574.8653)" font-family="'MyriadPro-Regular'" font-size="13.5021">Urinary calculi (oxalate stones in ileal disease), local extension of Crohn&apos;s disease involving ureter or bladder, amyloidosis </text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 585.6661)" font-family="'MyriadPro-Regular'" font-size="13.5021">Renal tubular damage with increased urinary excretion of various enzymes, eg, beta N-acetyl-D-glucosaminidase. </text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 607.2657)" font-family="'MyriadPro-BoldIt'" font-size="13.5021">Neurological </text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 618.0658)" font-family="'MyriadPro-Regular'" font-size="13.5021">Up to 3 percent of patients may have non-iatrogenic various neurologic involvements including peripheral neuropathy, myelopathy, myasthenia </text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 628.8653)" font-family="'MyriadPro-Regular'" font-size="13.5021">gravis, and cerebro vascular disorders. Incidence equal in both UC &amp;CD usually five to six years after the onset of IBD and frequently associated with </text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 639.6661)" font-family="'MyriadPro-Regular'" font-size="13.5021">other extraintestinal manifestations</text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 661.2657)" font-family="'MyriadPro-BoldIt'" font-size="13.5021">Cardiac </text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 672.0658)" font-family="'MyriadPro-Regular'" font-size="13.5021">Pericarditis, myocarditis and heart block - UC&gt;CD </text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 682.8653)" font-family="'MyriadPro-Regular'" font-size="13.5021">Pericarditis may also occur from sulfasalazine/5ASA</text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 704.4669)" font-family="'MyriadPro-BoldIt'" font-size="13.5021">Pancreas </text>
+		<text transform="matrix(0.6667 0 0 0.6667 621.4338 715.2657)" font-family="'MyriadPro-Regular'" font-size="13.5021">Acute pancreatitis - CD&gt;UC: risk factors include 6 mercaptopurine and 5 amino salicylate therapy, duodenal Crohn&apos;s disease</text>
+		<rect x="217.935" y="56.752" fill="none" width="1374.828" height="57.589"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 217.9364 107.8731)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="108.0162">EXTRAINTESTINAL MANIFESTATIONS OF IBD</text>
+		<rect x="660.677" y="214.448" fill="none" width="443.15" height="116.996"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 660.6786 220.8399)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="13.5021">Introduction </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 660.6786 231.6387)" fill="#FF0000" font-family="'MyriadPro-Regular'" font-size="13.5021">Extra-intestinal manifestations (EIMs) occur in up to 30% of patients affected by ulcerativ</text>
+		<a xlink:href="/ColonEcoli.php"  xlink:show="new">
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 990.2255 231.6387)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="13.5021">E coli</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 1009.7098 231.6387)" fill="#FF0000" font-family="'MyriadPro-Regular'" font-size="13.5021">tis or Crohn&apos;s disease,</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 660.6786 242.4382)" fill="#FF0000" font-family="'MyriadPro-Regular'" font-size="13.5021">What is interesting is that the occurrence of one EIM appears to predispose to others</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 660.6786 253.239)" fill="#FF0000" font-family="'MyriadPro-Regular'" font-size="13.5021"> Females are particularly susceptible</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 660.6786 274.8399)" fill="#FF0000" font-family="'MyriadPro-Regular'" font-size="13.5021"> Those EIMs broadly related to the activity of colitis include oligoarticular peripheral arthritis, erythema nodosum, oral </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 660.6786 285.6387)" fill="#FF0000" font-family="'MyriadPro-Regular'" font-size="13.5021">aphthous ulcers and episcleritis</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 660.6786 296.4382)" fill="#FF0000" font-family="'MyriadPro-Regular'" font-size="13.5021">Polyarticular peripheral arthritis, pyo- derma gangrenosum [PG], uveitis and spondylarthropathy tend to pursue a </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 660.6786 307.239)" fill="#FF0000" font-family="'MyriadPro-Regular'" font-size="13.5021">course independent of disease activity,while </text>
+		<a xlink:href="/LiverPSC2.php"  xlink:show="new">
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 828.3544 307.239)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="13.5021">Primary Sclerosing Cholangitis</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 942.1395 307.239)" fill="#FF0000" font-family="'MyriadPro-Regular'" font-size="13.5021"> [PSC] is most prevalent in patients with </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 660.6786 318.0378)" fill="#FF0000" font-family="'MyriadPro-Regular'" font-size="13.5021">colitis that follows an apparently mild course</text>
+	</g>
+	
+</g>
+</svg>

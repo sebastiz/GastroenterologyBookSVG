@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1302.764px" height="931.297px" viewBox="0 0 1302.764 931.297"
+	 enable-background="new 0 0 1302.764 931.297" xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<g>
+	<g id="map-matrix" transform="matrix(1 0 0 1 0 0)">
+		<rect x="442.179" y="370.885" opacity="0.2" enable-background="new    " width="237.75" height="178.5"/>
+		<rect x="76.179" y="370.885" opacity="0.2" enable-background="new    " width="228" height="185.25"/>
+		<rect x="564.281" y="70.135" opacity="0.2" enable-background="new    " width="222.147" height="33.333"/>
+		<rect x="973.178" y="288.385" opacity="0.2" enable-background="new    " width="234.584" height="171.75"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="954.059" y1="255.418" x2="954.059" y2="485.889"/>
+				<path d="M954.059,494.94c-1.58-4.26-4.277-9.543-7.135-12.818l7.135,2.58l7.133-2.58
+					C958.335,485.397,955.639,490.68,954.059,494.94z"/>
+			</g>
+		</g>
+		<rect x="954.153" y="97.045" fill="none" stroke="#000000" width="203.057" height="107.721"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="748.928" y1="147.01" x2="940.928" y2="147.01"/>
+				<path d="M949.981,147.01c-4.262,1.581-9.545,4.277-12.82,7.132l2.58-7.132l-2.58-7.132
+					C940.436,142.732,945.719,145.429,949.981,147.01z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" d="M150.06,322.23c55.885-72.612,113.928-78.339,160.396,0"/>
+				<path d="M315.074,330.016c-3.532-2.857-8.549-6.027-12.675-7.387l7.45-1.42l4.816-5.858
+					C313.88,319.625,314.257,325.546,315.074,330.016z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="440.918" y1="148.218" x2="639.959" y2="148.218"/>
+				<path d="M649.015,148.218c-4.263,1.581-9.549,4.277-12.82,7.132l2.58-7.132l-2.58-7.132
+					C639.466,143.941,644.751,146.636,649.015,148.218z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="498.962" y1="261.021" x2="498.962" y2="343.885"/>
+				<path d="M498.962,352.938c-1.581-4.26-4.274-9.545-7.132-12.821l7.132,2.58l7.135-2.58
+					C503.242,343.393,500.543,348.677,498.962,352.938z"/>
+			</g>
+		</g>
+		<path fill="none" stroke="#000000" d="M835.78,132.106c13.846,6.594,39.01,12.162,56.25,15.466"/>
+		<rect x="445.001" y="374.173" fill="none" width="238.478" height="111.716"/>
+		<text transform="matrix(0.9563 0 0 1 445.0002 389.0815)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">Hepatocyte Injury/Death</text>
+		<text transform="matrix(0.9563 0 0 1 445.0002 417.8823)" font-family="'MyriadPro-Regular'" font-size="12">-Metabolite covalent binding</text>
+		<text transform="matrix(0.9563 0 0 1 445.0002 432.2817)" font-family="'MyriadPro-Regular'" font-size="12">-Cell stress</text>
+		<text transform="matrix(0.9563 0 0 1 445.0002 446.6821)" font-family="'MyriadPro-Regular'" font-size="12">-Immune mediated injury</text>
+		
+			<text transform="matrix(0.9563 0 0 1 445.0002 461.0815)" font-family="'MyriadPro-Regular'" font-size="12" letter-spacing="110.844"> </text>
+		<text transform="matrix(0.9563 0 0 1 554.9866 461.0815)" font-family="'MyriadPro-Regular'" font-size="12">Innate immune system</text>
+		
+			<text transform="matrix(0.9563 0 0 1 445.0002 475.4819)" font-family="'MyriadPro-Regular'" font-size="12" letter-spacing="110.844"> </text>
+		<text transform="matrix(0.9563 0 0 1 554.9866 475.4819)" font-family="'MyriadPro-Regular'" font-size="12">Adaptive immune system</text>
+		<rect x="649.929" y="166.705" fill="none" width="204" height="72.563"/>
+		<text transform="matrix(1 0 0 1 649.928 175.2241)" font-family="'MyriadPro-Regular'" font-size="12">Occurs within the hepatocyte cytoplasm </text>
+		<text transform="matrix(1 0 0 1 649.928 189.6235)" font-family="'MyriadPro-Regular'" font-size="12">via the UDP-glucuronyl transferases </text>
+		<text transform="matrix(1 0 0 1 649.928 204.0239)" font-family="'MyriadPro-Regular'" font-size="12">(UGT1 and UGT2), sulfotransferases, and </text>
+		<text transform="matrix(1 0 0 1 649.928 218.4224)" font-family="'MyriadPro-Regular'" font-size="12">glutathione S-transferases.</text>
+		<rect x="804.28" y="31.885" fill="none" width="178.645" height="98.721"/>
+		<text transform="matrix(1 0 0 1 804.28 40.4028)" font-family="'MyriadPro-BoldIt'" font-size="12">Large water-soluble polar groups</text>
+		<text transform="matrix(1 0 0 1 804.28 54.8032)" font-family="'MyriadPro-Regular'" font-size="12">Glucuronic acid</text>
+		<text transform="matrix(1 0 0 1 804.28 69.2017)" font-family="'MyriadPro-Regular'" font-size="12">Sulfate</text>
+		<text transform="matrix(1 0 0 1 804.28 83.603)" font-family="'MyriadPro-Regular'" font-size="12">Acetate</text>
+		<text transform="matrix(1 0 0 1 804.28 98.0034)" font-family="'MyriadPro-Regular'" font-size="12">Glycine</text>
+		<text transform="matrix(1 0 0 1 804.28 112.4028)" font-family="'MyriadPro-Regular'" font-size="12">Glutathione</text>
+		<text transform="matrix(1 0 0 1 804.28 126.8032)" font-family="'MyriadPro-Regular'" font-size="12">Methyl group.</text>
+		<rect x="78.724" y="381.385" fill="none" width="225.455" height="174.75"/>
+		<text transform="matrix(1 0 0 1 78.7239 396.2944)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">Phase I reactions — </text>
+		<text transform="matrix(1 0 0 1 78.7239 410.6938)" font-family="'MyriadPro-Regular'" font-size="12">CYP family: 50 </text>
+		<a xlink:href="/NutritionProteins.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 151.8137 410.6938)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Proteins</text>
+		<text transform="matrix(1 0 0 1 192.5286 410.6938)" font-family="'MyriadPro-Regular'" font-size="12"> in 18 families (eg, </text>
+		<text transform="matrix(1 0 0 1 78.7239 425.0942)" font-family="'MyriadPro-Regular'" font-size="12">CYP2)/ 43 subfamilies (eg, CYP2E1). </text>
+		<text transform="matrix(1 0 0 1 78.7239 439.4946)" font-family="'MyriadPro-Regular'" font-size="12">Localized to the cytoplasmic membrane of </text>
+		<text transform="matrix(1 0 0 1 78.7239 453.8931)" font-family="'MyriadPro-Regular'" font-size="12">endoplasmic reticulum (microsomal-type- </text>
+		<text transform="matrix(1 0 0 1 78.7239 468.2935)" font-family="'MyriadPro-Regular'" font-size="12">responsible for phase I drug metabolism.) or </text>
+		<text transform="matrix(1 0 0 1 78.7239 482.6938)" font-family="'MyriadPro-Regular'" font-size="12">mitochondria (mitochondrial type). </text>
+		<text transform="matrix(1 0 0 1 78.7239 511.4946)" font-family="'MyriadPro-Regular'" font-size="12">Most drugs and toxins metabolized by CYP1, </text>
+		<text transform="matrix(1 0 0 1 78.7239 525.8931)" font-family="'MyriadPro-Regular'" font-size="12">CYP2, and CYP3 (esp CYP3A4 which </text>
+		<text transform="matrix(1 0 0 1 78.7239 540.2935)" font-family="'MyriadPro-Regular'" font-size="12">metabolises 50% of all drugs) families- </text>
+		<text transform="matrix(1 0 0 1 78.7239 554.6938)" font-family="'MyriadPro-Regular'" font-size="12">smaller contribution from CYP4.</text>
+		<rect x="978.206" y="296.014" fill="none" width="229.557" height="160.502"/>
+		<text transform="matrix(1 0 0 1 978.2058 310.9224)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">Phase III reactions —</text>
+		<text transform="matrix(1 0 0 1 978.2058 325.3228)" font-family="'MyriadPro-Regular'" font-size="12">Result in excretion into bile- mediated by </text>
+		<text transform="matrix(1 0 0 1 978.2058 339.7231)" font-family="'MyriadPro-Regular'" font-size="12">ATP-dependent transporters (members of the </text>
+		<text transform="matrix(1 0 0 1 978.2058 354.1235)" font-family="'MyriadPro-Regular'" font-size="12">adenosine triphosphate (ATP)-binding </text>
+		<text transform="matrix(1 0 0 1 978.2058 368.5229)" font-family="'MyriadPro-Regular'" font-size="12">cassette (ABC) superfamily.) in bile canaliculi.</text>
+		<text transform="matrix(1 0 0 1 978.2058 397.3228)" font-family="'MyriadPro-Regular'" font-size="12">The predominant role of these transporters is </text>
+		<text transform="matrix(1 0 0 1 978.2058 411.7231)" font-family="'MyriadPro-Regular'" font-size="12">that of regulation of bile formation and the </text>
+		<text transform="matrix(1 0 0 1 978.2058 426.1235)" font-family="'MyriadPro-Regular'" font-size="12">excretion of xenobiotics.</text>
+		<text transform="matrix(1 0 0 1 978.2058 440.522)" font-family="'MyriadPro-Regular'" font-size="12">Altered activity of these transporters can lead </text>
+		<text transform="matrix(1 0 0 1 978.2058 454.9224)" font-family="'MyriadPro-Regular'" font-size="12">to hepatotoxicity.</text>
+		<rect x="104.235" y="341.398" fill="none" width="325.374" height="18.459"/>
+		<text transform="matrix(0.9563 0 0 1 104.2317 354.1772)" font-family="'MyriadPro-BoldIt'" font-size="18">NADPH</text>
+		
+			<text transform="matrix(0.9563 0 0 1 159.1418 354.1772)" font-family="'MyriadPro-BoldIt'" font-size="18" letter-spacing="49.148"> </text>
+		<text transform="matrix(0.9563 0 0 1 214.219 354.1772)" font-family="'MyriadPro-BoldIt'" font-size="18">NADP</text>
+		<rect x="684.21" y="268.522" fill="none" width="96.219" height="87.363"/>
+		<text transform="matrix(0.9563 0 0 1 684.2068 281.3013)" font-family="'MyriadPro-Regular'" font-size="18">Glucoronide</text>
+		<text transform="matrix(0.9563 0 0 1 684.2068 302.9009)" font-family="'MyriadPro-Regular'" font-size="18">Sulfate</text>
+		<text transform="matrix(0.9563 0 0 1 684.2068 324.5005)" font-family="'MyriadPro-Regular'" font-size="18">Glutathione</text>
+		<text transform="matrix(0.9563 0 0 1 684.2068 346.1001)" font-family="'MyriadPro-Regular'" font-size="18">Methyl</text>
+		<rect x="659.042" y="143.301" fill="none" width="100.822" height="23.021"/>
+		<text transform="matrix(0.9563 0 0 1 659.0398 156.0806)" font-family="'MyriadPro-Regular'" font-size="18">Transferases</text>
+		<rect x="917.727" y="502.967" fill="none" width="174.145" height="18.514"/>
+		<text transform="matrix(0.9563 0 0 1 917.7253 515.7446)" font-family="'MyriadPro-Regular'" font-size="18">Excretion</text>
+		<rect x="858.428" y="371.306" fill="none" width="93.947" height="46.079"/>
+		<text transform="matrix(0.9563 0 0 1 858.4255 384.0864)" font-family="'MyriadPro-Regular'" font-size="18">Excretory </text>
+		<text transform="matrix(0.9563 0 0 1 858.4255 405.686)" font-family="'MyriadPro-Regular'" font-size="18">transporters</text>
+		<rect x="963.317" y="104.175" fill="none" width="192.477" height="89.718"/>
+		<text transform="matrix(0.9563 0 0 1 963.3142 116.9526)" font-family="'MyriadPro-Regular'" font-size="18">Conjugated drug(=</text>
+		<text transform="matrix(1 0 0 1 1101.1667 116.9517)" font-family="'MyriadPro-Regular'" font-size="18">readily</text>
+		<text transform="matrix(1 0 0 1 963.3171 138.5532)" font-family="'MyriadPro-Regular'" font-size="18">excretable, nontoxic</text>
+		<text transform="matrix(1 0 0 1 963.3171 160.1528)" font-family="'MyriadPro-Regular'" font-size="18">substances. Occasionally</text>
+		<text transform="matrix(1 0 0 1 963.3171 181.7544)" font-family="'MyriadPro-Regular'" font-size="18">result in toxic</text>
+		<rect x="369.58" y="191.348" fill="none" width="187.89" height="19.457"/>
+		<text transform="matrix(0.9563 0 0 1 369.5774 204.1274)" font-family="'MyriadPro-Regular'" font-size="18">Reactive metabolite</text>
+		<rect x="156.891" y="178.558" fill="none" width="189.856" height="67.841"/>
+		<text transform="matrix(1 0 0 1 156.8899 191.3364)" font-family="'MyriadPro-Regular'" font-size="18">Cytochrome P450 super</text>
+		<text transform="matrix(1 0 0 1 336.5969 191.3364)" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 156.8899 212.938)" font-family="'MyriadPro-Regular'" font-size="18">family of mixed function </text>
+		<text transform="matrix(1 0 0 1 156.8899 234.5376)" font-family="'MyriadPro-Regular'" font-size="18">oxidases (CYP).</text>
+		<rect x="569.531" y="63.697" fill="none" width="227.895" height="36.187"/>
+		<text transform="matrix(0.9563 0 0 1 569.5286 90.9155)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">Phase II</text>
+		<text transform="matrix(0.9563 0 0 1 636.2991 90.9155)" font-family="'MyriadPro-Regular'" font-size="38.3377"> </text>
+		<text transform="matrix(0.9563 0 0 1 644.0715 90.9155)" font-family="'MyriadPro-Regular'" font-size="12">(makes drug more hydrophilic)</text>
+		<rect x="171.811" y="72.083" fill="none" width="217.063" height="62.768"/>
+		<text transform="matrix(0.9563 0 0 1 171.8088 80.603)" font-family="'MyriadPro-Regular'" font-size="12">Phase 1</text>
+		<text transform="matrix(1 0 0 1 171.8118 95.0034)" font-family="'MyriadPro-Regular'" font-size="12">(Polar groups are added to lipophilic</text>
+		<text transform="matrix(1 0 0 1 171.8118 109.4028)" font-family="'MyriadPro-Regular'" font-size="12">molecules by oxidation, reduction, or</text>
+		<text transform="matrix(1 0 0 1 171.8118 123.8032)" font-family="'MyriadPro-Regular'" font-size="12">hydrolysis to render them water soluble )</text>
+		<rect x="101.772" y="242.917" fill="none" width="105.4" height="18.673"/>
+		<text transform="matrix(0.9563 0 0 1 101.7688 255.6958)" font-family="'MyriadPro-Regular'" font-size="18">DRUG</text>
+		<rect x="194.316" y="24.573" fill="none" width="614.214" height="39"/>
+		<text transform="matrix(1 0 0 1 194.3137 50.1313)" font-family="'MyriadPro-BoldIt'" font-size="36">Mechanisms Of Drug Induced Toxicity .</text>
+		<rect x="421.267" y="594.018" fill="none" width="405.662" height="25.867"/>
+		<text transform="matrix(1 0 0 1 421.2659 608.9263)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">Factors affecting phase I, II, and III reactions</text>
+		<rect x="20.014" y="620.995" fill="none" width="315.813" height="290.303"/>
+		<text transform="matrix(1 0 0 1 20.012 629.5142)" font-family="'MyriadPro-BoldIt'" font-size="12">Diet —</text>
+		<text transform="matrix(1 0 0 1 20.012 643.9116)" font-family="'MyriadPro-Regular'" font-size="12">-Can induce CYP with Brussels sprouts, cabbage, cruciferous </text>
+		<text transform="matrix(1 0 0 1 20.012 658.313)" font-family="'MyriadPro-Regular'" font-size="12">vegetables (such as broccoli), and charcoal-broiled beef.</text>
+		<text transform="matrix(1 0 0 1 20.012 672.7153)" font-family="'MyriadPro-Regular'" font-size="12">-Grapefruit juice inhibits CYP3A activity,</text>
+		<text transform="matrix(1 0 0 1 20.012 701.5142)" font-family="'MyriadPro-Regular'" font-size="12">-Chronic alcohol ingestion increases CYP2E1 x2 and lasts 10 </text>
+		<text transform="matrix(1 0 0 1 20.012 715.9116)" font-family="'MyriadPro-Regular'" font-size="12">days after abstinence.</text>
+		<text transform="matrix(1 0 0 1 20.012 730.313)" font-family="'MyriadPro-Regular'" font-size="12">Alcohol also inhibits GSH synthesis with faster GSH turnover </text>
+		<text transform="matrix(1 0 0 1 20.012 744.7153)" font-family="'MyriadPro-Regular'" font-size="12">and impairs mitochondrial transport of GSH (with sequestra</text>
+		<text transform="matrix(1 0 0 1 316.9602 744.7153)" font-family="'MyriadPro-Regular'" font-size="12">-</text>
+		<text transform="matrix(1 0 0 1 20.012 759.1138)" font-family="'MyriadPro-Regular'" font-size="12">tion within the mitochondria).</text>
+		<text transform="matrix(1 0 0 1 20.012 787.9116)" font-family="'MyriadPro-Regular'" font-size="12">Drugs with increased hepatotoxicity when associated with </text>
+		<text transform="matrix(1 0 0 1 20.012 802.313)" font-family="'MyriadPro-Regular'" font-size="12">alcohol intake are </text>
+		<a xlink:href="/LiverParacetamol.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 110.6477 802.313)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Paracetamol</text>
+		<text transform="matrix(1 0 0 1 172.6516 802.313)" font-family="'MyriadPro-Regular'" font-size="12">, isoniazid, cocaine, methotrex</text>
+		<text transform="matrix(1 0 0 1 324.2805 802.313)" font-family="'MyriadPro-Regular'" font-size="12">-</text>
+		<text transform="matrix(1 0 0 1 20.012 816.7153)" font-family="'MyriadPro-Regular'" font-size="12">ate, and </text>
+		<a xlink:href="/NutritionVitaminA.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 62.2991 816.7153)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Vitamin A</text>
+		<text transform="matrix(1 0 0 1 110.7317 816.7153)" font-family="'MyriadPro-Regular'" font-size="12">.</text>
+		<text transform="matrix(1 0 0 1 20.012 845.5142)" font-family="'MyriadPro-Regular'" font-size="12">CYP activity is increased by high protein diets and reduced by </text>
+		<text transform="matrix(1 0 0 1 20.012 859.9116)" font-family="'MyriadPro-Regular'" font-size="12">low protein diets and severe malnutrition.</text>
+		<a xlink:href="/LiverAlcoholism.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 20.012 874.313)" font-family="'MyriadPro-Regular'" font-size="12">Thus, states of severe malnutrition or chronic </text>
+			<text transform="matrix(1 0 0 1 245.9944 874.313)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Alcoholism</text>
+		</a>
+		<text transform="matrix(1 0 0 1 301.6741 874.313)" font-family="'MyriadPro-Regular'" font-size="12"> with </text>
+		<text transform="matrix(1 0 0 1 20.012 888.7153)" font-family="'MyriadPro-Regular'" font-size="12">poor nutrition may influence certain detoxifying cofactors such </text>
+		<text transform="matrix(1 0 0 1 20.012 903.1138)" font-family="'MyriadPro-Regular'" font-size="12">as glutathione.</text>
+		<rect x="360.58" y="632.999" fill="none" width="224.956" height="225.891"/>
+		<text transform="matrix(1 0 0 1 360.5784 641.5181)" font-family="'MyriadPro-BoldIt'" font-size="12">Drugs-</text>
+		<text transform="matrix(1 0 0 1 360.5784 670.3188)" font-family="'MyriadPro-Regular'" font-size="12">Phase I</text>
+		<text transform="matrix(1 0 0 1 360.5784 684.7173)" font-family="'MyriadPro-Regular'" font-size="12">Induction and inhibition of CYP is an </text>
+		<text transform="matrix(1 0 0 1 360.5784 699.1157)" font-family="'MyriadPro-Regular'" font-size="12">important problem</text>
+		<text transform="matrix(1 0 0 1 360.5784 727.9185)" font-family="'MyriadPro-Regular'" font-size="12">Phase II</text>
+		<text transform="matrix(1 0 0 1 360.5784 742.3188)" font-family="'MyriadPro-Regular'" font-size="12">Usually not a problem- but reduced phase II </text>
+		<text transform="matrix(1 0 0 1 360.5784 756.7173)" font-family="'MyriadPro-Regular'" font-size="12">reactions have been described with </text>
+		<text transform="matrix(1 0 0 1 360.5784 771.1157)" font-family="'MyriadPro-Regular'" font-size="12">chlorpromazine and valproate.</text>
+		<text transform="matrix(1 0 0 1 360.5784 799.9185)" font-family="'MyriadPro-Regular'" font-size="12">Phase III</text>
+		<text transform="matrix(1 0 0 1 360.5784 814.3188)" font-family="'MyriadPro-Regular'" font-size="12">Inhibition (eg, atorvastatin, carvedilol, </text>
+		<text transform="matrix(1 0 0 1 360.5784 828.7173)" font-family="'MyriadPro-Regular'" font-size="12">clarithromycin, sertraline) and induction (eg, </text>
+		<text transform="matrix(1 0 0 1 360.5784 843.1157)" font-family="'MyriadPro-Regular'" font-size="12">amiodarone, diltiazem, erythromycin, St. </text>
+		<text transform="matrix(1 0 0 1 360.5784 857.5181)" font-family="'MyriadPro-Regular'" font-size="12">John&apos;s wort can occur.</text>
+		<rect x="597.898" y="641.995" fill="none" width="224.957" height="90.463"/>
+		<text transform="matrix(1 0 0 1 597.8967 650.5142)" font-family="'MyriadPro-BoldIt'" font-size="12">Age —</text>
+		<text transform="matrix(1 0 0 1 597.8967 679.3149)" font-family="'MyriadPro-Regular'" font-size="12">Phase I activity is reduced with age</text>
+		<text transform="matrix(1 0 0 1 597.8967 693.7153)" font-family="'MyriadPro-Regular'" font-size="12">Phase II activity is unaffected by age</text>
+		<text transform="matrix(1 0 0 1 597.8967 722.5142)" font-family="'MyriadPro-Regular'" font-size="12">Infants may have immature CYP enzymes.</text>
+		<rect x="819.462" y="639.743" fill="none" width="197.959" height="252.256"/>
+		<text transform="matrix(1 0 0 1 819.4656 648.2642)" font-family="'MyriadPro-BoldIt'" font-size="12">Genetics —</text>
+		<text transform="matrix(1 0 0 1 819.4656 662.6616)" font-family="'MyriadPro-Regular'" font-size="12">Many have CYP polymorphisms</text>
+		<text transform="matrix(1 0 0 1 819.4656 691.4634)" font-family="'MyriadPro-Regular'" font-size="12">Example: alcohol-metabolizing CYP2E1 </text>
+		<text transform="matrix(1 0 0 1 819.4656 705.8638)" font-family="'MyriadPro-Regular'" font-size="12">subfamily and in the CYP2D6 </text>
+		<text transform="matrix(1 0 0 1 819.4656 720.2642)" font-family="'MyriadPro-Regular'" font-size="12">subfamily, which is responsible for the </text>
+		<text transform="matrix(1 0 0 1 819.4656 734.6616)" font-family="'MyriadPro-Regular'" font-size="12">metabolism of drugs such as metopro</text>
+		<text transform="matrix(1 0 0 1 1008.4832 734.6616)" font-family="'MyriadPro-Regular'" font-size="12">-</text>
+		<text transform="matrix(1 0 0 1 819.4656 749.063)" font-family="'MyriadPro-Regular'" font-size="12">lol, quinidine, and desipramine.</text>
+		<text transform="matrix(1 0 0 1 819.4656 777.8638)" font-family="'MyriadPro-Regular'" font-size="12">Genetic polymorphisms in the phase II </text>
+		<text transform="matrix(1 0 0 1 819.4656 792.2642)" font-family="'MyriadPro-Regular'" font-size="12">and III</text>
+		<text transform="matrix(1 0 0 1 819.4656 806.6616)" font-family="'MyriadPro-Regular'" font-size="12">Example: glutathione s-transferases </text>
+		<text transform="matrix(1 0 0 1 819.4656 821.063)" font-family="'MyriadPro-Regular'" font-size="12">and the hepatotoxicity seen with </text>
+		<text transform="matrix(1 0 0 1 819.4656 835.4634)" font-family="'MyriadPro-Regular'" font-size="12">certain chemical carcinogens (eg, </text>
+		<text transform="matrix(1 0 0 1 819.4656 849.8638)" font-family="'MyriadPro-Regular'" font-size="12">benzo(a)pyrene).</text>
+		<rect x="1043.794" y="644.243" fill="none" width="238.969" height="89.613"/>
+		<text transform="matrix(1 0 0 1 1043.7957 652.7642)" font-family="'MyriadPro-BoldIt'" font-size="12">Underlying liver disease —</text>
+		<text transform="matrix(1 0 0 1 1043.7957 667.1616)" font-family="'MyriadPro-Regular'" font-size="12">Liver disease affects Phase I&gt;II</text>
+		<text transform="matrix(1 0 0 1 1043.7957 695.9634)" font-family="'MyriadPro-Regular'" font-size="12">Intra and Extrahepatic Cholestasis leads to </text>
+		<text transform="matrix(1 0 0 1 1043.7957 710.3638)" font-family="'MyriadPro-Regular'" font-size="12">decreased secretion (phase III) of both </text>
+		<text transform="matrix(1 0 0 1 1043.7957 724.7642)" font-family="'MyriadPro-Regular'" font-size="12">endogenous and exogenous substances.</text>
+		<line fill="none" stroke="#000000" x1="118.418" y1="197.356" x2="118.418" y2="63.856"/>
+		<line fill="none" stroke="#000000" x1="118.418" y1="63.856" x2="440.918" y2="63.856"/>
+		<line fill="none" stroke="#000000" x1="440.918" y1="63.856" x2="440.918" y2="149.356"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="158.433" y1="251.39" x2="349.204" y2="251.39"/>
+				<g>
+					<path d="M346.508,251.39l-3.283-5.404l0.185-0.123l8.813,3.501c3.068,0.675,6.142,1.351,9.213,2.026
+						c-3.071,0.677-6.145,1.35-9.213,2.028l-8.813,3.5l-0.185-0.093L346.508,251.39z"/>
+				</g>
+			</g>
+		</g>
+		<line fill="none" stroke="#000000" x1="20.014" y1="579.952" x2="1255.928" y2="579.952"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="557.47" y1="255.418" x2="942.003" y2="255.418"/>
+				<g>
+					<path d="M939.313,255.418l-3.287-5.405l0.186-0.123l8.813,3.501c3.07,0.675,6.141,1.35,9.211,2.027
+						c-3.07,0.676-6.141,1.35-9.211,2.027l-8.813,3.5l-0.186-0.092L939.313,255.418z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+	
+</g>
+</svg>

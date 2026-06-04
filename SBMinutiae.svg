@@ -1,0 +1,506 @@
+
++ADwAIQ--- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  --+AD4-
++ADwAIQ-DOCTYPE svg PUBLIC +ACI--//W3C//DTD SVG 1.1//EN+ACI- +ACI-http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd+ACIAPg-
++ADw-svg version+AD0AIg-1.1+ACI- id+AD0AIg-Layer+AF8-1+ACI- xmlns+AD0AIg-http://www.w3.org/2000/svg+ACI- xmlns:xlink+AD0AIg-http://www.w3.org/1999/xlink+ACI- x+AD0AIg-0px+ACI- y+AD0AIg-0px+ACI-
+width+AD0AIg-1800+ACI- height+AD0AIg-1800+ACI-  viewBox+AD0AIg-0 0 800 1200+ACI- 
+	
+    onload+AD0AIg-init(evt)+ACIAPg-
+   
+  +ADw-style+AD4-
+  		.territory:hover+AHs-
+			fill:           +ACM-22aa44+ADs-
+		+AH0-
+  		.compass+AHs-
+  			fill:			+ACM-fff+ADs-
+  			stroke:			+ACM-000+ADs-
+  			stroke-width:	1.5+ADs-
+  		+AH0-
+   		.button+AHs-
+		    fill:           	+ACM-225EA8+ADs-
+			stroke:   			+ACM-0C2C84+ADs-
+			stroke-miterlimit:	6+ADs-
+			stroke-linecap:		round+ADs-
+		+AH0-
+		.button:hover+AHs-
+			stroke-width:   	2+ADs-
+		+AH0-
+		.plus-minus+AHs-
+			fill:	+ACM-fff+ADs-
+			pointer-events: none+ADs-
+		+AH0-
+  +ADw-/style+AD4-
+  
+  +ADw-script type+AD0AIg-text/ecmascript+ACIAPg-
+    +ADwAIQBb-CDATA+AFs-
+		var transMatrix +AD0- +AFs-2,0,0,2,0,0+AF0AOw-
+        
+        function init(evt)
+        +AHs-
+            if ( window.svgDocument +AD0APQ- null )
+            +AHs-
+                svgDoc +AD0- evt.target.ownerDocument+ADs-
+
+            +AH0-
+            mapMatrix +AD0- svgDoc.getElemen+ADw-a xlink:href+AD0gHA-/MiscTB.php+IB0- xlink:show+AD0gHA-new+IB0APg-TB+ADw-/a+AD4-yId(+ACI-map-matrix+ACI-)+ADs-
+            width  +AD0- evt.target.getAttributeNS(null, +ACI-width+ACI-)+ADs-
+            height +AD0- evt.target.getAttributeNS(null, +ACI-height+ACI-)+ADs-
+        +AH0-
+        
+        function pan(dx, dy)
+        +AHs-
+        	
+			transMatrix+AFs-4+AF0- +AD0- dx+ADs-
+			transMatrix+AFs-5+AF0- +AD0- dy+ADs-
+            
+			newMatrix +AD0- +ACI-matrix(+ACI-   transMatrix.join(' ')  +ACI-)+ACIAOw-
+			mapMatrix.setAttributeNS(null, +ACI-transform+ACI-, newMatrix)+ADs-
+        +AH0-
+        
+		function zoom(scale)
+		+AHs-
+			for (var i+AD0-0+ADs- i+ADw-transMatrix.length+ADs- i)
+			+AHs-
+				transMatrix+AFs-i+AF0- +ACoAPQ- scale+ADs-
+			+AH0-
+			transMatrix+AFs-4+AF0- +AD0- (1-scale)+ACo-width/2+ADs-
+			transMatrix+AFs-5+AF0- +AD0- (1-scale)+ACo-height/2+ADs-
+		        
+			newMatrix +AD0- +ACI-matrix(+ACI-   transMatrix.join(' ')  +ACI-)+ACIAOw-
+			mapMatrix.setAttributeNS(null, +ACI-transform+ACI-, newMatrix)+ADs-
+        +AH0-
+    +AF0AXQA+-
+  +ADw-/script+AD4-
+   +ADw-g id+AD0AIg-map-matrix+ACI- transform+AD0AIg-matrix(1.5 0 0 1.5 0 0)+ACIAPg-   
+
++ADw-text transform+AD0AIg-matrix(1.0235 0 0 1 163.9492 83.8511)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg-Meckel+ACY-apos+ADs-s diverticulum+ADw-/tspan+AD4APA-tspan x+AD0AIg-130.521+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- (vitelline duct remnant)+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.6+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- 2+ACU- of population+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- 2+ACU- bleed+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-28.8+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- 2cm long+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-38.4+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- 100cm from ileocaecal valve+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-48+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- Usually contain gastric tissue therefore H Pylori infection and ulcers+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-57.6+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- Can get cancer in it+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-67.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- IX: Technetium plus Cimetidine plus Pentagastrine+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-76.8+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- False positive with Crohn+ACY-apos+ADs-s+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-86.4+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- Enteroclysis better than small bowel follow-through+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-96+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- Treatment: resection only if complicated+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-120.933+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg- Atresia and stenosis+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-130.533+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- Duodenal stenosis and atresia associated with Down+ACY-apos+ADs-s and other congenital problems+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-140.133+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- Types: 1+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-149.733+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- 2+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-159.333+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- 3a+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-168.933+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- 3b+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-178.533+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- 4+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-202.932+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-13.555+ACIAPg- +ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-135.04+ACI- y+AD0AIg-13.975+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-590.505+ACI- height+AD0AIg-44.054+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1.0235 0 0 1 144.4111 31.0137)+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-24+ACIAPg-Structural Anomalies and +ADw-a xlink:href+AD0gHA-/OesophMinutiae.php+IB0- xlink:show+AD0gHA-new+IB0APg- Minutiae+ADw-/a+AD4- of The Small Bowel+ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1.0235 0 0 1 454.123 84.416)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg-Duplication+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.6+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-6.7775+ACIAPg- +ADw-/tspan+AD4APA-tspan x+AD0AIg-1.437+ACI- y+AD0AIg-9.6+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Mostly ileal+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-34.533+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg- Malrotation+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-44.133+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-6.7775+ACIAPg- +ADw-/tspan+AD4APA-tspan x+AD0AIg-1.437+ACI- y+AD0AIg-44.133+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Results in volvulus and duodenal obstruction+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-68.532+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-13.555+ACIAPg- +ADw-/tspan+AD4APA-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1.0235 0 0 1 163.5781 319.832)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg-Volvulus of small bowel+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.6+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-6.7775+ACIAPg- +ADw-/tspan+AD4APA-tspan x+AD0AIg-1.437+ACI- y+AD0AIg-9.6+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Normal secondary to adhesions/congenital bands+AFs-1+AF0-/rotation anomaly+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- Treatment: resection  antirighting+ADw-/tspan+AD4APA-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1.0235 0 0 1 407.0542 299.5723)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg-Intussusception+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.6+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- Telescoping of one bit of bowel into another+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- 90+ACU- due to identifiable intestinal/extra-intestinal mass+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-28.8+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg- Investigations: barium enema which may also reduce intussusception+ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-164.213+ACI- y+AD0AIg-286.02+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-184.287+ACI- height+AD0AIg-18.98+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1.0235 0 0 1 164.2129 300.4551)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-20.3325+ACIAPg-Structural Anomalies+ADw-/text+AD4-
++ADw-rect x+AD0AIg-152.389+ACI- y+AD0AIg-283.223+ACI- fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-0.5+ACI- width+AD0-+ACI-522.125+ACI- height+AD0AIg-65.413+ACI-/+AD4-
++ADw-rect x+AD0AIg-153.545+ACI- y+AD0AIg-62.954+ACI- fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-0.5+ACI- width+AD0AIg-521.639+ACI- height+AD0AIg-204.351+ACI-/+AD4-
++ADw-image overflow+AD0AIg-visible+ACI- width+AD0AIg-408+ACI- height+AD0AIg-411+ACI- xlink:href+AD0AIg-data:image/jpeg+ADs-base64,/9j/4AAQSkZJRgABAgEA/wD/AAD/7AARRHVja3kAAQAEAAAAHgAA/+4AIUFkb2JlAGTAAAAAAQMA-
+EAMCAwYAAAfPAAAXWwAARS3/2wCEABALCwsMCxAMDBAXDw0PFxsUEBAUGx8XFxcXFx8eFxoaGhoX
+Hh4jJSclIx4vLzMzLy9AQEBAQEBAQEBAQEBAQEABEQ8PERMRFRISFRQRFBEUGhQWFhQaJhoaHBoa
+JjAjHh4eHiMwKy4nJycuKzU1MDA1NUBAP0BAQEBAQEBAQEBAQP/CABEIAYkBlwMBIgACEQEDEQH/
+xAC8AAEAAwEBAQEAAAAAAAAAAAAAAQQFAwIGBwEBAAAAAAAAAAAAAAAAAAAAABAAAgMAAQIFAwMD
+BAMAAAAAAwQBAgUAEQYQIBITFDBAFVAhNSI0FpAxMiNwQyURAAIBAwICBgQKBgcFBgcBAAECAwAR
+BCESMUFRYSIyEwVxgUIUECAwkaGxUmJyI0DB0bIzNIKS0lNzkyRQokPTFeFjg7NElHDwwlR0tCUG
+EgEAAAAAAAAAAAAAAAAAAACQ/9oADAMBAAIRAxEAAAD9AAAAAIJZvI1mZJpxl9DRRIQJAAAIJUqp
+rsaTYZHY0WZzNdj+jWZcmmyOppIkAAAAEEoExzg6syCzSvWjl1k-8+9oMnpwvlVoVDn0s+SwyrZQ-
+SIkV+8hEjxy7jl09CJACOFiDG2cwajzJIAAIoaEGX60xncNcJAgTCCZ8ehzr0Dlo5dgzfpKemYw-
+zPosiNUjrSukkBHE7zz9EoEsbuaTx7ByOrPzTvgfWZRS+is/Mn1cwJRI- +lHk9xAmaklmMusWu-
+ky+V3PPP0fGDI0a+2cPXasZWxkyWMvQ1yvZiREjMx/quRjUdPmdM3Wg687mWXMXVslX1qwcMzb+-
+J1uegMnWxifV/oevWDuHoAHnD2+Rm5mjw-+Isc9wZVO30NIFKv06FrK1MQ0b8B54Zhz1vPc6yAACJE-
+wPofJ81t53I38bW6Hy30mJ9AT59cDMs1NsmJrnr53p3M7a7SWMe3bO4JAiYPGTseCjoZdo652jQN
+WczSMnRyOxrYN2qbnKkPdSvqk3EgAAADx7FOjs8CrofObhU7ZkH0OJw8G3ZzqR04RtkWPFM0Pn5z
+T6DSrWQBSu550dfJyu5+gccjZrln18/qlH118FW5b6FNc5lLltVDxfoaAAAAB5p9+ZDl0Jt0NAxq-
+ly0cr01S7TsdDDrfS0Cc6vJ28asE3Y9kSADP0MstcvY56GVqkAjC3qxl6/Twep9B59wEiJAAAADh
+460it0tjnoZmkTCSEiJDzVtjB23sJAAAAAAAAglAlEgAAAAAAAAAAAAgnn7GHb4Wy7NC+AAAEUg-
+yvRoqMGhwqWCq1RmedUce+ZphAly6EokAAAAAAAAEE49z501NHD6GlTp2S7dyvBY0K3E0wARy7CA-
+J8eiUeT1OT2L8ZFM0dTz6IydbCL9f1eKelwzTaePYAAAAAAIHHxljTsejEz/AKjAPUV7ZdnM0D3X
+tWDtNK6AImBn6GacfNcWprQe7FfdPlNfzVPoZgePmt3INz56xqnixleDWscewAAARXLKJAFBTI20
+kSCJgzuOvVMPUp8jWuhRv598kACJFPL3qozfV0pbfy9o2/nvpMM1e+Z0OdPnuHaeOOe+VzSI6AAA-
+J81LJU6c7hVuY+id6FnHOuy8nt5klEggmJGfz0Mw1iSvzt55ooEgARMGfk3uh24Vtcq0+PcnP1OA-
+0cNMz+e/7M+/IAARIzrcUyz08cjLveso71vfI66UfOGpfn541b3SkaFT3YKlrj3LWf0ktzRtHuhQ-
+pF56EmaaTPGgzNMRIrYn0fEyp9djSpXORma3sSAAAr1jRZ8Ghh3+Jp0b3EZmrJj8PW2ZePtcSzla-
+Fc9ZetXNb4j7jkUbmPqljQr2CjV2YMi9ZkAYe58+WPVbgaGt819KAIkR59wCSJAA-3+ongc/dEa-
+e+icIwOJ9HWz7hp9kkJEJEJGT10RUtSISAAAGTrQUGgMjXiQAAAAAQSioXGX5LXPzfKUaEmbop-
++4MHS7QWAAAAAAAAAAAAAAAAFPgacZPk1MzppGXZuCHocM/WGZp5106wol5j+zVZHk2WVZLoAAAA-
+AAAAAAAAAAI5dh49TAT5PUVuh1cvJ351sst3szQLeHcxCbVq+fP2qt845f2PyJraGLommztEAAAA-
+AAAAAAAAARWqGpGfVNfnnZ5Hn6vLMjVp/QHzr6T5I2rcZ5VqcPpTrlaVA7Wb9M7fN9PpDP47GGXe
+mb2NhEgAAAAAAAAAAAHLM2IPleX1uIbOF9B88fRU/NszdDA1C/k6/IysjUvmH9R8/cKFvjpHvF62
+DV95vIu/I9dkyusXTa65eoAAAAAAAAAAAAAM3S4GKu0Tc9T6KuJ9DnHazi2Cn0iwVPa0crfKseOH
+jZMjU0+Bl6PfNO+HNk0NTH2AAAAAAAAAAADhFDuWJ41DYByxtXiZn0ONyL9HzdK3W34Lkexzz8-
+UuWjyMvr56lfj3vGPb2ORiT9EMzUiQAAAAAAAAAADPybdow9xUNwEZWrRMy1d9HLt3BIRMHHskcu
+op2vQAAAAAAAAAAAAAAAiQRIAAAAAAAAAAAAAAAAAAA//9oACAECAAEFAP8ASK//2gAIAQMAAQUA
+/wBIr//aAAgBAQABBQD9cnje0sAlbdwN0rjHtE4g4j4GmtC+r/2fUc189Kf8goSPzOh0rulrI+4-
+i8/n8eInuLG5Hc2Za1tfQJIydxEm4N+9oHvDrL+0C6+4iY32LmqilW439eF1QLD8jKwGRKtWQY-
+p1vJd1ikfnQRXa6VX3Mxi8TEx5QoqBmI6eNhDtyUEpmiq1ORWseZpJVyipyZjf05tWOSyvHCtrBH
+Ooy1yuU2xUGXng8/WOuwXProJ2zoHU9J4bczQEWcVbodJJnls1lGEHwvC+xmYiNm6llczdzHl6-
+aPOVzQknsbprEwlz2JlZoAo4K0XiIiPoGKIFM06+xpHyMwnHMxQ2gommrXdpIJoR8XKWreujS6A-
+7azVPoR/t55iJhuZ2Gd7tzFAauHr5FcjWX1VPsK3rblesX49rIIQvQ+9EBqrt6unE3xsyEqjpM-
+fyLtSJ7blJumdAyiMOMlSjXjMfuSCWsKk0rebRWJtMTateaHcqeaZbuDLZgRakrzpwhSD45s5i8X
+1W9RmJz8dREZdB1Zei4RzHbvcMTEx9XpPV9+FbKvbJ4dc3xH2QtCVCOrVpmqi7a1GyrJLqcVSovx-
+higracx80xYDXYfWCNHN1hwkZgtPE2TdkzWMCkogyn6qhM3qRg39dMxQm83mpQpiGFoZtsHKjiyh
+nNacEtuV7dSniucipG6LoZXGiKJXuSedyCAyhTttSgqttZdq2revkngyUJW1unP6vU3NvVbRRHyu
+yn1XNpbF6ZCIx/AgM6omLhvZ4vMpf2FX7R7eSCbNxSkW4wL3WNkFoaY3hWDl5N62811qWLp48V5g
+Cj1u6Nlh4aJQVY/oYxCfHc7gbuIGWgNFfnqn1zMVi9o1tQS8uliOkc7mJUSybQGlzBEcY2S4Rq2r
+evjaeldR5Md0knWBMtGQYUwkZ+ADw-a xlink:href+AD0gHA-/MiscTB.php+IB0- xlink:show+AD0gHA-new+IB0APg-TB+ADw-/a+AD4-7fCO2dq+vnbkkrET1jmhenw8oPvSWvUegYkiyQWGvyZiOREU-
+h2NB5XOVVn6Hpt631i5jeq+NnlmKWFesEpsJGER/RG6ata+5yvWZ2XCFKvnrrhi-+OkXi01AKFxY-
+m2GdRebZ2kxejCy7Yk7kyNLxKKph1RVqAoD5RW3KON+Gsgve+NSLpxHSObUepXJ9MqHHUtb1lx2-
+iI4aslZ09G7F89KEwjklyfRvWt6udv09Wa3SnFq3oOZr1fBCZ6TFq8cZhZXAW9wsUrFpmI4w+suI-
+ht3UNOYrEpo3BzTUUODC1B6KbaQW46ft4z+0XsKRN5dhRm6cH5JKxd0HyVstqINFuszPTmqeLMq-
+qJW0f049biLxc8HrrsyBXPrRUMgYaJEREfRIOpaQJlUGiGGw47lzUmtZndpPx8gtrI/783WLTzMH
+7aVrVrV3RsTiOew/dSq4YrWtY5u2touIqURc81qUtWga0LrqVpCZ5bWr67c0M+ayo78itoi1XIqA-
+cGgPPH+cTLwC7qFvyDl4/MogrFvnmQDaZ+qf2Qz6r5+i0+soNhsrRmEmjm9Lase2Q9Z1x2oy+Q-
+0y6JhMLxaCr1HbV96HdogVsfRXXCizVtfxjXTtP5Rbn5RbltdKkcpS5QDsTPbCcJx1raJ0VaiIR/
+TqEAGzklDYnn41q0WxhXtGZnTVkJ4GoBRoX0b3qOlNdO9fyi3Pyi3KailizETGsuEMQr6zo/BFAa
+FgfSJ4xlJMWdyWosRVCqpxCqsxqoemmjo1pA9nRhPMSU56a+XE/snGwpLIvL6C27/HcMH3ZaDDE-
+BbzioP1a5qsVvCKkOSUjElKGSxK1ZigDVDWsVrogtIc6hKG+i5/aZf8AHG3M8DubrJalNL+74yg-
+RsOeGlSeoYrKNnGuGwBeDic1lpas1F1iyqZ6cnHBNxjqOnlxP7LTAdnPxE2UMrd/jvGaVmbKrVOi
+hLUTe0k9XJ9z18sOLX+o5/aZf8cxmadt/tzMdy1NL+78IiI8tv8AioIgISgbEiCIVfoJQ+mL5b3-
+lvcf+e4v5GEAMkvQ-+mw11hLU+wYpYi6hH11flvc+W9wtXWmvodOvBhCKv6iwSRAWg2kYbbShOvX4-
+VX72ZiORPXkxFoLlOUaWMPTUzTXifozMRz3R89wfPXTjGgirW2yZi05Tjdf8ezvTKTWdVRoTYPut
+Z0ccy9cVVAPrMSyBxgikAX2rTMbRjhBSO4c2ZEYRx+RjToM11dxvn+PJWn8Bkcnt/Ity3buVaw-
+NFyIiI8UYILU8JmIj5K/WJiY+00HIWEuV/RLUnxz/nswiztNN2nbSq1ZYfgWqYCi0Z5iMACOq2t4-
+F1QLV+je9aVyY+QfwIImo3GLlwK+W4nxTYpcn2TbQ1RLLF0jmzEjVaiRSsydLlt63XIdbUKVpNMQ-
+Gf7fD7IK1yjhqTzkJA6RPWOF932vzQ1yl28wcE7jVFQ862k9SlR18LFe+ADw-a xlink:href+AD0gHA-/MiscTB.php+IB0- xlink:show+AD0gHA-new+IB0APg-TB+ADw-/a+AD4-X7kymBruKMw4ks6JR6
++cxQg7x9d14SYwrs6hRjoKnDBEcbiJkIhFq8TrLEWyg5pdN1bSbZoyqqVpNdsWcUnp8rmwsseNlk-
+5jHcJVC3226gAzpaQcIdSh1c48l09sjaxB//AEPA9/QF2ly3EuAC1qXf1UNGrPGFV2aLIqqfXf0q
+rcSQM7NaxWPIxmyMvUOnQZ+ADw-a xlink:href+AD0gHA-/MiscTB.php+IB0- xlink:show+AD0gHA-new+IB0APg-TB+ADw-/a+AD4-dsuwKFcleQpc/wCGv5J/2jCUsmKyx5zx1NZArWQ45lEXN28WSN3p
+F66KEGUo9IEPB/oSM8gF9ezbe3xJIKo+4BxRadHRzUlTywD6BGpE15NDRovGbnWPyIiPO6jRmGk-
+HYG9GuSIiI43Pt6PmbSQ0YYUpjH0kRaCudomrZckJ7nD19QUx1ZzkmasrTMRCh6ssZylNMla1rXm
+6cLNVch9woRQIfmtMxWjZLm0xwRPIYKxn9Yjw1ND4o8zO92fo6vqEPKkLB/B1WrS+c3Y4/L6axLo-
+1XlkdIihNHNE9Ry7Ppxt6C8mOsYtZq0M9E9HWZ9AmLWtxRaii5zgXg+o29bPzBr0HT0ef5/o0Q-
+cbAYqcczI5odbSAtYcNMVWAgrd5uP25Yo68i1bfQMKphdvguuHxdr8dzzTETxzKo1yTu5BVNIDod
+PJWMpht2aRknwdzU0co42WYWHhghRU+wU02wmj1p208OmTl2zh+fcTE1nKUkazIrWKPrcDy2uk-
+4xS+29M3zS6JbVz3n2B5OQuEOeVosYdZ5XQugxXezpuxppLj/OXvEbRq1U01W55Wfj63jtTEJf8A-
+r8to9VT9thY4rhY+fGoj8Y6rVG15NOTpHaUeYoHUZG3BYqdN0pM0FBDkVZJ9FwMsK47TTVG26LA-
+LNjahS34tUyFmFHrSE7kk1T1yswYEL32HxZmesImq+YqmSqxu2qLMyAqw1pIpwPezSWeRC6LMY-
+WkqRgCjstAgnWKEqTj1oYb+hNYtDa1zjqw3jGPrY7IwrWknHjRUgFrm4ANAD+mtDxtWYiYBQ64-
+qs8dz7rjRUQzxLsNl09yjb4ZHdSNtRUyuXfKR0+6UIaWwFSflNh5pJRaHDGwifIycJspM5Ow7Y-
+8upie53MG1K9xs8TQCp401yln8k3z8k3wmuUMeRhMLHHc0IYrF7GpX01hQMF6R187rdU1vyTfPyT
+fPyTfFdGTs5//VpcPQ02XOM9DRNqYmQgULKomQUvsIS3ba0wh02M+jGoppgXLvpLsTr3MA0tLMA-
+joAz9GdRfN0hLIpCSB5waQcvGr3ItZpPuRBmuk4q7keaw62t9Lc/jz7gAade7EpVF3RmWZ6xO73C
+QqEIaCugvoQ37Ck2HbRf+ADw-a xlink:href+AD0gHA-/MiscTB.php+IB0- xlink:show+AD0gHA-new+IB0APg-TB+ADw-/a+AD4-U1/jLeMxE8isR4TEWgmHaLp4y6xT54jN/RnPPp4FcPT/IU7a04Xpj3
+yMb7Hc/j2sl4u5XtrTjPN2w+aQiqHYKOhRt5tEbTZQ9NL3SRh54hW+0VFsJ197b5723xsWy4H7E-
+WM0l723z3tvnvbfFQP20edOSOk1kQ6VzWqlH+i9enD62avy3cGfHP8jQ5Tfyb2oQZK+ZpNVwSiA-
+Q/0M7AF6Ttlav+Jaa4DIzgRA6Vj014VNU3C4khshr+6b9Gd0wJW/yLGjl+5EJn3996F8Jak1pWkQ-
+bbCMiixJKvzWbMAMdu0tyM3UXm6ncJax2+aeRkvgjNds0L72YieWUVvNBjp55mI51574vV3C9V-
+z71IjxmF9BlFjalYRO6m6q5jrmi4C+SuNDeZFlZWgOie80wqnoKux+gVr6eFbIOw5vE2YXryzSkw-
+Lq5i+ADw-a xlink:href+AD0gHA-/MiscTB.php+IB0- xlink:show+AD0gHA-new+IB0APg-TB+ADw-/a+AD4-9xw0zbMlaMn983WdICmn7dx54V2rnveDaLMY2uig60xevqor+eGWukDtshkEtGqGjexM-
+deRe1rOPLJDmh33Vlq0e7lxc0CY+38OltBQGG+VsDncWgS8UziUuhVup3s4DN6JLfFT0dNxoyeWt-
+jAE4yUjbY010M1ndqlgZ6k+ADw-a xlink:href+AD0gHA-/MiscTB.php+IB0- xlink:show+AD0gHA-new+IB0APg-TB+ADw-/a+AD4-vkXbAHSVzHJbW+5cZOtEdw5vW29jVqTuzHHwrO20LKBIe4ZrFo7g-
+UodHGSafc/p921a3qqAOd3M8agaicoHt0K5XzLpWKXWvC6mLSEVeaOmDPGFLQ3GRxSKc3tIZI7fB
+TLMhI52/uTi96hfmoRVRwZDO6brVx+qzfsB3+afQiPbd4nLKKskrPqjczrHoicWyjY/uOYEQ4vaw-
+B8136arSxvU7ouwmvnpVbMOntV5ptQqmgWooNGhqRjOPZtV2Bsh+6kdPU3a8dxWpW3GJrobxWy0X-
+9uvUDA8LVhkyxYmJgpvRzKEKmyNGtjdv0gWtqs3hTNXFXPzkoBVzq/qjC6yaBIJEY7jTrUbg9Vi3
+cnbygyP7bnO3iGExjX/r+71c75VU9+9BILXqgUEE4YUFo9mqvhUAbIfQJcJSS-Z+r4kdVvZuyJI-
+49ikfeDl6EKj1tUaYUiCylIt3BqVjFwwkDmduUCTH7YFUGagoP3LuUtu2tvLz7Wz92woM99PO
+Juhw0m3onry8xbm2n8kE6ICjMbUcom2AV7U7ityt2ugFmjVudxGHM+KsBD8g2cAZCXCG8fjM/keg-
+VtTRGO99eHF2UpzVQsCf1/tpdUifnJ8+cnyHVJnwKChuayoGmVNcyRYtEw46sqZgrtgLnauGmH4-
+xiGKtwjJWFl4poZwRCz3/mDsO+TZhUSjjHdWIreveeKSb9yON2r29q6FidoY9wDydrGlpp5xXB-
+UvtsZFIqNw4VCfEx+mwikJHwchuK0MvoDaWEdAEadVFQ3tamakC4nYOQyLJoiOkc6xw4oMKoB1DQ-
+asrpG9zATyUqqTnaIirfk/UKCxB6Oe59zh/xzaVzd14eRpj0tz+P8dQsjaYHM3hK5+VOVui6gwU-
+eMz+9VR1Y8KLCHM5wYUrWK1+9zNNVRX85n8/OZ/NPTVaV8WldBgqeasnDKIGrxERH/gT/9oACAEC-
+AgY/ACK//9oACAEDAgY/ACK//9oACAEBAQY/AP8Abvgwq2Tkf3cQ3W9J5VfbFgg8A15H+jSr5Hg-
+Q7e1sKovqAWj4eXkox9oSX/eBrdi5rTkf8PIAIP9JAtqGPnR+7ZB4A9xvwt8rbImVW5LxPzCr4mI-
+NkDpVCB9NXHlc9vV+2j7xgZEIAvu27h9FWaUxn76lfrq5y47emtMpG6gb1siLyPyVUYn6qti+XSM-
+DweSyD6au0OPCvQWZj9FG2+ADw-A XLINK:HREF+AD0gHA-/MISCTB.php+IB0- XLINK:SHOW+AD0gHA-NEW+IB0APg-TB+ADw-/A+AD4-GvIBGb6zX8XHmbrVl+o1afBEqf3kLX/3TrXu7sYZ/wC7kG0/T+-
+nlUMdAg1YnoAFdovhYZ028JX/YKEcKBVHGw1Pp+KYp0DoeXP1UfL8uQGNhuxpGNiVHFT1ijFjg-
+YexCN3znhV4oosa/ASEs1vQtF38LJUDVFujeq+lEz4eRER9zd+6TXhpMFk+w4Kn/AHquDcfGLRxA-
+uY3LEXNz1n4lmQH0gGtxgjJ6dorsRIvoUVoAPV8bZkRhxyJ4g9RpcDIkMuPIbY8h4qfsMflNSBVj
+Io9YoyySqqLxYmgPLMcyo3/qJOxEPn7TeoV//SzHkJN/Dg/KQdWnaPz0PDgUFdQx7TX9LX+Pbk-
+maUC7XNnHH0UPc/DCHhssL01+yFNrtoD6K8OSYb+hbv+7et0DhwOPSPUaKzRI9+ka14nlch2g3bE-
+lJZGHQrHVaLJdZEO2WJtGRhyP6Fc6Ac6kjdrSqvjJbj2Nb3qN48lC9gGUmxB9dXUgjq+QMePiEgG-
+wkcgDTnQMmRHBHzVF3N85rfkyzStz7ZUfMtqaQY28oNFBZmPVxr3rLjDTPr4VyY0H+ADw-a xlink:href+AD0gHA-/ColonIBS.php+IB0- xlink:show+AD0gHA-new+IB0APg- IBS+ADw-/a+AD4-bXqwFgOA
+HyLTSkIiC5c6WFSZcqK0cQthhgDdeDNartEIyTxQlNf6JFJg4zyso795WYX58+QrwseNEKgbrDtQ-
+s8ainxD4OSzdp15oBc3HOoMzzDasOjNIl1K3HtjooOpBVhcEcCKi8ziFoW/Lywo9nk59FeJjyLIv
+SpB/QbHhzvTYEBK4cWmTKnt/92rfXWP5f5dCyZuSw7YZuwo4sa958ozmyki/i48h3brcQKXJhNjw
+kQ8VYcQf0E7SDY2Nummubg8Or4P9RKFc92MaufQo1qPLyR4WADuixvaktwMn7KHggBfEFgvIOvaF
+ujSvAxGEknd0F9rdXSaMkzA5couQTcgf/PGiWsWPEgWrfHG0kcCDeARwZtdD1CtsoEWAB3RqCP1m
+kwZSfCGmPI3B15Lc8xW5dUbTWkyoQYZFvuEfZV7/AGh8S97dNEpMAtrbdOPTe9WLlz0mrqLnooG1
+ukVckAddWndGgNheNt0gPWgobJtjHurIDGT6N1qBuNx5Ag/V8K9jcCdTe20dOtFJMgGS+kcfaew-
+tW5oYEUcmDC47U0gtIw6FXleglxGi8B7TH9ZNT+YN+WSPDhJF7XpYl1txPSeZqQSKI/LvMjdH8-
+ejqvVwbg8/liSdOQpzHOGmYDbARu+ADw-a xlink:href+AD0gHA-/MiscTB.php+IB0- xlink:show+AD0gHA-new+IB0APg-TB+ADw-/a+AD4-8OtaYkaDmWex9NrV4QXHj3LuR7sxsCAdLCkfJzpCXIBWIB
+Bwuek1FBgRbbAGWZxd2PSWOtIqjRSqD1m1SSK58WXI2xqhtfYNup6OmvAiZffXW/iEX2+jootcw-
+P35G4n9lRI3elbavp40wY2QtCGF+IuajCgdpgoFv2V7u8QyJJBpGRcDrNGVf5cneuOXKkH7nHT00-
+TPC0LA2CtY6er4jSZWQ7R+xAh2KB1kamjkRQEt-+F/FhEj6W4MNedAwSzRSqLGMSEEeo3qTETNyY0Q-
+5tcHQacbVtfOyWFuO4AfVXuo8WaKIXlEkjMt7cxUkMEKIwUsoVRe4pDNEN8d0dHAJBFM6w+ETo-
+ip+g1NDjZs6YkQ4hgwPoJFAN5jkEDoKj9VWnkmyOqSQ2+ZbVbGgSLrUa/PUUqyeE1j2gLm66ihm-
+aTG/etfUg8iT9QoNEgixALRgizN1/AMSVN5yXWNPum993zUqwzTxMoADLI+ADw-a xlink:href+AD0gHA-/MiscTB.php+IB0- xlink:show+AD0gHA-new+IB0APg-TB+ADw-/a+AD4-1GhH5i3i4xIEeUNL
+dUg5UGU3U6gj4wZDuB5ihoTc20rlttr03pHTIEW06oxFmoCTIjVjy3CmXCjlynN2IjRiL/iOlOsk
+nuMCEdiM3kYEX1flWxEIJ70lzvPpbjUb4xKshsbm+5eg3pZnADxOVJXnG+l62ZW1ZYls7DtCOP7U-
+4n5ULrtLdq3MDlc86DFrRpeR7mx7PD6aQ3uII7sDx3yncaLgDceJ5/BCCNIyXv12tXjAAq0RvfXt
+RkONKRMMGSdgLHadCejpNHLz/wAzJbUKxvt/7fjrMLq40NvaHQabNwR4c6doqul+sddS5BYSSss-
+223vrReVCuR3Y1B7JJ6+qnysk/nTm9jxtUbkEq4KEjlfprJw3G0lyynppMaIkSTm3Z47edBBYyP2-
+nbpPwbdpta+7lRJNgNSa8T/0uNre+hA6uuveJwfAX+DCw009oirDh8EEpBYxzKwA6ADuPqpJYH8-
+GHEfrpopkDxtoysLg14Ga1/LZG2405NyhPsN0DooMpBU6gjh8QnoFboHk97I2kQEldPtcVpZZPM3
+lvyjCgDq4Vk4+fk5UgUBoTGACwJsACoqNp8fxpyu4mZmZtx11ua978vhSOYWYoFHeGm5CeBtRiw-
+Kwvtfug7eIYeyw6KnboA1JsNSxH0UD8Ex7uoUk6a3rMadAwaWy3HEKBaiASPRoaSCaw33eX7sS62
+PpozSC0s53t1A90eofBqbXoljfmSatjOU4qjW0SP2pPXwFb1XdNaxlftOfWeHyN93Zt3a99xhaJj
+2jqQCeKkdBrGl+ADw-a xlink:href+AD0gHA-/MiscTB.php+IB0- xlink:show+AD0gHA-new+IB0APg-TB+ADw-/a+AD4-vVrPE/e6brUGQrflEi+l+NFeR5ikz8Zm3R23214e0f11iuukii0i9BvQZr7-
+AcrfASRbkKXy7HJvJpIV6/ZpcKNtrmzykcWt0mrUQhsxGh6DRLvubvO7Hn+qo3mITDDbY2YaMBq-
+eu1hRf8A/wA7HI+WWAYICIn/ABA6eumXzELDkLYNEL3F/roxZEayxNxVhcUPLHYthTgtiMfYI4-
++r4jRP3XFmtpoa93WMCK1rDj89eNB24nPaB4HoDdHprHaPRVZBKh7wux0YdRHwrLIPyZmEeQo0uQ-
+orX6RwpndAjyOwdfwnaB8woDo+COE3JkkQadR3H6q8QG4kZmufTQViQLg6dWtW3XSaTZ6I4tSP-
+AHAfBGlrpH22N7WPKjh4ykoTtZhxdvsL+s1dyDIwBY8gBwUdQpmYWjGiDp6/kirgFToQeFeNjAOE-
+1WB+AP3W4in8uyQUjclVVuMbH2D+o1sf2dFN73FbWt2uR514SKGidllQEcNp7S3+mgw4EXHwPPa5-
+UdkdJPCps2ZT4u4qGPTzosB2jxNXNGV3uL2AGpJ6AK93jXat9YhwA6ZW/VQj8I5uQo7RY2jU9FuF
+KbpEo4xRrYfPTSTt4RjBInB2lPXQdCW2XQvyJU2qMS3vE4kQjiCKt8S9EyW8NhY34a6U0sAEyhdo
+Ui8qLx7D87cbGhBONs1uww7sgHMdB6qCHvMCR6qkhOiupF+Ybip+eiGNlye0oOm2Rey60RYi1U-
+CP8AhxNKp5XPZB+mo4hqqqB6aI6qhiAuu+fcf6XwM4UhQxUE87cxRVDaSY7FPMA8T6hUbrHvyY-
+JeG2Pr+uv9QfDgU/wh7fWT0VYcB8kyNfawsbGx+eiIWOSQbhZCAbdAa1e9LGVniFpoTa5Xr6xw-
+BKQZIrbW+0h7poMQCRwNJIF3FW2k-+A6H0pFl0dLo1+r4FxV0CkyMSeIUftqJeZW59J1osxsBqTQJB-
+wXuIYRo0pHtMeSijkSyGOLgHUWJH2Y791evia93xUtGnEjp6+urKAB1fBj+UIfyC27KI5quu2pYY-
+VCY8gDoBYAECx4fH2sAV6DwppFJ7fFb6XpcmPsAN+ZbTaeUg9B40UdtuRH2Jbcm6R6aOPMpIsPzM-
+TfNwpp4FLKx3OintKw9tOukglfbKdY5BoJAP19IoqeBFjULvbeHMQjPF42O2wo4uYXTwzaJ9rNuT
+lqAaKYweWQg7QqNa/pIqKbwWnJVt6KRdXY7vaNFZMCRVOhIZSbeo0IdrpIB2YSjbvqpszM7OPFcA
+cgPsjpJ502VIu1pLCNT7MY4D5Yzsujdl7C+nXQCfwlNyTzik/smg8ravoijVmPUBSrkMY41IZcS-
+tSNbhvtwoyrhyxhtSEnCevaDV/EycdR9seMmn4bmvefFGa7sBKE7JWMa2CtQTEQu66MjdgpbpDa0
+iz3Kseyg7JlboA47Rzoyyt+WNJHHCw/4adXTQghF1QWJHdW3K9NIrKI1vuYcPoojCjaUjQyMCg-
+3a1MkLh5bEmbgL9CDnTPNDk5OQ92klZCOPIUk4jaINwWQWYfEYIJnCO8bMmPO6742MbgMsZBsyka
+V3Mj/wBrkf8AKruZH/tcj/lUDIJkUsq7nx51W7kKt2aMAXJ+BoskAlrq1uDDprtAkqu2Uf3kK90-
+fvLwahLC4dG1DCiS1weA6KMsZtEWBkP9y/KRf11saFYiOOW7DwyPtKoO4+ivFw13OeObkg2/8K-
+rtZ6H/wR/aoB85wefhoqftrfJk5DacPEsPoFb0lm7R27lduNZGA0jOdokgka29lHeS9QzrrGoGyL
+gqkdI6fkmdzZVBZj1DWg6LkMrC4YY2QQR/lV3Mj/ANrkf8qu5kf+1yP+VSQ/mo8psniQTRgno3SR-
+qKtULgksW8Mxk3Lq/ED0UUxpmZYxtmzJbHw1/u4+vrpocBS8lrmZgSGP3ntrVpn3PzIFh8G8oY4-
+PiRnY3zit+mXEOX8PIA+7INDSzxNK26RUyGka8ka8114CkRJFgwlHbZTYkdANLi42NLOgII2dk-
+WaaKLy5Yl5X3EH1BaCTD3eIkX0CLb8NyzfRQCr4kh/4j6n1dFcB8WT/8vN//AG56kypyRFELuQLk
+C9uApcrGJaF+6xBF+vWj/jY//nx/Ah3MhQ3BXn1GlimUo1/ypk4qaZ7+EGOkiC8Ln/vE9n1U0bjZ-
+PHbevLXmvSKOEtu2Lzt9iMcSaGVkKfBTs40J7oVeDkdJoQwIFUWLSNw9AoDey2IJ26XtyoXdtwBA
+a+utNA0pYnuyHjbroKOA0oTxaTQdpDxuOY9dSFVtjShZEHQzd4fJT/4b/umsb/DX6q9wdm95tu-
+SdBzp5MNi6RnaxII1HEa1gf4x/d+DffezXCynuwp90fapYQd0CcU+03MtR8FAWA7K8BVpsgxsePh-
+AD1a3oRtI0pHtPa/0fBpT5EAVtw/PiI7Mij9dQDGaSWLIJMcLapFbvf9l68OMhWRrOQdT6WHGm8V
+1KOLdndu16yaLmWY35b9PqoIvdXQX1+NJ/8Al5v/AO3PWTjY2wTTQ-+G0amQkKN42knaCeBrGwskg-
+joI90ZJUhRYHtAUf8bH/APPj+Ibi9xYg8LVOgkaCPGG5Z1NvDvxS540GAZMNjuZpP4uQR9roWlig-
+A2L3zyA6B11ZBe3zUtiNntDn6vgVrkFeFvlZ/wDDf901jf4a/VSeaRGDwY4mhCMzhzu1vopFS4
+0+ADw-a xlink:href+AD0gHA-/MiscTB.php+IB0- xlink:show+AD0gHA-new+IB0APg-TB+ADw-/a+AD4-5nmUxFj/EO4g7lXhWB/jH934dBx+KdL9QqRXv4dyybuQPKscd6NzKNNNL0EjQKo5AfIyQnE-
+ORkSq6yIAVmnkmXvEHg9fyL/AOZH/ar+Rf8AzI/7Ve7riGO8kTF2kQgCORJDwYngvxVea7omvhE-
+E9JHOiisUuLBl4j0VsjHE3ZjxYnmf0GWNe86Mo9JFqigbCZmjUKSJI7G39Kv5F/8yP8AtV/Iv/mR
+/wBqsVmxjCkLl3ZnQ6WtoFJ+RIOoPKgsaKijgALWv/tKSUC5RSbeipSZ5ITBt2bDpdhe5HOhD5g-
+o2NkyVFlJ6GHI/oXH9N1rSiCLg6EU2ZhSiFwADCANkoXgDfUU8cybX1SaK+qtUmHKbyY5sGPtIe-
+fktTau+vziu8PnFX3C3prdPOkY62FeH5bivPfhM/5cXznU0Dn5bC/GODsL8/GttpD172vXiYMg-
+Lq+PIbkj7jUs8XdbiDxBHEH9LO1ifAvZF1L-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-a xlink:href+AD0gHA-/MiscTB.php+IB0- xlink:show+AD0gHA-new+IB0APg-TB+ADw-/a+AD4-/rUWm8vyIx+Hf+7Ww-
+isg4xuNrfMfgdT3cpQy9G5OyR8TX+8jt6dwr1fq+MV4XFrigJcrIZRwG8j6q7MQJPaLyHcSRzJA-
+5jhgLqL7dAGPAn7rcDSTREEN3h0EcRUkihmxpj2h0Hqr3k2fDxFO8kX3u47lqDw+HgxHuxFAzFc-
+7opY/MEWKzXhy4RdVblvHKoYMuZHDX8LYLIAvtEcz0Cm2IFUnRjq7HmWoS67gLcdPm+SlhU7WdS-
+PQSKLSqY0iHhFW4l17x9FNI4NlsbgE8fRU4VQIbhkYc9w1r3THeDdICJElYg2PQBS42SkcErDbDO
+AWjPoc8DQixyAJSR7u/dZBxd26TyqPyML4KMTuNiGVBx14G/TVsZQpNo4zyBPM1HulkycvJYIplD
+BRrc8dKsp2SMAkSqLm/DQdVJijOyJVUeJkXsibfs6UNkdlFlSNANzHqrtYMoeSyxhgpBZuF7MaM8
+qq2VJ2na2ik8l6KPvE6R25MwFACQ7WO1ZNp2E/itarHsyDWOVe8p6QaaKY/nwHZJ124H10GgIXIh
+O+Enhccj6a3xgLLGbTxHvKRxFL2SC3Lo9NblOnD1isfDRu0reNKBw2roAfSfkSCLg8Qa8NWCx2-
+Mi4boF+VFXTfC51Ved+fU311IGYb9vaidSGJHACsHGb/AIamacEWubWW9uv4IsZ0V4Z7rKDxAM-
+uunwJWKSYcgfHkH92eA6+ihHGLKPXx9PymRjKwTChk8RnXR2ZvY9FWIuOinj2b4S3Ya+qqa/PiQ-
+sjX56ZlY5GB/xsWTtFV+1G/HSjnTzeIRcxytIxPh8l23tUXmc4K4U14sdCtio4h2/FQxsGESSK4d-
+vF7Mdh11BJ/0uWGWKVGmndgUGtjtJYkihlyoTJBZlZblgPaFqEmLIDFkrtsFI2W17RNQ5Ua+IYE-
+bFu4faAU8qgkmYvCUYxOxYeIV0vsY6Wp5MXHM7hTYggKp6Wub02Y2EMsSG0zSB5L9OwFQorJhmUF
+Yi4jRgAwUC4uB0VEZwRZL+KbbbXtastorFSE3MPtW+A5GNK2Llf3qahvxodDW1oMfLUcHVzEx/og-
+P11abwMJL8UJle3VoFpmUl5ZNZJXN2Y/C5gw5ZI0kki3i1i0LtE1v6Smv5Cb51r+Qm+daDzYUsc-
+ZELkiwMjBB9LfFu4s44ONCKi93jY5DyKPEXkL3JYDThU7yMY2ltFCODWXiwoLcmwtc8aMzAvJe4J
+9n0Ve2vT8g2QylwthtXiSTYV/ITfOtfyE3zrX8hN860cWSB4JAniDfbVQQvL01nQnQswkUnmGHwI
+0RsB316RW5ORKsOYIoqAGDaMD0HjXjywkukjBQ7My6HQhSbU2PKOw3Rpa3AijD4PvkI/hyBrP6GB
+o4vua48b9+SVr2/CFoY3k-+nEx2CyZEalkcDmbcKlxMbDllZ9AwQot+R36UsDYSTbFsjI+n9LdUfg-
+OKkEWMCpQEsxDcTpyFeFKRumUgMgO21uIvUePCQ8oGyJDYMzc+ADw-a xlink:href+AD0gHA-/MiscTB.php+IB0- xlink:show+AD0gHA-new+IB0APg-TB+ADw-/a+AD4-UojnONP4YdUIDRSFu+CK92Mg-
+ikv4ilTZb8QvVQhj15ljxJ+QnzZ0kkhjy83f4QDFR73P2iCRpWJiHFyVlzl3w3RbbebN2+CjU8-
+TusmJFhNsyJckLGivcDZu3HXUUZ8SZJ4jNjgPGwZbieK4uPjhiNV4H5Nvxp+8Kj8raCdp5huRlQF-
+Co7xvu5eisjL92yhFiNsnJjW6sOI7/Klx8hjhmSFJ0bIKx3EjFVXvcdL+igRwOK376VF5vCpf3c4-
+Z0HtRN+ykycVw6ML6cR1EVfEa0im+23eHRUu+FkOjM3EMxGu0ClxcR9+VOu1YdOxfi7cxao4b4-
+sW6TzPxNRetAB6PgIIuDoRQOJmS4qAk+GlmXXo3V7xK75OTw8aU3IH3RwFQ5e5klhuAV9oHkfks-
+AhkWIz5WaruwJ7Pvc97W515bmvkRH/p8ZiKhG7auAr8+O0aVnxHMRHzpxlFo1ZbOGUst732nby1r-
+KieRZDkZsWRdQQF3ywLt7RJ9np/Qm/Gn7wqDzSOaNY8dGjEZUklX72t6z8I5UP8Ar5Gkdgjdkv3r
+a0b5USiXFTDn7BJ2ISbprobVFCuqx4ZQE8bK6CmjcXVhY0zypMjHu5mLxty8RKAglzsrJUXDm6hL
+czwFYzRzyqZ0C3VgqCw7RbQ02UqWDAKjHV2A4sxPT+iywxwwyRmeeVHMhUlZppJhcbDw31/Kwf-
+f2K/lYP81v7FDHeCGNDJE7OJCxAjkWQ2GwfZ/Qnig2+ISrKGNh2SDxr+Vg/zW/sV/Kwf5rf2K/l-
+P81v7FHLy0jjUQmJVRy5JLK19VHR8JWwswsbddS+VzqFZdzYTsbBgQ-+5BukV4BXZLAAsicQNORGhw-
+ja0RNkxqRxXcCfmFdgySAi90jZh9Aq5SYDpMT/srYcgI3Q4KfvWrdGwdTwKm4+j45iyYlljPJv1A-
+vCxYxEhNyBc3PpNz/sQyTyLGg9pjavD8qx2n5Gd7pGvz6mr+YZTMD/wouwlfl46X6SLn5zVlUAA-
+BXAURLErg8bgV43lcpxZOJTvRt1FaOHmp7vmr7J7sgHtIf8AY4E6vtPtqpZR6bV2slVPQbg1txhJ
+lPyWJCfp4URDEnl0R4SSfmyW6lFgKEmY750413zncAfup3RVkAUdAFh8dpLAZEP5kL21DLrxqORu
+LqCfWPgSPHsMjIYRxsfZvxb1UHmzcp5ebiZl16gDav8AS+YMyfYyFEv+92TRVs+KEfaih7X++xrQ-
+L5pmOx42k2j1BRV8XzGZmHBZ7SKeo8DTCUBMiJtkyA3AYft/TtRetzwox6SoNWRQvoFvj3PwFN1n
+AvtPGpBYtPMpWKNRdiT1VA68DGp+j4JciclcXEBVHBtZx3nHopsqPLVcLd+Qchd0jL6ta3Aw40fB-
+SVJZh025VP7z5nLJHDYMk+ADw-a xlink:href+AD0gHA-/MiscTB.php+IB0- xlink:show+AD0gHA-new+IB0APg-TB+ADw-/a+AD4-LOeoV4kWbMzMdscbnxC7ngBeg+dm+ChW7xwixt+KsjzTy3Jfc0jEQ-
+THcsqrprfnQyGwJbA7X2kHUcSB0UfAe7L3kPZZT1qf8AYJ1Jub61dYjJELl2Q7iLcgvTRZidjdob
+tLdVqN5UBP3h+2ipnj1H21/bQWTKjU20AYMx9S3NJh+V47PkSg7Z51Mcdl4kX1an8xy5DlZao2w-
+2URba+GlY56UB166THx7HKyDtT7i+056hUHlOPuvMbF11BS9ySeutw7UOIfDhQCwBXQnrqKONSQQ-
+dzyUU2Xhxvk+8jbPjx2Pb9k0vmPmpCuo/IxV1WK/M9LUy/aBHz0fJIJI4YQ7/wCpOsnhnWwXhUXl-
++bP4sEn8OYm8ik8fEUcuulzMOQJPa8eTEfrtxFHCzR4WYnqWUfaT9OFqsoIAOpPVXiZDheheLN1A-
+UrKJfLMeU3jkQkNKx+0OAp/LfNp8gsxvBIZCEkXo0trUKY8P+oklRU7RuRfXnQU4yeKyg7Trwq-
+OHGU4ZXw8gKt2TocV5c+JIDH4Tt2RyP1VmxG5Hgl16tCLVBIvdMakfNU+Y5CxjcgY6gQR97+s1Te-
+csADOxTHjb2YuC7R10sEe1JSNx6Nx1OlHy7yw/md2Se3DptXiBHyclzd3PaYsfTwpU8Blf2ye4o/
+WaeeU6ICbcyegU3mGY74iyOWiWI7X2jQXNMxU5Er96Wc729FzRzMNb4rH/UQDgo+2oo-+SbHceIvb-
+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-+ZHxfBaKSfaCm9g-
+XvyqPGzYyuB5SZDhyE3EviHsf1ATTfjT94fEhMGNNNkrqpjAVCOG13NCTzNxJITuj8tx+1dulug-
+nShlebOscKapi3tGluG48zRTEBigIsuR/ZWlGruOMjasb8fiWtxo5FyZGFtToB1D4ZCi2Mpu/WTX
+ukV4or3O303NBRwGg/TjBPvWVJZ7jYx700jDl0Gu8/8AUb9ld5/6jfsrwIN7SM6WGxhwYdXxCEyf
+Ax9NEW7np7RomMFpG70rnc59ZpGnBZYzcJfsk9Y51YCwHAf/AAF//9k+AD0AIg- transform+AD0AIg-matrix(0.2819 0 0 0.2676 17.8506 90.7754)+ACIAPg-
++ADw-/image+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 35.8506 205.7754)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-6+ACIAPg- +ADw-/tspan+AD4APA-tspan x+AD0AIg-1.271+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-type I (mucosal web)+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.6+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-type II (fibrous cord)+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-type IIIa (mesenteric gap defect)+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-28.8+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-type IIIb (+ACY-quot+ADs-apple peel+ACY-quot+ADs-)+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-38.4+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-type IV (multiple atresias).+ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-237.852+ACI- y+AD0AIg-378.718+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-141.999+ACI- height+AD0AIg-39.334+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 237.8516 388.6582)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg-Duodenual Diverticula+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-14.399+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-12+ACIAPg-            +ADw-/tspan+AD4APA-tspan x+AD0AIg-30.527+ACI- y+AD0AIg-14.399+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-(5+ACU- prevalence)+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-28.799+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0-+ACI-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-                60+ACU- next to papilla+ADw-/tspan+AD4APA-tspan x+AD0AIg-91.073+ACI- y+AD0AIg-28.799+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-12+ACIAPg- +ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-440.518+ACI- y+AD0AIg-378.718+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-127.5+ACI- height+AD0AIg-12+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 440.5176 388.6582)+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg-Jejunal Diverticula+ADw-/text+AD4-
++ADw-rect x+AD0AIg-217.185+ACI- y+AD0AIg-444.718+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-61.334+ACI- height+AD0AIg-6.666+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 217.1846 448.9766)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-6+ACIAPgA8-a xlink:href+AD0gHA-/IBDExtraluminal.php+IB0- xlink:show+AD0gHA-new+IB0APg-Extraluminal+ADw-/a+AD4- diverticula +ADw-/text+AD4-
++ADw-rect x+AD0AIg-321.184+ACI- y+AD0AIg-433.635+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-48+ACI- height+AD0AIg-16.391+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 321.1836 439.3145)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Intraluminal +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.6+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-diverticula +ADw-/tspan+AD4APA-/text+AD4-
++ADw-g+AD4-
+	+ADw-g+AD4-
+		+ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-1A171B+ACI- x1+AD0AIg-240.518+ACI- y1+AD0AIg-453.384+ACI- x2+AD0AIg-238.518+ACI- y2+AD0AIg-499.384+ACI-/+AD4-
+		+ADw-path fill+AD0AIgAj-1A171B+ACI- d+AD0AIg-M238.256,505.413c-0.93-2.883-2.573-6.48-4.379-8.745l4.675,1.925l4.825-1.512
+			C241.381,499.18,239.431,502.622,238.256,505.413z+ACI-/+AD4-
+	+ADw-/g+AD4-
++ADw-/g+AD4-
++ADw-rect x+AD0AIg-207.85+ACI- y+AD0AIg-513.802+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-66+ACI- height+AD0AIg-21.389+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 207.8501 519.4824)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-1+ACU- need definitive +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.6+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0-+ACI-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-treatment+ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-277.851+ACI- y+AD0AIg-508.051+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-102+ACI- height+AD0AIg-38.225+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 277.8506 513.7305)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Associated with bile duct +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.6+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-stones (pigmented)+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Rarely cause obstruction/ +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-28.801+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-perforation and bleeding+ADw-/tspan+AD4APA-/text+AD4-
++ADw-g+AD4-
+	+ADw-g+AD4-
+		+ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-1A171B+ACI- x1+AD0AIg-257.851+ACI- y1+AD0AIg-453.384+ACI- x2+AD0AIg-283.851+ACI- y2+AD0AIg-502.051+ACI-/+AD4-
+		+ADw-path fill+AD0AIgAj-1A171B+ACI- d+AD0AIg-M286.694,507.374c-2.268-2.008-5.514-4.27-8.222-5.298l5.005-0.724l3.384-3.758
+			C286.211,500.417,286.285,504.373,286.694,507.374z+ACI-/+AD4-
+	+ADw-/g+AD4-
++ADw-/g+AD4-
++ADw-rect x+AD0AIg-321.185+ACI- y+AD0AIg-454.051+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-77.999+ACI- height+AD0AIg-34.225+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 321.1846 459.7305)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Congenital from +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.6+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-incomplete lumenal +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-canalization+ADw-/tspan+AD4APA-/text+AD4-
++ADw-g+AD4-
+	+ADw-g+AD4-
+		+ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-1A171B+ACI- x1+AD0AIg-289.851+ACI- y1+AD0AIg-421.384+ACI- x2+AD0AIg-271.184+ACI- y2+AD0AIg-440.051+ACI-/+AD4-
+		+ADw-path fill+AD0AIgAj-1A171B+ACI- d+AD0AIg-M266.916,444.318c1.263-2.753,2.483-6.517,2.682-9.405l2.146,4.578l4.579,2.146
+			C273.432,441.835,269.669,443.056,266.916,444.318z+ACI-/+AD4-
+	+ADw-/g+AD4-
++ADw-/g+AD4-
++ADw-g+AD4-
+	+ADw-g+AD4-
+		+ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-1A171B+ACI- x1+AD0AIg-295.849+ACI- y1+AD0AIg-421.718+ACI- x2+AD0AIg-314.516+ACI- y2+AD0AIg-440.384+ACI-/+AD4-
+		+ADw-path fill+AD0AIgAj-1A171B+ACI- d+AD0AIg-M318.783,444.651c-2.753-1.263-6.516-2.482-9.406-2.682l4.579-2.146l2.146-4.578
+			C316.3,438.136,317.52,441.899,318.783,444.651z+ACI-/+AD4-
+	+ADw-/g+AD4-
++ADw-/g+AD4-
++ADw-rect x+AD0AIg-447.185+ACI- y+AD0AIg-393.384+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-143.999+ACI- height+AD0AIg-35.333+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 447.1846 399.0635)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-1+ACU- prevalence+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.601+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Usually proximal+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Associated with inestinal motility disorders+ADw-/tspan+AD4APA-/text+AD4-
++ADw-g+AD4-
+	+ADw-g+AD4-
+		+ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-1A171B+ACI- x1+AD0AIg-513.608+ACI- y1+AD0AIg-423.535+ACI- x2+AD0AIg-474.093+ACI- y2+AD0AIg-489.233+ACI-/+AD4-
+		+ADw-path fill+AD0AIgAj-1A171B+ACI- d+AD0AIg-M470.982,494.405c0.561-2.977,0.836-6.923,0.33-9.775l3.188,3.925l4.961,0.978
+			C476.705,490.422,473.349,492.515,470.982,494.405z+ACI-/+AD4-
+	+ADw-/g+AD4-
++ADw-/g+AD4-
++ADw-g+AD4-
+	+ADw-g+AD4-
+		+ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-1A171B+ACI- x1+AD0AIg-518.759+ACI- y1+AD0AIg-423.868+ACI- x2+AD0AIg-558.274+ACI- y2+AD0AIg-489.567+ACI-/+AD4-
+		+ADw-path fill+AD0AIgAj-1A171B+ACI- d+AD0AIg-M561.385,494.739c-2.366-1.891-5.723-3.984-8.479-4.874l4.961-0.978l3.188-3.924
+			C560.549,487.815,560.824,491.763,561.385,494.739z+ACI-/+AD4-
+	+ADw-/g+AD4-
++ADw-/g+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- d+AD0AIg-M667.851,534.274c0,6.627-5.373,12-12,12h-486c-6.627,0-12-5.373-12-12v-160
+	c0-6.627,5.373-12,12-12h486c6.627,0,12,5.373,12,12V534.274z+ACI-/+AD4-
++ADw-rect x+AD0AIg-445.184+ACI- y+AD0AIg-504.941+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-52.667+ACI- height+AD0AIg-29.334+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 445.1836 510.6211)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Only 20+ACU- of +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.601+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-these get acute +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-problems+ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-547.184+ACI- y+AD0AIg-498.607+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-51.332+ACI- height+AD0AIg-30+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 547.1836 504.2871)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-40+ACU- get +ADw-/tspan+AD4-+ADw-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.601+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-bacterial +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- fill+AD0AIgAj-1A171B+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-overgrowth+ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect fill+AD0AIg-none+ACI- stroke+AD0AIgAj-1A171B+ACI- stroke-width+AD0AIg-3+ACI- width+AD0AIg-841.89+ACI- height+AD0AIg-595.275+ACI-/+AD4-
+ +ADw-/g+AD4APA-circle cx+AD0AIg-50+ACI- cy+AD0AIg-50+ACI- r+AD0AIg-42+ACI- fill+AD0AIg-white+ACI- opacity+AD0AIg-0.75+ACI-/+AD4-
++ADw-path class+AD0AIg-button+ACI- onclick+AD0AIg-pan(0,50)+ACI-
+  d+AD0AIg-M50 10 l12 20 a40,70 0 0,0 -24,0z+ACI- /+AD4-
++ADw-path class+AD0AIg-button+ACI- onclick+AD0AIg-pan(50,0)+ACI-
+  d+AD0AIg-M10 50 l20 -12 a70,40 0 0,0 0,24z+ACI- /+AD4-
++ADw-path class+AD0AIg-button+ACI- onclick+AD0AIg-pan(0,-50)+ACI-
+  d+AD0AIg-M50 90 l12 -20 a40,70 0 0,1 -24,0z+ACI- /+AD4-
++ADw-path class+AD0AIg-button+ACI- onclick+AD0AIg-pan(-50,0)+ACI-
+  d+AD0AIg-M90 50 l-20 -12 a70,40 0 0,1 0,24z+ACI- /+AD4-
+  
++ADw-circle class+AD0AIg-compass+ACI- cx+AD0AIg-50+ACI- cy+AD0AIg-50+ACI- r+AD0AIg-20+ACI-/+AD4-
++ADw-circle class+AD0AIg-button+ACI-  cx+AD0AIg-50+ACI- cy+AD0AIg-41+ACI- r+AD0AIg-8+ACI-
+  onclick+AD0AIg-zoom(0.8)+ACI-/+AD4-
++ADw-circle class+AD0AIg-button+ACI-  cx+AD0AIg-50+ACI- cy+AD0AIg-59+ACI- r+AD0AIg-8+ACI-
+  onclick+AD0AIg-zoom(1.25)+ACI-/+AD4-
+
++ADw-rect class+AD0AIg-plus-minus+ACI- x+AD0AIg-46+ACI- y+AD0AIg-39.5+ACI-
+  width+AD0AIg-8+ACI- height+AD0AIg-3+ACI-/+AD4-
++ADw-rect class+AD0AIg-plus-minus+ACI- x+AD0AIg-46+ACI- y+AD0AIg-57.5+ACI-
+  width+AD0AIg-8+ACI- height+AD0AIg-3+ACI-/+AD4-
++ADw-rect class+AD0AIg-plus-minus+ACI- x+AD0AIg-48.5+ACI- y+AD0AIg-55+ACI-
+ width+AD0AIg-3+ACI- height+AD0AIg-8+ACI-/+AD4-
+ +ADw-style+AD4-
+  .compass+AHs-
+    fill:  +ACM-fff+ADs-
+    stroke:  +ACM-000+ADs-
+    stroke-width:  1.5+ADs-
+  +AH0-
+  .button+AHs-
+    fill:  +ACM-225EA8+ADs-
+    stroke:  +ACM-0C2C84+ADs-
+    stroke-miterlimit:	6+ADs-
+    stroke-linecap:  round+ADs-
+  +AH0-
+  .button:hover+AHs-
+    stroke-width:  2+ADs-
+  +AH0-
+  .plus-minus+AHs-
+    fill:  +ACM-fff+ADs-
+    pointer-events: none+ADs-
+  +AH0-
++ADw-/style+AD4-
++ADw-/svg+AD4-
+

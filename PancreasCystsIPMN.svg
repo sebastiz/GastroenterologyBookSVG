@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<path fill="#FFFFFF" stroke="#000000" stroke-width="0.6784" d="M163.75,186.306c0,8.795-3.462,15.924-7.732,15.924H27.149
+	c-4.27,0-7.732-7.129-7.732-15.924v-38.485c0-8.795,3.462-15.924,7.732-15.924h128.87c4.27,0,7.732,7.129,7.732,15.924V186.306z"/>
+<rect x="75.917" y="22.694" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="594.387" height="22.001"/>
+<text transform="matrix(1 0 0 1 75.9175 39.7344)" font-family="'MyriadPro-BoldIt'" font-size="24">Intraductal papillary mucinous neoplasm= =IPMT/ <a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a></text>
+<linearGradient id="SVGID_3_" gradientUnits="userSpaceOnUse" x1="143.4849" y1="244.2554" x2="633.1582" y2="244.2554">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#000000"/>
+</linearGradient>
+<path opacity="0.46" fill="url(#SVGID_3_)" stroke="#000000" d="M143.485,225.504c2.978-48.223,48.828-61.238,70.996-20.453
+	c3.984-80.749,131.258-114.717,136.802-27.934c20.956-58.334,108.579-85.064,123.495-7.328
+	c57.934-65.213,93.823,44.059,158.381,45.848c-56.283,27.418-30.88,90.5-111.018,52.434c-32.49,59.52-96.131,118.887-132.689,35.049
+	c-30.087,46.42-106.231,104.145-130.229,23.363c-46.689,32.234-73.078-34.805-103.067-60.729"/>
+<g opacity="0.78">
+	<path fill="none" stroke="#000000" d="M193.882,236.294c19.545-2.574,40.666-6.612,55.755-20.561"/>
+	<path fill="none" stroke="#000000" d="M198.87,255.815c5.336-1.45,10.805-2.695,16.379-3.752c10.358-1.963,19.578,27.401,29.333,34
+		c3.471,2.348,6.968-12.399,10.667-12.667c3.898-0.282,6.31-19.785,8.667-19.333c18.676,3.584-3.445,46.42,42,34.666
+		c10.667-2.759,10.582-28.167,21.333-36c10.752-7.832,32.34,1.911,43.179,3.796c25.072-9.585,50.862-22.925,77.35-24.122
+		c15.673-0.707,31.183,7.732,48.451,4.906"/>
+	<path fill="none" stroke="#000000" d="M260.788,222.587c-5.131,4.996-10.895,10.311-16.355,15.078"/>
+	<path fill="none" stroke="#000000" d="M244.433,236.294c68.975-1.554,136.26-19.25,203.709-17.166
+		c14.137,0.438,28.17,0.473,42.355,1.403"/>
+</g>
+<linearGradient id="SVGID_9_" gradientUnits="userSpaceOnUse" x1="272.584" y1="261.397" x2="277.2505" y2="261.397">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#000000"/>
+</linearGradient>
+<ellipse opacity="0.46" fill="url(#SVGID_9_)" stroke="#000000" cx="274.917" cy="261.396" rx="2.333" ry="4.667"/>
+<linearGradient id="SVGID_11_" gradientUnits="userSpaceOnUse" x1="275.2505" y1="273.064" x2="282.584" y2="273.064">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#000000"/>
+</linearGradient>
+<ellipse opacity="0.46" fill="url(#SVGID_11_)" stroke="#000000" cx="278.917" cy="273.064" rx="3.667" ry="5.666"/>
+<linearGradient id="SVGID_13_" gradientUnits="userSpaceOnUse" x1="279.917" y1="283.064" x2="286.584" y2="283.064">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#000000"/>
+</linearGradient>
+<ellipse opacity="0.46" fill="url(#SVGID_13_)" stroke="#000000" cx="283.25" cy="283.064" rx="3.333" ry="3.666"/>
+<linearGradient id="SVGID_15_" gradientUnits="userSpaceOnUse" x1="288.584" y1="285.7305" x2="296.584" y2="285.7305">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#000000"/>
+</linearGradient>
+<ellipse opacity="0.46" fill="url(#SVGID_15_)" stroke="#000000" cx="292.584" cy="285.73" rx="4" ry="3"/>
+<linearGradient id="SVGID_17_" gradientUnits="userSpaceOnUse" x1="298.584" y1="285.064" x2="305.917" y2="285.064">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#000000"/>
+</linearGradient>
+<circle opacity="0.46" fill="url(#SVGID_17_)" stroke="#000000" cx="302.25" cy="285.064" r="3.667"/>
+<linearGradient id="SVGID_19_" gradientUnits="userSpaceOnUse" x1="303.917" y1="275.397" x2="312.584" y2="275.397">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#000000"/>
+</linearGradient>
+<ellipse opacity="0.46" fill="url(#SVGID_19_)" stroke="#000000" cx="308.25" cy="275.396" rx="4.333" ry="3.333"/>
+<linearGradient id="SVGID_21_" gradientUnits="userSpaceOnUse" x1="309.917" y1="268.7305" x2="316.584" y2="268.7305">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#000000"/>
+</linearGradient>
+<circle opacity="0.46" fill="url(#SVGID_21_)" stroke="#000000" cx="313.25" cy="268.73" r="3.333"/>
+<linearGradient id="SVGID_23_" gradientUnits="userSpaceOnUse" x1="313.2505" y1="261.7305" x2="319.2505" y2="261.7305">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#000000"/>
+</linearGradient>
+<ellipse opacity="0.46" fill="url(#SVGID_23_)" stroke="#000000" cx="316.25" cy="261.73" rx="3" ry="4.333"/>
+<linearGradient id="SVGID_25_" gradientUnits="userSpaceOnUse" x1="318.2505" y1="253.3979" x2="322.9175" y2="253.3979">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#000000"/>
+</linearGradient>
+<ellipse opacity="0.46" fill="url(#SVGID_25_)" stroke="#000000" cx="320.584" cy="253.397" rx="2.333" ry="4.667"/>
+<g opacity="0.46">
+	<g>
+		<line fill="none" stroke="#000000" x1="293.25" y1="280.73" x2="293.25" y2="259.397"/>
+		<path d="M293.25,253.362c1.054,2.84,2.852,6.363,4.755,8.547l-4.755-1.72l-4.755,1.72
+			C290.399,259.726,292.197,256.202,293.25,253.362z"/>
+	</g>
+</g>
+<rect x="285.917" y="244.064" fill="none" width="18" height="6.667"/>
+<text transform="matrix(1 0 0 1 285.916 248.3242)" font-family="'MyriadPro-BoldIt'" font-size="6">Mucin</text>
+<path fill="#FFFFFF" stroke="#000000" stroke-width="0.7696" d="M494.75,388.294c0,6.961-5.644,12.604-12.607,12.604H272.024
+	c-6.963,0-12.607-5.643-12.607-12.604v-30.461c0-6.961,5.644-12.604,12.607-12.604h210.118c6.964,0,12.607,5.643,12.607,12.604
+	V388.294z"/>
+<text transform="matrix(1 0 0 1 264.4111 359.7471)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Characteristics</tspan><tspan x="89.92" y="0" font-family="'MyriadPro-BoldIt'" font-size="8">:</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">Dilated ductal segments with mucous secreting cells, </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Usually within the head of the pancreas and progress distally</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Localised or diffuse </tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">If involves mall branch ducts = BDT-<a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a>, if main duct= MDT-<a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a></tspan></text>
+<rect x="248.583" y="189.064" fill="none" width="30" height="12"/>
+<text transform="matrix(1 0 0 1 248.5835 197.584)" font-family="'MyriadPro-Regular'" font-size="12"><a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a></text>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" x1="286.551" y1="195.06" x2="449.885" y2="195.06"/>
+		<path d="M455.92,195.06c-2.84,1.053-6.363,2.852-8.547,4.754l1.719-4.754l-1.719-4.756
+			C449.557,192.208,453.08,194.006,455.92,195.06z"/>
+	</g>
+</g>
+<rect x="463.917" y="188.396" fill="none" width="36" height="12"/>
+<text transform="matrix(1 0 0 1 463.917 196.917)" font-family="'MyriadPro-Regular'" font-size="12">Cancer</text>
+<rect x="286.333" y="187.648" fill="none" width="163.971" height="18.047"/>
+<text transform="matrix(1 0 0 1 286.3335 193.3281)" font-family="'MyriadPro-Regular'" font-size="8">Adenoma to carcinoma sequence- 10 to 15 years</text>
+<text transform="matrix(0.9868 0 0 1 286.3335 202.9282)" font-family="'MyriadPro-Regular'" font-size="8">High malignant potential. </text>
+<rect x="543.584" y="176.396" fill="none" width="95.832" height="50.333"/>
+<text transform="matrix(1 0 0 1 543.584 186.3354)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Prognosis</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">70 % 3-year survival overall </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">for <a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a> with a cancer</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Patients with BDT-<a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a> </tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">&gt;MDT-<a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a></tspan></text>
+<g>
+	<g>
+		<path fill="none" stroke="#000000" d="M129.25,289.396c23.35,13.578,73.869,26.262,80-10"/>
+		<path d="M210.256,273.445c0.565,2.977,1.75,6.75,3.263,9.221l-4.401-2.488l-4.975,0.902
+			C206.383,279.244,208.744,276.07,210.256,273.445z"/>
+	</g>
+</g>
+<path fill="none" stroke="#000000" stroke-width="0.75" d="M139.571,438.298c0,10.819-5.329,19.591-11.902,19.591H23.515
+	c-6.573,0-11.902-8.771-11.902-19.591V266.861c0-10.818,5.329-19.59,11.902-19.59h104.154c6.573,0,11.902,8.772,11.902,19.59
+	V438.298z"/>
+<path fill="none" stroke="#000000" stroke-width="0.173" d="M454.338,252.57c3.48-0.433,7.24-1.111,9.926-3.456"/>
+<path fill="none" stroke="#000000" stroke-width="0.173" d="M455.227,255.853c0.95-0.244,1.924-0.453,2.916-0.631
+	c1.844-0.33,3.485,4.605,5.223,5.715c0.617,0.395,1.24-2.084,1.898-2.129c0.693-0.048,1.123-3.326,1.543-3.25
+	c3.324,0.603-0.613,7.804,7.477,5.827c1.898-0.464,1.884-4.734,3.798-6.052c1.914-1.316,5.758,0.321,7.688,0.639
+	c4.463-1.611,9.055-3.854,13.77-4.055c2.789-0.119,5.551,1.3,8.625,0.824"/>
+<path fill="none" stroke="#000000" stroke-width="0.173" d="M466.25,250.267c-0.914,0.84-1.939,1.733-2.912,2.534"/>
+<path fill="none" stroke="#000000" stroke-width="0.173" d="M463.338,252.57c12.279-0.261,24.257-3.235,36.265-2.886
+	c2.518,0.074,5.016,0.08,7.541,0.236"/>
+<linearGradient id="SVGID_44_" gradientUnits="userSpaceOnUse" x1="467.7832" y1="257.1348" x2="476.7832" y2="257.1348">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#000000"/>
+</linearGradient>
+<ellipse fill="url(#SVGID_44_)" stroke="#000000" stroke-width="0.75" cx="472.283" cy="257.135" rx="4.5" ry="5.25"/>
+<circle stroke="#000000" stroke-width="0.75" cx="469.971" cy="254.072" r="0.688"/>
+<ellipse stroke="#000000" stroke-width="0.75" cx="469.033" cy="259.26" rx="1" ry="0.5"/>
+<ellipse stroke="#000000" stroke-width="0.75" cx="473.721" cy="253.385" rx="0.188" ry="1"/>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="0.25" x1="468.033" y1="265.135" x2="477.033" y2="265.135"/>
+		<path d="M478.542,265.135c-0.71,0.264-1.591,0.713-2.137,1.188l0.43-1.188l-0.43-1.188
+			C476.951,264.422,477.832,264.871,478.542,265.135z"/>
+		<path d="M466.524,265.135c0.71-0.264,1.591-0.713,2.137-1.188l-0.431,1.188l0.431,1.188
+			C468.115,265.848,467.234,265.398,466.524,265.135z"/>
+	</g>
+</g>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="0.25" x1="464.033" y1="251.885" x2="464.033" y2="260.135"/>
+		<path d="M464.033,261.644c-0.264-0.71-0.713-1.591-1.188-2.137l1.188,0.43l1.188-0.43
+			C464.746,260.053,464.297,260.934,464.033,261.644z"/>
+		<path d="M464.033,250.376c0.264,0.71,0.713,1.591,1.188,2.137l-1.188-0.43l-1.188,0.43
+			C463.32,251.967,463.77,251.086,464.033,250.376z"/>
+	</g>
+</g>
+<path fill="none" stroke="#000000" stroke-width="0.25" d="M470.117,256.885c-0.123,1.375,1.746,1.732,2.032,0.347
+	c0.588,0.145,0.753,1.239,1.604,0.957c0.078-0.356,0.363-0.764,0.529-1.078c0.141,0.573,0.518,1.085,1.167,0.941"/>
+<path fill="none" stroke="#000000" stroke-width="0.25" d="M470.45,260.218c0.487,0.063,0.974,0.487,1.477,0.372
+	c0.501-0.115,0.589-0.575,0.99-0.859c-0.054,0.848,1.257,1.313,1.366,0.321"/>
+<rect x="340.665" y="270.732" fill="none" width="197.75" height="60.084"/>
+<text transform="matrix(1 0 0 1 340.665 280.6719)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Features Suggesting malignancy</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">A main pancreatic duct &gt;10 mm </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Cystic lesion &gt;30 mm with irregular, thick septum. </tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="8">Mural nodules &gt;10 mm </tspan></text>
+<path opacity="0.12" d="M432.583,257.397c0-6.627,5.372-12,12-12h72.667c6.627,0,12,5.373,12,12v23.333c0,6.627-5.373,12-12,12
+	h-72.667c-6.628,0-12-5.373-12-12V257.397z"/>
+<rect x="373.916" y="415.063" fill="none" width="127.75" height="25.333"/>
+<text transform="matrix(1 0 0 1 373.916 420.7432)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">MDT-<a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a> (75%)</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">Start in head and progress distally</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">More aggressive</tspan></text>
+<rect x="235.25" y="415.063" fill="none" width="103.917" height="29.417"/>
+<text transform="matrix(1 0 0 1 235.2495 420.7432)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">BDT-<a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a></tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">Start in uncinate/ tail. </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Less likely to be malignant</tspan></text>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="345.584" y1="399.397" x2="312.917" y2="413.73"/>
+		<path d="M310.154,414.943c1.088-1.054,2.34-2.584,2.958-3.895l0.168,2.522l1.743,1.832
+			C313.64,414.97,311.666,414.854,310.154,414.943z"/>
+	</g>
+</g>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="348.583" y1="399.729" x2="370.583" y2="411.063"/>
+		<path d="M373.266,412.444c-1.503-0.182-3.481-0.189-4.888,0.156l1.853-1.72l0.324-2.507
+			C371.09,409.72,372.245,411.326,373.266,412.444z"/>
+	</g>
+</g>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="0.7638" x1="503.917" y1="195.396" x2="517.917" y2="195.396"/>
+		<path d="M522.526,195.396c-2.169,0.805-4.86,2.178-6.528,3.632l1.314-3.632l-1.314-3.632
+			C517.666,193.219,520.357,194.592,522.526,195.396z"/>
+	</g>
+</g>
+<path fill="none" stroke="#000000" d="M825.332,423.876c0,12.62-3.064,22.854-6.846,22.854H654.763
+	c-3.781,0-6.846-10.233-6.846-22.854V197.25c0-12.621,3.064-22.854,6.846-22.854h163.724c3.781,0,6.846,10.232,6.846,22.854V423.876
+	z"/>
+<path fill="none" stroke="#000000" d="M766.917,136.619c0,10.554-5.372,19.111-12,19.111h-98c-6.628,0-12-8.557-12-19.111v-19.111
+	c0-10.554,5.372-19.111,12-19.111h98c6.628,0,12,8.557,12,19.111V136.619z"/>
+<path fill="none" stroke="#000000" d="M516.25,521.493c0,11.728-5.631,21.236-12.576,21.236H237.493
+	c-6.945,0-12.576-9.509-12.576-21.236v-54.86c0-11.728,5.63-21.236,12.576-21.236h266.181c6.945,0,12.576,9.509,12.576,21.236
+	V521.493z"/>
+<path fill="none" stroke="#000000" d="M488.305,429.191c0,7.477-7.128,13.538-15.92,13.538h-91.547
+	c-8.793,0-15.921-6.062-15.921-13.538v-2.257c0-7.477,7.128-13.538,15.921-13.538h91.547c8.792,0,15.92,6.062,15.92,13.538V429.191z
+	"/>
+<path fill="none" stroke="#000000" d="M339.638,427.833c0,7.307-6.743,13.23-15.061,13.23h-86.599
+	c-8.318,0-15.061-5.924-15.061-13.23v-2.206c0-7.307,6.743-13.23,15.061-13.23h86.599c8.318,0,15.061,5.924,15.061,13.23V427.833z"
+	/>
+<line fill="none" stroke="#000000" stroke-width="2" x1="524.917" y1="172.896" x2="524.917" y2="223.896"/>
+<line fill="none" stroke="#000000" stroke-width="2" x1="511.417" y1="184.396" x2="541.417" y2="184.396"/>
+<path fill="none" stroke="#000000" d="M835.917,573.833c0,8.043-3.742,14.563-8.357,14.563H9.969c-4.615,0-8.356-6.521-8.356-14.563
+	V85.96c0-8.042,3.742-14.563,8.356-14.563H827.56c4.615,0,8.357,6.521,8.357,14.563V573.833z"/>
+<rect x="650.252" y="106.729" fill="none" width="107.553" height="43.466"/>
+<text transform="matrix(1 0 0 1 650.252 116.6694)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Treatment</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Resect if suspicious features for </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">malignancy</tspan></text>
+<rect x="231.104" y="450.047" fill="none" width="272" height="89.008"/>
+<text transform="matrix(1 0 0 1 231.1035 459.9863)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Histological Subtypes (in order of frequency)</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">Intestinal-type <a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a> more   show moderate or high-grade dysplasia. Main </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">ducts&gt;side branches</tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="8">Gastric-type <a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a> typically show no &gt; low grade dysplasia. Side branches &gt;main </tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">duct</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">Pancreatobiliary-type <a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a> show high grade dysplasia and are considered to </tspan><tspan x="0" y="57.601" font-family="'MyriadPro-Regular'" font-size="8">have high malignant potential.</tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">Oncocytic type <a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a> typically exhibit high grade dysplasia.</tspan><tspan x="0" y="76.801" font-family="'MyriadPro-Regular'" font-size="8">Tubular type <a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a> are rare and are usually low grade.</tspan></text>
+<rect x="653.018" y="181.445" fill="none" width="165.287" height="291.917"/>
+<text transform="matrix(1 0 0 1 653.0176 191.3853)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Diagnosis</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-BoldIt'" font-size="8">Endoscopic retrograde cholangiopancreatogra</tspan><tspan x="161.425" y="28.8" font-family="'MyriadPro-BoldIt'" font-size="8">-</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-BoldIt'" font-size="8">phy (ERCP) </tspan><tspan x="38.878" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">— </tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">Filling defects</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="8">Fish-eye papilla with mucus extruding from the </tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">orifice.</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-BoldIt'" font-size="8">Endoscopic ultrasound (EUS)</tspan><tspan x="98.43" y="86.4" font-family="'MyriadPro-Regular'" font-size="8"> — </tspan><tspan x="0" y="96" font-family="'MyriadPro-Regular'" font-size="8">Segmental or diffuse dilation of the main </tspan><tspan x="0" y="105.6" font-family="'MyriadPro-Regular'" font-size="8">pancreatic duct with the presence of intraductal </tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="8">(mural) nodules in MDT-<a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a></tspan><tspan x="0" y="124.8" font-family="'MyriadPro-Regular'" font-size="8">Multiple small cysts (5 to 20 mm) in BDT-<a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a></tspan><tspan x="0" y="134.4" font-family="'MyriadPro-Regular'" font-size="8">Can be helpful to distinguish from chronic </tspan><tspan x="0" y="144" font-family="'MyriadPro-Regular'" font-size="8">pancreatitis</tspan><tspan x="0" y="163.2" font-family="'MyriadPro-BoldIt'" font-size="8">Pancreatoscopy </tspan><tspan x="56.765" y="163.2" font-family="'MyriadPro-Regular'" font-size="8">— </tspan><tspan x="0" y="172.8" font-family="'MyriadPro-BoldIt'" font-size="8">Intraductal ultrasound</tspan><tspan x="78.16" y="172.8" font-family="'MyriadPro-Regular'" font-size="8"> —For tumour extent in </tspan><tspan x="0" y="182.4" font-family="'MyriadPro-Regular'" font-size="8">MDT-<a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a></tspan><tspan x="0" y="201.6" font-family="'MyriadPro-BoldIt'" font-size="8">CT scan and magnetic resonance <a xlink:href="/LiverImaging.php" xlink:show="new" style="fill:orange"> Imaging</a> </tspan><tspan x="143.754" y="201.6" font-family="'MyriadPro-Regular'" font-size="8">— </tspan><tspan x="0" y="211.2" font-family="'MyriadPro-Regular'" font-size="8">A CT scan finding of &gt;3 mm mural nodules within </tspan><tspan x="0" y="220.8" font-family="'MyriadPro-Regular'" font-size="8">a cyst or the duct is highly suggestive of </tspan><tspan x="0" y="230.4" font-family="'MyriadPro-Regular'" font-size="8">malignancy </tspan><tspan x="0" y="240" font-family="'MyriadPro-Regular'" font-size="8">MRP is better than ERCP but not at looking at </tspan><tspan x="0" y="249.6" font-family="'MyriadPro-Regular'" font-size="8">peripheral ducts.</tspan></text>
+<rect x="27.25" y="262.397" fill="none" width="112.667" height="197.568"/>
+<text transform="matrix(1 0 0 1 27.2495 272.3374)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Aetiology And </tspan><tspan x="0" y="16.8" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Pathogenesis</tspan><tspan x="0" y="36" font-family="'MyriadPro-Regular'" font-size="8">Several molecular abnormalities </tspan><tspan x="0" y="45.6" font-family="'MyriadPro-Regular'" font-size="8">have been described in <a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a>:</tspan><tspan x="0" y="64.8" font-family="'MyriadPro-Regular'" font-size="8">-K-ras mutations are found in </tspan><tspan x="0" y="74.4" font-family="'MyriadPro-Regular'" font-size="8">50%.</tspan><tspan x="0" y="84" font-family="'MyriadPro-Regular'" font-size="8">-P53 overexpression occurs late </tspan><tspan x="0" y="93.6" font-family="'MyriadPro-Regular'" font-size="8">in <a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a> during the progression </tspan><tspan x="0" y="103.2" font-family="'MyriadPro-Regular'" font-size="8">to cancer. </tspan><tspan x="0" y="112.8" font-family="'MyriadPro-Regular'" font-size="8">-DPC4 (deleted in pancreatic </tspan><tspan x="0" y="122.4" font-family="'MyriadPro-Regular'" font-size="8">cancer) is expressed in all cases of </tspan><tspan x="0" y="132" font-family="'MyriadPro-Regular'" font-size="8"><a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a> vs 50% inactivation in </tspan><tspan x="0" y="141.6" font-family="'MyriadPro-Regular'" font-size="8">traditional pancreatic ductal </tspan><tspan x="0" y="151.2" font-family="'MyriadPro-Regular'" font-size="8">cancer </tspan><tspan x="0" y="160.8" font-family="'MyriadPro-Regular'" font-size="8">-MUC2 mucin and MUC5 mucin </tspan><tspan x="0" y="170.4" font-family="'MyriadPro-Regular'" font-size="8">mRNA are highly expressed in </tspan><tspan x="0" y="180" font-family="'MyriadPro-Regular'" font-size="8"><a xlink:href="/PANCREASCYSTSIPMN.php" xlink:show="new">IPMN</a> </tspan></text>
+<rect x="23.917" y="140.397" fill="none" width="139.999" height="50.419"/>
+<text transform="matrix(1 0 0 1 23.917 150.3374)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Clin Pres:</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">60-70 years av. age</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Previous acute panc or chronic obstruc</tspan><tspan x="129.286" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">-</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">tive pancreatitis</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">CA 19-9 and CEA usually normal</tspan></text>
+
+ </g>
+</svg>
+

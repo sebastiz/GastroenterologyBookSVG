@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<image overflow="visible" opacity="0.75" width="367" height="85" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAW0AAABZCAYAAAD1nXUtAAAACXBIWXMAAA7DAAAOwwHHb6hkAAAA
+GXRFWHRTB2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAABbJJREFUeNrs3dtu2zgUQFFS9v9/
+stiX8UBheJU8nppaCwiSOkGstMD2KUUpjwDA13j4KwAQbQBEG+Denh96nuivGriJ9A2Tduy8AdzF
+f9rD58UDM10DzE3d8cpUfibacTDOog3QjnmcjfdMtOPAx4IN8LOFvSCnmXg/J544/ziavAGKE/Ro
+uFP2+W7kR6IdJ98LNHDnyfrKJJ164X4OHsDx/cjHAPyewFMjzMfHq+E+u3uktZVFtAHa0a4th7xt
+TTsP9Rb6exBj5+ABVjHSu1R5m+rkc+AgYiXYW/ZYCC6mAahF+BXiPYv2Xol1cYlkdE27NGlvlam7
+9YSmbOBu03Ye7ngI9/5PQ/fC95ha067FOjbiXZqy8zOmI3sWAb492LER7ZR1cQ/1E5C/mjm7TzuP
+dSva4gzcMdqt4TUVYn18S72O9ta0YyXYMzdDyfcoWvMG7hLu0pJxbatfHFmNeAxM1aXJujVp1y66
+mdrWAvClsW5d31LTOv8XZ6NdCnQt2qUnKa3hiDZwh3hf2QadrkzavYk7Fp6sth9RsIGV9NrWC3dq
+dPOX2S1/IYxvaznuQUyFqRtgpSn7eCJxa7S0NSjnj0+fiAyhvh6TL4HESqxL4e79twDgG0Jd6uVr
+33Ue75Etz6WdJENb/nq3Vx0N9t6ItmADq4Q7NuK9VVYjZlYwhibtntLTBvNw74WpW7CBVcOdR3jr
+9G66hY/OeF6770hpe1/qvO2CDSwoFQbZ1hbokZtIDZ+IjCcOtrWWXfqzaAMrTtuve4oc7yVSm7Zn
+W/hv7B+dMX8LY7dkLV1Lny+P7IINLD5tx86KRWk4vjRpX/2vQSiM/nuwVxtYe8ou9bD1m2mmpuuj
+3qTdWtOuHXDvFUO4gdWCHQf6efyaVIl8d8CdjXZtiSSF+g6S0iuPYAMrTtqtJeb8a44d3D8d7VCY
+tmvb/IQbWHXSPtPM/2XSPvXkADeIdus3fP010XbyERDtL4q2SRsQbdEGEG3RBhBt0QZEW7QBRFu0
+AURbtAHRFm0A0RZtANEWbUC0RRtAtEUbQLRFGxBt0QYQbdEGEG3RBkRbtAFEW7QBRFu0AdEWbQDR
+Fm0A0fbvC4i2aAOI9sVoB9EGRPv90X5+4IcpPZ4anwf4xnCf/fyU2Ul7a3wuVF4pSq8Wgg2sFO3R
+Zm6V7/GRSbs05teWTeLhyU3awMqTdmz0Mf84zQ6yzzcdcKrEuBZvwQZWDPdowEsD7ceiXQt3frBb
+cDISWDfapSWRWthHWpjORLs3FcfK2J//AHvjlQhglXBvh/dbIeCz4e5Ge3TpIjbCnS+274c/2/4H
+rBjrENonH0ubNmbCnUYn7dlwh2yyPk7am2gDN4p2bbfdpf4933zAoTB>tp857gBWCHQqxLk3ZpXAP
+9/DZGMVjY0RPnQNvTddiDdxl2q5dz1KbuC/t0z5+4zQR9lCYvLfD93EiErhDuFu3+xgZhi/vHhmd
+lHshN2kDdw/26Xszza5pp1C/3DJ2wh3D/BlTgG8Kdgjzd0FtdfVUtGvXw5e+eSy8asTC1A6wWrRD
+IdT5asWlYNeinTqvDnv4udadGrEP4fc9R4J4AwvHu7aiUAv03unpj8ceA68cpbF/ZDKvPamlEWDl
+abu3WvEK9V4JdnMg7kW7dvllK95pIuAAK0oDE/apXxjz6LxytC5XH520h9dqAL440qX47qG/LLKH
+8d9FcGrL3+uimePa9lYJPQD9mO+j0/boxTW5471F8tuxhoGJ3MQNrGK0dbO7R05dXNMLbX7v7N4P
+AHDXSTuE8e3T4cyknU/bMXuis1M2wB2DHSrBDmHiHk2jF9fEzqSdRBtgKNq9SJ/ePZLrRbk18lvD
+Bu4S6Na2vtCJdLeVjxMHZYoG6E/VvcdPXXT4vHBQsfJkvXtxAwj5yS4+3nRQpm+A6xH/WLRFHeAN
+Uf5bog2AaAPcyx8BBgDy3XlwHdCM6AAAAABJRU5ErkJggg==" transform="matrix(0.7464 0 0 0.7773 3 174)">
+</image>
+<text transform="matrix(1 0 0 1 518.6299 260.2754)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Fibrosis</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">Stage I</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Stage II</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Stage III</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">Stage IV (<a xlink:href="/LiverCirrhosis.php" xlink:show="new" style="fill:orange"> Cirrhosis</a>)</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="8">67% 3 years survival</tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">(Death from </tspan><tspan x="0" y="76.8" font-family="'MyriadPro-Regular'" font-size="8">co-morbidities mainly)</tspan></text>
+<text transform="matrix(1 0 0 1 406.6299 261.9419)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="12">Necro-inflammatory</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">Grade I</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Grade II</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Grade III</tspan></text>
+<text transform="matrix(1 0 0 1 281.2383 360.9419)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Type</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">1) Fatty liver alone (37%)</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">2) Fat accumulation with lobular inflammation (7.5%)</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">3) Fat accumulation with balloon in degeneration (14)</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">4) Fat accumulation with balloon in degeneration and Mallory&apos;s high line or fibrosis (41%)</tspan></text>
+<text transform="matrix(1 0 0 1 281.2505 254.2754)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Prognosis in </tspan><tspan x="0" y="16.8" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">developing <a xlink:href="/LiverCirrhosis.php" xlink:show="new" style="fill:orange"> Cirrhosis</a></tspan><tspan x="0" y="26.4" font-family="'MyriadPro-Regular'" font-size="8">Depends on</tspan><tspan x="0" y="36" font-family="'MyriadPro-Regular'" font-size="8">Age</tspan><tspan x="0" y="45.6" font-family="'MyriadPro-Regular'" font-size="8">Obesity</tspan><tspan x="0" y="55.2" font-family="'MyriadPro-Regular'" font-size="8">Type II <a xlink:href="/NutritionDiabetes.php" xlink:show="new" style="fill:orange"> Diabetes</a></tspan><tspan x="0" y="64.8" font-family="'MyriadPro-Regular'" font-size="8">Raised lipids</tspan><tspan x="0" y="74.4" font-family="'MyriadPro-Regular'" font-size="8">Female (?)</tspan><tspan x="0" y="84" font-family="'MyriadPro-Regular'" font-size="8">AST to ALT ratio &gt;1</tspan><tspan x="0" y="93.6" font-family="'MyriadPro-Regular'" font-size="8">Raised transferrin saturations</tspan></text>
+<text transform="matrix(1 0 0 1 71.9292 291.2754)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="12">Biochemical features</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">AST/ALT &lt;1 = <a xlink:href="/LIVERNAFLD.php" xlink:show="new" style="fill:orange"> NAFLD</a> (&gt;2 = ETOH)</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Bilirubin - normal, ALP - slightly raised</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Some increased ANA/increased gammaglobulin</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">Raised lipids</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">Raised ferritin</tspan></text>
+<text transform="matrix(1 0 0 1 72.5957 258.6084)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Clinical features</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">Fat, diabetic women</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Some RUQ pain, some hepatomegaly</tspan></text>
+<text transform="matrix(1 0 0 1 202.77 48.4448)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Associations</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">Primary <a xlink:href="/LIVERNAFLD.php" xlink:show="new" style="fill:orange"> NAFLD</a></tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">-Obesity</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">-NIDDM</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">-Raised lipids</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">-Metabolic syndrome</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="8">Secondary <a xlink:href="/LIVERNAFLD.php" xlink:show="new" style="fill:orange"> NAFLD</a></tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">-PCOS</tspan><tspan x="0" y="76.8" font-family="'MyriadPro-Regular'" font-size="8">-short bowel syndrome</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="8">-TPN</tspan></text>
+<text transform="matrix(1 0 0 1 13.9292 199.8535)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="18">Steatosis with no inflammation</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">60% (of whole population) </tspan></text>
+<rect x="9.718" y="180.996" fill="none" stroke="#000000" width="250.044" height="41.199"/>
+<g>
+	
+		<image overflow="visible" opacity="0.75" width="344" height="82" xlink:href="data:image/png;base64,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
+AAAASUVORK5CYII=" transform="matrix(0.5407 0 0 1.0894 286.9292 156.0742)">
+	</image>
+	<rect x="291.795" y="165.879" fill="none" stroke="#000000" width="168.699" height="54.472"/>
+</g>
+<text transform="matrix(0.9874 0 0 1 477.4688 202.9419)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="24">        </tspan><tspan x="40.702" y="0" font-family="'MyriadPro-Regular'" font-size="18"><a xlink:href="/LiverCirrhosis.php" xlink:show="new" style="fill:orange"> Cirrhosis</a></tspan></text>
+<image overflow="visible" opacity="0.75" width="136" height="69" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIkAAABNCAYAAACSXUdrAAAACXBIWXMAAA7qAAAO6gGjimNxAAAA
+GXRFWHRTB2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAABJFJREFUeNrsnetuIyEMhTHi/R95
+vH8aCVF8AzOZ6Z4jRelGVcqOvxwbJphSIAiCIAiCvi/6o3/rfxK/KXCA4I9CRAAEkJwMLgGc10HB
+d0FCjvcAIM+ChHdgocXfpSA0AOde19Cg4CgstAGI9AwgngMOG88uUCgAyOx59jMgeRYkLPwsQbNc
+fFpgEEB5NCQ8+bcblBasSWgChPQa9H1QZlCEC1hyuoj1qMG0w4jjkaULyUX6xyW8LsalLQ7wA4YH
+EsZM5zZwJEgu4dqzEScXJCSkm9pBUo2aBK5xr7vMUg11DlI6aMgDSwvC4X0Uw00ATm66kT6cvZPU
+n2fqYkKeWLTgoEhxlBESbaEH6SYPElIchQf3GOPEQvpxQ6LNYurwkFxkhAKAnAVlVg+yEA/acRJy
+Tn+1VMMTSwsvB0Nm7TFbdpg5+fgB10D5BU5zDsqzPiLNakILN9DSbMZza8SKXcpimuUqxTFHByD7
+YqGesOoVMsqC5cKVlAJW+0+wME9nQJLmIj0oNbAORUps0xbTLLo1WApqk9R6pAxT2+oJelTNILU4
+LIonNcglPKMuyQNlTCW1Ww+ZObtVOojrJm1jkEVwhD7FjJAAkDOg9K7CizFcrkkiqaaU+Q0kzU2g
+9VmNtgy/BMMpSFiY7kqgoHDN+VDOUsy4BK+5fWR6/QsS2hw8C+mGAckR9fdkypByaBGQ7SmwRfds
+CRjp5kw94rn2kRgemQLPUo2UG7Ggdjb9zG7qUdaSQ0scYDSnApT9ojVaCiypbhRORXEKy0EAyF7R
+yoZzW2DwnU4ShQmgnHWSI9e03gwIdJ/bPB4S6A8JkECABAIkECCBAAkESCBAAgGSLWED1veUfu3b
+Fwa7epMKsiE4ck1r0iC1zeLaLjNo7dp7vqhOJanJYdsccBQYhpOkOgkFrv1H4Xs7LWnQVhsDgHHG
+TTyusL3/xoLEG1gJFOnLuoAlBxarL0zkOrv3Au8EcMyRn3rnAhTHIOm7TY1tQNLcpCUMdJYnx646
+/Te607YfIt1M25HN+sVw8LpzJiQzUGZ7U7UuxVAOJLUEW0qcdBJ2FlN9LXJNgAEkeYWrpx2Iq/6I
+QDJ247M2HY/F61isSnAAlP3pb1VSjbS1or/+231cpZ1g7ASFFVigPEeRmhtqnS/dHTHbocGnb1qG
+1LpkuYvRyZpktrfXahce6h0KLdckVqzCG7XaBhRaqwPpNbhKfl1CQnnAztiZ0DRHHTJ706vIfUKl
+3EclvokZsmFhwaUjBxCotUlzTpOoyM3yJMvbOtILctd9IxhS2/DLAchWTcIGKFbhhN7y56TNQL3H
+l/DK7EZqt+SZW7NSn0B5YHjiZXWbSnES6Y+P92Gi591A55ceJEC0lMNWpRyZj1djjo7C9PtO059O
+wY6HCEnbGETvNIDkmemIdwGJOkkpOM3zbfVKymmeu+cCSwABkmdBUsrBc4Fnv4cTxt8FiQVFygnj
+xYCAnO8JcM5PhYuxLBEGZDVwHigAxLPA2VrM3AkmHXxvKN9dwnBkBxJAvBOaRwUXED0YgicFD6C8
+FBIIgqB9/RNgAEKcLeN9qyV0AAAAAElFTkSuQmCC" transform="matrix(0.7417 0 0 0.8105 500.1348 175.0742)">
+</image>
+<rect x="515.135" y="188.741" fill="none" stroke="#000000" width="67.532" height="20.593"/>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="2" x1="266" y1="193.074" x2="281.929" y2="193.074"/>
+		<path d="M294,193.074c-5.68,2.107-12.727,5.703-17.094,9.51l3.439-9.51l-3.439-9.51C281.273,187.371,288.32,190.968,294,193.074z"
+			/>
+	</g>
+</g>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="2" x1="468.41" y1="191.074" x2="485" y2="191.074"/>
+		<path d="M497.07,191.074c-5.68,2.107-12.727,5.703-17.094,9.51l3.439-9.51l-3.439-9.51
+			C484.344,185.371,491.391,188.968,497.07,191.074z"/>
+	</g>
+</g>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" x1="436.654" y1="309.205" x2="492.654" y2="295.611"/>
+		<path d="M498.519,294.187c-2.512,1.694-5.512,4.272-7.185,6.637l0.551-5.026l-2.793-4.215
+			C491.662,292.917,495.51,293.833,498.519,294.187z"/>
+	</g>
+</g>
+<image overflow="visible" width="440" height="506" xlink:href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAgEAhwCHAAD/7AARRHVja3kAAQAEAAAAHgAA/+4AIUFkb2JlAGTAAAAAAQMA
+EAMCAwYAAAWiAAANVwAAKjX/2wCEABALCwsMCxAMDBAXDw0PFxsUEBAUGx8XFxcXFx8eFxoaGhoX
+Hh4jJSclIx4vLzMzLy9AQEBAQEBAQEBAQEBAQEABEQ8PERMRFRISFRQRFBEUGhQWFhQaJhoaHBoa
+JjAjHh4eHiMwKy4nJycuKzU1MDA1NUBAP0BAQEBAQEBAQEBAQP/CABEIAXMBuwMBIgACEQEDEQH/
+xACtAAEAAwEBAQEAAAAAAAAAAAAAAwQFAgEGBwEBAAAAAAAAAAAAAAAAAAAAABAAAgMAAQIGAQIF
+BQAAAAAAAwQBAgUAFBVAUBESEwYgEDBgkCM0FnAxMjM1EQACAgECBAMDBwoDBwUAAAABAhEDEgAh
+MSITB>EFRMmFxkUBQgaHRIxQQIDBCUmKSM5M0sXKCYKKy0kNjc3DwwXQFEgEAAAAAAAAAAAAAAAAA
+AACQ/9oADAMBAAIRAxEAAAD9AAAAAcdHrnw7OTpwO3PQAAAAAAAAQTgAiJQDw9QzBz4duPTpz0AA
+AAAAUK+uMiHdGN5teGP3btmN7q+GX5qyGLqygAAAAADNh2Bjx7gpUtoYvO5yVKdzko6VsZEG8M+t
+sjF92Rka4AAAAAAAK9gfL/UZ+gZM3HpbnAAAAeHqraCp6WkUJbQ8FkACje5MD6GpbAAAAAAAAAOY
+pMw02bGanWb4aXNKE1FCyWGbGa8XFM0vcoavuTfEPkZoecCKzGK0GgKkWgKFicSIxIjElC5IVUsx
+0AAAAAAAAAAAAQFbQ+U+rAAAAAAAAAABgG+xZTVrZ3pp++Vi+AAAAAAAABx3wUpM/s0eIoC3NnWz
+iWnKTcwwlmSnKWuOITS7AAAAAAAABh7kZm63HYAAAAAAAAAjkGW1Bn86QyrNwZvFi6VItAZfOsMi
+bRAAAAAAAAEePuDF92RlQ7YxutcRyAAAAAAAAAAAgn8Pmfp6N4AAAAAAAAAAAAAAAAAAAAAAAq0t
+bgzvL/Rm96MRWh0xnR6vpne6Hhj2NDwzrkwrVNeMqc3/AAz+r8RQ70fDK70RHZjkAAAAAAAAAAAA
+AAAAABAV7/yv1QABQv8Ax32IAAAAAAAAAAAAAAAAAAUIDWZg02X2aLOnLT5XeLitCWJ8a6XAAQT5
+o0kVM0QAAAAAAAAAAAAAAAAV+bQr+ziusCvYDjsHHYAAA89z9AAAAAAAAAAAAAAAAAAAAAAAAAAA
+A+N+ygnAAAAAAAAAAAAAAAAAAAAAAAAKcF8ZklyMpz24iGLQ5KFix6U49DozfdDwjs89AAAAAAAA
+AAAAAAAAAAArlhV5LisLKv4WVXsnVZCZBEXFSQnQcllTmJlfwsuegAAAAAAAAAAAAAAABWsilHoj
+Mj1xQXxTi0RnzwaBU4t+FKS6KXdoV47gz/NERSgAAAAAAAAAAAAAAAAAAAAB8d9jXsEUNsAAAAAA
+AAAAAAAAAAAAAAAAIZhiebgxedWcwb98Ynu0MjjaGV5rQGXzujE0bQAAAAAAAAAAAAAAAAAAAAcd
+8GTs/O/RAAAHGTrYB9EAAAAAAAAAAAAAAAAAAAAACDj2qW1QX5KN4AjoaVUr9S+nHFjkg7l4HE3R
+X966IfOpCPm1wQXoZzsAAAAAAAAAAAAAADz2Iht/K/VAAAAACrawjXmyNcAAAAAAAAAAAAAAAAAA
+AAz9CmLimLdSfPLvFT0ueqZcc1S15SGlxTrmxzXiLkMPJeQxk/VP0vTULRKAAAAAAAAAAAAAAAAA
+AADG61xjd6wwrOoMmr9AMqp9AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP/9oACAECAAEF
+AP5UH//aAAgBAwABBQD+VB//2gAIAQEAAQUA/gAphBpy16U58o4LyL0m1yjpYpRhHW9LT4ErqgL/
+AIdQD1/WZ9Is0tUfJvStrlGOxSjCOl6kpa9Kz+7pZs6EjyWa2rkHgXYDzA8OY5TDOPimKYBdTIK9
+LWKc5L457ROOzFLYVoZJkMBUXBVcH7jmcwY5cc9wsYfvajBPHEkOkKLBisVw2IgmCxaySHTqL4jI
+r2+vlkKiXSkriXqL/H2ZAxnWYySYh7PdkvIL4rFuExJhjwEz6RnaK2kDliDrazAKVEYJq+GJ/wAM
+e9r5tXr938S+E50/pGO5lr8fyrstLpTB4ivKqXhtpw6OX9L1D6eT4vGrNVeHSY6jPz2Vy/sz/ss7
+BzcJpKjZppJWp1K/pfTQpWHFZIu+q0b8SUqSmZnL5iXg72rSoXVjzYoqcgwpjqV/fBRTFTB>tNm1a
+V6gHoZkAOUMK9IKKZ99faJ1Q0/OD2SUUXgwZ5W1b1Z0UFIR28nQnqAcsde1UwopV6gHCKJ3ctj5d
+rTnZvzDyM0c9oypuouoqXqAc6gHOoBzqAcg4JnW1u3yB27JsxphtfwRafIPs16hph0kbGJf2Vw6x
+fsVZr2WkWj6/yceYM2hDVa4Q4mfrtZEyiIynY4tycG00vg2vM4HrRFSFAuYWM/KH1vEzudvQ529D
+nb0OdvQ529Dnb0OdvQ529Dnb0OdvQ529Dnb0OdvQ529DlUUq2+IU3hBGtxjGKvisaZlXxWje1EFZ
+myvUAkviXeohT6I7qureGCnTBmK78iMHYghq7sVkTlUk/wC0Kkcr3gzFqEK2yoxBdNUZFXlG+d0Q
+4fUTB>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
+rq1NFUKEQsymsqSSUInjO+r/AL6XtFgF2TB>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>NnMOUDjPu03ds+VCCSy7+zS
+kWqQ7MoYHYFVLmT4bDVQN6zcxSuJILBcyJHDYautNocUKWsVSGYBeO2jULU6i8VkSI3OpS1XGSIc
+TMGw4rPv0yVWK7L6gpmPDTqbkBr9YkbR56FhvTAkgGRxG5GhTkWbAWErBARvSeO8+ydMDegKGGGQ
+2PCDqEuRjBaARwHHSFr1h3Fakb853A24aBa1VBJAyMbqcTx9uuj1V6pMYSJnjHzAzmkZOSzEFhJP
+jsdfyv8Aeb/m1/K/3m/5tfyv95v+bRprGKEERJPH36q53xrqNLKCAHBUpk23EA+GgpY5IVKuFQHk
+kDKBzcfHViJa1a3KEtCKgDBWLCBjt6jql3JHQYuoHiSpXf46ah7XNZSyTBy8i2mW3jf6dN2djisW
+iAAQG+gHTXWXAZWNYVYoVyeo0RDezVJs7tlZLcqciG3sXo4qu+xDeGmqfuT0itlNclVwDtzQY338
+9GpriQS9iUFgpDWgqxkDLx1c3e9woIft1IUiFPbE2KpYogM5eA01Kd0Hro5SjFB055uYiD4+OjV+
+JI7exzZWJTZ2bqSGjfm0bnvLWo7PYzYqC1lfT8o9OjUbyBbSlKklZK1yQR8dAZHa8dzO0lgco4cN
+TBFtsQq1rBkIVgb8stwPDLbRdbWFhdLMgqAZVyOAWN530wS516gdbNlOS2NmRuNt9FlZgTal4G3q
+rAVR7uXSrc/Us3LMBA3MwPdw+ac68ek91Nzu4BZRUQSqtlMGOGOkoquVIZ2tYVx1MyxE4OjSuX7W
+kr/EBgvRlnryb7gyMWz2B+nTFrg2Vd9YlJg3utmXq/ViNL0ir1pYLuq4AYlUCRlkTG3lqmTBRXdX
+kzW4liXf1kc6/XOrun3Cp12Rmbpc0oFUglXXZsfCPfrDt3F7OtqHNeVRaVbbOwsCI476Syy0MEZH
+KFZBwrNcbn2zo00MLFsUIzuohAHZ+TnlfV5HgP8A0F//2Q==" transform="matrix(0.5339 0 0 0.389 71.6948 636.5889)">
+</image>
+<rect x="297.929" y="169.512" fill="none" width="164.667" height="50.563"/>
+<text transform="matrix(0.9583 0 0 1 297.9292 187.6167)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="25.5">       </tspan><tspan x="37.84" y="0" font-family="'MyriadPro-Regular'" font-size="18">NASH </tspan><tspan x="85.125" y="0" font-family="'MyriadPro-Regular'" font-size="12.75">(steatosis with </tspan><tspan x="0" y="15.3" font-family="'MyriadPro-Regular'" font-size="12.75">inflammation = steatohepatitis)</tspan></text>
+<rect x="283.388" y="41.178" fill="none" width="117.467" height="104.995"/>
+<text transform="matrix(1 0 0 1 283.3882 46.8574)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">-Jejuno-ileal and gastric bypass</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">-<a xlink:href="/SBBacterialOvergrowth2.php" xlink:show="new" style="fill:orange">Bacterial Overgrowth</a></tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">-Hypertension (CFOBEN et al)</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Drug causes</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">-Amiodarone</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">-Gluco-corticoids</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="8">-Diltiazem</tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">-Nifedipine</tspan><tspan x="0" y="76.8" font-family="'MyriadPro-Regular'" font-size="8">-Tamoxifen and oestrogens</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="8">Genetics (?undiscovered)</tspan></text>
+<rect x="193.667" y="34" fill="none" stroke="#000000" width="196.18" height="113.672"/>
+<rect x="364.006" y="644.322" fill="none" width="208.661" height="194.981"/>
+<text transform="matrix(1 0 0 1 364.0059 650.002)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="8">Weight reduction</tspan><tspan x="59.551" y="0" font-family="'MyriadPro-Regular'" font-size="8"> should be gradual.</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">Can lead to improved liver enzymes</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Improvement in steatosis (but not inflammation and fibrosis)  </tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="8">1yr following bariatric surgery</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-BoldIt'" font-size="8">Orlistat</tspan><tspan x="26.168" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">-GI lipase inhibitor for obesity and T2DM.</tspan><tspan x="0" y="48" font-family="'MyriadPro-BoldIt'" font-size="8">Pentoxifylline</tspan><tspan x="47.824" y="48" font-family="'MyriadPro-Regular'" font-size="8"> : Inhibits production of TNF alfa, which may </tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="8">contribute to NASH progression.</tspan><tspan x="0" y="67.2" font-family="'MyriadPro-BoldIt'" font-size="8">Losartan: </tspan><tspan x="34.359" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">Angiotensin II is involved in the pathogenesis of </tspan><tspan x="0" y="76.801" font-family="'MyriadPro-Regular'" font-size="8">hepatic fibrosis and enhances <a xlink:href="/NutritionIron.php" xlink:show="new" style="fill:orange"> Iron</a> deposition and insulin </tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="8">resistance.</tspan><tspan x="0" y="96" font-family="'MyriadPro-BoldIt'" font-size="8"><a xlink:href="/NutritionVitaminE.php" xlink:show="new" style="fill:orange"> Vitamin E</a> and C</tspan><tspan x="54.127" y="96" font-family="'MyriadPro-Regular'" font-size="8"> </tspan><tspan x="0" y="105.6" font-family="'MyriadPro-BoldIt'" font-size="8">Ursodeoxycholic acid: </tspan><tspan x="76.631" y="105.6" font-family="'MyriadPro-Regular'" font-size="8">Pilot studies suggest potential benefit </tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="8">of ursodeoxycholic acid (UDCA)</tspan><tspan x="0" y="124.8" font-family="'MyriadPro-BoldIt'" font-size="8">Metformin</tspan><tspan x="0" y="134.4" font-family="'MyriadPro-BoldIt'" font-size="8">Pioglitazone/ Rosiglitazone</tspan><tspan x="0" y="144" font-family="'MyriadPro-BoldIt'" font-size="8">Betaine: </tspan><tspan x="30.063" y="144" font-family="'MyriadPro-Regular'" font-size="8">Normal component of the metabolic cycle of </tspan><tspan x="0" y="153.601" font-family="'MyriadPro-Regular'" font-size="8">methionine, which has a protective effect against steatosis in </tspan><tspan x="0" y="163.2" font-family="'MyriadPro-Regular'" font-size="8">animal models. Pilot studies suggest benefit </tspan><tspan x="0" y="172.8" font-family="'MyriadPro-BoldIt'" font-size="8">Probucol : </tspan><tspan x="35.959" y="172.8" font-family="'MyriadPro-Regular'" font-size="8">Lipid lowering agent with antioxidant properties.</tspan><tspan x="199.197" y="172.8" font-family="'MyriadPro-BoldIt'" font-size="8"> </tspan></text>
+<line fill="none" x1="532" y1="1016.506" x2="576.998" y2="1096.002"/>
+<rect x="366.695" y="619.754" fill="none" width="108.703" height="24.568"/>
+<text transform="matrix(1 0 0 1 366.6953 629.6934)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">NASH Treatment</text>
+<ellipse fill="none" stroke="#000000" cx="281.833" cy="512.168" rx="97.167" ry="57.332"/>
+<ellipse cx="289" cy="522.166" rx="16" ry="12.834"/>
+<g>
+	<g>
+		<path fill="none" stroke="#000000" d="M145.333,431.333c0,0-5.899,61.789,66.21,57.706"/>
+		<g>
+			<path d="M209.748,489.098l-2.461-3.423l0.115-0.091l6.037,1.875c2.076,0.291,4.151,0.582,6.227,0.874
+				c-2.006,0.607-4.012,1.212-6.018,1.819l-5.679,2.779l-0.127-0.051L209.748,489.098z"/>
+		</g>
+	</g>
+</g>
+<g>
+	<path d="M239.633,488.545c-6.008,0.327-6.506,0.592-7.119,3.792c-0.614-3.2-1.111-3.465-7.121-3.792
+		c6.01-0.326,6.507-0.592,7.121-3.791C233.127,487.953,233.625,488.219,239.633,488.545z"/>
+</g>
+<ellipse fill="none" stroke="#000000" cx="233" cy="488.667" rx="8.645" ry="5.333"/>
+<g>
+	<g>
+		<path fill="none" stroke="#000000" d="M205.666,490.667c0,0,11.715,7.89,26.234,10.71"/>
+		<g>
+			<path d="M230.139,501.031l-1.701-3.857l0.133-0.066l5.519,3.084c1.97,0.713,3.94,1.428,5.911,2.143
+				c-2.088,0.18-4.176,0.356-6.265,0.535l-6.13,1.545l-0.114-0.076L230.139,501.031z"/>
+		</g>
+	</g>
+</g>
+<rect x="83.334" y="506.985" fill="none" width="64.999" height="6.334"/>
+<text transform="matrix(1 0 0 1 83.334 512.665)" font-family="'MyriadPro-Regular'" font-size="8">Hyperinsulinaemia</text>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="0.25" x1="244" y1="491" x2="256.962" y2="491"/>
+		<g>
+			<path d="M256.514,491l-0.549-0.9l0.031-0.021l1.469,0.583c0.512,0.113,1.023,0.226,1.535,0.338
+				c-0.512,0.113-1.023,0.225-1.535,0.338l-1.469,0.583l-0.031-0.015L256.514,491z"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<path fill="none" stroke="#000000" d="M263.333,504.5c0,0-6.439,36.828,9.434,45.969"/>
+		<g>
+			<path d="M271.175,549.521l-1.013-4.092l0.143-0.043l4.906,3.986c1.818,1.043,3.637,2.084,5.455,3.127
+				c-2.088-0.182-4.176-0.367-6.264-0.549l-6.304,0.467l-0.1-0.094L271.175,549.521z"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<path fill="none" stroke="#000000" stroke-width="0.25" d="M270.666,476.5c0,0-0.59-11.816,9.631-12.089"/>
+		<g>
+			<path d="M279.847,464.439l-0.525-0.914l0.031-0.02l1.454,0.619c0.509,0.125,1.018,0.25,1.526,0.375
+				c-0.515,0.1-1.028,0.2-1.543,0.301l-1.482,0.547l-0.03-0.016L279.847,464.439z"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<path fill="none" stroke="#000000" stroke-width="0.25" d="M266.999,474.5c0,0-0.591-32.369,9.646-33.082"/>
+		<g>
+			<path d="M276.187,441.469l-0.476-0.94l0.032-0.019l1.419,0.697c0.501,0.151,1.003,0.303,1.504,0.455
+				c-0.519,0.073-1.038,0.145-1.557,0.218l-1.51,0.467l-0.029-0.018L276.187,441.469z"/>
+		</g>
+	</g>
+</g>
+<line fill="none" stroke="#000000" x1="126.164" y1="515.964" x2="142.831" y2="519.964"/>
+<line fill="none" stroke="#000000" x1="172.333" y1="533.834" x2="182.666" y2="545.5"/>
+<line fill="none" stroke="#000000" x1="209.666" y1="568.166" x2="228.333" y2="577.834"/>
+<line fill="none" stroke="#000000" x1="270.666" y1="569.166" x2="292.666" y2="561.166"/>
+<g>
+	<g>
+		<path d="M303.333,424c6.658,5.01,13.156,10.197,17.848,17.182c6.356,9.463,4.847,19.684,2.365,30.18
+			c-1.286,5.442-2.021,10.305-1.966,15.844c0.058,5.757,3.843,9.686,7.419,13.795c0-1.666,0-3.334,0-5
+			c-6.306,4.059-8.33,8.165-8.288,15.293c0.042,7.123,4.554,13.043,8.137,18.879c5.361,8.736,13.813,20.771,10.86,31.492
+			c-2.491,9.047-12.479,13.934-20.042,18.002c-0.725,0.391,0.666,4.643,0,5c7.663-4.121,15.894-8.416,19.596-16.754
+			c2.388-5.377,1.837-13.164,0.801-18.83c-1.898-10.381-8.729-19.852-14.156-28.676c-2.098-3.41-4.095-6.91-4.969-10.851
+			c-0.115,1.315-0.048,1.317,0.202,0.007c0.256-1.053,0.848-1.992,1.406-2.9c1.499-2.441,4.105-4.15,6.453-5.662
+			c0.233-0.15,0.249-4.714,0-5c-3.421-3.932-6.994-7.631-7.401-13.063c0.008,0.413,0.015,0.826,0.021,1.238
+			c-0.009-1.976,1.711-6.901,2.359-9.645c1.005-4.254,1.775-8.527,2.151-12.885c0.297-3.442,0.172-6.972,0.03-10.422
+			c-0.597-14.5-12.133-24.178-22.827-32.225C304.109,419.584,302.509,423.379,303.333,424L303.333,424z"/>
+	</g>
+</g>
+<rect x="19" y="425" fill="none" width="92" height="20"/>
+<text transform="matrix(1 0 0 1 19 434.9395)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Pathogenesis</text>
+<rect x="80.334" y="31" fill="none" width="98.046" height="37"/>
+<text transform="matrix(1 0 0 1 80.3335 40.9399)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Definition</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">No history of ETOH</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Negative <a xlink:href="/LiverHepB.php" xlink:show="new" style="fill:orange"> Hepatitis B </a> and C</tspan></text>
+<rect x="79" y="6" fill="none" width="428" height="24"/>
+<text transform="matrix(1 0 0 1 79 23.04)" font-family="'MyriadPro-BoldIt'" font-size="24">Primary non-alcoholic fatty liver disease</text>
+<rect x="339.999" y="497.833" fill="none" width="54.334" height="8.778"/>
+<text transform="matrix(1 0 0 1 339.999 503.5127)" font-family="'MyriadPro-Regular'" font-size="8">Cause fibrosis</text>
+<rect x="282.999" y="430.834" fill="none" width="39.016" height="77.525"/>
+<text transform="matrix(1 0 0 1 282.999 436.5137)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Cytokine </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">production</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Fas ligand </tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">induction</tspan></text>
+<rect x="260" y="479.666" fill="none" width="34.333" height="57.977"/>
+<text transform="matrix(1 0 0 1 260 485.3457)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Reactive </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">oxygen </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">species</tspan></text>
+<rect x="296.334" y="549.666" fill="none" width="43.665" height="29.126"/>
+<text transform="matrix(1 0 0 1 296.334 555.3457)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Lipid </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">peroxidation</tspan></text>
+<rect x="148.333" y="514.644" fill="none" width="32.333" height="19.743"/>
+<text transform="matrix(1 0 0 1 148.3325 520.3232)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Fatty </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">acid </tspan></text>
+<rect x="234.334" y="570.002" fill="none" width="50.666" height="38.787"/>
+<text transform="matrix(1 0 0 1 234.334 575.6816)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Induce </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">cytochrome </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">P-450 2E1 and </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">4A</tspan></text>
+<rect x="173.667" y="547.334" fill="none" width="46" height="29.126"/>
+<text transform="matrix(1 0 0 1 173.667 553.0137)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Fatty acids </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">accumulate </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">in cell</tspan></text>
+<rect x="217.666" y="467" fill="none" width="48.661" height="29.126"/>
+<text transform="matrix(1 0 0 1 217.666 472.6797)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Mitochondrial </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">overload</tspan></text>
+<line fill="none" stroke="#000000" x1="0" y1="413" x2="595.275" y2="413"/>
+<line fill="none" stroke="#000000" x1="-1" y1="610.754" x2="594.275" y2="610.754"/>
+<line fill="none" stroke="#000000" x1="1" y1="156.074" x2="596.275" y2="156.074"/>
+
+ 
+</g></svg>
+

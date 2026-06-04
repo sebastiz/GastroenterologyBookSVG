@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1931.883px" height="1339.045px" viewBox="282.369 -14.542 1931.883 1339.045"
+	 enable-background="new 282.369 -14.542 1931.883 1339.045" xml:space="preserve">
+<script  type="text/ecmascript">
+	<![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    
+		]]>
+</script>
+<g id="map-matrix" transform="matrix(1.5 0 0 1.5 0 0)">
+	<path opacity="0.25" fill="#FF0000" enable-background="new    " d="M1458.24,835.029c0,13.74-8.059,24.881-18,24.881H831.008
+		c-9.942,0-18-11.142-18-24.881V328.749c0-13.742,8.058-24.88,18-24.88h609.232c9.941,0,18,11.139,18,24.88V835.029z"/>
+	<path opacity="0.25" fill="#FF0000" enable-background="new    " d="M451.069,704.231c0,10.234-3.042,18.537-6.792,18.537H214.373
+		c-3.751,0-6.792-8.303-6.792-18.537v-377.24c0-10.24,3.04-18.538,6.792-18.538h229.904c3.75,0,6.792,8.299,6.792,18.538V704.231z"
+		/>
+	<rect x="897.158" y="10.845" fill="none" width="257.66" height="240.123"/>
+	<text transform="matrix(0.6667 0 0 0.6667 897.1591 23.6257)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="27">Diagnostic Criteria</text>
+	<text transform="matrix(0.6667 0 0 0.6667 897.1591 45.2263)" font-family="'MyriadPro-Regular'" font-size="27">-Chronic/acute hepatic disease </text>
+	<text transform="matrix(0.6667 0 0 0.6667 897.1591 66.8262)" font-family="'MyriadPro-Regular'" font-size="27">+advanced liver failure and PHTN</text>
+	<text transform="matrix(0.6667 0 0 0.6667 897.1591 88.4248)" font-family="'MyriadPro-Regular'" font-size="27">-[Creatinine] &gt;133 µmol/L) </text>
+	<text transform="matrix(0.6667 0 0 0.6667 897.1591 110.0254)" font-family="'MyriadPro-Regular'" font-size="27">progressing over days-weeks.</text>
+	<text transform="matrix(0.6667 0 0 0.6667 897.1591 131.6257)" font-family="'MyriadPro-Regular'" font-size="27">-No other cause </text>
+	<text transform="matrix(0.6667 0 0 0.6667 897.1591 153.2263)" font-family="'MyriadPro-Regular'" font-size="27">-Urine red cell excretion &lt; 50 </text>
+	<text transform="matrix(0.6667 0 0 0.6667 897.1591 174.8262)" font-family="'MyriadPro-Regular'" font-size="27">cells/hpf (no urinary catheter) and </text>
+	<text transform="matrix(0.6667 0 0 0.6667 897.1591 196.4248)" font-family="'MyriadPro-Regular'" font-size="27">protein excretion &lt; 500 mg/day. </text>
+	<text transform="matrix(0.6667 0 0 0.6667 897.1591 218.0254)" font-family="'MyriadPro-Regular'" font-size="27">-No improvement after iv albumin </text>
+	<text transform="matrix(0.6667 0 0 0.6667 897.1591 239.6257)" font-family="'MyriadPro-Regular'" font-size="27">and withdrawal diuretics</text>
+	<rect x="829.683" y="317.665" fill="none" width="633.152" height="552.003"/>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 332.5752)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="31.5">HRS Treatment</text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 354.1739)" font-family="'MyriadPro-BoldIt'" font-size="27">Midodrine (</text>
+	<text transform="matrix(0.6667 0 0 0.6667 918.9982 354.1739)" font-family="'MyriadPro-Regular'" font-size="27">alpha-1 adrenergic agonist)</text>
+	<text transform="matrix(0.6667 0 0 0.6667 1125.2046 354.1739)" font-family="'MyriadPro-BoldIt'" font-size="27"> and octreotide(</text>
+	<text transform="matrix(0.6667 0 0 0.6667 1247.6884 354.1739)" font-family="'MyriadPro-Regular'" font-size="27">a somatostatin analog)</text>
+	<text transform="matrix(0.6667 0 0 0.6667 1419.1011 354.1739)" font-family="'MyriadPro-BoldIt'" font-size="27"> </text>
+	<text transform="matrix(0.6667 0 0 0.6667 1422.413 354.1739)" font-family="'MyriadPro-Regular'" font-size="27">— </text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 375.7741)" font-family="'MyriadPro-Regular'" font-size="27">may be highly beneficial; octreotide alone not beneficial </text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 397.3747)" font-family="'MyriadPro-BoldIt'" font-size="27">Vasopressin analogs </text>
+	<text transform="matrix(0.6667 0 0 0.6667 992.9403 397.3747)" font-family="'MyriadPro-Regular'" font-size="27">—</text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 418.9746)" font-family="'MyriadPro-Regular'" font-size="27">Terlipressin significantly lowered mortality rates and increased creat clearance.</text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 440.5752)" font-family="'MyriadPro-Regular'" font-size="27">It is normally given with albumin</text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 462.1739)" font-family="'MyriadPro-BoldIt'" font-size="27">Other agents — </text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 483.7741)" font-family="'MyriadPro-BoldIt'" font-size="27">Misoprostol</text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 505.3747)" font-family="'MyriadPro-Regular'" font-size="27">Renal vasodilation using high dose prostaglandin analog, misoprostol (0.4 mg four </text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 526.9746)" font-family="'MyriadPro-Regular'" font-size="27">times daily).Data only preliminary</text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 548.5753)" font-family="'MyriadPro-BoldIt'" font-size="27">NAC</text>
+	<text transform="matrix(0.6667 0 0 0.6667 863.2892 548.5753)" font-family="'MyriadPro-Regular'" font-size="27"> - may minimize splanchnic vasodilation and NO production via reduced ROS </text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 570.1739)" font-family="'MyriadPro-Regular'" font-size="27">formation. Shown in small trials to help renal function</text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 591.7741)" font-family="'MyriadPro-BoldIt'" font-size="27">Norepinephrine- with </text>
+	<text transform="matrix(0.6667 0 0 0.6667 999.0607 591.7741)" font-family="'MyriadPro-Regular'" font-size="27">albumin reported an 83 % rate of reversal and a reduction in </text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 613.3744)" font-family="'MyriadPro-Regular'" font-size="27">[creatinine] in small uncontrolled trial</text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 634.9747)" font-family="'MyriadPro-BoldIt'" font-size="27">Transjugular intrahepatic portosystemic shunt </text>
+	<text transform="matrix(0.6667 0 0 0.6667 1193.1487 634.9747)" font-family="'MyriadPro-Regular'" font-size="27">— may provide short-term benefit.</text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 656.5756)" font-family="'MyriadPro-BoldIt'" font-size="27">Peritoneovenous shunt </text>
+	<text transform="matrix(0.6667 0 0 0.6667 1012.4526 656.5756)" font-family="'MyriadPro-Regular'" font-size="27">— Modest improvement in creatinine but complications </text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 678.1739)" font-family="'MyriadPro-Regular'" font-size="27">and survival not improved.</text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 699.7741)" font-family="'MyriadPro-BoldIt'" font-size="27">Dialysis</text>
+	<text transform="matrix(0.6667 0 0 0.6667 890.146 699.7741)" font-family="'MyriadPro-Regular'" font-size="27"> —For those awaiting liver transplant or possibility of liver function improve</text>
+	<text transform="matrix(0.6667 0 0 0.6667 1455.4761 699.7741)" font-family="'MyriadPro-Regular'" font-size="27">-</text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 721.3744)" font-family="'MyriadPro-Regular'" font-size="27">ment.</text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 742.9747)" font-family="'MyriadPro-Regular'" font-size="27">30% of patients who required dialysis survived to </text>
+	<a xlink:href="/LiverTransplantation.php"  xlink:show="new">
+	</a>
+	<text transform="matrix(0.6667 0 0 0.6667 1199.8472 742.9747)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="27">Liver Transplantation</text>
+	<text transform="matrix(0.6667 0 0 0.6667 1356.4272 742.9747)" font-family="'MyriadPro-Regular'" font-size="27"> </text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 764.5756)" font-family="'MyriadPro-Regular'" font-size="27">Renal replacement modalities may be better in view of the haemodynamic instabil</text>
+	<text transform="matrix(0.6667 0 0 0.6667 1445.6675 764.5756)" font-family="'MyriadPro-Regular'" font-size="27">-</text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 786.1739)" font-family="'MyriadPro-Regular'" font-size="27">ity </text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 807.7741)" font-family="'MyriadPro-Regular'" font-size="27">Another dialysis technique, termed </text>
+	<a xlink:href="/LiverAscites.php"  xlink:show="new">
+	</a>
+	<text transform="matrix(0.6667 0 0 0.6667 1095.4677 807.7741)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="27">Ascites</text>
+	<text transform="matrix(0.6667 0 0 0.6667 1147.7756 807.7741)" font-family="'MyriadPro-Regular'" font-size="27"> reinfusion dialysis (</text>
+	<a xlink:href="/LiverAscites.php"  xlink:show="new">
+	</a>
+	<text transform="matrix(0.6667 0 0 0.6667 1293.771 807.7741)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="27"> Ascites</text>
+	<text transform="matrix(0.6667 0 0 0.6667 1349.8948 807.7741)" font-family="'MyriadPro-Regular'" font-size="27"> infused into </text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 829.3744)" font-family="'MyriadPro-Regular'" font-size="27">dialysis membrane in 5%/95% mix)</text>
+	<text transform="matrix(0.6667 0 0 0.6667 829.6838 850.9747)" font-family="'MyriadPro-Regular'" font-size="27">May result in DIC so not commonly used</text>
+	<rect x="216.723" y="322.43" fill="none" width="228.688" height="416.091"/>
+	<text transform="matrix(0.6667 0 0 0.6667 216.7241 337.3395)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="31.5">Prevention</text>
+	<text transform="matrix(0.6667 0 0 0.6667 216.7241 358.9395)" font-family="'MyriadPro-Regular'" font-size="27">HRS usually occurs in alc hep </text>
+	<text transform="matrix(0.6667 0 0 0.6667 216.7241 380.541)" font-family="'MyriadPro-Regular'" font-size="27">or SBP</text>
+	<text transform="matrix(0.6667 0 0 0.6667 216.7241 402.1387)" font-family="'MyriadPro-Regular'" font-size="27">In SBP iv albumin (1.5 g/kg) at </text>
+	<text transform="matrix(0.6667 0 0 0.6667 216.7241 423.7399)" font-family="'MyriadPro-Regular'" font-size="27">day 0 and day 1 of antibiotic </text>
+	<text transform="matrix(0.6667 0 0 0.6667 216.7241 445.3395)" font-family="'MyriadPro-Regular'" font-size="27">treatment may reduce the </text>
+	<text transform="matrix(0.6667 0 0 0.6667 216.7241 466.9395)" font-family="'MyriadPro-Regular'" font-size="27">incidence of both renal </text>
+	<text transform="matrix(0.6667 0 0 0.6667 216.7241 488.541)" font-family="'MyriadPro-Regular'" font-size="27">impairment that does not </text>
+	<text transform="matrix(0.6667 0 0 0.6667 216.7241 510.1387)" font-family="'MyriadPro-Regular'" font-size="27">reverse during hospitalization </text>
+	<text transform="matrix(0.6667 0 0 0.6667 216.7241 531.7399)" font-family="'MyriadPro-Regular'" font-size="27">and mortality during hospi</text>
+	<text transform="matrix(0.6667 0 0 0.6667 416.9741 531.7399)" font-family="'MyriadPro-Regular'" font-size="27">-</text>
+	<text transform="matrix(0.6667 0 0 0.6667 216.7241 553.3395)" font-family="'MyriadPro-Regular'" font-size="27">talization and at three </text>
+	<text transform="matrix(0.6667 0 0 0.6667 216.7241 574.9395)" font-family="'MyriadPro-Regular'" font-size="27">months.</text>
+	<text transform="matrix(0.6667 0 0 0.6667 216.7241 618.1387)" font-family="'MyriadPro-Regular'" font-size="27">Prophylactic cipro also </text>
+	<text transform="matrix(0.6667 0 0 0.6667 216.7241 639.7396)" font-family="'MyriadPro-Regular'" font-size="27">reduces SBP and hepatorenal </text>
+	<text transform="matrix(0.6667 0 0 0.6667 216.7241 661.3392)" font-family="'MyriadPro-Regular'" font-size="27">syndrome in cirrhotic patients </text>
+	<a xlink:href="/LiverAscites.php"  xlink:show="new">
+		<text transform="matrix(0.6667 0 0 0.6667 216.7241 682.9395)" font-family="'MyriadPro-Regular'" font-size="27">with </text>
+		<text transform="matrix(0.6667 0 0 0.6667 253.9468 682.9395)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="27">Ascites</text>
+	</a>
+	<path fill="none" d="z"/>
+	<rect x="207.17" y="50.493" fill="none" width="289.249" height="150.495"/>
+	<text transform="matrix(0.6667 0 0 0.6667 207.1711 65.403)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="31.5">Types</text>
+	<text transform="matrix(0.6667 0 0 0.6667 207.1711 79.8027)" font-family="'MyriadPro-BoldIt'" font-size="18">Type I</text>
+	<text transform="matrix(0.6667 0 0 0.6667 237.7101 79.8027)" font-family="'MyriadPro-Regular'" font-size="18"> hepatorenal syndrome is the more serious type</text>
+	<text transform="matrix(0.6667 0 0 0.6667 207.1711 94.2041)" font-family="'MyriadPro-Regular'" font-size="18">Defined as at least a 50 % dec of creatinine clearance to &lt; </text>
+	<text transform="matrix(0.6667 0 0 0.6667 207.1711 108.6035)" font-family="'MyriadPro-Regular'" font-size="18">20 mL/min in &lt;2/52 or x2 increase in serum creatinine </text>
+	<text transform="matrix(0.6667 0 0 0.6667 207.1711 123.0036)" font-family="'MyriadPro-Regular'" font-size="18">to&gt;2.5 mg/dL (221 µmol/L)</text>
+	<text transform="matrix(0.6667 0 0 0.6667 207.1711 137.403)" font-family="'MyriadPro-BoldIt'" font-size="18">Type II</text>
+	<text transform="matrix(0.6667 0 0 0.6667 240.9989 137.403)" font-family="'MyriadPro-Regular'" font-size="18"> hepatorenal syndrome is defined as less severe </text>
+	<text transform="matrix(0.6667 0 0 0.6667 207.1711 151.8027)" font-family="'MyriadPro-Regular'" font-size="18">renal insufficiency than that observed with type I disease; </text>
+	<text transform="matrix(0.6667 0 0 0.6667 207.1711 166.2041)" font-family="'MyriadPro-Regular'" font-size="18">it is principally characterized by </text>
+	<a xlink:href="/LiverAscites.php"  xlink:show="new">
+	</a>
+	<text transform="matrix(0.6667 0 0 0.6667 366.5278 166.2041)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Ascites</text>
+	<text transform="matrix(0.6667 0 0 0.6667 401.3986 166.2041)" font-family="'MyriadPro-Regular'" font-size="18"> that is resistant to </text>
+	<text transform="matrix(0.6667 0 0 0.6667 207.1711 180.6035)" font-family="'MyriadPro-Regular'" font-size="18">diuretics.</text>
+	<path fill="none" d="z"/>
+	<rect x="642.933" y="14.439" fill="none" width="128.526" height="16.999"/>
+	<text transform="matrix(0.6667 0 0 0.6667 642.9338 29.3483)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="31.5">Pathogenesis</text>
+	<line fill="none" stroke="#000000" x1="804.995" y1="50.094" x2="879.832" y2="50.094"/>
+	<path d="M888.884,50.094c-4.26,1.581-9.544,4.278-12.82,7.132l2.58-7.132l-2.58-7.132
+		C879.339,45.816,884.624,48.513,888.884,50.094z"/>
+	<path opacity="0.25" fill="#FF0000" enable-background="new    " d="M800.712,579.424c0,7.047-4.182,12.764-9.337,12.764H475.347
+		c-5.157,0-9.337-5.717-9.337-12.764V319.682c0-7.05,4.18-12.765,9.337-12.765h316.028c5.155,0,9.337,5.715,9.337,12.765V579.424z"
+		/>
+	<rect x="208.757" y="8.211" fill="none" width="492" height="63"/>
+	<text transform="matrix(0.6999 0 0 0.6667 208.7583 33.7705)" font-family="'MyriadPro-BoldIt'" font-size="54">Hepatorenal syndrome</text>
+	<rect x="1290.994" y="11.463" fill="none" width="165" height="150.951"/>
+	<text transform="matrix(0.6366 0 0 0.6667 1290.9937 26.3718)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="31.5">Treatment</text>
+	<text transform="matrix(0.6366 0 0 0.6667 1290.9937 47.2569)" font-family="'MyriadPro-Regular'" font-size="26.1067"> Fluid replacement</text>
+	<text transform="matrix(0.6366 0 0 0.6667 1290.9937 68.1426)" font-family="'MyriadPro-Regular'" font-size="26.1067"> Terlipressin (0.5 mg </text>
+	<text transform="matrix(0.6366 0 0 0.6667 1290.9937 89.029)" font-family="'MyriadPro-Regular'" font-size="26.1067">bd) plus HAS (1 g/kg of </text>
+	<text transform="matrix(0.6366 0 0 0.6667 1290.9937 109.9138)" font-family="'MyriadPro-Regular'" font-size="26.1067">4.5%)</text>
+	<text transform="matrix(0.6366 0 0 0.6667 1290.9937 130.7988)" font-family="'MyriadPro-Regular'" font-size="26.1067"> No role for haemodi</text>
+	<text transform="matrix(0.6366 0 0 0.6667 1433.1721 130.7988)" font-family="'MyriadPro-Regular'" font-size="26.1067">-</text>
+	<text transform="matrix(0.6366 0 0 0.6667 1290.9937 151.6856)" font-family="'MyriadPro-Regular'" font-size="26.1067">alysis and filtration</text>
+	<line fill="none" stroke="#000000" x1="1161.496" y1="50.493" x2="1236.332" y2="50.493"/>
+	<path d="M1245.384,50.493c-4.26,1.581-9.544,4.278-12.82,7.133l2.579-7.133l-2.579-7.132
+		C1235.84,46.216,1241.125,48.913,1245.384,50.493z"/>
+	<line fill="none" stroke="#000000" x1="201.58" y1="265.984" x2="1462.835" y2="265.984"/>
+</g>
+
+</svg>

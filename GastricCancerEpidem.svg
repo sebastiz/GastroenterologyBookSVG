@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="916.125px" height="1312.071px" viewBox="0 0 916.125 1312.071"
+	 enable-background="new 0 0 916.125 1312.071" xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<a id="map-matrix" xlink:href="/GastricCancerEpidem.php"  transform="matrix(1 0 0 1 0 0)" xlink:show="new">
+	<g>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" stroke-width="1.0947" x1="448.288" y1="316.429" x2="448.288" y2="606.427"/>
+				<path fill="#010101" d="M448.288,616.337c-1.729-4.662-4.683-10.449-7.808-14.034l7.808,2.823l7.81-2.823
+					C452.972,605.888,450.019,611.675,448.288,616.337z"/>
+			</g>
+		</g>
+		<path fill="#FFFFFF" d="M420.788,537.179c0,4.692,3.808,8.501,8.499,8.501h31.752c4.693,0,8.498-3.808,8.498-8.501v-13.75
+			c0-4.693-3.805-8.501-8.498-8.501h-31.752c-4.691,0-8.499,3.806-8.499,8.501V537.179z"/>
+		<rect x="14.106" y="703.995" fill="none" width="876.107" height="575.898"/>
+		<text transform="matrix(1 0 0 1 14.1047 718.9048)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Host Related Factors</text>
+		<text transform="matrix(1 0 0 1 14.1047 740.5044)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Blood group: </text>
+		<a xlink:href="/GastricCancer3.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 117.8215 740.5044)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">20 % excess of </text>
+			<text transform="matrix(1 0 0 1 229.2029 740.5044)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Gastric Cancer</text>
+		</a>
+		<text transform="matrix(1 0 0 1 336.6257 740.5044)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> (especially diffuse)- assoc with gp A antigen genes </text>
+		<text transform="matrix(1 0 0 1 14.1047 762.106)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Inc pernicious </text>
+		<a xlink:href="/MiscAnaemia.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 122.8962 762.106)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Anaemia</text>
+		<text transform="matrix(1 0 0 1 189.4412 762.106)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> rate</text>
+		<text transform="matrix(1 0 0 1 14.1047 783.7036)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Familial predisposition: </text>
+		<text transform="matrix(1 0 0 1 200.3865 783.7036)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Due to H. pylori clustering, genetic prediscposition to atrophic </text>
+		<a xlink:href="/StomachGastritis.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 668.4319 783.7036)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Gastritis</text>
+		<text transform="matrix(1 0 0 1 729.4338 783.7036)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> and genetic </text>
+		<text transform="matrix(1 0 0 1 14.1047 805.3071)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">syndromes</text>
+		<text transform="matrix(1 0 0 1 14.1047 826.9048)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Hereditary diffuse </text>
+		<a xlink:href="/GastricCancer3.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 157.8865 826.9048)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="18">Gastric Cancer</text>
+		<text transform="matrix(1 0 0 1 270.1863 826.9048)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18"> (autosomal dominant) CDH1 associated </text>
+		<a xlink:href="/GastricCancer3.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 585.6487 826.9048)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="18">Gastric Cancer</text>
+		
+			<text transform="matrix(1 0 0 1 687.762 826.9048)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18" letter-spacing="21"> </text>
+		<text transform="matrix(1 0 0 1 14.1047 848.5044)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Pathogenesis: Promoter CpG hypermethylation of E-cadherin gene occurs in patients with CDH1 mutations. (80% of </text>
+		<text transform="matrix(1 0 0 1 14.1047 870.106)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">patients without specific mutations also have this)</text>
+		<text transform="matrix(1 0 0 1 14.1047 891.7036)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">The lifetime cumulative risk of gastric ca is 60%(M), and 75%(F). Av age =38</text>
+		<text transform="matrix(1 0 0 1 14.1047 913.3071)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Criteria for the diagnosis of familial </text>
+		<a xlink:href="/GastricCancer3.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 278.0344 913.3071)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Gastric Cancer</text>
+		<text transform="matrix(1 0 0 1 385.4568 913.3071)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">:</text>
+		<a xlink:href="/GastricCancer3.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 14.1047 934.9048)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">a) &gt;2 cases of diffuse type </text>
+			<text transform="matrix(1 0 0 1 210.6965 934.9048)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Gastric Cancer</text>
+		</a>
+		<text transform="matrix(1 0 0 1 318.1199 934.9048)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> in 1st/2nd degree relatives with one &lt;50 years old </text>
+		<text transform="matrix(1 0 0 1 14.1047 956.5044)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">OR b) &gt;3 cases of diffuse type </text>
+		<a xlink:href="/GastricCancer3.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 238.1101 956.5044)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Gastric Cancer</text>
+		<text transform="matrix(1 0 0 1 345.533 956.5044)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> in 1st/2nd degree relatives of any age</text>
+		<text transform="matrix(1 0 0 1 14.1047 978.106)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Management Guidelines:</text>
+		<text transform="matrix(1 0 0 1 14.1047 999.7036)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Start genetic testing at 16 ys</text>
+		<a xlink:href="/GastricCancer3.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 14.1047 1021.3071)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Annual surveillance chromoendoscopy age 16-20 (&lt;1% risk </text>
+			<text transform="matrix(1 0 0 1 465.6995 1021.3071)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Gastric Cancer</text>
+		</a>
+		<text transform="matrix(1 0 0 1 573.1233 1021.3071)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">)</text>
+		<text transform="matrix(1 0 0 1 14.1047 1042.9048)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Prophylactic gastrectomy if &gt; 20. (4 % risk by age 30 without) or further surveillance</text>
+		<text transform="matrix(1 0 0 1 14.1047 1064.5044)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Mammography and breast USS yearly for females as increased breast cancer risk.</text>
+		<text transform="matrix(1 0 0 1 14.1047 1086.106)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Cytokine polymorphisms (cf </text>
+		<a xlink:href="/GastricCancer3.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 233.199 1086.106)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">pathogenesis of </text>
+			<text transform="matrix(1 0 0 1 357.199 1086.106)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Gastric Cancer</text>
+		</a>
+		<a xlink:href="/ColonPolyp.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 464.6213 1086.106)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">)</text>
+			<text transform="matrix(1 0 0 1 14.1047 1107.7056)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="18"> Polyp</text>
+		</a>
+		<a xlink:href="/ColonPolyp.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 61.2458 1107.7056)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">s.php&quot; xlink:show=&quot;new&quot; style=&quot;fill:orange&quot;&gt;Gastric </text>
+			<text transform="matrix(1 0 0 1 469.3538 1107.7056)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="18">Polyps</text>
+		</a>
+		<text transform="matrix(1 0 0 1 520.6721 1107.7056)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">: </text>
+		<text transform="matrix(1 0 0 1 132.0037 1107.7056)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">May have malignant potential.</text>
+		<text transform="matrix(1 0 0 1 14.1047 1129.3071)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Hypertrophic gastropathy (inc. Menetrier’s disease) and immunodeficiency syndromes: </text>
+		<text transform="matrix(1 0 0 1 686.467 1129.3071)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Linked with </text>
+		<a xlink:href="/GastricCancer3.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 777.8167 1129.3071)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Gastric Cancer</text>
+		<text transform="matrix(1 0 0 1 885.2385 1129.3071)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">.</text>
+		<text transform="matrix(1 0 0 1 14.1047 1150.9048)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Gastric ulcer:</text>
+		<text transform="matrix(1 0 0 1 115.5505 1150.9048)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> Probably because of H. pylori</text>
+		<text transform="matrix(1 0 0 1 14.1047 1172.5044)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Pernicious anemia</text>
+		<text transform="matrix(1 0 0 1 157.113 1172.5044)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">: 3x excess risk of intestinal type cancer</text>
+		<a xlink:href="/ColonCarcinoid.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 14.1047 1194.106)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Also increased risk of gastric </text>
+			<text transform="matrix(1 0 0 1 228.3005 1194.106)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Carcinoid</text>
+		</a>
+		<text transform="matrix(1 0 0 1 299.509 1194.106)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> tumors (possibly due to argyrophilic cell hyperplasia secondary to hypergastri</text>
+		<text transform="matrix(1 0 0 1 881.9241 1194.106)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 14.1047 1215.7056)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">naemia).</text>
+		<text transform="matrix(1 0 0 1 14.1047 1237.3071)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">AGA guidelines suggest a single endoscopy to rule out malignancy in patients with PA.</text>
+		<text transform="matrix(1 0 0 1 14.1047 1258.9048)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">No role for surveillance</text>
+		<path fill="none" stroke="#1B181C" stroke-width="1.0124" d="M468.073,333.429c-2.99,39.975,1.51,80.475-5.99,122.475
+			c-1.5,13.5,0,27,10.5,36c10.5,7.5,24,6,36,7.5c18,3,27,18,31.5,33c12,40.5,19.5,84,3,123c-10.5,21.001-28.5,36.001-51,42.001
+			c-36,9-81,13.5-106.5-18c-10.5,6-21,12-30.709,20.797"/>
+		<path fill="none" stroke="#1B181C" stroke-width="1.0124" d="M436.719,336.24c-0.135,46.166-4.635,91.166-9.135,137.664
+			c-1.5,4.5,0,9-3,12c-9,4.5-15,15-13.5,25.5c4.5,28.5,25.5,54,16.5,82.5c-6,21-30,27-49.5,33c-13.5,6-18,21-24,34.5
+			c-6,9-15,18-22.043,25.529"/>
+		<rect x="422.533" y="515.182" fill="none" width="54.004" height="32.995"/>
+		<text transform="matrix(1 0 0 1 422.5339 521.5703)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9">Amines, </text>
+		<text transform="matrix(1 0 0 1 422.5339 532.3711)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9">amides, and </text>
+		<text transform="matrix(1 0 0 1 422.5339 543.1719)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9">amino acids</text>
+		<rect x="447.284" y="619.433" fill="none" width="47" height="21"/>
+		<text transform="matrix(1 0 0 1 447.2859 625.8223)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9">N-nitroso </text>
+		<text transform="matrix(1 0 0 1 447.2859 636.623)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9">compounds</text>
+		<g>
+			<path fill="none" stroke="#010101" stroke-width="0.2146" d="M408.722,297.787c-0.532,1.163-0.211,3.094,1.077,3.094
+				c1.933,0.645,1.287-2.253,2.577-3.219c0,0,0.32,0.321,0.644,0.321c0.646,0.645,0,1.933,0.322,2.576h0.966
+				c0.323-0.966,0.323-2.253,0.968-2.897c1.287-0.645,0.966,1.608,1.933,2.254c1.287,0.966,2.575-0.646,2.896-1.609
+				c0.323-1.287,0-2.576-0.644-3.864c-1.609-2.253-3.541-3.54-6.116-4.185c-1.609-0.322-3.22,0.323-3.651,2.04"/>
+			<path fill="none" stroke="#010101" stroke-width="0.2146" d="M408.619,297.877c0.146-2.089,0.968-4.009,0.968-6.226"/>
+			<ellipse fill="#010101" stroke="#010101" stroke-width="0.2146" cx="410.98" cy="293.745" rx="0.75" ry="0.912"/>
+			<ellipse fill="#010101" stroke="#010101" stroke-width="0.2146" cx="414.093" cy="293.906" rx="0.752" ry="0.912"/>
+		</g>
+		<g>
+			<g id="XMLID_1_">
+				<g>
+					<path fill="#A67D52" d="M384.698,285.397c0.049,0.016,0.103,0.03,0.152,0.05c-0.393,4.611-4.255,8.23-8.971,8.23
+						c-4.018,0-7.415-2.626-8.579-6.25c1.328-0.642,2.631-1.449,3.97-2.067c1.762-0.813,3.432,0.827,5.091,1.707
+						c1.635,0.867,3.246,0.234,4.843-0.606C382.367,285.852,383.554,285.072,384.698,285.397z"/>
+					<path fill="#A67D52" d="M384.079,280.957c-0.002,0-0.008,0-0.011,0c-0.576,0.02-1.156,0.169-1.75,0.402
+						c-1.778,0.701-3.498,2.36-5.34,1.484c-1.763-0.837-3.324-2.277-5.19-2.039c-1.613,0.21-3.179,1.25-4.752,2.13
+						c0.003-0.015,0.006-0.03,0.013-0.043c0.824-4.116,4.467-7.215,8.828-7.215C379.524,275.679,382.661,277.845,384.079,280.957z"
+						/>
+					<path fill="#D9E028" d="M367.037,282.937c1.574-0.88,3.139-1.921,4.752-2.13c1.866-0.239,3.43,1.201,5.19,2.039
+						c1.844,0.876,3.563-0.783,5.34-1.484c0.594-0.233,1.175-0.384,1.751-0.402l0.003,0.093c0,0,4.604,0.638,0.625,4.349
+						c-1.143-0.324-2.328,0.453-3.495,1.062c-1.597,0.842-3.207,1.475-4.843,0.606c-1.659-0.88-3.329-2.52-5.091-1.707
+						c-1.339,0.618-2.643,1.426-3.97,2.067l-0.042-0.074c-3.499-0.792-0.262-4.5-0.262-4.5l0.052,0.039
+						C367.043,282.909,367.043,282.923,367.037,282.937z"/>
+				</g>
+				<g>
+					<path fill="none" stroke="#010101" stroke-width="0.107" d="M367.05,282.894c-0.004,0.016-0.007,0.03-0.013,0.043
+						c1.574-0.88,3.139-1.921,4.753-2.13c1.865-0.239,3.429,1.201,5.189,2.039c1.844,0.876,3.563-0.783,5.34-1.484
+						c0.594-0.233,1.175-0.384,1.751-0.402c0.003,0,0.007,0,0.011,0c-1.418-3.114-4.558-5.278-8.2-5.278
+						C371.515,275.679,367.877,278.776,367.05,282.894z"/>
+					<path fill="none" stroke="#010101" stroke-width="0.107" d="M384.698,285.397c-1.144-0.325-2.328,0.453-3.495,1.062
+						c-1.598,0.841-3.207,1.475-4.844,0.606c-1.659-0.88-3.328-2.52-5.091-1.707c-1.338,0.618-2.642,1.426-3.969,2.067
+						c1.164,3.624,4.563,6.25,8.578,6.25c4.716,0,8.578-3.62,8.972-8.23C384.8,285.429,384.745,285.414,384.698,285.397z"/>
+					<path fill="none" stroke="#010101" stroke-width="0.1117" d="M366.998,282.854c0,0-3.237,3.708,0.262,4.5"/>
+					<path fill="none" stroke="#010101" stroke-width="0.1279" d="M384.073,281.05c0,0,4.604,0.637,0.626,4.348
+						c-0.031,0.03-0.063,0.06-0.096,0.088"/>
+				</g>
+			</g>
+		</g>
+		<path fill="none" d="M357.788,289.852c0,0,18-34.752,37.5,0.828"/>
+		
+			<text transform="matrix(0.6647 -0.6163 0.6799 0.7333 363.2576 281.8564)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.9291">D</text>
+		
+			<text transform="matrix(0.7562 -0.4998 0.5514 0.8342 367.7468 277.8872)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.9282">i</text>
+		
+			<text transform="matrix(0.8353 -0.3519 0.3883 0.9215 369.467 276.6001)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.9288">e</text>
+		
+			<text transform="matrix(0.8994 -0.1128 0.1245 0.9922 373.6594 274.9272)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.9289">t</text>
+		
+			<text transform="matrix(0.8915 0.164 -0.181 0.9835 376.6682 274.4536)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.9293">a</text>
+		
+			<text transform="matrix(0.8155 0.3957 -0.4365 0.8997 380.8977 275.3467)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.9291">r</text>
+		
+			<text transform="matrix(0.7194 0.5514 -0.6083 0.7937 383.5793 276.5967)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.929">y</text>
+		<path fill="none" d="M358.538,289.929c0,0,15.853,24,34.5,0.75"/>
+		
+			<text transform="matrix(0.954 0.7972 -0.6413 0.7673 361.1643 293.4917)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0001">N</text>
+		
+			<text transform="matrix(1.0944 0.5898 -0.4744 0.8803 366.95 298.0449)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8.9999">i</text>
+		
+			<text transform="matrix(1.176 0.4043 -0.3252 0.9456 369.2322 299.3359)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8.9988">t</text>
+		
+			<text transform="matrix(1.2363 0.1284 -0.1033 0.9947 372.7595 300.5522)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0012">r</text>
+		
+			<text transform="matrix(1.2194 -0.2424 0.195 0.9808 376.4172 301.0571)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9">a</text>
+		
+			<text transform="matrix(1.113 -0.5539 0.4455 0.8953 381.678 299.875)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0001">t</text>
+		
+			<text transform="matrix(0.9776 -0.7681 0.6178 0.7863 385.0437 298.2739)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8.9998">e</text>
+		
+			<text transform="matrix(0.8477 -0.9094 0.7315 0.6819 389.4114 294.7544)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0012">s</text>
+		<g>
+			<g>
+				<path fill="none" stroke="#010101" d="M396.038,288.429c6.068-3.683,9.548-7.746,16.67-8.967
+					c7.201-1.233,15.758,2.657,18.58,9.717"/>
+				<path fill="#010101" d="M434.652,297.584c-3.05-3.367-7.517-7.273-11.384-9.255l7.581-0.253l5.664-5.043
+					C435.076,287.134,434.536,293.042,434.652,297.584z"/>
+			</g>
+		</g>
+		<rect x="427.285" y="306.43" fill="none" width="25.999" height="10"/>
+		<text transform="matrix(1 0 0 1 427.2859 312.8184)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9">Nitrite</text>
+		<rect x="558.789" y="121.927" fill="none" width="330.182" height="202.126"/>
+		<text transform="matrix(1 0 0 1 558.7913 136.8359)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Good : </text>
+		<text transform="matrix(1 0 0 1 558.7913 158.4375)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Vegetables, fruits (esp citrus- probably </text>
+		<text transform="matrix(1 0 0 1 558.7913 180.0371)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">related to vitamin C content- cooked fruit </text>
+		<text transform="matrix(1 0 0 1 558.7913 201.6377)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">and veg not protective)), </text>
+		<text transform="matrix(1 0 0 1 558.7913 223.2373)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Milk</text>
+		<text transform="matrix(1 0 0 1 558.7913 244.8359)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<a xlink:href="/NutritionVitaminA.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 564.3176 244.8359)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18"> Vitamin A</text>
+		<text transform="matrix(1 0 0 1 558.7913 266.4375)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Cereal fibre protective for diffuse, not </text>
+		<text transform="matrix(1 0 0 1 558.7913 288.0371)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">intestinal type</text>
+		<text transform="matrix(1 0 0 1 558.7913 309.6377)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Alcohol (daily wine may be protective)</text>
+		<rect x="14.106" y="116.926" fill="none" width="324.187" height="619"/>
+		<text transform="matrix(1 0 0 1 14.1047 131.8359)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Bad:</text>
+		<text transform="matrix(1 0 0 1 14.1047 153.4355)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Fried food, processed meat (RR of gastric </text>
+		<text transform="matrix(1 0 0 1 14.1047 175.0352)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Ca=1.15 for of 30 g of processed meat per </text>
+		<text transform="matrix(1 0 0 1 14.1047 196.6348)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">day (=1/2 average serving) esp if H.pylori </text>
+		<text transform="matrix(1 0 0 1 14.1047 218.2373)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">+ve), </text>
+		<text transform="matrix(1 0 0 1 14.1047 239.8359)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Fish</text>
+		<text transform="matrix(1 0 0 1 14.1047 261.4355)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Alcohol </text>
+		<text transform="matrix(1 0 0 1 14.1047 283.0352)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Pickled foods</text>
+		<a xlink:href="/StomachGastritis.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 14.1047 304.6348)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Salt esp if H.pylori or atrophic </text>
+			<text transform="matrix(1 0 0 1 242.9705 304.6348)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Gastritis</text>
+		</a>
+		<text transform="matrix(1 0 0 1 14.1047 326.2363)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Smoking (reduces to normal 10 yrs after </text>
+		<text transform="matrix(1 0 0 1 14.1047 347.8369)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">smoking cessation)</text>
+		<a xlink:href="/StomachGastricSurgery.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 14.1047 369.4375)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-2x risk if social class V esp distal.</text>
+			<text transform="matrix(1 0 0 1 14.1047 391.0352)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18"> Gastric Surgery</text>
+		</a>
+		<text transform="matrix(1 0 0 1 131.9304 391.0352)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> (Bilroth II&gt; I. Increasing risk </text>
+		<text transform="matrix(1 0 0 1 14.1047 412.6348)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">starting 15-20 yrs post op. Possibly related </text>
+		<text transform="matrix(1 0 0 1 14.1047 434.2373)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">to regurgitation of alkaline bile and pan</text>
+		<text transform="matrix(1 0 0 1 310.6501 434.2373)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 14.1047 455.8369)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">creatic juice0.</text>
+		<text transform="matrix(1 0 0 1 14.1047 477.4365)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Epstein-Barr virus</text>
+		<a xlink:href="/GastricCancer3.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 14.1047 499.0352)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-10 % of </text>
+			<text transform="matrix(1 0 0 1 78.9382 499.0352)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Gastric Cancer</text>
+		</a>
+		<text transform="matrix(1 0 0 1 186.3621 499.0352)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">s worldwide assoc. </text>
+		<text transform="matrix(1 0 0 1 14.1047 520.6348)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">with EBV.</text>
+		<text transform="matrix(1 0 0 1 14.1047 542.2373)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-CIMP type tumors.</text>
+		<text transform="matrix(1 0 0 1 14.1047 563.8359)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Male predominance, preferential location </text>
+		<text transform="matrix(1 0 0 1 14.1047 585.4355)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">in the gastric cardia, lymphocytic infiltr</text>
+		<text transform="matrix(1 0 0 1 312.738 585.4355)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<a xlink:href="/StomachHpylori.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 14.1047 607.0352)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">tion and a diffuse type of histology in most.</text>
+			<text transform="matrix(1 0 0 1 14.1047 628.6348)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="18"> Helicobacter pylori</text>
+		</a>
+		<text transform="matrix(1 0 0 1 14.1047 650.2373)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-H.pylori virulence factors (vacAs1-, </text>
+		<text transform="matrix(1 0 0 1 14.1047 671.8364)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">vacAm1-, and cagA-positive). 50% gastric </text>
+		<text transform="matrix(1 0 0 1 14.1047 693.436)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">ca related to H. pylori</text>
+		<path fill="#8D633A" d="M379.587,210.262c-1.016,0.904-1.825,2.064-2.322,3.43l-10.945,30.071
+			c-1.604,4.41,0.669,9.288,5.081,10.896l13.156,4.787c4.411,1.604,9.289-0.669,10.896-5.08l10.946-30.071
+			c0.505-1.393,0.623-2.827,0.414-4.194C398.239,215.759,388.968,211.705,379.587,210.262z"/>
+		<rect x="373.289" y="229.428" fill="none" width="27" height="9"/>
+		<text transform="matrix(1 0 0 1 373.2908 235.8164)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="9">Booze</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" stroke-width="0.6208" x1="477.406" y1="185.679" x2="459.069" y2="205.185"/>
+				<line fill="none" stroke="#010101" stroke-width="0.6208" x1="459.069" y1="205.185" x2="460.031" y2="235.24"/>
+				<line fill="none" stroke="#010101" stroke-width="0.6208" x1="460.031" y1="235.24" x2="477.823" y2="251.886"/>
+			</g>
+			<g>
+				<line fill="none" stroke="#010101" stroke-width="0.5786" x1="477.615" y1="185.903" x2="493.551" y2="205.266"/>
+				<line fill="none" stroke="#010101" stroke-width="0.5786" x1="493.551" y1="205.266" x2="492.705" y2="235.324"/>
+				<line fill="none" stroke="#010101" stroke-width="0.5786" x1="492.705" y1="235.324" x2="477.244" y2="252.104"/>
+			</g>
+		</g>
+		<g>
+			<line fill="none" stroke="#010101" x1="485.662" y1="242.679" x2="491.662" y2="248.679"/>
+			<line fill="none" stroke="#010101" x1="491.662" y1="248.679" x2="491.662" y2="257.679"/>
+		</g>
+		<g>
+			<line fill="none" stroke="#010101" stroke-width="0.9682" x1="465.787" y1="241.554" x2="460.162" y2="247.554"/>
+			<line fill="none" stroke="#010101" stroke-width="0.9682" x1="460.162" y1="247.554" x2="460.162" y2="256.554"/>
+		</g>
+		<rect x="466.537" y="212.679" fill="none" width="18" height="10.5"/>
+		<text transform="matrix(1 0 0 1 466.5383 219.0684)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="9">EBV</text>
+		<g>
+			<path fill="none" stroke="#010101" stroke-width="0.6637" d="M493.637,301.441c-1.363,4.347-0.541,11.571,2.752,11.571
+				c4.939,2.411,3.293-8.427,6.592-12.039c0,0,0.822,1.205,1.643,1.205c1.65,2.407,0,7.226,0.826,9.63h2.469
+				c0.824-3.609,0.824-8.426,2.473-10.834c3.293-2.406,2.471,6.021,4.938,8.43c3.295,3.609,6.592-2.41,7.408-6.021
+				c0.826-4.815,0-9.631-1.643-14.449c-4.119-8.426-9.061-13.239-15.646-15.65c-4.117-1.205-8.232,1.205-9.336,7.63"/>
+			<path fill="none" stroke="#010101" stroke-width="0.6637" d="M493.371,301.779c0.367-7.812,2.471-14.991,2.471-23.277"/>
+			<ellipse fill="#010101" stroke="#010101" stroke-width="0.6637" cx="499.408" cy="286.327" rx="1.92" ry="3.413"/>
+			<ellipse fill="#010101" stroke="#010101" stroke-width="0.6637" cx="507.367" cy="286.928" rx="1.92" ry="3.412"/>
+		</g>
+		<rect x="418.538" y="184.929" fill="none" width="22.5" height="35.25"/>
+		<text transform="matrix(1 0 0 1 418.5383 210.4883)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="36">V</text>
+		<line fill="none" stroke="#010101" stroke-width="2.8666" x1="417.038" y1="210.429" x2="448.538" y2="210.429"/>
+		<rect x="492.037" y="318.429" fill="none" width="33.75" height="11.25"/>
+		<text transform="matrix(1 0 0 1 492.0383 324.8184)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="9">H.pylori</text>
+		<g>
+			<g>
+				<path fill="none" stroke="#231F20" d="M414.038,241.929c21.57-0.153,41.598,24.714,43.435,44.955
+					c2.086,22.977,3.979,45.852,3.821,69.03c-0.141,20.04-0.643,40.041-0.746,60.104c-0.111,21.319-3.973,43.145-2.146,64.411
+					c0.947,11.003,5.054,21.377,12.683,29.476c3.551,3.771,8.09,6.065,11.598,9.896c6.168,6.729,10.295,15.327,15.355,22.878"/>
+				<path fill="#231F20" d="M503.078,550.197c-3.684-2.658-8.865-5.545-13.063-6.676l7.357-1.829l4.488-6.114
+					C501.319,539.888,502.022,545.78,503.078,550.197z"/>
+			</g>
+		</g>
+		<path fill="none" stroke="#231F20" d="M432.038,221.679c-0.909,6.138,3.785,13.821,5.778,19.458
+			c1.567,4.438,2.104,9.642,4.722,13.542"/>
+		<path fill="none" stroke="#231F20" d="M468.037,258.429c0.078,6.427-6,11.375-8.25,16.896c-2.227,5.464-0.711,12.53-2.25,18.354"
+			/>
+		<path fill="none" stroke="#231F20" d="M489.787,287.679c-5.645-0.008-12.23-0.947-17.307,1.159
+			c-4.65,1.931-8.24,6.288-11.813,9.468c-0.607,2.724-0.99,5.438-1.633,8.123"/>
+		<g>
+			<path fill="#FFFFFF" d="M888.973,495.308c0,6.375-5.17,11.546-11.545,11.546h-73.703c-6.375,0-11.545-5.171-11.545-11.546
+				v-12.122c0-6.375,5.17-11.546,11.545-11.546h73.703c6.375,0,11.545,5.171,11.545,11.546V495.308z"/>
+			<path fill="none" stroke="#010101" d="M705.574,493.035c-1.188,12.2-16.039,21.453-12.271,36.933
+				c2.055,8.448,16.975,16.728,16.258,25.649c-0.553,6.854-11.918,6.551-13.729,16.976c-1.654,9.553,4.701,24.911,16.771,23.508
+				c-0.293,5.503,2.064,9.169,2.879,14.291c1.26,7.906-0.688,5.782-4.469,9.051c-5.572,4.818-11.619,11.521-10.533,20.313"/>
+			<path fill="none" stroke="#010101" d="M700.948,496.093c1.189,12.198,16.037,21.451,12.271,36.93
+				c-2.059,8.449-16.979,16.729-16.256,25.651c0.551,6.854,11.918,6.549,13.727,16.975c1.656,9.552-4.705,24.91-16.771,23.508
+				c0.295,5.502-2.066,9.168-2.883,14.289c-1.256,7.906,0.688,5.782,4.471,9.051c5.572,4.818,11.619,11.521,10.535,20.313"/>
+			<g>
+				<path fill="#FFFFFF" d="M790.141,526.658c0,4.501-3.648,8.15-8.15,8.15h-71.322c-4.5,0-8.148-3.649-8.148-8.15l0,0
+					c0-4.502,3.648-8.149,8.148-8.149h71.322C786.49,518.507,790.141,522.156,790.141,526.658L790.141,526.658z"/>
+				<rect x="704.557" y="521.564" fill="none" width="89.66" height="14.263"/>
+				<text transform="matrix(1 0 0 1 704.5569 530.2441)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.2265">E-cadherin gene</text>
+			</g>
+			<rect x="795.237" y="478.197" fill="none" width="93.734" height="28.656"/>
+			<text transform="matrix(1 0 0 1 795.2346 486.877)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.2265">Promoter CpG </text>
+			<text transform="matrix(1 0 0 1 795.2346 501.5498)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.2265">hypermethylation</text>
+			<line fill="none" stroke="#010101" x1="790.141" y1="518.507" x2="798.293" y2="506.28"/>
+		</g>
+		<rect x="582.293" y="544.298" fill="none" width="97.811" height="24.836"/>
+		<text transform="matrix(1 0 0 1 582.2913 552.9766)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.2265">one &lt;50 years old</text>
+		<text transform="matrix(1 0 0 1 582.2913 567.6484)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.2265">/&gt;3 any age</text>
+		<ellipse fill="none" stroke="#010101" cx="645.971" cy="513.922" rx="12.734" ry="10.698"/>
+		<ellipse fill="none" stroke="#010101" cx="648.01" cy="599.506" rx="12.732" ry="10.698"/>
+		<ellipse fill="none" stroke="#010101" cx="701.326" cy="681.691" rx="12.738" ry="10.698"/>
+		<line fill="none" stroke="#010101" x1="663.803" y1="515.451" x2="680.104" y2="515.451"/>
+		<line fill="none" stroke="#010101" x1="665.84" y1="601.035" x2="679.084" y2="601.035"/>
+		<line fill="none" stroke="#010101" x1="679.084" y1="601.035" x2="679.084" y2="515.451"/>
+		<line fill="none" stroke="#010101" x1="680.104" y1="556.207" x2="689.274" y2="556.207"/>
+		<line fill="none" stroke="#010101" x1="700.99" y1="672.358" x2="700.99" y2="649.941"/>
+		<rect x="16.793" y="48.394" fill="none" width="855" height="44.25"/>
+		<text transform="matrix(1 0 0 1 16.7917 61.1748)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Dietary nitrates absorbed in stomach and concentrated in saliva and reduced to nitrites by oral bacteria.</text>
+		<text transform="matrix(1 0 0 1 16.7917 82.7734)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Nitrites can react with amines and other nitrosable like to form N-nitroso compounds.</text>
+		<rect x="181.793" y="12.394" fill="none" width="480" height="30"/>
+		<a xlink:href="/GastricCancer3.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 181.7917 37.9541)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="36">Gastric Cancer</text>
+		<text transform="matrix(1 0 0 1 406.3914 37.9541)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="36"> Epidemiology</text>
+	</g>
+	
+</a>
+</svg>

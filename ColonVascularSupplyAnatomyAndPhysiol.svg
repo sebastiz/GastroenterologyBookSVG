@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="915.092px" height="1100.34px" viewBox="0 0 915.092 1100.34" enable-background="new 0 0 915.092 1100.34"
+	 xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<a id="map-matrix" xlink:href="/ColonIschaemia.php"  transform="matrix(1 0 0 1 0 0)" xlink:show="new">
+	<g>
+		<rect x="431.399" y="850.519" fill="none" width="164.74" height="48.049"/>
+		<text transform="matrix(1 0 0 1 431.3967 865.4268)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Arteriolar smooth </text>
+		<text transform="matrix(1 0 0 1 431.3967 890.6279)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">muscle relaxtion</text>
+		<rect x="658.182" y="234.562" fill="none" width="122.719" height="89.79"/>
+		<text transform="matrix(1 0 0 1 658.1819 249.4717)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Decreased </text>
+		<text transform="matrix(1 0 0 1 658.1819 274.6729)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">perfusion </text>
+		<text transform="matrix(1 0 0 1 658.1819 299.8721)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">pressure</text>
+		<rect x="621.509" y="559.826" fill="none" width="204.307" height="19.648"/>
+		<text transform="matrix(1 0 0 1 621.5061 574.7354)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Mucosal </text>
+		<text transform="matrix(1 0 0 1 700.969 574.7354)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="21">Ischaemia</text>
+		<rect x="680.259" y="759.08" fill="none" width="225.977" height="82.188"/>
+		<text transform="matrix(1 0 0 1 680.2571 773.9893)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Adenosine and other </text>
+		<text transform="matrix(1 0 0 1 680.2571 799.1904)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">metabolites of mucosal </text>
+		<a xlink:href="/ColonIschaemia.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 680.2571 824.3887)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="21">Ischaemia</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" stroke-width="1.1484" x1="712.436" y1="340.785" x2="712.436" y2="539.823"/>
+				<path fill="#010101" d="M712.436,550.22c-1.814-4.893-4.91-10.962-8.189-14.724l8.189,2.964l8.191-2.964
+					C717.348,539.258,714.25,545.328,712.436,550.22z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" x1="707.573" y1="642.35" x2="707.573" y2="734.759"/>
+				<path fill="#010101" d="M707.573,743.812c-1.582-4.26-4.276-9.545-7.133-12.819l7.133,2.58l7.131-2.58
+					C711.848,734.267,709.153,739.553,707.573,743.812z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" stroke-width="1.1318" x1="660.802" y1="777.039" x2="527.623" y2="823.272"/>
+				<path fill="#010101" d="M517.944,826.633c3.969-3.271,8.617-8.117,11.063-12.386l-0.111,8.583l5.406,6.669
+					C529.737,827.663,523.087,826.74,517.944,826.633z"/>
+			</g>
+		</g>
+		<rect x="351.312" y="694.726" fill="none" width="198.736" height="98.769"/>
+		<text transform="matrix(1 0 0 1 351.3108 709.6357)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Sympathetic nervous </text>
+		<text transform="matrix(1 0 0 1 351.3108 734.833)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">system Renin-</text>
+		<text transform="matrix(1 0 0 1 351.3108 760.0352)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">angiotensin axis</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" stroke-width="0.8455" x1="299.675" y1="1047.052" x2="301.303" y2="973.152"/>
+				<path fill="#010101" d="M301.471,965.499c1.259,3.632,3.438,8.148,5.79,10.971l-5.979-2.313l-6.076,2.048
+					C297.678,973.49,300.057,969.071,301.471,965.499z"/>
+			</g>
+		</g>
+		<rect x="646.212" y="219.576" fill="none" stroke="#010101" width="143.668" height="107.751"/>
+		<rect x="515.264" y="556.673" fill="none" stroke="#010101" stroke-width="0.8777" width="386.481" height="77.817"/>
+		<rect x="674.274" y="751.597" fill="none" stroke="#010101" width="219.99" height="76.672"/>
+		<rect x="424.535" y="834.501" fill="none" stroke="#010101" width="171.605" height="64.065"/>
+		<rect x="346.073" y="688.743" fill="none" stroke="#010101" stroke-width="0.8554" width="203.977" height="76.529"/>
+		<rect x="429.112" y="930.599" fill="none" width="153.303" height="25.175"/>
+		<text transform="matrix(1 0 0 1 429.1111 945.5078)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Venoconstricion</text>
+		<rect x="423.391" y="916.868" fill="none" stroke="#010101" stroke-width="0.8238" width="171.604" height="43.477"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" stroke-width="0.8238" x1="662.302" y1="783.026" x2="601.311" y2="922.274"/>
+				<path fill="#010101" d="M598.321,929.104c0.215-3.736-0.074-8.615-1.146-12.031l4.528,4.305l6.232,0.41
+					C604.701,923.315,600.919,926.412,598.321,929.104z"/>
+			</g>
+		</g>
+		<rect x="240.273" y="849.376" fill="none" width="170.404" height="48.049"/>
+		<text transform="matrix(1 0 0 1 240.2727 864.2842)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Arteriolar smooth </text>
+		<text transform="matrix(1 0 0 1 240.2727 889.4854)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">muscle contriction</text>
+		<rect x="243.649" y="929.46" fill="none" width="153.299" height="25.163"/>
+		<text transform="matrix(1 0 0 1 243.6477 944.3701)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Venodilatation</text>
+		<rect x="239.073" y="915.728" fill="none" stroke="#010101" stroke-width="0.8238" width="171.604" height="43.476"/>
+		<rect x="237.928" y="834.501" fill="none" stroke="#010101" stroke-width="1.0132" width="176.184" height="64.065"/>
+		<rect x="238.489" y="1069.688" fill="none" width="171.606" height="22.875"/>
+		<text transform="matrix(1 0 0 1 238.488 1084.6006)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Vasopressin (ADH)</text>
+		<rect x="230.484" y="1058.249" fill="none" stroke="#010101" stroke-width="0.517" width="179.615" height="38.319"/>
+		<rect x="86.12" y="162.531" fill="none" width="463.929" height="151.697"/>
+		<text transform="matrix(1 0 0 1 86.1199 188.0898)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="36">Mesenteric perfusion (</text>
+		<text transform="matrix(1 0 0 1 429.1238 188.0898)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="36">10 to 35 </text>
+		<text transform="matrix(1 0 0 1 86.1199 231.29)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="36">% of cardiac output) -Physiol</text>
+		<text transform="matrix(1 0 0 1 514.9436 231.29)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="36">-</text>
+		<text transform="matrix(1 0 0 1 86.1199 274.4912)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="36">ogy</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" x1="715.427" y1="153.354" x2="715.427" y2="198.25"/>
+				<path fill="#010101" d="M715.427,207.302c-1.58-4.26-4.277-9.544-7.131-12.82l7.131,2.58l7.135-2.58
+					C719.705,197.757,717.007,203.042,715.427,207.302z"/>
+			</g>
+		</g>
+		<rect x="517.884" y="578.372" fill="none" width="380.498" height="53.875"/>
+		<text transform="matrix(1 0 0 1 517.8831 587.9336)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">Intestines can compensate for 75 % acute reduction in mesenteric </text>
+		<text transform="matrix(1 0 0 1 517.8831 604.0967)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">blood flow for up to 12 hours without substantial injury, in part </text>
+		<text transform="matrix(1 0 0 1 517.8831 620.2588)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">because of increased oxygen extraction</text>
+		<rect x="126.827" y="504.295" fill="none" width="249.173" height="14.59"/>
+		<text transform="matrix(1 0 0 1 126.8259 513.8564)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">Collateral circulation opens immediately</text>
+		<rect x="127.949" y="573.883" fill="none" width="203.154" height="106.629"/>
+		<text transform="matrix(1 0 0 1 127.9485 583.4453)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">Progressive vasoconstriction </text>
+		<text transform="matrix(1 0 0 1 127.9485 599.6084)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">develops in the obstructed bed, </text>
+		<text transform="matrix(1 0 0 1 127.9485 615.7705)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">increasing its pressure and thereby </text>
+		<text transform="matrix(1 0 0 1 127.9485 631.9346)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">reducing collateral flow.</text>
+		<rect x="25.812" y="689.49" fill="none" width="243.563" height="66.222"/>
+		<a xlink:href="/ColonIschaemia.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 25.8108 699.0537)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="13.4688">Ischaemia</text>
+		<text transform="matrix(1 0 0 1 81.988 699.0537)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688"> may persist after restoration so </text>
+		<text transform="matrix(1 0 0 1 25.8108 715.2158)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">therapeutic infusion of papaverine (a </text>
+		<text transform="matrix(1 0 0 1 25.8108 731.3779)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">vasodilator) during </text>
+		<a xlink:href="/MiscBleedAngiography.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 135.1619 731.3779)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="13.4688">Angiography</text>
+		<text transform="matrix(1 0 0 1 208.4182 731.3779)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688"> often </text>
+		<text transform="matrix(1 0 0 1 25.8108 747.54)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">given</text>
+		<rect x="25.812" y="542.456" fill="none" width="112.239" height="19.08"/>
+		<text transform="matrix(1 0 0 1 25.8108 552.0166)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">After several hours</text>
+		<rect x="124.21" y="500.554" fill="none" stroke="#010101" width="230.094" height="19.455"/>
+		<rect x="125.333" y="570.143" fill="none" stroke="#010101" width="197.917" height="67.719"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" stroke-width="0.9354" x1="227.844" y1="523.374" x2="227.844" y2="554.803"/>
+				<path fill="#010101" d="M227.844,563.271c-1.479-3.985-4.001-8.93-6.672-11.992l6.672,2.414l6.672-2.414
+					C231.846,554.341,229.323,559.284,227.844,563.271z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" x1="493.192" y1="573.097" x2="371.518" y2="531.063"/>
+				<path fill="#010101" d="M362.963,528.108c4.542-0.103,10.419-0.927,14.445-2.557l-4.768,5.898l0.109,7.584
+					C370.588,535.268,366.472,530.991,362.963,528.108z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" stroke-width="0.9354" x1="260.394" y1="650.207" x2="298.557" y2="775.917"/>
+				<path fill="#010101" d="M301.017,784.019c-2.57-3.382-6.422-7.381-9.866-9.535l7.085,0.37l5.685-4.247
+					C302.252,774.314,301.275,779.777,301.017,784.019z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" stroke-width="0.7592" x1="371.512" y1="677.144" x2="334.473" y2="652.452"/>
+				<path fill="#010101" d="M328.754,648.64c3.356,0.797,7.832,1.317,11.104,0.895l-4.635,3.419l-1.374,5.595
+					C332.983,655.362,330.781,651.431,328.754,648.64z"/>
+			</g>
+		</g>
+		<rect x="527.623" y="349.686" fill="none" width="178.748" height="161.996"/>
+		<text transform="matrix(1 0 0 1 527.6233 359.2471)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">Early ischaemic damage is due </text>
+		<text transform="matrix(1 0 0 1 527.6233 375.4102)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">to reperfusion injury -It is </text>
+		<text transform="matrix(1 0 0 1 527.6233 391.5713)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">initiated by an increased </text>
+		<text transform="matrix(1 0 0 1 527.6233 407.7363)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">release of oxygen free radicals, </text>
+		<text transform="matrix(1 0 0 1 527.6233 423.8984)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">other toxic byproducts of </text>
+		<text transform="matrix(1 0 0 1 527.6233 440.0596)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">ischemic injury, and neutrophil </text>
+		<text transform="matrix(1 0 0 1 527.6233 456.2236)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">activation</text>
+		<text transform="matrix(1 0 0 1 527.6233 488.5479)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">Hypoxia is main mechanism if </text>
+		<text transform="matrix(1 0 0 1 527.6233 504.71)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="13.4688">longer ischaemic time</text>
+	</g>
+	
+</a>
+</svg>

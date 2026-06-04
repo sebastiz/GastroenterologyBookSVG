@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<text transform="matrix(0.9639 0 0 1 169.4897 80.3428)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14"> Acromegaly</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="6.0524"> </tspan><tspan x="1.283" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">Screening - CBSG <a xlink:href="/ColonPolyp.php" xlink:show="new" style="fill:orange"> Polyp</a> guidelines</tspan><tspan x="0" y="33.663" font-family="'MyriadPro-Regular'" font-size="12.1047"> </tspan><tspan x="2.566" y="33.663" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Hypercalcaemia</tspan><tspan x="0" y="43.263" font-family="'MyriadPro-Regular'" font-size="6.0524"> </tspan><tspan x="1.283" y="43.263" font-family="'MyriadPro-Regular'" font-size="8">Vomiting and anorexia</tspan><tspan x="0" y="52.863" font-family="'MyriadPro-Regular'" font-size="8"> <a xlink:href="/ColonConstipation.php" xlink:show="new" style="fill:orange"> Constipation</a></tspan><tspan x="0" y="62.463" font-family="'MyriadPro-Regular'" font-size="8"> Pancreatitis</tspan><tspan x="0" y="120.565" font-family="'MyriadPro-Regular'" font-size="12.1047"> </tspan></text>
+<text transform="matrix(0.9639 0 0 1 394.1851 94.9697)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Autoimmune thyroiditis</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8"> Associations</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8"> PA</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8"> PCB</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8"> CAH</tspan><tspan x="0" y="62.463" font-family="'MyriadPro-Regular'" font-size="12.1047"> </tspan><tspan x="2.566" y="62.463" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Medullary CA</tspan><tspan x="0" y="72.063" font-family="'MyriadPro-Regular'" font-size="8"> Diarrhoea can be severe</tspan><tspan x="0" y="103.389" font-family="'MyriadPro-Regular'" font-size="12.1047"> </tspan><tspan x="2.566" y="103.389" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Thyrotoxicosis</tspan><tspan x="0" y="112.988" font-family="'MyriadPro-Regular'" font-size="8"> N+V+abdominal pain</tspan><tspan x="0" y="122.588" font-family="'MyriadPro-Regular'" font-size="8"> Diarrhoea</tspan><tspan x="0" y="132.188" font-family="'MyriadPro-Regular'" font-size="8"> Relative hepatic <a xlink:href="/ColonIschaemia.php" xlink:show="new" style="fill:orange"> Ischaemia</a> - ALTBilirubin increase</tspan></text>
+<text transform="matrix(0.9639 0 0 1 228.8853 361.7783)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Gastroparesis</tspan><tspan x="0" y="7.263" font-family="'MyriadPro-Regular'" font-size="6.0524"> Causes in DM:  Pylorospasm</tspan><tspan x="0" y="14.525" font-family="'MyriadPro-Regular'" font-size="6.0524"> Decrease frequency and amplitude</tspan><tspan x="0" y="21.788" font-family="'MyriadPro-Regular'" font-size="6.0524"> Fundic and antral contractions</tspan><tspan x="0" y="53.114" font-family="'MyriadPro-Regular'" font-size="14"> </tspan><tspan x="2.968" y="53.114" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Diarrhoea</tspan><tspan x="0" y="60.377" font-family="'MyriadPro-Regular'" font-size="6.0524"> - Metformin</tspan><tspan x="0" y="67.64" font-family="'MyriadPro-Regular'" font-size="6.0524"> - <a xlink:href="/SBBacterialOvergrowth2.php" xlink:show="new" style="fill:orange">Bacterial Overgrowth</a></tspan><tspan x="0" y="74.902" font-family="'MyriadPro-Regular'" font-size="6.0524"> - <a xlink:href="/SBCoeliac.php" xlink:show="new" style="fill:orange">Coeliac</a> disease</tspan><tspan x="0" y="82.165" font-family="'MyriadPro-Regular'" font-size="6.0524"> - Dietetic foods (sorbitol)</tspan><tspan x="0" y="89.429" font-family="'MyriadPro-Regular'" font-size="6.0524"> - Pancreatic exocrine deficiency</tspan><tspan x="0" y="96.691" font-family="'MyriadPro-Regular'" font-size="6.0524"> - Bile acid malabsorption</tspan><tspan x="0" y="103.954" font-family="'MyriadPro-Regular'" font-size="6.0524"> - Abnormal colonic motility</tspan><tspan x="0" y="111.217" font-family="'MyriadPro-Regular'" font-size="6.0524"> - Altered intestinal secretions</tspan><tspan x="0" y="118.479" font-family="'MyriadPro-Regular'" font-size="6.0524"> - Anorectal dysfunction</tspan></text>
+<line fill="none" stroke="#000000" stroke-width="0.5" x1="179.295" y1="392.039" x2="225.968" y2="368.334"/>
+<line fill="none" stroke="#000000" stroke-width="0.5" x1="180.754" y1="393.553" x2="224.996" y2="420.283"/>
+<text transform="matrix(0.9639 0 0 1 325.6343 373.0293)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="14"> </tspan><tspan x="2.968" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Hypoglycaemia</tspan><tspan x="0" y="7.263" font-family="'MyriadPro-Regular'" font-size="6.0524"> Whipple&apos;s triad</tspan><tspan x="0" y="14.525" font-family="'MyriadPro-Regular'" font-size="6.0524"> A) Get symptoms when glucose is low</tspan><tspan x="0" y="21.789" font-family="'MyriadPro-Regular'" font-size="6.0524"> B) Symptoms resolve with increase in glucose</tspan><tspan x="0" y="29.052" font-family="'MyriadPro-Regular'" font-size="6.0524"> C) Glucose definitely low</tspan><tspan x="0" y="43.577" font-family="'MyriadPro-Regular'" font-size="6.0524"> Causes</tspan><tspan x="0" y="50.84" font-family="'MyriadPro-Regular'" font-size="6.0524"> Exogenous</tspan><tspan x="0" y="58.103" font-family="'MyriadPro-Regular'" font-size="6.0524"> Pancreas</tspan><tspan x="0" y="65.365" font-family="'MyriadPro-Regular'" font-size="6.0524"> Liver</tspan><tspan x="0" y="72.629" font-family="'MyriadPro-Regular'" font-size="6.0524"> Addison&apos;s</tspan><tspan x="0" y="79.892" font-family="'MyriadPro-Regular'" font-size="6.0524"> <a xlink:href="/PancreasIsletCellCaInsulinoma.php" xlink:show="new" style="fill:orange">Insulinoma</a></tspan><tspan x="0" y="87.154" font-family="'MyriadPro-Regular'" font-size="6.0524"> Neoplasms</tspan></text>
+<rect x="237.154" y="15.002" fill="none" width="237.099" height="27.74"/>
+<text transform="matrix(0.9639 0 0 1 237.1543 32.1909)" font-family="'MyriadPro-BoldIt'" font-size="24.2094">Endocrine and The Gut</text>
+<path fill="#FFFFFF" stroke="#000000" d="M321.023,81.068c-34.217,28.595,35.533,36.554,35.147,15.487
+	c-0.086-4.688-12.253-12.053-17.53-15.708"/>
+<path fill="#FFFFFF" stroke="#000000" d="M352.667,146.502c0.969-4.158-1.344-9.693-3.307-13.536
+	c-19.712,5.042-14.096,30.131-11.422,41.112c13.442-3.027,15.999-13.066,18.793-21.112c-6.079,26.528,26.486,12.003,18.807-9.798
+	c-1.832-5.202-2.769-8.788-8.439-12.918c0.002-0.002-1.281,0.012-1.218,0.045c-4.011,5.586-7.755,11.638-11.735,17.404
+	c-2.279,1.845,0.123-1.48-0.74-2.589"/>
+<g>
+	<path fill="#FFFFFF" stroke="#000000" d="M321.744,284.61c-6.493-12,5.053-51.287-14.635-49.608
+		c-38.984,3.326-10.521,111.236,20.731,73.085c10.558-12.89,4.771-20.454-7.555-24.486"/>
+	<path fill="#FFCC5F" stroke="#000000" d="M299.247,228.5c-0.241,3.771-5.17,5.687-0.765,9.776c0.34-0.057,1.714,0.284,1.888,0.38
+		c21.8-5.275,7.029-5.624-2.514-9.659"/>
+</g>
+<path fill="none" stroke="#000000" d="M417.773,248.8c-10.497,2.939-73.923,18.318-70.275,33.571
+	c3.472,14.516,56.549,0.573,67.256-0.686c10.431-1.227,20.401-2.735,30.965-2.761"/>
+<line fill="none" stroke="#000000" x1="287.878" y1="75.803" x2="311.214" y2="89.926"/>
+<ellipse fill="none" stroke="#000000" cx="330.009" cy="139.353" rx="2.188" ry="3.026"/>
+<ellipse fill="none" stroke="#000000" cx="330.252" cy="179.198" rx="2.188" ry="3.026"/>
+<ellipse fill="none" stroke="#000000" cx="330.252" cy="130.779" rx="2.188" ry="3.026"/>
+<ellipse fill="none" stroke="#000000" cx="330.739" cy="169.111" rx="2.188" ry="3.026"/>
+<ellipse fill="none" stroke="#000000" cx="330.739" cy="159.528" rx="2.188" ry="3.026"/>
+<ellipse fill="none" stroke="#000000" cx="330.252" cy="149.945" rx="2.188" ry="3.026"/>
+<line fill="none" stroke="#000000" x1="324.661" y1="140.362" x2="268.333" y2="127.753"/>
+<line fill="none" stroke="#000000" x1="372.792" y1="139.857" x2="389.322" y2="95.474"/>
+<line fill="none" stroke="#000000" x1="373.765" y1="143.893" x2="394.67" y2="143.388"/>
+<line fill="none" stroke="#000000" x1="375.223" y1="148.432" x2="392.726" y2="174.659"/>
+<line fill="none" stroke="#000000" x1="281.693" y1="223.041" x2="292.574" y2="230.101"/>
+<line fill="none" stroke="#000000" x1="257.083" y1="272" x2="263.89" y2="293.688"/>
+<line fill="none" stroke="#000000" x1="263.89" y1="293.688" x2="288.684" y2="289.653"/>
+<rect x="530.313" y="342.107" fill="none" width="118.688" height="30.893"/>
+<text transform="matrix(0.9639 0 0 1 530.3125 352.0469)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Acute pancreatitis</tspan><tspan x="0" y="7.264" font-family="'MyriadPro-Regular'" font-size="6.0524">Hypertriglycerides</tspan><tspan x="0" y="14.526" font-family="'MyriadPro-Regular'" font-size="6.0524">Hypercalcaemia</tspan></text>
+<line fill="none" stroke="#000000" x1="425.785" y1="287.636" x2="525.451" y2="345.637"/>
+<rect x="392.726" y="78.83" fill="none" stroke="#000000" width="163.607" height="151.309"/>
+<text transform="matrix(0.9639 0 0 1 91.2983 380.3955)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="12.1047"> </tspan><tspan x="2.566" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14"><a xlink:href="/NutritionDiabetes.php" xlink:show="new" style="fill:orange"> Diabetes</a></tspan><tspan x="0" y="7.263" font-family="'MyriadPro-Regular'" font-size="6.0524"> Autoimmune nephropathy</tspan><tspan x="0" y="14.525" font-family="'MyriadPro-Regular'" font-size="6.0524"> (Correlates with glycaemic control)</tspan></text>
+<rect x="83.033" y="341.098" fill="none" stroke="#000000" width="359.283" height="144.752"/>
+<rect x="147" y="214.333" fill="none" stroke="#000000" width="134.878" height="68.259"/>
+<rect x="524.479" y="337.667" fill="none" stroke="#000000" width="211.486" height="35.333"/>
+<rect x="167.627" y="61.681" fill="none" stroke="#000000" width="119.506" height="32.972"/>
+<rect x="167.627" y="96.987" fill="none" stroke="#000000" width="100.707" height="49.932"/>
+<rect x="151" y="217" fill="none" width="140.667" height="166.667"/>
+<text transform="matrix(0.9639 0 0 1 151 226.9399)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Addison&apos;s</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8"> Weight loss and vomiting</tspan><tspan x="0" y="40.926" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Phaeochromocytoma</tspan><tspan x="0" y="50.525" font-family="'MyriadPro-Regular'" font-size="8"> Weight loss and diarrhoea</tspan></text>
+<rect x="3.024" y="-0.736" fill="none" stroke="#1A171B" stroke-width="3" width="796.976" height="600.736"/>
+ 
+</g></svg>
+

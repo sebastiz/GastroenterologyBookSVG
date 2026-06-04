@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<text transform="matrix(1.0398 0 0 1 53.9019 43.9629)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14"> <a xlink:href="/BiliaryAIDSCholangiopathy.php" xlink:show="new" style="fill:orange">AIDS Cholangiopathy</a></tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12"> RUQP/fever/malaise</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12"> Very raised ALP with normal bilirubin</tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12"> On ERCP</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="12"> - Papillary stenosis</tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="12"> - Intrahepatic sclerosing cholangitis</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="12"> Causes</tspan><tspan x="0" y="100.8" font-family="'MyriadPro-Regular'" font-size="12"> -Cryptosporidium</tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="12"> Microsporidia</tspan><tspan x="0" y="129.6" font-family="'MyriadPro-Regular'" font-size="12"> CMV</tspan><tspan x="0" y="144" font-family="'MyriadPro-Regular'" font-size="12"> MAC</tspan><tspan x="0" y="158.4" font-family="'MyriadPro-Regular'" font-size="12"> Cyclospora</tspan><tspan x="0" y="172.8" font-family="'MyriadPro-Regular'" font-size="12"> NHL</tspan><tspan x="0" y="187.2" font-family="'MyriadPro-Regular'" font-size="12"> Kaposi&apos;s</tspan><tspan x="0" y="201.6" font-family="'MyriadPro-Regular'" font-size="12"> Diagnosed by brush duodenal mucosa</tspan></text>
+<g>
+	<path fill="none" stroke="#000000" stroke-width="0.5" d="M359.715,256.428c0.721,9.48,2.29,18.912,3.03,28.393
+		c0.254,3.262,0.163,6.598,0.811,9.834c0.486,2.433,1.644,4.748,2.757,7.051c0.084-0.5,0.085-0.991,0.044-1.492
+		c2.464,4.527,8.897,6.159,14.251,8.362c3.671,1.51,7.707,3.283,9.895,6.063c1.976,2.511,1.531,5.344-0.069,7.894
+		c-1.65,2.63-4.196,4.855-6.549,7.139c-1.172,1.138-2.896,2.583-2.794,4.129c0.067,1.02,0.858,1.879,0.701,2.933
+		c-0.287,1.926-2.374,3.666-3.957,5.084c-2.434,2.18-5.215,4.188-7.335,6.555c-1.291,1.441-2.388,3.227-0.505,4.659
+		c1.934,1.471,4.805,2.092,6.893,3.442c2.675,1.729,3.338,4.131,2.702,6.665c-0.882,3.514-3.374,6.735-5.5,9.892
+		c-1.218,1.808-4.043,5.02-2.781,7.161c1.075,1.824,5.112,1.799,7.304,2.031c3.198,0.341,6.95,0.838,8.727,3.113
+		c2.659,3.406,0.347,8.391-1.044,11.814c-1.917,4.718-4.865,9.471-5.612,14.406c-0.185,1.223-0.321,2.91,1.069,3.804
+		c1.423,0.916,3.686,0.516,5.29,0.16c3.184-0.704,6.175-1.938,9.052-3.151c3.814-1.609,7.52-3.36,11.229-5.101"/>
+	<path fill="none" stroke="#000000" stroke-width="0.5" d="M367.066,256.166c-3.268,6.802-6.73,14.203-2.758,21.277
+		c2.134,3.799,5.936,6.932,10.06,9.596c5.307,3.429,11.295,6.238,17.305,8.915c6.483,2.889,13.104,5.601,19.548,8.539
+		c5.407,2.467,10.86,5.079,15.432,8.387c3.02,2.187,5.975,4.92,6.455,8.156c0.425,2.854-1.37,5.464-3.84,7.547
+		c-3.217,2.713-7.421,4.737-11.601,6.518c-4.668,1.987-9.547,3.678-14.408,5.38c-4.128,1.445-8.32,2.863-12.192,4.676
+		c-2.685,1.256-5.357,2.773-6.937,4.876c-3.161,4.21-0.803,9.595,0.728,13.904c2.259,6.364,4.426,12.712,6.032,19.19
+		c0.804,3.236,1.488,6.495,2.464,9.707c0.69,2.274,1.503,4.653,3.204,6.639c0.446,0.521,1.669,1.005,2.33,1.381
+		c0.74,0.421,1.495,0.83,2.285,1.196c1.287,0.598,2.734,1.146,4.275,1.205c3.429,0.132,5.507-2.388,6.865-4.384
+		c1.18-1.734,2.321-3.619,3.095-5.479c0.797-1.917,1.425-4.216-0.169-6.008c-1.249-1.405-3.399-2.146-4.986-3.299
+		c-2.016-1.464-2.546-3.359-2.034-5.392c0.858-3.412,3.708-6.567,6.517-9.249c3.446-3.292,7.566-6.365,12.325-8.589
+		c3.102-1.449,7.149-2.85,10.843-1.864c3.066,0.817,4.893,3.049,6.548,5c6.41-1.807,15.706-3.471,21.314,0.417
+		c-0.253,0.239-0.482,0.198-0.667-0.077c3.971-1.312,7.947-2.17,12.335-1.706c6.518,0.688,12,3.703,17.173,6.533
+		c6.336-0.469,12.713-1.005,19.089-0.939c3.983,0.04,8.889,0.165,12.195,2.073c2.66,1.535,2.984,4.007,2.445,6.333
+		c-0.755,3.254-2.705,6.337-4.45,9.345c-0.046-0.134-0.034-0.265,0.039-0.395c1.561,0.637,3.535,1.299,4.567,2.438
+		c0.916,1.011,0.444,2.089-0.236,3.093c-0.931,1.375-2.138,2.641-2.713,4.14c-0.601,1.562-0.347,3.117,0.506,4.597
+		c1.594,2.764,4.453,4.935,2.97,8.119c-0.619,1.329-1.615,2.541-2.176,3.889c-0.519,1.245-0.572,2.503-0.503,3.797"/>
+	<path fill="none" stroke="#000000" stroke-width="0.5" d="M407.672,407.791c1.128,1.694,2.468,3.086,5.192,3.234
+		c4.17,0.226,8.606-1.597,12.09-3.087c5.952-2.546,13.521-6.154,14.912-11.585c-0.127,0.161-0.077,0.304,0.151,0.428
+		c1.501-0.308,2.802-0.77,4.231-1.205c1.36-0.415,2.813-0.573,4.25-0.765c2.003-0.267,4.015-0.541,5.98-0.935
+		c-0.047-0.597,1.756-1.053,2.173-1.23c1.123-0.477,2.445-0.949,3.371-1.645c-2.153-1.192,1.26-3.938,2.214-4.962
+		c-0.128,1.133,0.908,1.701,2.188,2.146c3.364,1.17,7.367,1.537,11.011,1.836c6.663,0.545,14.366,0.894,19.748-2.578
+		c-0.373,1.454,1.079,2.022,2.552,2.681c1.789,0.8,3.359,1.841,5.034,2.765c-2.862-0.464-1.79,3.234-1.515,4.313
+		c0.69,2.692,1.994,5.203,4.807,7.023c-0.002-0.169-0.101-0.284-0.297-0.345c-0.202,2.291,0.341,4.178,2.833,5.683
+		c2.354,1.421,5.306,2.102,8.175,2.695c-0.174-0.05-0.349-0.046-0.524,0.01c0.186,1.901,2.86,3.156,4.49,4.427"/>
+	<g>
+		<path fill="none" stroke="#000000" stroke-width="0.5" d="M331.011,341.014c-0.101-0.744-0.477-1.41-0.726-2.131
+			c-0.556-1.606-1.034-3.199-1.726-4.778c-1.659-3.784-3.549-7.39-4.464-11.347c-0.068,0.136-0.12,0.275-0.155,0.418
+			c-0.116-0.97-1.862-10.245,0.45-10.216c1.383,0.017,2.593,2.77,2.974,3.454c1.571,2.814,2.714,5.767,3.771,8.708
+			c1.537,4.278,2.813,8.607,4.095,12.932c-1.293,0.138-1.07-0.71-0.784-1.371c0.972-2.242,2.846-4.351,4.416-6.374
+			c1.643-2.117,3.427-4.191,4.911-6.374c0.422-0.621,1.123-1.396,0.459-2.016c-0.578-0.54-1.169-0.76-1.527-1.475
+			c-0.553-1.108-0.649-2.353-0.84-3.517c-0.287-1.763-0.65-3.472-1.422-5.154c0.007,0.057,0.014,0.114,0.02,0.172"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5" d="M348.863,321.373c0.278-1.442-0.161-3.272-0.923-4.601
+			c-1.031-1.796-2.443-3.066-2.228-5.089"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5" d="M354.114,311.684c-0.845,1.265-1.746,2.53-2.334,3.892
+			c-0.249,0.575-0.367,1.27-0.54,1.875c-0.185,0.643-0.634,1.441-0.627,2.089"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5" d="M360.415,314.564c-5.497,2.651-6.293,7.945-9.195,12.014
+			c-1.914,2.684-4.492,5.012-6.773,7.514c-2.188,2.4-3.696,4.991-5.034,7.707"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5" d="M352.014,313.778c-0.023-0.504-0.123-1.145-0.025-1.64
+			c0.084-0.427,0.455-0.744,0.436-1.197c1.729,0.121,2.661-0.171,3.333-1.405c0.82-1.507,1.581-2.826,2.908-4.138"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5" d="M353.414,310.374c-12.175-7.807-29.388-7.178-44.325-4.688
+			c6.246,34.199,14.786,70.564,41.524,21.186"/>
+	</g>
+	<path fill="none" stroke="#000000" stroke-width="0.5" d="M438.127,311.422c17.623-1.776,35.184-1.174,52.858-0.262"/>
+	<path fill="none" stroke="#000000" stroke-width="0.5" d="M438.827,315.612c17.979,0.947,35.611-2.443,53.559-1.31"/>
+	<path fill="none" stroke="#000000" stroke-width="0.5" d="M448.979,316.135c21.269,14.266,72.181,14.236,95.215,2.357"/>
+	<path fill="none" stroke="#000000" stroke-width="0.5" d="M449.329,310.112c35.923-22.52,61.316-4.277,94.164,8.38"/>
+</g>
+<rect x="571.053" y="293.685" fill="none" stroke="#000000" stroke-width="0.5" width="184.52" height="90.403"/>
+<line fill="none" stroke="#000000" stroke-width="0.5" x1="567.855" y1="316.441" x2="549.949" y2="317.057"/>
+<line fill="none" stroke="#000000" stroke-width="0.5" x1="438" y1="420" x2="460.415" y2="400.704"/>
+<rect x="388.347" y="422.605" fill="none" stroke="#000000" stroke-width="0.5" width="262.231" height="172.395"/>
+<rect x="154.435" y="400.178" fill="none" stroke="#000000" stroke-width="0.5" width="185.657" height="88.904"/>
+<line fill="none" stroke="#000000" stroke-width="0.5" x1="336.348" y1="396.398" x2="363.848" y2="381.637"/>
+<rect x="50.607" y="28.605" fill="none" stroke="#000000" stroke-width="0.5" width="224.986" height="228.092"/>
+<line fill="none" stroke="#000000" stroke-width="0.5" x1="277.512" y1="266.622" x2="334.429" y2="309.061"/>
+<rect x="54.957" y="283.844" fill="none" stroke="#000000" stroke-width="0.5" width="212.043" height="82.156"/>
+<rect x="253.21" y="326.282" fill="none" stroke="#000000" stroke-width="0.5" width="4.477" height="11.686"/>
+<line fill="none" stroke="#000000" stroke-width="0.5" x1="266" y1="314.943" x2="319.08" y2="327.799"/>
+<line fill="none" stroke="#000000" stroke-width="0.5" x1="448.904" y1="216.188" x2="370.882" y2="266.007"/>
+<rect x="451.462" y="108.101" fill="none" stroke="#000000" stroke-width="0.5" width="271.538" height="161.899"/>
+<rect x="289.022" y="104.747" fill="none" stroke="#000000" stroke-width="0.5" width="134.94" height="122.706"/>
+<line fill="none" stroke="#000000" stroke-width="0.5" x1="331.871" y1="223.568" x2="334.429" y2="301.68"/>
+<rect x="157.102" y="403.587" fill="none" width="185.991" height="94.495"/>
+<text transform="matrix(1.0398 0 0 1 157.1016 413.5264)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14"> Enteritis: MCC</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12"> Cryptospordia (severe, most </tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="12">common) - swimming pools/lakes</tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12"> Microsporidia (&quot;Merant inclusions&quot;)</tspan><tspan x="0" y="57.601" font-family="'MyriadPro-Regular'" font-size="12"> Giardia</tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="12"> Viruses</tspan></text>
+<rect x="575.581" y="292.592" fill="none" width="152.993" height="73.495"/>
+<text transform="matrix(1.0398 0 0 1 575.5811 302.5313)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Pancreatitis</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12"> Causes:</tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="12"> Pentamidine, DDI, DDC</tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12"> CMV, HSV, LAC, TB> (needs </tspan><tspan x="0" y="57.601" font-family="'MyriadPro-Regular'" font-size="12">pancreatic biopsy - difficult)</tspan></text>
+<rect x="293.595" y="110.101" fill="none" width="122.994" height="114.393"/>
+<text transform="matrix(1.0367 0 0 1 293.5947 120.041)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14"> Hepatic conditions</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12"> Granulomatous hepa</tspan><tspan x="108.238" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">-</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">titis</tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12"> Micro/macro vesicular </tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="12">hepatosteatosis</tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="12"> Diffuse hepatocellular </tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="12">injury</tspan><tspan x="0" y="100.8" font-family="'MyriadPro-Regular'" font-size="12"> Sclerosing cholangitis</tspan></text>
+<rect x="391.091" y="425.509" fill="none" width="259.487" height="169.491"/>
+<text transform="matrix(1.0398 0 0 1 391.0908 435.4482)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="12"> </tspan><tspan x="2.544" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Colitis</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12"> <a xlink:href="/ColonShigella.php" xlink:show="new" style="fill:orange"> Shigella</a></tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="12"> <a xlink:href="/ColonSalmonella.php" xlink:show="new" style="fill:orange"> Salmonella</a></tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12"> <a xlink:href="/ColonCampylobacter.php" xlink:show="new" style="fill:orange"> Campylobacter</a></tspan><tspan x="0" y="57.601" font-family="'MyriadPro-Regular'" font-size="12"> C. diff.</tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="12"> CMV (in 40% in Wrights: only)</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="12"> Treat with </tspan><tspan x="0" y="100.801" font-family="'MyriadPro-Regular'" font-size="12">Valganciclovir/Adofavir/Phoscarnet/Ganciclovir</tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="12"> - Pathogen found in 50 to 85% of AIDS diarrhoea </tspan><tspan x="0" y="129.601" font-family="'MyriadPro-Regular'" font-size="12">regardless of CD-4</tspan><tspan x="0" y="144" font-family="'MyriadPro-Regular'" font-size="12"> - If <a xlink:href="/ColonShigella.php" xlink:show="new" style="fill:orange"> Shigella</a>, <a xlink:href="/ColonSalmonella.php" xlink:show="new" style="fill:orange"> Salmonella</a> or <a xlink:href="/ColonCampylobacter.php" xlink:show="new" style="fill:orange"> Campylobacter</a> nega</tspan><tspan x="233.454" y="144" font-family="'MyriadPro-Regular'" font-size="12">-</tspan><tspan x="0" y="158.4" font-family="'MyriadPro-Regular'" font-size="12">tive then for endoscopy.</tspan></text>
+<rect x="59.606" y="288.092" fill="none" width="208.49" height="70.497"/>
+<text transform="matrix(1.0398 0 0 1 59.6064 298.0322)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14"> Biliary peliosis hepatitis (BPH)</tspan><tspan x="0" y="14.399" font-family="'MyriadPro-Regular'" font-size="12"> Cause: Bartonella - multiple liver cysts</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12"> Treatment: Doxycycline/Erythromycin</tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12"> Clinical presentation: fever, weight loss,</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="12"> abdominal pain, reddish skin papules</tspan></text>
+<rect x="452.587" y="109.601" fill="none" width="290.986" height="163.492"/>
+<text transform="matrix(1.0398 0 0 1 452.5869 119.5405)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14"> Oesophageal ulceration</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12"> Viral: CMV/HSV (volcano crater ulcers)/EBV</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12"> Fungal: histoplasmosis, cryptococcus</tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12"> Bacterial: MAI, TB>, Nocardia, Actinomyces</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="12"> Tumours: NHL, Kaposi&apos;s, cancer, lymphoma</tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="12"> Drugs: HAART</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="12"> Idiopathic</tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="12"> With oesophageal problems give empirical candida </tspan><tspan x="0" y="129.6" font-family="'MyriadPro-Regular'" font-size="12">treatment</tspan><tspan x="0" y="144" font-family="'MyriadPro-Regular'" font-size="12"> If doesn&apos;t resolve quickly then for OGD</tspan></text>
+<rect x="347" y="13" fill="none" width="190" height="26"/>
+<text transform="matrix(1.0367 0 0 1 347 30.04)" font-family="'MyriadPro-BoldIt'" font-size="24">GI tract and AIDS</text>
+<rect x="0.111" y="0.135" fill="none" stroke="#1A171B" stroke-width="3" width="799.889" height="599.865"/>
+ 
+</g></svg>
+

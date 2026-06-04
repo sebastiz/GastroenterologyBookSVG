@@ -1,0 +1,491 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1406.9px" height="1917.622px" viewBox="0 0 1406.9 1917.622" enable-background="new 0 0 1406.9 1917.622"
+	 xml:space="preserve">
+<script  type="text/ecmascript">
+	<![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    
+		
+		
+		
+		
+		]]>
+</script>
+<g>
+	<g id="map-matrix" transform="matrix(1.5 0 0 1.5 0 0)">
+		<rect x="214.095" y="18.078" fill="none" width="543.974" height="75.753"/>
+		<a xlink:href="/ColonEcoli.php"  xlink:show="new">
+			
+				<text transform="matrix(0.6667 0 0 0.6667 214.0946 43.6377)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="54.0108">Ulcerativ</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 354.0985 43.6377)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="54.0108">E coli</text>
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 433.8381 43.6377)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="54.0108">tis- Histopathology</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 214.0946 64.2796)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">For a reliable diagnosis of ulcerativ</text>
+		<a xlink:href="/ColonEcoli.php"  xlink:show="new">
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 460.5842 64.2796)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="25.8068">E coli</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 497.8238 64.2796)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">tis multiple biopsies from five sites </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 214.0946 84.9209)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">around the colon (including the rectum) and the ileum should be obtained</text>
+		<rect x="227.22" y="552.784" fill="none" width="561.165" height="53.898"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 227.2196 567.6937)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5064">c) Inflammatory features</text>
+		<rect x="45.699" y="437.736" fill="none" width="555.013" height="116.592"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 45.6961 449.9502)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="25.8068">Epithelial cell abnormalities </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 45.6961 470.5908)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="25.8068">Paneth cell metaplasia</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 218.2027 470.5908)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">: Paneth cells (P) uncommon distal to the splenic </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 45.6961 491.2334)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">flexure so if present is called Paneth cell metaplasia- thought to be due to </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 45.6961 511.874)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">epithelial regeneration and repair</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 45.6961 532.5153)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="25.8068">Mucin depletion</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 170.7638 532.5153)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">: = reduction in number of goblet cells or depleted mucin </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 45.6961 553.1572)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">within cells</text>
+		<rect x="57.856" y="588.117" fill="none" width="757.389" height="85.984"/>
+		<text transform="matrix(0.6667 0 0 0.6667 57.854 600.3291)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="25.8068">Backwash ileitis</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 179.2899 600.3291)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">: =Ileal inflammation in UC- should be in continuity with colonic inflammation.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 57.854 620.9717)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">Histopath: Active inflammation in shortened and blunted villi and in lamina propria.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 57.854 641.6123)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">Focal, isolated ileal erosions, mucous gland metaplasia or patchy oedema with mild active inflammation </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 57.854 662.2529)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">are features suggestive of Crohn&apos;s disease</text>
+		<rect x="47.934" y="145.673" fill="none" width="128.688" height="67.862"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 47.9321 157.8877)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">Previous damage </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 47.9321 178.527)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">or destruction </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 47.9321 199.1696)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">(cryptolysis)</text>
+		<line fill="none" stroke="#1B181C" x1="78.352" y1="202.861" x2="137.602" y2="202.861"/>
+		<path fill="#1B181C" d="M146.654,202.861c-4.26,1.581-9.544,4.278-12.82,7.132l2.58-7.132l-2.58-7.132
+			C137.111,198.583,142.397,201.281,146.654,202.861z"/>
+		<rect x="520.712" y="224.324" fill="none" width="403.723" height="18.756"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 520.7104 236.5374)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="25.8068">Crypt branching</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 640.687 236.5374)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">: Need &gt;2 branched (bifurcated) crypts.</text>
+		<rect x="520.579" y="219.691" fill="none" stroke="#010101" width="403.855" height="23.388"/>
+		<rect x="51.206" y="263.503" fill="none" width="408.501" height="139.521"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 51.2039 275.7145)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="25.8068">Mucosal (crypt) distortion</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 244.8016 275.7145)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">: Irregularities in crypt size (ie </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 51.2039 296.3571)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">variable diameter), spacing, orientation (ie loss of paral</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 441.5256 296.3571)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 51.2039 316.999)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">lelism), or shape (including branching with a cystic </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 51.2039 337.6416)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">configuration)</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 51.2039 358.2809)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">In some studies this includes separation from the under</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 447.8055 358.2809)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 51.2039 378.9235)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">lying muscularis mucosae</text>
+		<rect x="48.667" y="257.766" fill="none" stroke="#010101" width="419.289" height="128.245"/>
+		<rect x="479.72" y="261.766" fill="none" width="443.07" height="124.801"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 479.7196 273.9789)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="25.8068">Mucosal (crypt) atrophy and crypt density</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 786.9618 273.9789)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">: a combination of </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 479.7196 294.6201)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">crypt depletion (thinned-out crypts, generally recognised by </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 479.7196 315.2627)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">a distance of more than one crypt diameter between crypts) </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 479.7196 335.9033)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">and an increase in the distance between the muscularis </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 479.7196 356.5446)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">mucosae and the base of the crypts.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 479.7196 377.1865)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">May be normal in caecum and distal rectum</text>
+		<rect x="472.07" y="257.945" fill="none" stroke="#010101" width="450.72" height="128.622"/>
+		<rect x="663.73" y="129.796" fill="none" width="259.188" height="26.286"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 663.73 144.7054)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5064">a) Architectural features</text>
+		<rect x="128.938" y="398.45" fill="none" width="709.066" height="18.633"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 128.9383 413.3584)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5064">b) Epithelial cell abnormalities are mucin depletion and Paneth cell metaplasia</text>
+		<path fill="#010101" d="M608.641,541.825c-5.901,1.152-9.121-2.882-10.781-8.083c-1.607-5.046,0.599-11.533,5.174-15.245
+			c0.348-0.283,0.315-7.298,0-7.5c-14.38-9.266-6.02-27.659-1.742-40.408c1.897-5.658,4.944-12.042,5.255-18.081
+			c0.26-5.011,0.051-9.949-0.336-14.947c0.012,1.583,0.025,3.163,0.036,4.747c0.001-0.604,0.003-1.206,0.005-1.809
+			c-0.013,0.919-0.023,1.837-0.034,2.753c1.71-10.865,15.13-7.911,19.234-0.421c-0.389-0.708,11.046-5.28,12.081-5.626
+			c4.842-1.624,9.958-2.236,15.042-2.289c9.646-0.099,18.738,3.675,25.702,10.243c1.484,1.401,2.712,3.051,3.927,4.68
+			c-0.202-0.267,5.832-4.341,6.341-4.671c4.535-2.949,9.642-4.921,14.818-6.396c9.671-2.755,20.077-2.173,29.266,1.872
+			c1.833,0.807,3.501,1.924,5.156,3.036c2.105,1.415,3.714,4.784,5.958,3.079c3.309-2.514,7.219-4.146,11.263-4.995
+			c8.349-1.755,13.414,3.877,14.62,11.592c0.488,3.126,1.505,2.296,4.445,3.105c2.46,0.678,4.659,1.95,6.741,3.381
+			c3.582,2.462,5.371,6.452,5.699,10.652c-0.003-2.454-0.005-4.909-0.009-7.367c-0.217,6.107-3.439,10.145-7.004,14.788
+			c-2.393,3.117-6.191,5.316-6.237,9.661c-0.026,2.525-0.052,5.049-0.009,7.574c0.083,4.855,3.461,9.434,4.258,14.242
+			c-0.009-2.133-0.018-4.268-0.027-6.402c-0.076,9.001-9.78,14.616-9.833,23.877c-0.009,1.846-0.184,3.805,0.033,5.643
+			c0.708,6.02,5.078,10.618,5.604,16.814c-0.003-2.456-0.008-4.911-0.01-7.367c-0.393,10.383-8.589,29.185-21.708,24.387
+			c0.757,0.277-0.854,7.186,0,7.5c12.628,4.619,19.982-12.29,21.547-22.125c0.453-2.859,0.225-5.917,0.198-8.796
+			c-0.069-6.738-4.879-11.493-5.633-17.913c0.005,2.329,0.013,4.659,0.02,6.988c0.115-8.712,9.758-14.467,9.835-23.704
+			c0.017-2.087,0.06-4.182-0.018-6.268c-0.173-4.831-3.335-9.165-4.247-13.863c0.009,2.133,0.018,4.268,0.027,6.402
+			c0.047-4.413,5.254-7.916,7.697-11.096c2.397-3.122,4.247-5.962,5.23-9.816c0.82-3.221,0.418-7.236,0.298-10.527
+			c-0.242-6.654-4.79-10.885-10.533-13.479c-1.957-0.885-4.116-1.283-6.204-1.702c0.152,0.032-0.775-5.277-0.881-5.704
+			c-0.826-3.297-3.06-5.785-6.014-7.299c-5.141-2.63-11.857,0.066-16.441,2.566c-1.415,0.774-2.707,1.757-3.987,2.73
+			c0.134-0.102-4.346-3.808-4.672-4.057c-3.69-2.822-8.143-4.461-12.594-5.596c-7.799-1.989-16.161-0.924-23.783,1.246
+			c-3.905,1.113-7.592,2.87-11.142,4.813c-1.749,0.957-3.383,2.106-5.007,3.253c-3.479,2.458-2.799,2.565-5.609-0.781
+			c-10.725-12.765-29.173-13.752-43.936-8.799c-3.624,1.216-7.013,3.027-10.26,5.018c1.628-0.997-7.478-6.322-8.172-6.556
+			c-7.021-2.38-11.085,3.75-11.099,9.729c-0.013,4.308,0.262,7.533-0.307,10.012c-1.529,6.66-4.13,13.11-6.246,19.596
+			c-3.52,10.788-5.417,21.21-5.223,32.523c0.124,7.354,2.217,13.73,8.631,17.861c0-2.501,0-4.999,0-7.5
+			c-8.161,6.622-10.977,41.564,5.605,38.327C609.166,549.222,608.225,541.907,608.641,541.825L608.641,541.825z"/>
+		<path fill="#010101" d="M628.958,549.325c9.324-3.583,9.092-10.031,8.819-18.576c-0.156-4.878-2.932-9.676-4.781-14.073
+			c-0.878-2.088-1.109-7.257-1.553-2.019c0.249-2.926,1.155-5.814,2.01-8.605c4.676-15.293,17.887-41.226,3.212-55.307
+			c0,2.501,0,4.999,0,7.5c12.745,9.39,24.585,24.945,42.198,18.305c2.182-0.824,4.159-2.156,6.104-3.414
+			c1.671-2.309,2.693-2.148,3.064,0.481c0.59,1.197,1.292,2.324,2.105,3.38c2.241,3.212,5.837,4.754,9.56,5.344
+			c7.715,1.225,16.19-3.153,23.142-5.882c0-2.5,0-4.999,0-7.5c-1.895,7.665-1.331,16.943,3.387,23.382
+			c7.178,9.798,23.219,14.808,34.445,10.043c0.681-0.29-0.529-7.412,0-7.5c-19.578,3.249-25.419,33.871-17.517,49.534
+			c0-2.501,0-5,0-7.5c-13.306,3.268-18.121,30.757-4.904,36.925c-0.909-0.424,1.004-7.032,0-7.5
+			c-2.322-1.083-3.902-2.382-5.34-4.503c-0.781-1.156-1.128-2.571-1.473-3.896c0.751,2.88-0.013,0.483,0.426-1.35
+			c1.368-5.703,5.525-10.758,11.288-12.174c0.156-0.038,0.299-6.906,0-7.5c-6.57-13.02,3.079-32.139,17.516-34.535
+			c0-2.501,0-4.999,0-7.5c-7.979,3.387-16.772,1.596-24.344-2.031c-3.927-1.882-7.314-4.697-10.102-8.011
+			c-1.314-1.563-2.22-3.389-3.018-5.25c-0.355-0.935-0.626-1.892-0.811-2.873c-0.061,1.889,0.087,1.801,0.441-0.259
+			c0.23-0.933-0.531-7.292,0-7.5c-6.967,2.734-13.969,5.854-21.572,5.983c-3.854,0.065-7.168-1.575-9.956-4.101
+			c-1.423-1.291-2.359-3.076-3.281-4.725c-0.372-2.63-1.395-2.79-3.065-0.482c-1.319,0.919-2.693,1.749-4.12,2.487
+			c-17.449,9.734-31.573-8.088-44.182-17.376c1.202,0.886-1.173,6.375,0,7.5c12.919,12.393-1.651,32.079-4.785,46.195
+			c-0.984,4.434-0.746,9.297-0.53,13.806c0.357,7.419,6.208,13.488,6.452,21.102c0.003-2.456,0.007-4.911,0.009-7.367
+			c-0.453,5.443-4.02,7.982-8.852,9.841C628.072,542.164,629.746,549.022,628.958,549.325L628.958,549.325z"/>
+		<rect x="741.054" y="514.746" fill="none" width="11.211" height="16.115"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 741.0542 528.1761)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="28.3799">P</text>
+		<rect x="758.57" y="537.867" fill="none" width="11.211" height="16.113"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 758.5698 551.2972)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="28.3799">P</text>
+		<rect x="769.779" y="460.103" fill="none" width="11.211" height="16.113"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 769.7782 473.5296)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="28.3799">P</text>
+		<rect x="764.876" y="497.232" fill="none" width="11.208" height="16.114"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 764.8759 510.6631)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="28.3799">P</text>
+		<rect x="734.048" y="546.273" fill="none" width="18.216" height="16.114"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 734.0477 559.7054)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="28.3799">M</text>
+		<ellipse fill="none" stroke="#010101" cx="531.419" cy="895.272" rx="9.553" ry="18.246"/>
+		<ellipse fill="#010101" stroke="#010101" cx="530.531" cy="903.166" rx="3.777" ry="8.247"/>
+		<path fill="#010101" d="M480.677,749.091c0.133-4.803,0.997-8.777,3.698-12.773c1.22-1.806,3.112-3.017,4.891-4.188
+			c0.012-0.007,3.126,7.413,3.342,7.971c4.207,10.895,6.008,22.582,7.113,34.147c0.999,10.438,1.128,20.936,1.921,31.387
+			c0.684,8.969,2.422,17.771,3.241,26.689c0.91,9.977,2.6,27.992,15.143,29.113c10.615,0.949,9.609-13.238,9.542-20.158
+			c-0.184-19.147-2.813-38.178-3.871-57.28c-1.051-18.947,1.458-43.604,21.396-52.057c11.452-4.857,25.115-2.615,36.75,0.186
+			c-0.517-0.124,0.62-7.349,0-7.5c-22.135-5.328-46.281-4.092-54.813,20.341c-5.995,17.164-4.109,37.918-2.712,55.719
+			c0.81,10.311,2.096,20.596,2.443,30.941c0.262,7.757,3.595,19.234-6.07,22.092c-13.573,4.013-16.461-17.802-17.553-26.385
+			c-2.458-19.303-3.74-38.549-5.193-57.975c-0.94-12.557-3.121-24.872-7.335-36.759c-0.965-2.719-2.155-5.348-3.345-7.97
+			c-0.323-0.717-5.645,5.305-5.995,5.827c-2.216,3.273-2.505,7.578-2.612,11.401C480.593,744.118,480.725,747.319,480.677,749.091
+			L480.677,749.091z"/>
+		<path fill="#010101" d="M434.237,910.707c7.64-38.906,55.911-1.672,72.866,9.561c5.418,3.591,10.88,7.374,16.841,10.026
+			c8.448,3.757,19.408,0.93,27.594-2.15c21.289-8.005,37.992-27.526,61.534-29.474c0.262-0.022-0.15-7.487,0-7.5
+			c-22.586,1.87-39.758,19.97-59.758,28.751c-8.369,3.673-19.771,6.508-28.676,3.159c-5.862-2.206-11.228-6.163-16.422-9.578
+			c-17.01-11.185-66.247-49.661-73.977-10.296C433.763,905.624,434.708,908.314,434.237,910.707L434.237,910.707z"/>
+		<path fill="#010101" d="M444.556,934.78c6.219-18.173,26.173-4.216,36.54,2.15c13.263,8.143,33.165,23.544,49.438,15.046
+			c1.069-0.559-0.979-6.987,0-7.5c-16.254,8.488-36.198-6.885-49.438-15.046c-10.357-6.383-30.326-20.31-36.54-2.15
+			C443.783,929.536,445.316,932.56,444.556,934.78L444.556,934.78z"/>
+		<path fill="#010101" d="M563.214,944.965c0.583-15.115,23.535-18.971,34.737-21.773c14.966-3.741,34.828-5.939,46.073-17.645
+			c1.276-1.328-1.221-6.229,0-7.5c-11.56,12.033-32.264,14.191-47.642,18.035c-11.219,2.805-32.612,6.785-33.188,21.646
+			C563.106,939.991,563.279,943.197,563.214,944.965L563.214,944.965z"/>
+		<ellipse fill="none" stroke="#010101" cx="576.128" cy="881.867" rx="9.555" ry="18.247"/>
+		<ellipse fill="#010101" stroke="#010101" cx="575.24" cy="889.762" rx="3.777" ry="8.245"/>
+		<ellipse fill="none" stroke="#010101" cx="478.115" cy="868.462" rx="9.552" ry="18.247"/>
+		<ellipse fill="#010101" stroke="#010101" cx="477.227" cy="876.358" rx="3.776" ry="8.245"/>
+		<ellipse fill="none" stroke="#010101" cx="510.785" cy="890.816" rx="9.553" ry="18.248"/>
+		<ellipse fill="#010101" stroke="#010101" cx="509.898" cy="898.711" rx="3.777" ry="8.247"/>
+		<ellipse fill="none" stroke="#010101" cx="553.436" cy="890.466" rx="9.553" ry="18.247"/>
+		<ellipse fill="#010101" stroke="#010101" cx="552.548" cy="898.36" rx="3.779" ry="8.245"/>
+		<ellipse fill="none" stroke="#010101" cx="500.47" cy="868.11" rx="9.553" ry="18.249"/>
+		<ellipse fill="#010101" stroke="#010101" cx="499.582" cy="876.004" rx="3.779" ry="8.245"/>
+		<ellipse fill="none" stroke="#010101" cx="536.579" cy="862.951" rx="9.553" ry="18.249"/>
+		<ellipse fill="#010101" stroke="#010101" cx="535.69" cy="870.847" rx="3.777" ry="8.247"/>
+		<rect x="164.052" y="687.112" fill="none" width="298.155" height="120.406"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 164.0529 699.3265)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="25.8068">Basal plasmacytosis:</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 320.8159 699.3265)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068"> defined either as </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 164.0529 719.9678)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">the presence of plasma cells around </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 164.0529 740.611)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">(deep 1/5th of the lamina propria) or </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 164.0529 761.249)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">below the crypts, alongside or penetrat</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 445.0464 761.249)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 164.0529 781.8942)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">ing the muscularis mucosae</text>
+		<rect x="46.285" y="835.219" fill="none" width="300.081" height="411.359"/>
+		<text transform="matrix(0.6667 0 0 0.6667 46.284 847.4326)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="25.8068">Lamina propria cellularity-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 46.284 888.7126)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">Overall increased cellularity not discrimi</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 331.2547 888.7126)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 46.284 909.3558)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">natory</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 46.284 950.6384)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">The distribution of the lamina propria </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 46.284 971.279)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">cellular inflammatory infiltrate has been </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 46.284 991.9196)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">divided into: </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 46.284 1012.5615)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">i) Focal (normal background cellularity </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 46.284 1033.2048)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">with areas of increased cellularity); </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 46.284 1053.8441)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">ii) Patchy (abnormal background cellular</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 335.7248 1053.8441)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 46.284 1074.4861)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">ity with variable intensity); </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 46.284 1095.1279)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">iii) Diffuse (abnormal background cell</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 323.6987 1095.1279)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 46.284 1115.7699)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">larity with an overall increase in density)- </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 46.284 1136.4092)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">can be superficial or transmucosal (latter </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 46.284 1157.0511)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">occurs in UC but also in quiescent/ </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 46.284 1177.6943)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">resolving disease</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 46.284 1218.9756)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">&gt;3 neutrophils outside capillaries may be </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 46.284 1239.6162)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">abnormal (non-specific)</text>
+		<ellipse fill="none" stroke="#010101" cx="624.735" cy="840.362" rx="8.788" ry="8.407"/>
+		<ellipse fill="#010101" stroke="#010101" cx="621.33" cy="843.42" rx="2.327" ry="1.71"/>
+		<ellipse fill="none" stroke="#010101" cx="633.873" cy="859.729" rx="8.788" ry="8.408"/>
+		<ellipse fill="#010101" stroke="#010101" cx="629.738" cy="863.291" rx="2.327" ry="1.712"/>
+		<ellipse fill="none" stroke="#010101" cx="633.873" cy="859.729" rx="8.788" ry="8.408"/>
+		<ellipse fill="#010101" stroke="#010101" cx="629.738" cy="863.291" rx="2.327" ry="1.712"/>
+		<ellipse fill="none" stroke="#010101" cx="633.873" cy="859.729" rx="8.788" ry="8.408"/>
+		<ellipse fill="#010101" stroke="#010101" cx="629.738" cy="863.291" rx="2.327" ry="1.712"/>
+		<ellipse fill="none" stroke="#010101" cx="633.873" cy="859.729" rx="8.788" ry="8.408"/>
+		<ellipse fill="#010101" stroke="#010101" cx="629.738" cy="863.291" rx="2.327" ry="1.712"/>
+		<ellipse fill="none" stroke="#010101" cx="613.238" cy="866.026" rx="8.79" ry="8.406"/>
+		<ellipse fill="#010101" stroke="#010101" cx="609.102" cy="869.588" rx="2.327" ry="1.709"/>
+		<ellipse fill="none" stroke="#010101" cx="600.212" cy="845.972" rx="8.788" ry="8.408"/>
+		<ellipse fill="#010101" stroke="#010101" cx="596.074" cy="849.535" rx="2.326" ry="1.71"/>
+		<rect x="654.75" y="697.136" fill="none" width="254.194" height="123.566"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 654.7495 709.3506)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="25.8068">Basal lymphoid aggregates</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 863.0464 709.3506)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">: </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 654.7495 729.9912)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">Nodular collections of lymphocytes </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 654.7495 750.6312)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">between the crypt base and mus</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 888.9709 750.6312)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 654.7495 771.2725)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">cularis mucosae,without germinal </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 654.7495 791.917)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">centres</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 654.7495 812.5576)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">&gt;2 = abnormal</text>
+		<rect x="669.462" y="852.621" fill="none" width="243.594" height="110.852"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 669.4618 864.835)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="25.8068">Stromal changes</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 797.2092 864.835)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">: diffuse thic</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 891.7626 864.835)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 669.4618 885.4782)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">ening of the muscularis mucosae </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 669.4618 906.1162)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">or a double muscularis mucosae </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 669.4618 926.7595)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">in longstanding active and </text>
+		<a xlink:href="/ColonEcoli.php"  xlink:show="new">
+			
+				<text transform="matrix(0.6667 0 0 0.6667 669.4618 947.4027)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">quiescent ulcerativ</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 804.6259 947.4027)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="25.8068">E coli</text>
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 841.8654 947.4027)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">tis</text>
+		<rect x="472.21" y="1057.246" fill="none" width="448.224" height="207.669"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 472.2105 1069.4587)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">Basal plasmacytosis (can disappear in treatment. Common in </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 472.2105 1090.1006)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">Crohn’s;rare in non-IBD)</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 472.2105 1110.74)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">Glandular abnormalities</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 472.2105 1131.3832)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">A heavy, diffuse transmucosal lamina propria cell increase is a </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 472.2105 1152.0251)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">good diagnostic feature in established active disease </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 472.2105 1172.667)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">Widespread mucosal or crypt architectural distortion, mucosal </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 472.2105 1193.3064)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">atrophy and a villous or irregular mucosal surface appear later </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 472.2105 1213.9482)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">during the evolution of the disease (4 weeks or more)</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 472.2105 1234.5889)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">Paneth cell metaplasia</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 472.2105 1255.2322)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">Mucin depletion correlates with active disease</text>
+		<rect x="485.483" y="998.426" fill="none" width="406.952" height="59.154"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 485.4826 1010.6384)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">Epithelial damage in association with neutrophils and </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 485.4826 1031.2803)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">basal plasmacytosis have been proposed as markers of </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 485.4826 1051.9197)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="25.8068">disease activity and the prediction of relapse</text>
+		<path fill="#010101" d="M474.123,1064.65c-1.596-6.465-5.591-14.983-12.685-8.479c-7.311,6.704-10.512,18.647-12.449,27.96
+			c-3.465,16.663-4.784,46.637,17.799,49.176c-0.221-0.025,0.335-7.462,0-7.5c-9.354-1.051-15.294-6.984-17.865-15.843
+			c-0.592-2.043-0.9-4.159-1.146-6.267c-0.126-1.078-0.024-6.66-0.213-0.531c0.059-1.908,0.253-3.806,0.474-5.702
+			c0.587-5.039,1.775-10.008,3.282-14.846c2.189-7.03,5.48-15.589,11.587-20.176c6.591-4.952,10.035,4.926,11.214,9.707
+			C473.546,1069.806,474.709,1067.019,474.123,1064.65L474.123,1064.65z"/>
+		<rect x="371.801" y="1072.771" fill="none" width="58.635" height="40.313"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 371.8003 1084.9822)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="25.8068">Early </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 371.8003 1105.624)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="25.8068">disease</text>
+		<path fill="#010101" d="M476.037,1227.353c-0.672,3.991-3.363,21.353-10.974,15.249c-7.648-6.137-10.278-20.307-12.382-29.19
+			c-3.557-15.003-5.667-30.928-2.988-46.221c1.851-10.57,6.863-22.435,18.699-24.234c0.428-0.064-0.315-7.452,0-7.5
+			c-13.553,2.06-17.808,16.783-19.35,28.484c-1.908,14.48-0.987,29.862,1.184,44.245c1.971,13.06,4.831,28.599,12.719,39.579
+			c7.976,11.102,12.123-7.161,13.091-12.911C476.447,1232.413,475.63,1229.772,476.037,1227.353L476.037,1227.353z"/>
+		<rect x="354.82" y="1178.913" fill="none" width="98.615" height="40.168"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 354.8211 1191.1267)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="25.8068">Established </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 354.8211 1211.7673)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="25.8068">disease</text>
+		<polygon fill="none" points="13.5,654.108 55.5,654.108 55.5,654.108 		"/>
+		<path fill="#1B181C" d="M167.164,122.072c-0.108-2.829,2.709-13.17,8.628-14.46c5.633-1.227,4.872,33.308,4.868,33.672
+			c-0.219,15.932,2.368,34.955-2.894,50.087c-4.239,12.195-9.236,22.347-9.158,35.499c0.009,1.692,0.143,3.264,0.504,4.938
+			c1.067,4.945,3.774-0.03,5.174-2.218c4.148-6.486,5.625-14.337,9.697-20.889c0.738-1.187,1.695-2.123,2.739-3.029
+			c1.784-1.549,2.54,1.521,3.324,2.805c2.245,3.684,3.536,7.991,4.848,12.066c2.374,7.375,3.906,16.851,10.887,21.351
+			c10.239,6.602,7.026-15.898,5.154-19.734c-3.456-7.08-7.243-13.612-10.358-20.911c-4.395-10.298-4.75-19.326-4.251-30.445
+			c0.261-5.822,0.206-11.657,0.171-17.482c-0.053-9.397-0.15-18.792,0.145-28.188c0.174-5.583-0.133-11.708,1.439-17.09
+			c3.208-10.981,16.068-3.173,21.928-0.261c9.781,4.862,16.767-0.66,25.867-3.626c15.765-5.136,6.303,35.976,4.548,41.769
+			c-5.172,17.068-12.708,33.063-13.686,51.143c-0.214,3.945-0.201,8.029-0.029,11.973c0.095,2.127,0.143,2.892,0.308,5.023
+			c0.283,3.663,0.706,2.47,2.739,0.84c2.87-2.302,4.098-6.625,5.22-9.948c1.101-3.269,2.065-6.531,3.538-9.659
+			c0.671-1.421,1.62-2.595,2.652-3.759c-0.006,0.006,0.123,6.122,0.276,0.546c-0.156,5.736-0.533,11.46-0.548,17.201
+			c-0.012,4.042-0.051,8.092,0.363,12.118c0.207,1.98,0.654,4.005,1.921,5.577c1.98,2.454,2.441-4.969,2.529-5.994
+			c0.492-5.753-0.03-11.544,0.474-17.299c0.228-2.606,0.834-5.146,2.511-7.191c1.407-1.719,8.097,11.04,9.12,12.856
+			c4.824,8.576,11.859,15.577,19.184,22.021c3.387,2.982,10.178,13.229,15.294,10.715c2.951-1.449,1.798-11.174,1.782-13.735
+			c-0.035-6.255-0.824-12.485-2.67-18.466c-3.318-10.748-12.553-17.426-20.57-24.56c-8.952-7.968-12.352-17.471-10.777-29.501
+			c1.122-8.556,3.003-16.717,3.006-25.387c0.003-6.744-2.458-23.054,6.242-24.95c2.924-0.637,7.531,2.61,10.145,3.706
+			c4.347,1.826,8.809,3.305,13.404,4.362c4.157,0.956,8.758,1.326,12.518-0.967c3.755-2.289,4.434-9.162,5.154-12.999
+			c0.454-2.424-0.451-5.095,0-7.5c-1.287,6.876-2.591,13.882-10.62,14.673c-7.192,0.708-15.174-2.85-21.649-5.569
+			c-6.126-2.574-10.34-5.54-13.701,1.969c-2.29,5.114-1.737,11.653-1.722,17.145c0.036,13.934-3.566,27.333-3.483,41.241
+			c0.034,6.297,0.161,12.652,2.036,18.714c2.335,7.553,9.732,12.863,15.444,17.76c6.406,5.493,11.614,11.352,14.577,19.362
+			c0.827,2.233,1.268,4.597,1.68,6.931c0.278,1.568,0.46,3.152,0.643,4.731c0.327,3.632,0.357,4.246,0.092,1.843
+			c-0.1,0.771-0.288,1.521-0.561,2.252c-2.022,6.424-11.037-4.184-12.725-5.993c-6.705-7.188-14.234-12.896-20.023-21.021
+			c-3.008-4.221-5.22-8.979-7.893-13.41c-2.372-3.939-3.745-5.499-5.601-0.76c-1.826,4.662-1.165,10.658-1.184,15.585
+			c-0.006,1.788-0.563,18.215-3.871,9.735c-2.253-5.777-0.622-13.367-0.458-19.395c0.09-3.273,0.106-6.567,0.016-9.84
+			c-0.045-1.589,0.53-4.996-1.344-2.886c-2.51,2.829-3.536,7.122-4.659,10.626c-1.035,3.233-2.117,6.359-3.842,9.296
+			c-0.781,1.329-1.889,2.302-3.072,3.251c-3.301,2.649-1.469-9.267-1.534-8.502c0.811-9.536,3.799-18.795,6.918-27.785
+			c5.41-15.595,11.049-30.724,11.26-47.446c0.094-7.5,2.367-24.061-5.801-27.897c-2.85-1.34-6.645,1.191-8.993,2.406
+			c-3.919,2.028-7.99,3.201-12.396,3.261c-9.788,0.138-16.98-11.24-26.822-5.941c-6.021,3.242-4.398,16.069-4.614,21.474
+			c-0.322,8.055-0.283,16.125-0.273,24.185c0.024,15.055-0.92,30.132-0.557,45.181c0.212,8.741,2.29,15.641,5.708,23.648
+			c3.243,7.6,7.801,14.493,10.939,22.079c0.375,0.965,0.618,1.962,0.727,2.992c-0.003-2.456-0.007-4.911-0.009-7.367
+			c-0.312,9.918-8.755,6.541-12.316,0.675c-5.22-8.605-6.092-19.383-10.794-28.317c-2.292-4.356-3.516-3.252-6.063,0.222
+			c-2.352,3.211-3.676,7.309-5.139,10.968c-1.564,3.915-3.175,7.758-5.454,11.321c-0.839,1.313-1.917,2.367-3.066,3.396
+			c-0.42,0.377-1.653-5.32-1.684-5.656c0.012,1.582,0.024,3.165,0.034,4.747c0.001-0.563,0.003-1.124,0.003-1.686
+			c-0.012,0.918-0.023,1.836-0.034,2.753c1.199-15.052,11.151-27.513,12.031-42.691c0.934-16.059,0.111-32.331,0.111-48.422
+			c0-6.945-0.157-13.875-0.682-20.802c-0.313-4.145,0.114-18.025-7.007-13.89c-7.673,4.455-6.253,20.313-5.955,28.068
+			C167.074,127.536,167.249,124.329,167.164,122.072L167.164,122.072z"/>
+		<path fill="#1B181C" d="M319.195,92.611c-0.09,12.2-1.432,24.362-1.419,36.579c0.012,12.096-0.548,25.964,5.421,36.888
+			c1.169,2.136,2.859,3.851,4.913,5.125c2.932,1.818,3.006,0.357,3.474-2.362c1.096-6.389,1.371-12.95,1.945-19.398
+			c0.438-4.897,0.938-31.938,10.011-30.049c-0.003-2.455-0.006-4.911-0.01-7.367c-2.077,33.165-2.452,66.81,0.189,99.957
+			c0.679,8.514,4.497,37.053,19.039,23.82c9.693-8.821,10.035-25.103,10.035-37.214c0-13.887-2.208-27.465-4.377-41.148
+			c-1.271-8.007-3.033-16.567-2.736-24.695c0.165-4.537,0.96-8.988,2.171-13.353c-0.143,0.516,6.674,7.095,7.413,8.007
+			c8.4,10.365,13.663,22.87,20.874,34.021c8.163,12.624,19.4,21.04,34.079,24.565c-0.498-0.12,0.435-6.683,0-7.5
+			c-13.032-24.477-31.962-45.426-43.34-70.823c0,2.501,0,5,0,7.5c15.176-7.104,31.623-4.072,44.156,6.786
+			c5.742,4.976,9.721,11.677,12.148,18.805c2.68,7.874,0.74,14.214-2.305,21.711c-9.504,23.392-29.656,51.949-10.029,76.146
+			c17.781,21.921,52.028,1.572,61.511-18.151c5.089-10.58,4.536-23.538,4.423-35.009c-0.169-17.041-3.542-33.939-8.139-50.293
+			c-3.565-12.701-8.202-25.169-14.029-37.007c0,2.5,0,4.999,0,7.5c7.533,4.211,15.074,8.601,23.865,9.242
+			c1.561,0.114,10.337-1.966,10.128-2.486c0.285,0.708,0.315,1.685,0.363,2.4c-0.504-7.18-0.083-1.893-0.202-0.033
+			c-0.695,10.647-1.768,21.178-1.737,31.861c0.016,5.451-0.949,18.866,6.926,19.334c10.37,0.617,9.538-14.943,9.521-21.577
+			c-0.014-4.535-0.263-9.042-0.624-13.56c-0.156-1.927-0.311-3.854-0.439-5.782c-0.292-4.332-0.348,2.272,0.096-1.092
+			c0.387-2.908,2.297-5.271,4.355-7.218c9.926-9.39,29.85-5.504,41.826-3.687c10.854,1.646,21.46,3.904,32.434,4.86
+			c5.478,0.477,10.977,0.64,16.477,0.693c2.823,0.027,5.648-0.06,8.469-0.144c1.841-1.03,2.815-0.975,2.923,0.162
+			c0.044-3.299,0.038-3.993-0.021-2.085c-0.305,8.842-0.591,17.665-0.389,26.515c0.134,5.796,0.211,12.627,3.229,17.762
+			c3.283,5.589,9.079,0.285,10.199-3.867c3.948-14.637-0.168-31.84-0.366-46.656c-0.018-1.386-0.049,1.147-0.049,1.345
+			c-0.012,1.71-0.012,3.42,0.012,5.13c0.154,11.235,3.542,23.871-0.229,34.749c-1.025,2.961-4.667,4.962-7.632,3.69
+			c-3.345-1.435-4.005-7.252-4.47-10.269c-1.426-9.267-0.159-18.706-0.172-28.031c-0.007-3.843,1.271-6.133-3.035-5.947
+			c-11.938,0.517-23.892-0.224-35.737-1.686c-17.195-2.122-34.146-7.474-51.62-4.911c-6.41,0.94-12.358,3.769-15.475,9.644
+			c-1.577,2.973-1.034,7.402-1.034,10.65c0,4.065,0.203,8.099,0.526,12.152c0.16,2.011,0.322,4.023,0.464,6.036
+			c0.021,0.327,0.049,5.379,0.173,1.877c-0.117,3.363-0.745,6.671-2.349,9.642c-1.776,3.289-6.456,5.25-9.811,3.297
+			c-3.771-2.198-3.87-9.254-4.064-12.911c-0.538-10.076,1.939-22,1.909-32.818c-0.007-1.705,0.007-3.412-0.115-5.115
+			c-0.249-3.543-1.729-1.465-4.346-0.339c-9.753,4.188-21.846-3.783-29.977-8.326c0.895,0.5-0.572,6.34,0,7.5
+			c7.882,16.01,13.467,33.087,17.469,50.451c4.014,17.413,7.229,36.745,1.398,54.106c-7.398,22.036-40.713,40.468-60.534,23.09
+			c-5.154-4.518-8.204-11.469-9.54-18.048c-1.545-7.605,4.479-18.16,7.605-24.77c6.132-12.966,13.971-25.317,14.059-40.068
+			c0.077-13.302-3.16-24.89-12.676-34.677c-11.364-11.688-28.701-15.014-43.635-8.951c-0.628,0.292-1.255,0.587-1.881,0.879
+			c-0.367,0.171-0.288,6.855,0,7.5c11.378,25.396,30.306,46.347,43.34,70.823c0-2.501,0-5,0-7.5
+			c-12.336-2.963-22.254-9.205-30.174-19.098c-7.139-8.913-11.906-19.554-17.771-29.289c-3.066-5.092-6.546-9.886-10.515-14.313
+			c-0.827-0.898-1.678-1.773-2.556-2.623c-2.383-2.379-1.815,0.372-2.301,2.448c-0.603,2.57-0.947,5.267-1.113,7.899
+			c-0.596,9.408-0.277,18.896,0.765,28.257c1.719,15.439,5.238,30.61,6.083,46.155c0.531,9.762-3.963,34.264-17.435,33.642
+			c-13.107-0.604-11.71-29.702-12.156-37.218c-1.477-25.009-1.061-50.095,0.505-75.089c0.045-0.723,0.288-7.303-0.01-7.366
+			c-8.094-1.685-8.889,19.174-9.383,23.644c-0.686,6.164-1.117,12.354-1.699,18.528c-0.229,2.434-0.508,4.859-0.874,7.275
+			c-0.456,2.985-0.501,3.839-3.474,2.363c-9.741-4.836-9.849-22.533-10.193-31.46c-0.46-11.947,1.253-23.902,1.342-35.848
+			C319.268,95.27,319.232,88.016,319.195,92.611L319.195,92.611z"/>
+		<path fill="#010101" d="M506.418,200.611c10.983,1.839,21.021,2.273,31.44-2.188c11.435-4.895,21.34-10.873,33.827-13.073
+			c12.702-2.238,25.021,1.019,36.797,5.595c11.776,4.576,23.35,12.137,36.206,7.454c0.852-0.312-0.756-7.226,0-7.5
+			c-12.059,4.392-22.867-1.974-33.906-6.528c-11.846-4.886-23.775-8.13-36.673-6.857c-12.099,1.196-23.384,6.618-33.953,12.278
+			c-10.783,5.776-22.035,5.278-33.737,3.318C506.768,193.171,505.955,200.533,506.418,200.611L506.418,200.611z"/>
+		<line fill="none" stroke="#010101" x1="513.608" y1="170.867" x2="513.608" y2="179.102"/>
+		<path fill="#010101" d="M513.608,176.41l5.405-3.286l0.122,0.185l-3.501,8.813c-0.673,3.07-1.35,6.141-2.027,9.211
+			c-0.673-3.07-1.35-6.141-2.025-9.211l-3.501-8.813l0.09-0.185L513.608,176.41z"/>
+		<rect x="41.429" y="831.232" fill="none" stroke="#010101" width="304.937" height="422.214"/>
+		<rect x="660.429" y="845.973" fill="none" stroke="#010101" width="248.513" height="112.609"/>
+		<rect x="644.022" y="687.112" fill="none" stroke="#010101" width="269.034" height="133.59"/>
+		<rect x="350.32" y="989.584" fill="none" stroke="#010101" width="570.114" height="275.332"/>
+		<rect x="158.429" y="685.612" fill="none" stroke="#010101" width="295.007" height="103.469"/>
+		<rect x="55.5" y="581.179" fill="none" stroke="#010101" width="746.931" height="88.402"/>
+	</g>
+	
+</g>
+</svg>

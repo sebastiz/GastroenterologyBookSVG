@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<rect x="202" y="148.5" fill="none" width="173" height="31"/>
+<text transform="matrix(1 0 0 1 202 157.02)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="12">Basic Ix:</tspan><tspan x="41.614" y="0" font-family="'MyriadPro-Regular'" font-size="12"> FBC/ LFT/ Ca/ B12/ folate/ </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">Fe status/ TFT/ <a xlink:href="/SBCoeliac.php" xlink:show="new" style="fill:orange">Coeliac</a> serology</tspan></text>
+<rect x="211" y="282.5" fill="none" width="129" height="24"/>
+<text transform="matrix(1 0 0 1 211 291.02)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="12">History sounds organic/ </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-BoldIt'" font-size="12">abnormal basic Ix</tspan></text>
+<rect x="452" y="146.534" fill="none" width="123" height="46.466"/>
+<text transform="matrix(1 0 0 1 452 155.0542)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="12">History sounds func</tspan><tspan x="101.399" y="0" font-family="'MyriadPro-BoldIt'" font-size="12">-</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-BoldIt'" font-size="12">tional  (&lt;45yrs old with </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-BoldIt'" font-size="12">normal basic IX= <a xlink:href="/COLONIBS.php" xlink:show="new" style="fill:orange"> IBS</a></tspan></text>
+<rect x="20" y="341.5" fill="none" width="155" height="112"/>
+<text transform="matrix(1 0 0 1 20 350.02)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="12">Malabsorption Symptoms: </tspan><tspan x="0" y="14.4" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="12">Small bowel:</tspan><tspan x="63.491" y="14.4" font-family="'MyriadPro-Regular'" font-size="12"> D2 Bx+ BaFT </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">Enteroscopy/ bacterial over</tspan><tspan x="137.074" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">-</tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">growth tests for more detail</tspan><tspan x="0" y="57.6" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="12">Pancreas: </tspan><tspan x="49.703" y="57.6" font-family="'MyriadPro-Regular'" font-size="12">CT pancreas+ faecal </tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="12">elastase for pancreatic assess</tspan><tspan x="144.874" y="72" font-family="'MyriadPro-Regular'" font-size="12">-</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="12">ment</tspan><tspan x="0" y="100.8" font-family="'MyriadPro-Regular'" font-size="12">ERCP or MRCP for more detail</tspan></text>
+<rect x="187" y="341.5" fill="none" width="169" height="40"/>
+<text transform="matrix(1 0 0 1 187 350.02)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="12">Colonic/ TI symptoms: </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">Flexi SIg if &lt; 45/ Colonoscopy if </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">&gt;45</tspan></text>
+<rect x="415" y="341.5" fill="none" width="144" height="88"/>
+<text transform="matrix(1 0 0 1 415 350.02)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="12">Difficult diarrhoea:</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">Consider 24-72hr stool </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">weight/ osmolality/ osmotic </tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">gap/ laxative screen</tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="12">Gut hormone screen</tspan></text>
+<g>
+	<g>
+		<g>
+			<path d="M109.001,320.153c1.089-2.587,2.817-4.557,4.761-5.776c1.945-1.239,4.08-1.854,6.263-2.198
+				c4.381-0.652,9.032-0.26,13.725,0.485c-4.367-2.263-8.932-4.252-14.07-5.172c5.083-3.464,11.271-5.687,17.512-7.402
+				c6.28-1.699,12.758-2.859,19.276-3.732c13.055-1.699,26.3-2.367,39.533-2.204c-6.601-0.53-13.228-0.781-19.861-0.851
+				c-6.634-0.06-13.279,0.091-19.925,0.548c-6.644,0.464-13.292,1.219-19.896,2.562c-3.301,0.676-6.59,1.504-9.838,2.586
+				c-3.245,1.086-6.46,2.423-9.521,4.25c1.907-5.408,5.116-10.614,8.665-15.475c-5.026,3.954-9.979,8.44-13.716,14.132
+				c-1.836,2.833-3.304,6.017-3.86,9.276C107.465,314.439,107.9,317.607,109.001,320.153z"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<g>
+			<path d="M429.721,320.153c1.101-2.547,1.536-5.715,0.952-8.97c-0.557-3.26-2.025-6.444-3.86-9.277
+				c-3.737-5.691-8.69-10.177-13.717-14.131c3.549,4.86,6.759,10.065,8.666,15.473c-3.062-1.828-6.276-3.165-9.521-4.25
+				c-3.248-1.083-6.537-1.911-9.838-2.587c-6.604-1.342-13.253-2.097-19.896-2.562c-6.646-0.457-13.291-0.608-19.925-0.548
+				c-6.634,0.069-13.261,0.32-19.861,0.851c13.233-0.163,26.479,0.505,39.533,2.204c6.52,0.873,12.996,2.033,19.277,3.732
+				c6.241,1.715,12.429,3.938,17.512,7.402c-5.139,0.921-9.704,2.911-14.071,5.175c4.692-0.746,9.345-1.139,13.726-0.486
+				c2.183,0.344,4.317,0.958,6.263,2.197C426.902,315.596,428.631,317.565,429.721,320.153z"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<g>
+			<polygon points="429.72,163.999 416.162,150.909 421.67,161.479 386.72,163.999 421.67,166.519 416.162,177.091 			"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<g>
+			<polygon points="271.501,266.5 284.591,241.593 274.021,251.711 271.501,187.5 268.981,251.711 258.409,241.593 			"/>
+		</g>
+	</g>
+</g>
+<rect x="11" y="326.5" fill="none" stroke="#000000" stroke-miterlimit="10" width="345" height="137"/>
+<rect x="386.22" y="326.5" fill="none" stroke="#000000" stroke-miterlimit="10" width="184.78" height="137"/>
+<rect x="56" y="22" fill="none" width="508" height="99"/>
+<text transform="matrix(1 0 0 1 56 56.0796)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="48">Investigation Of Chronic </tspan><tspan x="0" y="57.6" font-family="'MyriadPro-BoldIt'" font-size="48">Diarrhoea</tspan></text>
+ 
+</g></svg>
+

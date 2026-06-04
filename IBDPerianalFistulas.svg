@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="973.439px" height="1380.653px" viewBox="0 0 973.439 1380.653"
+	 enable-background="new 0 0 973.439 1380.653" xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<g>
+	<g id="map-matrix" transform="matrix(1 0 0 1 0 0)">
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" x1="790.425" y1="396.67" x2="741.032" y2="446.953"/>
+				<path fill="#010101" d="M734.684,453.412c1.857-4.147,3.641-9.81,3.898-14.146l3.279,6.839l6.895,3.157
+					C744.428,449.597,738.802,451.478,734.684,453.412z"/>
+			</g>
+		</g>
+		<rect x="720.579" y="453.202" fill="none" width="54.42" height="16.642"/>
+		<text transform="matrix(1 0 0 1 720.5789 465.978)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Simple</text>
+		<rect x="857.878" y="461.452" fill="none" width="75.371" height="18.892"/>
+		<text transform="matrix(1 0 0 1 857.8777 474.228)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Complex</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" x1="798.999" y1="399.108" x2="872.884" y2="450.952"/>
+				<path fill="#010101" d="M880.294,456.152c-4.396-1.152-10.271-1.98-14.592-1.524l6.209-4.355l1.98-7.319
+					C874.934,447.168,877.714,452.411,880.294,456.152z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" x1="737.175" y1="473.169" x2="782.11" y2="621.25"/>
+				<path fill="#010101" d="M784.741,629.911c-2.75-3.617-6.865-7.894-10.551-10.196l7.574,0.396l6.074-4.539
+					C786.059,619.535,785.012,625.376,784.741,629.911z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" x1="887.135" y1="475.71" x2="822.622" y2="622.748"/>
+				<path fill="#010101" d="M818.985,631.037c0.266-4.534-0.084-10.459-1.383-14.604l5.494,5.229l7.568,0.503
+					C826.737,624.014,822.141,627.77,818.985,631.037z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" x1="792.303" y1="637.178" x2="768.694" y2="720.462"/>
+				<path fill="#010101" d="M766.225,729.173c-0.355-4.529-1.512-10.352-3.361-14.279l6.154,4.426l7.566-0.535
+					C772.944,721.156,768.907,725.503,766.225,729.173z"/>
+			</g>
+		</g>
+		<rect x="758.848" y="655" fill="none" width="88.15" height="17.345"/>
+		<text transform="matrix(1 0 0 1 758.8484 667.7769)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Recurrence</text>
+		<rect x="737.073" y="546.229" fill="none" width="34.926" height="15.112"/>
+		<text transform="matrix(1 0 0 1 737.073 559.0063)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">32%</text>
+		<rect x="817.384" y="543.224" fill="none" width="35.615" height="16.617"/>
+		<text transform="matrix(1 0 0 1 817.3816 556.0015)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">23%</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" x1="815.223" y1="642.51" x2="848.364" y2="725.937"/>
+				<path fill="#010101" d="M851.708,734.349c-3.043-3.375-7.5-7.289-11.363-9.281l7.582-0.234l5.678-5.031
+					C852.157,723.9,851.6,729.808,851.708,734.349z"/>
+			</g>
+		</g>
+		<rect x="688.321" y="730.031" fill="none" width="132.852" height="65.639"/>
+		<text transform="matrix(1 0 0 1 688.323 742.8101)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">50% will need a </text>
+		<text transform="matrix(1 0 0 1 688.323 764.4077)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">proctectomy (esp </text>
+		<text transform="matrix(1 0 0 1 688.323 786.0112)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">if rectal disease)</text>
+		<rect x="836.13" y="735.281" fill="none" width="68.619" height="40.563"/>
+		<text transform="matrix(1 0 0 1 836.1296 748.0601)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">6% will </text>
+		<text transform="matrix(1 0 0 1 836.1296 769.6577)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">need op</text>
+		<rect x="779.098" y="677.522" fill="none" width="59.65" height="39.069"/>
+		<text transform="matrix(1 0 0 1 779.0984 690.2983)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">At 30 </text>
+		<text transform="matrix(1 0 0 1 779.0984 711.8999)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">months</text>
+		<rect x="707.632" y="576.234" fill="none" width="218.867" height="44.358"/>
+		<text transform="matrix(1 0 0 1 707.6296 589.0112)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Mean time to recurrence </text>
+		<text transform="matrix(1 0 0 1 707.6296 610.6108)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">2.8yrs (faster if rectal disease)</text>
+		<rect x="707.079" y="504.963" fill="none" width="154.92" height="43.629"/>
+		<text transform="matrix(1 0 0 1 710.0457 517.7417)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Mean time to fistula </text>
+		<text transform="matrix(1 0 0 1 720.989 539.3403)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">closure 14 weeks</text>
+		<rect x="45.174" y="63.049" fill="none" width="446.155" height="321.872"/>
+		<text transform="matrix(1 0 0 1 45.1726 77.9565)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Diagnostic Process</text>
+		<text transform="matrix(1 0 0 1 45.1726 99.562)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">1)Locate the origin of the fistula and its anatomy </text>
+		<text transform="matrix(1 0 0 1 45.1726 121.1675)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">2)Find originating intestinal loop (inflammation or stenosis) </text>
+		<text transform="matrix(1 0 0 1 45.1726 142.7729)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">3)Identify or exclude local sepsis (abscess) </text>
+		<text transform="matrix(1 0 0 1 45.1726 164.3765)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">4)Determine affected organ and contribution to systemic </text>
+		<text transform="matrix(1 0 0 1 45.1726 185.9839)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">symptoms or impairment of QOL</text>
+		<text transform="matrix(1 0 0 1 45.1726 207.5874)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">5)Assess the nutritional status.</text>
+		<text transform="matrix(1 0 0 1 45.1726 232.7856)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Diagnosis of </text>
+		<a xlink:href="/IBDPerianalFistulas.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 161.4265 232.7856)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="21">Perianal Fistulas</text>
+		<text transform="matrix(1 0 0 1 45.1726 254.3921)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">Proctosigmoidoscopy to rule out local inflammation</text>
+		<text transform="matrix(1 0 0 1 45.1726 275.9956)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">Pelvic MRI.</text>
+		<text transform="matrix(1 0 0 1 45.1726 297.603)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">EUA if MRI contrindicated or if perianal pain (almost always </text>
+		<text transform="matrix(1 0 0 1 45.1726 319.2065)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">an abscess)</text>
+		<text transform="matrix(1 0 0 1 45.1726 340.811)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">Anorectal USS accuracy of 75% esp if done with hydrogen </text>
+		<text transform="matrix(1 0 0 1 45.1726 362.4175)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">peroxide enhancement but technically difficult</text>
+		<text transform="matrix(1 0 0 1 45.1726 384.021)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">Fistulography is not recommended.</text>
+		<rect x="73.889" y="812.873" fill="none" width="458.94" height="129.549"/>
+		<text transform="matrix(1 0 0 1 73.8879 825.6528)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">4. CsA:Not recommended</text>
+		<text transform="matrix(1 0 0 1 73.8879 847.2563)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">5. Tacrolimus:Cause partial closure; bad at inducing remis</text>
+		<text transform="matrix(1 0 0 1 501.8582 847.2563)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">-</text>
+		<text transform="matrix(1 0 0 1 73.8879 868.8647)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">sion</text>
+		<text transform="matrix(1 0 0 1 73.8879 890.4692)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">6. Other treatments; Enteral or parenteral nutrition, </text>
+		<text transform="matrix(1 0 0 1 73.8879 912.0737)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">mycophenolate mofetil, methotrexate, thalidomide, GCSF, </text>
+		<text transform="matrix(1 0 0 1 73.8879 933.6792)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">and hyperbaric O2 anecdotal evidence but not recom</text>
+		<text transform="matrix(1 0 0 1 474.4417 933.6792)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">-</text>
+		<rect x="510.882" y="66.55" fill="none" width="356.947" height="283.867"/>
+		<text transform="matrix(1 0 0 1 510.8816 81.4604)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Classification: </text>
+		<text transform="matrix(1 0 0 1 510.8816 103.0649)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18.0042">Intersphincteric fistulas</text>
+		<text transform="matrix(1 0 0 1 692.4714 103.0649)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042"> travel along the </text>
+		<text transform="matrix(1 0 0 1 510.8816 124.6714)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">intersphincteric plane to the perianal skin.</text>
+		<text transform="matrix(1 0 0 1 510.8816 146.2769)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18.0042">Transsphincteric fistulas </text>
+		<text transform="matrix(1 0 0 1 702.5144 146.2769)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">encompass a portion </text>
+		<text transform="matrix(1 0 0 1 510.8816 167.8804)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">of the internal and external sphincter, and </text>
+		<text transform="matrix(1 0 0 1 510.8816 189.4878)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">terminate on the skin overlying the buttock.</text>
+		<text transform="matrix(1 0 0 1 510.8816 211.0913)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18.0042">Suprasphincteric fistulas</text>
+		<text transform="matrix(1 0 0 1 701.4714 211.0913)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042"> encompass the entire </text>
+		<text transform="matrix(1 0 0 1 510.8816 232.6968)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">sphincter apparatus.</text>
+		<text transform="matrix(1 0 0 1 510.8816 254.3022)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18.0042">Extrasphincteric fistulas</text>
+		<text transform="matrix(1 0 0 1 696.6277 254.3022)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042"> extend from an </text>
+		<text transform="matrix(1 0 0 1 510.8816 275.9058)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">internal opening in the bowel proximal to the </text>
+		<text transform="matrix(1 0 0 1 510.8816 297.5112)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">anus, encompass the entire sphincter appara</text>
+		<text transform="matrix(1 0 0 1 846.5437 297.5112)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">-</text>
+		<text transform="matrix(1 0 0 1 510.8816 319.1167)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">tus, and open onto the skin overlying the </text>
+		<text transform="matrix(1 0 0 1 510.8816 340.7222)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">buttocks.</text>
+		<text transform="matrix(1 0 0 1 133.8323 424.7114)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Simple fistula</text>
+		<rect x="313.066" y="520.981" fill="none" width="113.896" height="44.686"/>
+		<text transform="matrix(1 0 0 1 313.0642 533.7593)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Rectal </text>
+		<text transform="matrix(1 0 0 1 313.0642 555.3589)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">inflammation</text>
+		<text transform="matrix(1 0 0 1 161.9797 529.9878)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">No rectal</text>
+		<text transform="matrix(1 0 0 1 161.9797 551.5874)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">inflammation</text>
+		<rect x="79.98" y="557.515" fill="none" width="178.484" height="60.649"/>
+		<text transform="matrix(1 0 0 1 79.9788 570.2925)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Consider doing noth</text>
+		<text transform="matrix(1 0 0 1 234.4353 570.2925)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 79.9788 591.8921)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">ing (48% heal sponta</text>
+		<text transform="matrix(1 0 0 1 237.3347 591.8921)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 79.9788 613.4937)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">neously</text>
+		<rect x="71.977" y="945.181" fill="none" width="456.852" height="83.469"/>
+		<text transform="matrix(1 0 0 1 71.9768 957.9585)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Surgery</text>
+		<text transform="matrix(1 0 0 1 71.9768 979.5581)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Fistulotomy (eg for intersphincteric or low transsphincteric)</text>
+		<text transform="matrix(1 0 0 1 71.9768 1001.1606)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Fibrin glue</text>
+		<text transform="matrix(1 0 0 1 71.9768 1022.7593)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">If these fail / inappropriate, treat as complex fistula</text>
+		
+			<rect x="25.327" y="1121.29" transform="matrix(1 0.0016 -0.0016 1 1.9846 -0.7675)" fill="none" width="911.004" height="238.362"/>
+		<text transform="matrix(1 0 0 1 25.5422 1135.4702)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Management of non-perianal fistulating CD</text>
+		<text transform="matrix(1 0 0 1 25.5051 1157.0776)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">Non-perianal fistulating CD: Infliximab causes closure in 45% </text>
+		<text transform="matrix(1 0 0 1 25.4719 1178.6812)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18.0042">Enterogynaecological fistulas </text>
+		<text transform="matrix(1 0 0 1 25.4368 1200.2866)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">Low anal-introital fistula may be almost asymptomatic and not need surgical treatment.</text>
+		<text transform="matrix(1 0 0 1 25.3997 1221.8901)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">If the patient has a symptomatic fistula, surgery is usually necessary (including diverting ostomy) . </text>
+		<text transform="matrix(1 0 0 1 25.3674 1243.4976)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18.0042">Enterovesical fistulas </text>
+		<text transform="matrix(1 0 0 1 25.3323 1265.1021)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">Surgery is the preferred approach for enterovesical fistulas. </text>
+		<text transform="matrix(1 0 0 1 25.2991 1286.7056)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18.0042">Recommendations for enterocutaneous fistulas </text>
+		<text transform="matrix(1 0 0 1 25.2644 1308.311)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">Post-surgical enterocutaneous fistulas should initially be treated conservatively, with nutritional support and anatomical </text>
+		<text transform="matrix(1 0 0 1 25.2312 1329.9165)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">definition. Surgery after an interval is appropriate once nutrition is restored. </text>
+		<text transform="matrix(1 0 0 1 25.197 1351.52)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">Primary enterocutaneous fistulse can be treated either surgically (by resecting the diseased bowel segment) or medically.</text>
+		<rect x="20.323" y="1119.005" fill="none" stroke="#010101" stroke-width="1.1341" width="920.006" height="241.354"/>
+		<line fill="none" stroke="#010101" x1="20.958" y1="505.695" x2="659.21" y2="505.695"/>
+		<line fill="none" stroke="#010101" x1="67.881" y1="415.678" x2="67.881" y2="1086.669"/>
+		<line fill="none" stroke="#010101" x1="531.042" y1="421.177" x2="531.042" y2="1087.169"/>
+		<line fill="none" stroke="#010101" x1="680.161" y1="425.386" x2="680.161" y2="1077.462"/>
+		<rect x="74.958" y="1037.189" fill="none" width="397.588" height="60.947"/>
+		<text transform="matrix(1 0 0 1 74.9573 1049.9683)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Rectovaginal Fistulas: </text>
+		<text transform="matrix(1 0 0 1 248.8372 1049.9683)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">5-23% of Crohns</text>
+		<text transform="matrix(1 0 0 1 74.9573 1071.5659)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Poor prognosis if on-going rectal inflammation</text>
+		<text transform="matrix(1 0 0 1 74.9573 1093.1694)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">72% recurrnce overall at 24 months</text>
+		<rect x="534.579" y="410.92" fill="none" width="143.994" height="16.5"/>
+		<text transform="matrix(1 0 0 1 534.5789 425.8276)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Complex fistula</text>
+		<rect x="133.833" y="433.42" fill="none" width="151.5" height="69.75"/>
+		<text transform="matrix(1 0 0 1 133.8323 441.936)" font-family="'MyriadPro-Regular'" font-size="12">Anatomical position: Low</text>
+		<text transform="matrix(1 0 0 1 133.8323 456.3364)" font-family="'MyriadPro-Regular'" font-size="12">External orifice: 1 single</text>
+		<text transform="matrix(1 0 0 1 133.8323 470.7368)" font-family="'MyriadPro-Regular'" font-size="12">Fluctuation: Never</text>
+		<text transform="matrix(1 0 0 1 133.8323 485.1382)" font-family="'MyriadPro-Regular'" font-size="12">Rectovaginal fistula: Never</text>
+		<text transform="matrix(1 0 0 1 133.8323 499.5356)" font-family="'MyriadPro-Regular'" font-size="12">Stricture: Never</text>
+		<rect x="534.335" y="431.17" fill="none" width="151.875" height="72"/>
+		<text transform="matrix(1 0 0 1 534.3328 439.686)" font-family="'MyriadPro-Regular'" font-size="12">Anatomical position: Hgh</text>
+		<text transform="matrix(1 0 0 1 534.3328 454.0864)" font-family="'MyriadPro-Regular'" font-size="12">External orifice: Multiple</text>
+		<text transform="matrix(1 0 0 1 534.3328 468.4868)" font-family="'MyriadPro-Regular'" font-size="12">Fluctuation: Possible</text>
+		<text transform="matrix(1 0 0 1 534.3328 482.8882)" font-family="'MyriadPro-Regular'" font-size="12">Rectovaginal fistula: Possible</text>
+		<text transform="matrix(1 0 0 1 534.3328 497.2856)" font-family="'MyriadPro-Regular'" font-size="12">Stricture: Possible</text>
+		<rect x="690.805" y="817.595" fill="none" width="241.852" height="17.574"/>
+		<text transform="matrix(1.0802 0 0 1 690.8074 830.3735)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Suggested infliximab regime</text>
+		<rect x="689.116" y="842.048" fill="none" width="264.08" height="13.248"/>
+		<text transform="matrix(1 0 0 1 689.114 850.5649)" font-family="'MyriadPro-Regular'" font-size="12">Exclude abscess with MRI and drain/ seton if needed</text>
+		<rect x="689.116" y="857.669" fill="none" width="248.502" height="13.061"/>
+		<text transform="matrix(1 0 0 1 689.114 866.186)" font-family="'MyriadPro-Regular'" font-size="12">3 doses IFX @ 0,2,6 wks. Remove setons at 2-6wks</text>
+		<rect x="689.116" y="878.919" fill="none" width="204.998" height="10.5"/>
+		<text transform="matrix(1 0 0 1 689.114 887.436)" font-family="'MyriadPro-Regular'" font-size="12">8wkly infusions. Review before each one</text>
+		<rect x="689.116" y="895.919" fill="none" width="246.33" height="38.252"/>
+		<text transform="matrix(1 0 0 1 689.114 904.439)" font-family="'MyriadPro-Regular'" font-size="12">If clinical response (&gt;50% fistula closure) give </text>
+		<text transform="matrix(1 0 0 1 689.114 918.8394)" font-family="'MyriadPro-Regular'" font-size="12">further IFX dose. If no response, only continue tx </text>
+		<text transform="matrix(1 0 0 1 689.114 933.2378)" font-family="'MyriadPro-Regular'" font-size="12">if active luminal disease</text>
+		<rect x="689.116" y="942.421" fill="none" width="113.502" height="14.5"/>
+		<text transform="matrix(1 0 0 1 689.114 950.9399)" font-family="'MyriadPro-Regular'" font-size="12">Post tx MRI after 4 wks</text>
+		<rect x="689.116" y="965.921" fill="none" width="228.748" height="27.75"/>
+		<text transform="matrix(1 0 0 1 689.114 974.437)" font-family="'MyriadPro-Regular'" font-size="12">If residual fistula give 2 more 8wkly infusions </text>
+		<text transform="matrix(1 0 0 1 689.114 988.8403)" font-family="'MyriadPro-Regular'" font-size="12">and repeat MRI; if healed cease IFX</text>
+		<rect x="689.116" y="1002.419" fill="none" width="244.748" height="44.502"/>
+		<text transform="matrix(1 0 0 1 689.114 1010.939)" font-family="'MyriadPro-Regular'" font-size="12">If still no improvement after 45 weeks tx </text>
+		<text transform="matrix(1 0 0 1 689.114 1025.3394)" font-family="'MyriadPro-Regular'" font-size="12">consider thalidomide/ adalimumab; if partial </text>
+		<text transform="matrix(1 0 0 1 689.114 1039.7378)" font-family="'MyriadPro-Regular'" font-size="12">improvement then further IFX for 6 months</text>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" stroke-width="0.25" stroke-miterlimit="10" d="M684.78,846.419
+					c0,0-8.904,6.996-1.232,14.547"/>
+				<g>
+					<path d="M683.096,860.466l0.271-1.559l0.055,0.008l1.084,2.105c0.469,0.635,0.936,1.266,1.402,1.896
+						c-0.689-0.379-1.379-0.756-2.068-1.133l-2.234-0.789l-0.02-0.047L683.096,860.466z"/>
+				</g>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" stroke-width="0.25" stroke-miterlimit="10" d="M684.78,866.294
+					c0,0-8.904,6.996-1.232,14.547"/>
+				<g>
+					<path d="M683.096,880.341l0.271-1.559l0.055,0.008l1.084,2.105c0.469,0.635,0.936,1.266,1.402,1.896
+						c-0.689-0.379-1.379-0.756-2.068-1.133l-2.234-0.789l-0.02-0.047L683.096,880.341z"/>
+				</g>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" stroke-width="0.25" stroke-miterlimit="10" d="M684.78,885.419
+					c0,0-8.904,6.996-1.232,14.547"/>
+				<g>
+					<path d="M683.096,899.466l0.271-1.559l0.055,0.008l1.084,2.105c0.469,0.635,0.936,1.266,1.402,1.896
+						c-0.689-0.379-1.379-0.756-2.068-1.133l-2.234-0.789l-0.02-0.047L683.096,899.466z"/>
+				</g>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" stroke-width="0.25" stroke-miterlimit="10" d="M684.78,928.169
+					c0,0-8.904,6.996-1.232,14.547"/>
+				<g>
+					<path d="M683.096,942.216l0.271-1.559l0.055,0.008l1.084,2.105c0.469,0.635,0.936,1.266,1.402,1.896
+						c-0.689-0.379-1.379-0.756-2.068-1.133l-2.234-0.789l-0.02-0.047L683.096,942.216z"/>
+				</g>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" stroke-width="0.25" stroke-miterlimit="10" d="M684.78,949.919
+					c0,0-8.904,6.996-1.232,14.547"/>
+				<g>
+					<path d="M683.096,963.966l0.271-1.559l0.055,0.008l1.084,2.105c0.469,0.635,0.936,1.266,1.402,1.896
+						c-0.689-0.379-1.379-0.756-2.068-1.133l-2.234-0.789l-0.02-0.047L683.096,963.966z"/>
+				</g>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" stroke-width="0.25" stroke-miterlimit="10" d="M684.78,987.044
+					c0,0-8.904,6.996-1.232,14.547"/>
+				<g>
+					<path d="M683.096,1001.091l0.271-1.559l0.055,0.008l1.084,2.105c0.469,0.635,0.936,1.266,1.402,1.896
+						c-0.689-0.379-1.379-0.756-2.068-1.133l-2.234-0.789l-0.02-0.047L683.096,1001.091z"/>
+				</g>
+			</g>
+		</g>
+		<rect x="73.83" y="623.165" fill="none" width="409.742" height="199.999"/>
+		<text transform="matrix(1 0 0 1 73.8293 635.9468)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">1. </text>
+		<text transform="matrix(1 0 0 1 90.6086 635.9468)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Antibiotics: </text>
+		<text transform="matrix(1 0 0 1 182.156 635.9468)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">Metronidazole and/or ciprofloxacin</text>
+		<text transform="matrix(1 0 0 1 73.8293 657.5503)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">Rarely cause complete closure</text>
+		<text transform="matrix(1 0 0 1 73.8293 679.1558)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">Withdrawal can cause exacerbation</text>
+		<text transform="matrix(1 0 0 1 73.8293 700.7612)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">2. </text>
+		<text transform="matrix(1 0 0 1 90.6086 700.7612)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">AZA/ 6MP</text>
+		<text transform="matrix(1 0 0 1 166.5667 700.7612)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">: Effective to close and maintain closure</text>
+		<text transform="matrix(1 0 0 1 73.8293 722.3647)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">3. </text>
+		<text transform="matrix(1 0 0 1 90.6086 722.3647)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Infliximab</text>
+		<a xlink:href="/IBDPerianalFistulas.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 73.8293 743.9702)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">Treats simple/complex </text>
+			<text transform="matrix(1 0 0 1 246.7224 743.9702)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18.0042">Perianal Fistulas</text>
+		</a>
+		<text transform="matrix(1 0 0 1 366.0349 743.9702)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">, </text>
+		<text transform="matrix(1 0 0 1 73.8293 765.5776)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">Give 5 mg/kg iv @ 0, 2, and 6wks-55% get complete </text>
+		<text transform="matrix(1 0 0 1 73.8293 787.1812)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">closure.</text>
+		<text transform="matrix(1 0 0 1 73.8293 808.7866)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18.0042">Closure in 35% so continue for at least 1 year</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" x1="268.835" y1="563.108" x2="283.634" y2="594.602"/>
+				<g>
+					<path fill="#010101" d="M282.489,592.166l3.493-5.272l0.188,0.114l0.58,9.466c0.692,3.065,1.39,6.133,2.084,9.197
+						c-1.917-2.491-3.834-4.981-5.751-7.476l-6.915-6.486l0.004-0.206L282.489,592.166z"/>
+				</g>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" x1="330.834" y1="561.171" x2="307.808" y2="594.335"/>
+				<g>
+					<path fill="#010101" d="M309.344,592.125l6.313,0.382l-0.006,0.222l-7.899,5.242c-2.308,2.139-4.611,4.273-6.918,6.409
+						c1.193-2.906,2.393-5.813,3.589-8.721l2.15-9.236l0.183-0.1L309.344,592.125z"/>
+				</g>
+			</g>
+		</g>
+		<rect x="552.829" y="519.669" fill="none" width="98" height="237"/>
+		<text transform="matrix(1 0 0 1 552.8289 532.4487)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Non-cutting </text>
+		<text transform="matrix(1 0 0 1 552.8289 554.0483)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">seton</text>
+		<text transform="matrix(1 0 0 1 552.8289 575.6479)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Drain </text>
+		<text transform="matrix(1 0 0 1 552.8289 597.2476)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">abscess if </text>
+		<text transform="matrix(1 0 0 1 552.8289 618.8472)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">present</text>
+		<text transform="matrix(1 0 0 1 552.8289 640.4468)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Consider </text>
+		<text transform="matrix(1 0 0 1 552.8289 662.0483)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">diverting </text>
+		<text transform="matrix(1 0 0 1 552.8289 683.6479)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">ostomy</text>
+		<text transform="matrix(1 0 0 1 552.8289 705.2485)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Antibiotics</text>
+		<text transform="matrix(1 0 0 1 552.8289 726.8472)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">AZA/ 6MP</text>
+		<text transform="matrix(1 0 0 1 552.8289 748.4468)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Infliximab</text>
+		
+			<text transform="matrix(1 0 0 1 56.8269 533.1675)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18" glyph-orientation-vertical="0" writing-mode="tb">First</text>
+		<text transform="matrix(1 0 0 1 50.3801 623.1675)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18"> </text>
+		
+			<text transform="matrix(1 0 0 1 56.8269 626.478)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18" glyph-orientation-vertical="0" writing-mode="tb">line</text>
+		
+			<text transform="matrix(1 0 0 1 55.3269 872.1675)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18" glyph-orientation-vertical="0" writing-mode="tb">Second</text>
+		<text transform="matrix(1 0 0 1 48.8801 980.1675)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18"> </text>
+		
+			<text transform="matrix(1 0 0 1 55.3269 983.478)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18" glyph-orientation-vertical="0" writing-mode="tb">line</text>
+		<rect x="549.331" y="821.169" fill="none" width="96.998" height="126"/>
+		<text transform="matrix(1 0 0 1 549.3289 833.9468)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Diverting </text>
+		<text transform="matrix(1 0 0 1 549.3289 855.5464)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">ostomy</text>
+		<text transform="matrix(1 0 0 1 549.3289 877.1479)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Proctocolec</text>
+		<text transform="matrix(1 0 0 1 639.7771 877.1479)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 549.3289 898.7456)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">tomy</text>
+		<rect x="102.323" y="24.844" fill="none" width="717.832" height="32.204"/>
+		<text transform="matrix(1 0 0 1 102.323 50.4038)" font-family="'MyriadPro-BoldIt'" font-size="36">Diagnosis And Management of Fistulating CD</text>
+	</g>
+	
+</g>
+</svg>

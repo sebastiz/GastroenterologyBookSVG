@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="937.324px" height="1305.835px" viewBox="0 0 937.324 1305.835"
+	 enable-background="new 0 0 937.324 1305.835" xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<a id="map-matrix" xlink:href="/STOMACHNSAID.php"  transform="matrix(1 0 0 1 0 0)" xlink:show="new">
+	<g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="346.189" y1="127.018" x2="604.937" y2="126.268"/>
+				<path d="M613.991,126.244c-4.257,1.593-9.532,4.305-12.801,7.17l2.561-7.141l-2.601-7.125
+					C604.434,121.995,609.726,124.674,613.991,126.244z"/>
+			</g>
+		</g>
+		<polygon fill="#FFFF00" stroke="#000000" stroke-width="0.25" points="299.184,252.347 273.639,253.104 259.782,274.578 
+			251.168,250.517 226.465,243.974 246.684,228.345 245.273,202.83 266.385,217.23 290.218,208.003 283.045,232.533 		"/>
+		<rect x="72.937" y="1065.595" fill="none" width="385.5" height="170.5"/>
+		<text transform="matrix(1 0 0 1 72.9358 1080.5054)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">Risk of Gastrointestinal Complications</text>
+		<text transform="matrix(1 0 0 1 418.323 1080.5054)" fill="#FF0000" font-family="'MyriadPro-Regular'" font-size="21">—</text>
+		<text transform="matrix(1 0 0 1 72.9358 1094.9058)" font-family="'MyriadPro-Regular'" font-size="12">GI probs most common within the first 3/12 after the initiation of therapy. </text>
+		<text transform="matrix(1 0 0 1 72.9358 1109.3042)" font-family="'MyriadPro-Regular'" font-size="12">Even low dose aspirin can be associated with a significant decreased gastric </text>
+		<text transform="matrix(1 0 0 1 72.9358 1123.7065)" font-family="'MyriadPro-Regular'" font-size="12">mucosal PG conc. </text>
+		<text transform="matrix(1 0 0 1 72.9358 1138.104)" font-family="'MyriadPro-Regular'" font-size="12">Polymorphism of cytochrome P450 2C9 may delay </text>
+		<a xlink:href="/STOMACHNSAID.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 326.2166 1138.104)" font-family="'MyriadPro-Regular'" font-size="12">NSAID</text>
+		<text transform="matrix(1 0 0 1 358.2317 1138.104)" font-family="'MyriadPro-Regular'" font-size="12"> metabolism.</text>
+		<text transform="matrix(1 0 0 1 72.9358 1152.5054)" font-family="'MyriadPro-Regular'" font-size="12">No correlation between sx and pathology </text>
+		<text transform="matrix(1 0 0 1 72.9358 1166.9058)" font-family="'MyriadPro-Regular'" font-size="12">The risk of toxicity may not be uniform among the </text>
+		<a xlink:href="/STOMACHNSAID.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 324.573 1166.9058)" font-family="'MyriadPro-Regular'" font-size="12">NSAID</text>
+		<text transform="matrix(1 0 0 1 356.5886 1166.9058)" font-family="'MyriadPro-Regular'" font-size="12">s.</text>
+		<rect x="559.103" y="1052.087" fill="none" width="362.804" height="49.326"/>
+		<text transform="matrix(1 0 0 1 559.1023 1077.646)" font-family="'MyriadPro-BoldIt'" font-size="36">NSAID</text>
+		<text transform="matrix(1 0 0 1 657.8484 1077.646)" font-family="'MyriadPro-BoldIt'" font-size="36">S and GI toxicity</text>
+		<path fill="none" stroke="#000000" d="M65.669,623.763c-1.222-19.654,22.796-12.936,27.056,0.644
+			c5.281-14.355,28.512-17.16,36-3.94c6.765-9.588,23.071-8.541,30.945,0.445c14.235-11.148,30.741-0.649,43.825,8.555
+			c16.814-16.388,47.609-20.263,63.855,1.288c11.381-25.131,59.892-14.432,76.317-0.99"/>
+		<path fill="none" stroke="#000000" d="M72.169,679.96c-1.222,19.656,22.795,12.938,27.056-0.643
+			c5.281,14.355,28.512,17.16,36,3.939c6.765,9.588,23.071,8.541,30.944-0.443c14.235,11.146,30.741,0.648,43.826-8.557
+			c16.813,16.389,47.608,20.264,63.855-1.287c11.38,25.131,59.891,14.432,76.316,0.99"/>
+		<path fill="none" stroke="#000000" d="M69.668,700.96c-1.222,19.656,22.796,12.938,27.056-0.643
+			c5.281,14.355,28.512,17.16,36,3.939c6.765,9.588,23.071,8.541,30.945-0.443c14.235,11.146,30.741,0.648,43.825-8.557
+			c16.814,16.389,47.609,20.264,63.855-1.287c11.381,25.131,59.892,14.432,76.317,0.99"/>
+		<path fill="none" stroke="#000000" d="M66.169,603.264c-1.223-19.654,22.795-12.936,27.056,0.644
+			c5.281-14.356,28.512-17.162,36-3.94c6.765-9.588,23.071-8.543,30.944,0.445c14.235-11.148,30.741-0.651,43.826,8.555
+			c16.813-16.388,47.608-20.263,63.855,1.287c11.38-25.13,59.891-14.431,76.316-0.989"/>
+		<rect x="150.668" y="646.764" fill="none" width="44.001" height="13.998"/>
+		<text transform="matrix(1 0 0 1 150.6687 656.3511)" font-family="'MyriadPro-BoldIt'" font-size="13.5">NSAID</text>
+		<text transform="matrix(1 0 0 1 187.698 656.3511)" font-family="'MyriadPro-BoldIt'" font-size="13.5">s</text>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" d="M196.669,654.762c12.095-39.315,23.898,20.206,25.979,25.147
+					c4.914,11.654,13.163,22.355,26.021,17.854"/>
+				<path d="M257.213,694.771c-3.498,2.898-7.594,7.191-9.74,10.969l0.076-7.584l-4.793-5.879
+					C246.791,693.888,252.67,694.687,257.213,694.771z"/>
+			</g>
+		</g>
+		<rect x="51.645" y="644.909" fill="none" width="98.022" height="34.79"/>
+		<text transform="matrix(1 0 0 1 51.6448 653.4292)" font-family="'MyriadPro-BoldIt'" font-size="12">unionized- acidic </text>
+		<text transform="matrix(1 0 0 1 51.6448 667.8296)" font-family="'MyriadPro-BoldIt'" font-size="12">ph has no effect</text>
+		<rect x="253.67" y="642.23" fill="none" width="56.977" height="28.217"/>
+		<text transform="matrix(1 0 0 1 253.6687 650.7495)" font-family="'MyriadPro-BoldIt'" font-size="12">ionized in </text>
+		<text transform="matrix(1 0 0 1 253.6687 665.1489)" font-family="'MyriadPro-BoldIt'" font-size="12">mucosa</text>
+		<polygon fill="#FFFFFF" stroke="#000000" points="165.833,903.332 119.396,887.615 80.789,917.83 80.618,867.8 40.343,839.216 
+			86.675,824.015 100.391,776.132 129.196,816.767 177.946,815.759 149.42,856.072 		"/>
+		<rect x="88.189" y="822.011" fill="none" width="72" height="82.002"/>
+		<text transform="matrix(1 0 0 1 88.1882 830.5327)" font-family="'MyriadPro-BoldIt'" font-size="12">Minimal </text>
+		<text transform="matrix(1 0 0 1 88.1882 844.9321)" font-family="'MyriadPro-BoldIt'" font-size="12">Damage </text>
+		<text transform="matrix(1 0 0 1 134.5403 844.9321)" font-family="'MyriadPro-Regular'" font-size="12">but </text>
+		<text transform="matrix(1 0 0 1 88.1882 859.3315)" font-family="'MyriadPro-Regular'" font-size="12">not main </text>
+		<text transform="matrix(1 0 0 1 88.1882 873.7339)" font-family="'MyriadPro-Regular'" font-size="12">cause of </text>
+		<text transform="matrix(1 0 0 1 88.1882 888.1323)" font-family="'MyriadPro-Regular'" font-size="12">ulcers</text>
+		<rect x="74.438" y="123.51" fill="none" width="64.716" height="26.25"/>
+		<text transform="matrix(1 0 0 1 74.4392 132.0308)" font-family="'MyriadPro-BoldIt'" font-size="12">Arachidonic </text>
+		<text transform="matrix(1 0 0 1 74.4392 146.4312)" font-family="'MyriadPro-BoldIt'" font-size="12">acid</text>
+		<rect x="146.438" y="126.261" fill="none" width="50.999" height="16"/>
+		<text transform="matrix(1 0 0 1 146.4392 139.0405)" font-family="'MyriadPro-Regular'" font-size="18">PGG2</text>
+		<rect x="223.441" y="125.261" fill="none" width="46.998" height="16.5"/>
+		<text transform="matrix(1 0 0 1 223.4421 138.0415)" font-family="'MyriadPro-Regular'" font-size="18">PGH2</text>
+		<rect x="320.438" y="124.26" fill="none" width="61.001" height="19"/>
+		<text transform="matrix(1 0 0 1 320.4392 130.6519)" font-family="'MyriadPro-BoldIt'" font-size="9">PGE2-</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="107.438" y1="134.261" x2="143.438" y2="135.261"/>
+				<path d="M152.488,135.512c-4.302,1.462-9.659,4.011-13.013,6.774l2.776-7.059l-2.38-7.202
+					C143.065,130.971,148.274,133.815,152.488,135.512z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="202.439" y1="132.261" x2="215.438" y2="133.262"/>
+				<path d="M224.467,133.957c-4.369,1.25-9.845,3.533-13.331,6.127l3.12-6.914l-2.024-7.311
+					C215.276,128.959,220.34,132.053,224.467,133.957z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="281.847" y1="130.262" x2="307.034" y2="131.262"/>
+				<path d="M316.079,131.623c-4.318,1.41-9.706,3.896-13.095,6.618l2.861-7.024l-2.295-7.229
+					C306.712,126.969,311.885,129.874,316.079,131.623z"/>
+			</g>
+		</g>
+		<rect x="238.444" y="18.762" fill="none" width="68.751" height="44"/>
+		<text transform="matrix(1 0 0 1 238.4446 27.2827)" font-family="'MyriadPro-Regular'" font-size="12">Gastric and </text>
+		<text transform="matrix(1 0 0 1 238.4446 41.6831)" font-family="'MyriadPro-Regular'" font-size="12">duodenal </text>
+		<text transform="matrix(1 0 0 1 238.4446 56.0815)" font-family="'MyriadPro-Regular'" font-size="12">mucosa</text>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" d="M274.445,73.262c3.308,18.459,11.478,35.902,19.952,51.875
+					c18.778-11.78,17.034-36.458,20.049-56.875"/>
+				<path d="M315.77,59.306c0.941,4.446,2.838,10.068,5.185,13.726l-6.681-3.595l-7.433,1.512
+					C310.143,68.125,313.585,63.29,315.77,59.306z"/>
+			</g>
+		</g>
+		<rect x="278.448" y="143.261" fill="none" width="36" height="11.001"/>
+		<text transform="matrix(1 0 0 1 278.448 151.7788)" font-family="'MyriadPro-BoldIt'" font-size="12">COX-1</text>
+		<rect x="245.697" y="231.261" fill="none" width="40.489" height="10.335"/>
+		<text transform="matrix(1 0 0 1 245.697 239.7827)" font-family="'MyriadPro-BoldIt'" font-size="12">NSAID</text>
+		<text transform="matrix(1 0 0 1 278.614 239.7827)" font-family="'MyriadPro-BoldIt'" font-size="12">s</text>
+		<ellipse fill="none" stroke="#000000" cx="297.698" cy="216.762" rx="8" ry="8.5"/>
+		<line fill="none" stroke="#000000" x1="292.646" y1="216.519" x2="301.909" y2="215.549"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="279.437" y1="213.848" x2="287.698" y2="188.262"/>
+				<path d="M290.479,179.647c0.194,4.539,1.138,10.398,2.848,14.392l-5.994-4.646l-7.581,0.264
+					C283.476,187.417,287.666,183.214,290.479,179.647z"/>
+			</g>
+		</g>
+		<rect x="526.448" y="281.012" fill="none" width="372" height="153.999"/>
+		<text transform="matrix(1 0 0 1 526.449 289.5327)" font-family="'MyriadPro-Regular'" font-size="12">COX-3- The brain, heart, and aorta -with levels in brain tissue around 5 % </text>
+		<text transform="matrix(1 0 0 1 526.449 303.9312)" font-family="'MyriadPro-Regular'" font-size="12">of those of COX-1</text>
+		<a xlink:href="/LiverParacetamol.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 526.449 318.3315)" font-family="'MyriadPro-Regular'" font-size="12">COX-3 in the brain may be one target of </text>
+			<text transform="matrix(1 0 0 1 726.3054 318.3315)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Paracetamol</text>
+		</a>
+		<text transform="matrix(1 0 0 1 788.3093 318.3315)" font-family="'MyriadPro-Regular'" font-size="12">.</text>
+		<text transform="matrix(1 0 0 1 526.449 332.7319)" font-family="'MyriadPro-Regular'" font-size="12">COX-2 selective inhibitors (eg celecoxib and etodolac) may still block </text>
+		<text transform="matrix(1 0 0 1 526.449 347.1323)" font-family="'MyriadPro-Regular'" font-size="12">COX-1 at clinically recommended doses and thus have the potential to </text>
+		<text transform="matrix(1 0 0 1 526.449 361.5327)" font-family="'MyriadPro-Regular'" font-size="12">also block COX-1 in the stomach and duodenum and cause damage.</text>
+		<text transform="matrix(1 0 0 1 526.449 375.9312)" font-family="'MyriadPro-Regular'" font-size="12">Although aspirin inhibits COX-1 and also COX-2, certain COX-2-mediated </text>
+		<text transform="matrix(1 0 0 1 526.449 390.3325)" font-family="'MyriadPro-Regular'" font-size="12">reactions can still occur after aspirin has been given, allowing for some </text>
+		<text transform="matrix(1 0 0 1 526.449 404.7319)" font-family="'MyriadPro-Regular'" font-size="12">ongoing mucosal protection.</text>
+		<text transform="matrix(1 0 0 1 526.449 419.1323)" font-family="'MyriadPro-Regular'" font-size="12">Therefore, the combination of low-dose aspirin and a COX-2 selective </text>
+		<text transform="matrix(1 0 0 1 526.449 433.5327)" font-family="'MyriadPro-Regular'" font-size="12">inhibitor may lead to more GI damage than low-dose aspirin alone.</text>
+		<rect x="365.731" y="86.762" fill="none" width="192.719" height="195"/>
+		<text transform="matrix(1 0 0 1 365.7312 95.2827)" font-family="'MyriadPro-BoldIt'" font-size="12">Stimulates:</text>
+		<text transform="matrix(1 0 0 1 365.7312 109.6812)" font-family="'MyriadPro-Regular'" font-size="12">-Glycoprotein (mucin) secretion </text>
+		<text transform="matrix(1 0 0 1 365.7312 124.0815)" font-family="'MyriadPro-Regular'" font-size="12">-Bicarbonate secretion</text>
+		<text transform="matrix(1 0 0 1 365.7312 152.8823)" font-family="'MyriadPro-Regular'" font-size="12">-Phospholipid secretion</text>
+		<text transform="matrix(1 0 0 1 365.7312 167.2827)" font-family="'MyriadPro-Regular'" font-size="12">-Enhancement of mucosal blood flow </text>
+		<text transform="matrix(1 0 0 1 365.7312 181.6812)" font-family="'MyriadPro-Regular'" font-size="12">and oxygen delivery to cells via local </text>
+		<text transform="matrix(1 0 0 1 365.7312 196.0815)" font-family="'MyriadPro-Regular'" font-size="12">vasodilation </text>
+		<text transform="matrix(1 0 0 1 365.7312 210.4819)" font-family="'MyriadPro-Regular'" font-size="12">-Increased epithelial cell migration </text>
+		<text transform="matrix(1 0 0 1 365.7312 224.8823)" font-family="'MyriadPro-Regular'" font-size="12">towards the luminal surface </text>
+		<text transform="matrix(1 0 0 1 365.7312 239.2827)" font-family="'MyriadPro-Regular'" font-size="12">(restitution) </text>
+		<text transform="matrix(1 0 0 1 365.7312 253.6812)" font-family="'MyriadPro-Regular'" font-size="12">-Enhanced epithelial cell proliferation</text>
+		<rect x="617.687" y="118.018" fill="none" width="105.75" height="54"/>
+		<text transform="matrix(1 0 0 1 617.6873 130.7983)" font-family="'MyriadPro-BoldIt'" font-size="18">Mucosal </text>
+		<text transform="matrix(1 0 0 1 617.6873 152.3999)" font-family="'MyriadPro-BoldIt'" font-size="18">protection</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="598.657" y1="86.665" x2="613.937" y2="109.018"/>
+				<path d="M619.048,116.494c-3.71-2.625-8.918-5.467-13.124-6.561l7.345-1.896l4.432-6.155
+					C617.189,106.2,617.945,112.083,619.048,116.494z"/>
+			</g>
+		</g>
+		<rect x="566.687" y="61.768" fill="none" width="93" height="19.5"/>
+		<text transform="matrix(1 0 0 1 566.6873 74.5483)" font-family="'MyriadPro-BoldIt'" font-size="18">Nitric oxide</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="510.907" y1="34.165" x2="554.407" y2="56.665"/>
+				<path d="M562.445,60.823c-4.51-0.555-10.441-0.588-14.661,0.444l5.567-5.148l0.983-7.521
+					C555.935,52.638,559.389,57.462,562.445,60.823z"/>
+			</g>
+		</g>
+		<rect x="379.937" y="25.018" fill="none" width="124.97" height="45.146"/>
+		<text transform="matrix(1 0 0 1 379.9373 33.5376)" font-family="'MyriadPro-Regular'" font-size="12">Neuronal NOS (nNOS, </text>
+		<text transform="matrix(1 0 0 1 379.9373 47.9409)" font-family="'MyriadPro-Regular'" font-size="12">type I) Endothelial NOS </text>
+		<text transform="matrix(1 0 0 1 379.9373 62.3394)" font-family="'MyriadPro-Regular'" font-size="12">(eNOS, type III)</text>
+		<rect x="703.437" y="69.268" fill="none" width="213.97" height="64.646"/>
+		<text transform="matrix(1 0 0 1 703.4373 77.7876)" font-family="'MyriadPro-Regular'" font-size="12">-Mediation of the release of gastric mucus </text>
+		<text transform="matrix(1 0 0 1 703.4373 92.1909)" font-family="'MyriadPro-Regular'" font-size="12">-Stimulation of fluid secretion </text>
+		<text transform="matrix(1 0 0 1 703.4373 106.5894)" font-family="'MyriadPro-Regular'" font-size="12">-Maintenance of epithelial barrier function </text>
+		<text transform="matrix(1 0 0 1 703.4373 120.9878)" font-family="'MyriadPro-Regular'" font-size="12">-Enhancement of mucosal blood flow</text>
+		<path fill="none" stroke="#000000" d="M692.187,123.268c0,7.041,4.956,12.75,11.068,12.75h206.613
+			c6.111,0,11.067-5.709,11.067-12.75v-51c0-7.041-4.956-12.75-11.067-12.75H703.256c-6.112,0-11.068,5.709-11.068,12.75V123.268z"
+			/>
+		<path fill="none" stroke="#000000" stroke-width="1.1343" d="M933.686,431.064c0,6.603-8.327,11.952-18.598,11.952H59.539
+			c-10.271,0-18.6-5.35-18.6-11.952V26.718c0-6.6,8.328-11.952,18.6-11.952h855.549c10.271,0,18.597,5.352,18.597,11.952v404.346
+			H933.686z"/>
+		<polygon fill="#FFFFFF" stroke="#000000" points="434.456,927.613 376.657,904.404 329.815,945.449 328.205,875.701 
+			277.664,834.73 334.469,814.828 350.073,748.46 386.788,805.912 446.976,805.867 412.864,861.271 		"/>
+		<rect x="330.439" y="818.517" fill="none" width="97.998" height="18"/>
+		<text transform="matrix(1 0 0 1 330.4397 827.0366)" font-family="'MyriadPro-BoldIt'" font-size="12">Big damage</text>
+		<rect x="331.189" y="830.771" fill="none" width="88" height="88.059"/>
+		<text transform="matrix(1 0 0 1 331.1897 839.2896)" font-family="'MyriadPro-Regular'" font-size="12">Increased </text>
+		<text transform="matrix(1 0 0 1 331.1897 853.6919)" font-family="'MyriadPro-Regular'" font-size="12">mucosal </text>
+		<text transform="matrix(1 0 0 1 331.1897 868.0913)" font-family="'MyriadPro-Regular'" font-size="12">permeability to </text>
+		<text transform="matrix(1 0 0 1 331.1897 882.4897)" font-family="'MyriadPro-Regular'" font-size="12">hydrogen ions </text>
+		<text transform="matrix(1 0 0 1 331.1897 896.8901)" font-family="'MyriadPro-Regular'" font-size="12">and to sodium </text>
+		<text transform="matrix(1 0 0 1 331.1897 911.2896)" font-family="'MyriadPro-Regular'" font-size="12">ions</text>
+		<rect x="612.689" y="783.271" fill="none" width="195.248" height="97.576"/>
+		<text transform="matrix(1 0 0 1 612.6892 791.7925)" font-family="'MyriadPro-BoldIt'" font-size="12">Repair mechanisms </text>
+		<text transform="matrix(1 0 0 1 612.6892 806.1929)" font-family="'MyriadPro-Regular'" font-size="12">-Rapid migration of deeper epithelial </text>
+		<text transform="matrix(1 0 0 1 612.6892 820.5913)" font-family="'MyriadPro-Regular'" font-size="12">cells lining gastric pits to cover the </text>
+		<text transform="matrix(1 0 0 1 612.6892 834.9917)" font-family="'MyriadPro-Regular'" font-size="12">damaged surface (restitution) </text>
+		<text transform="matrix(1 0 0 1 612.6892 849.3911)" font-family="'MyriadPro-Regular'" font-size="12">-Less rapid regeneration of new </text>
+		<text transform="matrix(1 0 0 1 612.6892 863.7925)" font-family="'MyriadPro-Regular'" font-size="12">epithelial cells from progenitor cells </text>
+		<text transform="matrix(1 0 0 1 612.6892 878.1929)" font-family="'MyriadPro-Regular'" font-size="12">(proliferation).</text>
+		<rect x="460.189" y="824.271" fill="none" width="109" height="148"/>
+		<text transform="matrix(1 0 0 1 460.1897 832.7905)" font-family="'MyriadPro-Regular'" font-size="12">Oedema, erythema, </text>
+		<text transform="matrix(1 0 0 1 460.1897 847.1909)" font-family="'MyriadPro-Regular'" font-size="12">subepithelial </text>
+		<text transform="matrix(1 0 0 1 460.1897 861.5903)" font-family="'MyriadPro-Regular'" font-size="12">hemorrhage, </text>
+		<text transform="matrix(1 0 0 1 460.1897 875.9917)" font-family="'MyriadPro-Regular'" font-size="12">erosions (mucosal </text>
+		<text transform="matrix(1 0 0 1 460.1897 890.3901)" font-family="'MyriadPro-Regular'" font-size="12">breaks, without </text>
+		<text transform="matrix(1 0 0 1 460.1897 904.7905)" font-family="'MyriadPro-Regular'" font-size="12">visible depth to the </text>
+		<text transform="matrix(1 0 0 1 460.1897 919.1909)" font-family="'MyriadPro-Regular'" font-size="12">lesion), and ulcers </text>
+		<text transform="matrix(1 0 0 1 460.1897 933.5903)" font-family="'MyriadPro-Regular'" font-size="12">(mucosal breaks, with </text>
+		<text transform="matrix(1 0 0 1 460.1897 947.9917)" font-family="'MyriadPro-Regular'" font-size="12">visible depth to </text>
+		<text transform="matrix(1 0 0 1 460.1897 962.3921)" font-family="'MyriadPro-Regular'" font-size="12">lesion).</text>
+		<path fill="none" stroke="#000000" d="M452.939,940.894c0,16.912,8.205,30.627,18.33,30.627h88.592
+			c10.123,0,18.33-13.715,18.33-30.627V843.9c0-16.914-8.207-30.629-18.33-30.629h-88.592c-10.125,0-18.33,13.715-18.33,30.629
+			V940.894z"/>
+		<rect x="453.303" y="478.15" fill="none" width="339.093" height="148.759"/>
+		<a xlink:href="/STOMACHNSAID.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 453.3025 493.0581)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">Gastroduodenal toxicity With </text>
+			<text transform="matrix(1 0 0 1 722.8533 493.0581)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">NSAID</text>
+		</a>
+		<text transform="matrix(1 0 0 1 780.4558 493.0581)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">s </text>
+		<text transform="matrix(1 0 0 1 453.3025 518.2593)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">Risk Factors:</text>
+		<text transform="matrix(1 0 0 1 453.3025 532.6577)" font-family="'MyriadPro-Regular'" font-size="12">Increasing patient age, particularly &gt;60 </text>
+		<text transform="matrix(1 0 0 1 453.3025 547.0581)" font-family="'MyriadPro-Regular'" font-size="12">Higher </text>
+		<a xlink:href="/STOMACHNSAID.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 489.9011 547.0581)" font-family="'MyriadPro-Regular'" font-size="12">NSAID</text>
+		<text transform="matrix(1 0 0 1 521.9167 547.0581)" font-family="'MyriadPro-Regular'" font-size="12"> dose(s) </text>
+		<a xlink:href="/STOMACHNSAID.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 453.3025 561.4585)" font-family="'MyriadPro-Regular'" font-size="12">A past history of gastroduodenal toxicity from </text>
+			<text transform="matrix(1 0 0 1 684.5984 561.4585)" font-family="'MyriadPro-Regular'" font-size="12">NSAID</text>
+		</a>
+		<text transform="matrix(1 0 0 1 716.614 561.4585)" font-family="'MyriadPro-Regular'" font-size="12">s </text>
+		<text transform="matrix(1 0 0 1 453.3025 575.8579)" font-family="'MyriadPro-Regular'" font-size="12">A past history of peptic ulcer disease </text>
+		<text transform="matrix(1 0 0 1 453.3025 590.2593)" font-family="'MyriadPro-Regular'" font-size="12">Concurrent use of glucocorticoids, anticoagulants, bisphospho</text>
+		<text transform="matrix(1 0 0 1 765.7957 590.2593)" font-family="'MyriadPro-Regular'" font-size="12">-</text>
+		<a xlink:href="/STOMACHNSAID.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 453.3025 604.6577)" font-family="'MyriadPro-Regular'" font-size="12">nates, or other </text>
+			<text transform="matrix(1 0 0 1 528.0134 604.6577)" font-family="'MyriadPro-Regular'" font-size="12">NSAID</text>
+		</a>
+		<text transform="matrix(1 0 0 1 560.0291 604.6577)" font-family="'MyriadPro-Regular'" font-size="12">s</text>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" stroke-width="7" d="M386.187,434.76c-14.397,36.923,18.038,41.775,20.989,54.751
+					c6.545,28.771,5.23,30.976,0.822,61.288c-1.918,13.199-19.967,25.961-21.967,39.584c-2.288,15.583,18.834,16.318,18.145,29.157
+					c-1.273,23.744-4.794,50.834-11.989,77.729"/>
+				<path d="M375.81,758.486c-2.98-31.664-11.656-72.283-25.036-99.597l43.563,30.347l52.896-4.539
+					C422.003,701.679,394.205,732.541,375.81,758.486z"/>
+			</g>
+		</g>
+		<rect x="70.993" y="1172.472" fill="none" width="388.926" height="77.246"/>
+		<text transform="matrix(1 0 0 1 70.9905 1180.9917)" font-family="'MyriadPro-Regular'" font-size="12">The risk of gastrointestinal complications was highest with indomethacin </text>
+		<text transform="matrix(1 0 0 1 70.9905 1195.3931)" font-family="'MyriadPro-Regular'" font-size="12">(relative risk {RR} 2.25) followed by naproxen (RR 1.83), diclofenac (RR 1.73), </text>
+		<text transform="matrix(1 0 0 1 70.9905 1209.7925)" font-family="'MyriadPro-Regular'" font-size="12">piroxicam (RR 1.66), tenoxicam (RR 1.43), ibuprofen (RR 1.43), and meloxicam </text>
+		<text transform="matrix(1 0 0 1 70.9905 1224.1909)" font-family="'MyriadPro-Regular'" font-size="12">(RR 1.24).</text>
+		<text transform="matrix(1 0 0 1 70.9905 1238.5913)" font-family="'MyriadPro-Regular'" font-size="12">Risk is related to treatment dose and duration</text>
+		<g>
+			<a xlink:href="/STOMACHNSAID.php"  xlink:show="new">
+			</a>
+			<text transform="matrix(0.8704 0 0 1 709.4197 1127.8452)" font-family="'MyriadPro-BoldIt'" font-size="12">NSAID</text>
+			<text transform="matrix(0.8704 0 0 1 709.4197 1142.2456)" font-family="'MyriadPro-Regular'" font-size="12"> - Gastric erosions of 50% </text>
+			<a xlink:href="/STOMACHNSAID.php"  xlink:show="new">
+			</a>
+			<text transform="matrix(0.8704 0 0 1 820.2468 1142.2456)" font-family="'MyriadPro-Regular'" font-size="12">NSAID</text>
+			<text transform="matrix(0.8704 0 0 1 848.114 1142.2456)" font-family="'MyriadPro-Regular'" font-size="12"> users</text>
+			<text transform="matrix(0.8704 0 0 1 709.4197 1156.644)" font-family="'MyriadPro-Regular'" font-size="12"> - Quarter with dyspepsia had ulcers</text>
+			<text transform="matrix(0.8704 0 0 1 709.4197 1171.0435)" font-family="'MyriadPro-Regular'" font-size="12"> - 50% with PUD due to ulcers are asymptomatic</text>
+			<text transform="matrix(0.8704 0 0 1 709.4197 1185.4438)" font-family="'MyriadPro-Regular'" font-size="12"> - Complication higher if previous PUD</text>
+		</g>
+		<a xlink:href="/STOMACHNSAID.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(0.8704 0 0 1 540.3074 1132.2036)" font-family="'MyriadPro-BoldIt'" font-size="12">NSAID</text>
+		<text transform="matrix(0.8704 0 0 1 568.9578 1132.2036)" font-family="'MyriadPro-BoldIt'" font-size="12"> GI complications include</text>
+		<text transform="matrix(0.8704 0 0 1 540.3074 1146.605)" font-family="'MyriadPro-Regular'" font-size="12"> a)Gastric ulcer</text>
+		<text transform="matrix(0.8704 0 0 1 540.3074 1161.0034)" font-family="'MyriadPro-Regular'" font-size="12"> b)Colitis</text>
+		<text transform="matrix(0.8704 0 0 1 540.3074 1175.4028)" font-family="'MyriadPro-Regular'" font-size="12"> c)</text>
+		<text transform="matrix(0.8704 0 0 1 550.1687 1175.4028)" font-family="'MyriadPro-BoldIt'" font-size="12">Not</text>
+		<text transform="matrix(0.8704 0 0 1 566.5964 1175.4028)" font-family="'MyriadPro-Regular'" font-size="12"> oesophagitis</text>
+		<text transform="matrix(0.8704 0 0 1 170.6101 881.98)" font-family="'MyriadPro-BoldIt'" font-size="12">Risk factors for an</text>
+		<text transform="matrix(0.8704 0 0 1 170.6101 896.3804)" font-family="'MyriadPro-BoldIt'" font-size="12"> acute </text>
+		<a xlink:href="/STOMACHNSAID.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(0.8704 0 0 1 199.448 896.3804)" font-family="'MyriadPro-BoldIt'" font-size="12">NSAID</text>
+		<text transform="matrix(0.8704 0 0 1 228.0984 896.3804)" font-family="'MyriadPro-BoldIt'" font-size="12"> </text>
+		<a xlink:href="/StomachGastritis.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(0.8704 0 0 1 230.0203 896.3804)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="12">Gastritis</text>
+		<text transform="matrix(0.8704 0 0 1 170.6101 925.1812)" font-family="'MyriadPro-Regular'" font-size="12"> More than 65</text>
+		<text transform="matrix(0.8704 0 0 1 170.6101 939.5796)" font-family="'MyriadPro-Regular'" font-size="12"> Previous bleed</text>
+		<text transform="matrix(0.8704 0 0 1 170.6101 953.98)" font-family="'MyriadPro-Regular'" font-size="12"> Anticoagulation</text>
+		<a xlink:href="/STOMACHNSAID.php"  xlink:show="new">
+			<text transform="matrix(0.8704 0 0 1 170.6101 968.3794)" font-family="'MyriadPro-Regular'" font-size="12"> High dose </text>
+			<text transform="matrix(0.8704 0 0 1 219.241 968.3794)" font-family="'MyriadPro-Regular'" font-size="12">NSAID</text>
+		</a>
+		<text transform="matrix(0.8704 0 0 1 170.6101 982.7798)" font-family="'MyriadPro-Regular'" font-size="12"> H. pylori</text>
+		<text transform="matrix(0.8704 0 0 1 170.6101 997.1812)" font-family="'MyriadPro-Regular'" font-size="12"> Steroids</text>
+		<text transform="matrix(0.8704 0 0 1 170.6101 1011.5796)" font-family="'MyriadPro-Regular'" font-size="12"> Debilitation</text>
+		<rect x="741.93" y="194.286" fill="none" width="184.477" height="73.879"/>
+		<text transform="matrix(1 0 0 1 741.9285 209.1929)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">Mechanisms of </text>
+		<text transform="matrix(1 0 0 1 741.9285 234.394)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">Mucosal Protection </text>
+		<text transform="matrix(1 0 0 1 741.9285 259.5933)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">In the GI Tract</text>
+		<rect x="536.687" y="98.594" fill="none" width="77.001" height="59.75"/>
+		<text transform="matrix(1 0 0 1 536.6853 107.1128)" font-family="'MyriadPro-Regular'" font-size="12">Retard </text>
+		<text transform="matrix(1 0 0 1 536.6853 121.5132)" font-family="'MyriadPro-Regular'" font-size="12">diffusion from </text>
+		<text transform="matrix(1 0 0 1 536.6853 135.9126)" font-family="'MyriadPro-Regular'" font-size="12">lumen into </text>
+		<text transform="matrix(1 0 0 1 536.6853 150.314)" font-family="'MyriadPro-Regular'" font-size="12">mucosa</text>
+		<g>
+			<g>
+				<path d="M525.812,98.035c11.179,0.453,1.861,18.868,10.875,20.25c0-0.625,0-1.25,0-1.875c-8.225,0.709-1.858,13.134-9.375,12.75
+					c0.02,0-0.046,1.874,0,1.875c7.517,0.384,1.179-12.043,9.375-12.75c0.011,0,0.045-1.868,0-1.875
+					c-9.014-1.382,0.304-19.797-10.875-20.25C525.823,96.16,525.772,98.034,525.812,98.035L525.812,98.035z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.9537" x1="267.437" y1="267.098" x2="272.437" y2="307.347"/>
+				<path d="M273.502,315.915c-1.997-3.847-5.171-8.531-8.258-11.295l7.055,1.604l6.447-3.281
+					C276.428,306.378,274.498,311.698,273.502,315.915z"/>
+			</g>
+		</g>
+		<ellipse fill="none" stroke="#000000" cx="282.977" cy="287.563" rx="7.999" ry="8.5"/>
+		<line fill="none" stroke="#000000" x1="277.925" y1="287.321" x2="287.187" y2="286.35"/>
+		<rect x="231.157" y="312.415" fill="none" width="37.5" height="10.5"/>
+		<text transform="matrix(1 0 0 1 231.156 320.9331)" font-family="'MyriadPro-BoldIt'" font-size="12">COX -2</text>
+		<rect x="294.687" y="326.349" fill="none" width="57" height="71.75"/>
+		<text transform="matrix(1 0 0 1 294.6858 334.8687)" font-family="'MyriadPro-Regular'" font-size="12">15-</text>
+		<text transform="matrix(1 0 0 1 294.6858 349.269)" font-family="'MyriadPro-Regular'" font-size="12">hydroxyei</text>
+		<text transform="matrix(1 0 0 1 344.3093 349.269)" font-family="'MyriadPro-Regular'" font-size="12">-</text>
+		<text transform="matrix(1 0 0 1 294.6858 363.6694)" font-family="'MyriadPro-Regular'" font-size="12">cosatetrae</text>
+		<text transform="matrix(1 0 0 1 346.8606 363.6694)" font-family="'MyriadPro-Regular'" font-size="12">-</text>
+		<text transform="matrix(1 0 0 1 294.6858 378.0679)" font-family="'MyriadPro-Regular'" font-size="12">noic acid </text>
+		<text transform="matrix(1 0 0 1 294.6858 392.4683)" font-family="'MyriadPro-Regular'" font-size="12">(15-HETE)</text>
+		<rect x="197.187" y="326.6" fill="none" width="47" height="54.5"/>
+		<text transform="matrix(1 0 0 1 197.1858 335.1187)" font-family="'MyriadPro-Regular'" font-size="12">Arachi</text>
+		<text transform="matrix(1 0 0 1 229.0823 335.1187)" font-family="'MyriadPro-Regular'" font-size="12">-</text>
+		<text transform="matrix(1 0 0 1 197.1858 349.52)" font-family="'MyriadPro-Regular'" font-size="12">donic </text>
+		<text transform="matrix(1 0 0 1 197.1858 363.9194)" font-family="'MyriadPro-Regular'" font-size="12">acid</text>
+		<rect x="417.687" y="331.35" fill="none" width="43.001" height="47.75"/>
+		<text transform="matrix(1 0 0 1 417.6858 339.8706)" font-family="'MyriadPro-Regular'" font-size="12">15-epi </text>
+		<text transform="matrix(1 0 0 1 417.6858 354.27)" font-family="'MyriadPro-Regular'" font-size="12">lipoxin </text>
+		<text transform="matrix(1 0 0 1 417.6858 368.6704)" font-family="'MyriadPro-Regular'" font-size="12">A4</text>
+		<rect x="356.687" y="307.349" fill="none" width="104.75" height="32"/>
+		<text transform="matrix(1 0 0 1 356.6873 315.8687)" font-family="'MyriadPro-Regular'" font-size="12">5-lipoxygenase </text>
+		<text transform="matrix(1 0 0 1 356.6873 330.269)" font-family="'MyriadPro-Regular'" font-size="12">(5-LOX).</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="360.125" y1="342.35" x2="408.251" y2="342.35"/>
+				<path d="M417.303,342.35c-4.26,1.581-9.545,4.278-12.82,7.132l2.58-7.132l-2.58-7.133
+					C407.758,338.072,413.044,340.768,417.303,342.35z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="231.907" y1="337.349" x2="256.687" y2="337.349"/>
+				<path d="M265.741,337.349c-4.262,1.581-9.546,4.278-12.821,7.132l2.58-7.132l-2.58-7.133
+					C256.195,333.071,261.479,335.768,265.741,337.349z"/>
+			</g>
+		</g>
+		<rect x="232.683" y="156.351" fill="none" width="58.001" height="20"/>
+		<text transform="matrix(1 0 0 1 232.6819 162.7417)" font-family="'MyriadPro-Regular'" font-size="9">(a constitutive </text>
+		<text transform="matrix(1 0 0 1 232.6819 173.5405)" font-family="'MyriadPro-Regular'" font-size="9">enzyme)</text>
+		<rect x="71.433" y="293.85" fill="none" width="122.975" height="137.064"/>
+		<text transform="matrix(1 0 0 1 71.4319 302.3706)" font-family="'MyriadPro-Regular'" font-size="12">Expressed in many cells </text>
+		<text transform="matrix(1 0 0 1 71.4319 316.769)" font-family="'MyriadPro-Regular'" font-size="12">only when bacterial </text>
+		<text transform="matrix(1 0 0 1 71.4319 331.1694)" font-family="'MyriadPro-Regular'" font-size="12">polysaccharides, </text>
+		<text transform="matrix(1 0 0 1 71.4319 345.5698)" font-family="'MyriadPro-Regular'" font-size="12">pro-inflammatory </text>
+		<text transform="matrix(1 0 0 1 71.4319 359.9702)" font-family="'MyriadPro-Regular'" font-size="12">cytokines such as TNFa </text>
+		<text transform="matrix(1 0 0 1 71.4319 374.3706)" font-family="'MyriadPro-Regular'" font-size="12">or IL-1b, or growth </text>
+		<text transform="matrix(1 0 0 1 71.4319 388.77)" font-family="'MyriadPro-Regular'" font-size="12">factors (mitogens) </text>
+		<text transform="matrix(1 0 0 1 71.4319 403.1704)" font-family="'MyriadPro-Regular'" font-size="12">induce its expression.</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="234.437" y1="235.847" x2="192.907" y2="235.847"/>
+				<path d="M183.854,235.847c4.26-1.581,9.544-4.277,12.82-7.133l-2.58,7.133l2.58,7.132
+					C193.397,240.125,188.113,237.428,183.854,235.847z"/>
+			</g>
+		</g>
+		<rect x="49.657" y="158.597" fill="none" width="147.75" height="126"/>
+		<a xlink:href="/STOMACHNSAID.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 49.656 167.1167)" font-family="'MyriadPro-BoldIt'" font-size="12">NSAID</text>
+		<text transform="matrix(1 0 0 1 82.571 167.1167)" font-family="'MyriadPro-BoldIt'" font-size="12"> induced gastric </text>
+		<a xlink:href="/STOMACHNSAID.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 49.656 181.5171)" font-family="'MyriadPro-BoldIt'" font-size="12">toxicity other than via COX</text>
+			<text transform="matrix(1 0 0 1 49.656 195.9155)" font-family="'MyriadPro-Regular'" font-size="12"> NSAID</text>
+		</a>
+		<text transform="matrix(1 0 0 1 84.2146 195.9155)" font-family="'MyriadPro-Regular'" font-size="12">s probably interfere </text>
+		<text transform="matrix(1 0 0 1 49.656 210.3169)" font-family="'MyriadPro-Regular'" font-size="12">with growth factors and </text>
+		<text transform="matrix(1 0 0 1 49.656 224.7163)" font-family="'MyriadPro-Regular'" font-size="12">other mediators responsible </text>
+		<text transform="matrix(1 0 0 1 49.656 239.1167)" font-family="'MyriadPro-Regular'" font-size="12">for restitution and adaptive </text>
+		<text transform="matrix(1 0 0 1 49.656 253.5171)" font-family="'MyriadPro-Regular'" font-size="12">protection further contribut</text>
+		<text transform="matrix(1 0 0 1 188.8191 253.5171)" font-family="'MyriadPro-Regular'" font-size="12">-</text>
+		<text transform="matrix(1 0 0 1 49.656 267.9155)" font-family="'MyriadPro-Regular'" font-size="12">ing to their toxicity.</text>
+		<rect x="42.157" y="153.347" fill="none" stroke="#000000" width="165.486" height="133.561"/>
+		<rect x="455.177" y="619.976" fill="none" width="332.723" height="84.438"/>
+		<a xlink:href="/StomachHpylori.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 455.1765 634.8843)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">Role of </text>
+			<text transform="matrix(1 0 0 1 521.3884 634.8843)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="21">Helicobacter pylori</text>
+		</a>
+		<text transform="matrix(1 0 0 1 692.5564 634.8843)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21"> infection</text>
+		<text transform="matrix(1 0 0 1 455.1765 649.2866)" font-family="'MyriadPro-Regular'" font-size="12">Role in </text>
+		<a xlink:href="/STOMACHNSAID.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 491.6677 649.2866)" font-family="'MyriadPro-Regular'" font-size="12">NSAID</text>
+		<text transform="matrix(1 0 0 1 523.6833 649.2866)" font-family="'MyriadPro-Regular'" font-size="12">-induced </text>
+		<a xlink:href="/StomachGastritis.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 570.8425 649.2866)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Gastritis</text>
+		<text transform="matrix(1 0 0 1 611.5095 649.2866)" font-family="'MyriadPro-Regular'" font-size="12"> or ulcer formation is complex.</text>
+		<text transform="matrix(1 0 0 1 455.1765 663.6841)" font-family="'MyriadPro-Regular'" font-size="12">The risk of uncomplicated peptic ulcer disease was significantly </text>
+		<text transform="matrix(1 0 0 1 455.1765 678.0854)" font-family="'MyriadPro-Regular'" font-size="12">higher among H. pylori positive compared with H. pylori negative </text>
+		<a xlink:href="/STOMACHNSAID.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 455.1765 692.4839)" font-family="'MyriadPro-Regular'" font-size="12">NSAID</text>
+		<text transform="matrix(1 0 0 1 487.1921 692.4839)" font-family="'MyriadPro-Regular'" font-size="12"> users (OR 1.81).</text>
+		<rect x="65.437" y="1052.845" fill="none" stroke="#000000" width="387.208" height="212.063"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="66.187" y1="1169.845" x2="522.907" y2="1169.845"/>
+				<path d="M531.959,1169.845c-4.261,1.582-9.544,4.277-12.82,7.133l2.58-7.133l-2.58-7.133
+					C522.415,1165.57,527.698,1168.265,531.959,1169.845z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="158.689" y1="844.345" x2="280.688" y2="844.345"/>
+				<path d="M289.744,844.345c-4.262,1.582-9.546,4.277-12.821,7.133l2.58-7.133l-2.58-7.133
+					C280.198,840.07,285.482,842.765,289.744,844.345z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" d="M168.937,871.498c0,0,51.748-62.998,92.245,2.25"/>
+				<path d="M265.958,881.439c-3.589-2.785-8.667-5.854-12.82-7.133l7.421-1.568l4.699-5.953
+					C264.558,871.072,265.055,876.986,265.958,881.439z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" d="M76.177,1047.994c0,0,167.869-62.998,299.245,2.25"/>
+				<path d="M383.53,1054.269c-4.52-0.479-10.451-0.414-14.655,0.686l5.482-5.24l0.861-7.535
+					C376.885,1046.193,380.417,1050.958,383.53,1054.269z"/>
+			</g>
+		</g>
+		<rect x="534.187" y="1119.847" fill="none" stroke="#000000" width="154.5" height="93"/>
+		<rect x="612.689" y="880.847" fill="none" width="185.498" height="89.502"/>
+		<text transform="matrix(1 0 0 1 612.6892 889.3667)" font-family="'MyriadPro-Regular'" font-size="12">Epithelial restitution and prolifera</text>
+		<text transform="matrix(1 0 0 1 780.2556 889.3667)" font-family="'MyriadPro-Regular'" font-size="12">-</text>
+		<text transform="matrix(1 0 0 1 612.6892 903.769)" font-family="'MyriadPro-Regular'" font-size="12">tion both require adequate amounts </text>
+		<text transform="matrix(1 0 0 1 612.6892 918.1675)" font-family="'MyriadPro-Regular'" font-size="12">of well-oxygenated blood at a pH </text>
+		<text transform="matrix(1 0 0 1 612.6892 932.5679)" font-family="'MyriadPro-Regular'" font-size="12">close to 7.4. PGs and NO have </text>
+		<text transform="matrix(1 0 0 1 612.6892 946.9673)" font-family="'MyriadPro-Regular'" font-size="12">important roles in these repair </text>
+		<text transform="matrix(1 0 0 1 612.6892 961.3667)" font-family="'MyriadPro-Regular'" font-size="12">mechanisms</text>
+		<g>
+			<g>
+				<path fill="none" d="M802.013,796.097c20.476,0.75,5.851,27,22.425,32.25c-14.625,3-6.824,16.5-7.801,24
+					c0,8.25-9.75,26.25-21.449,12"/>
+				<path d="M802.013,800.375c19.243,1.469,6.775,26.406,22.425,32.25c0-2.85,0-5.701,0-8.551
+					c-10.922,2.834-9.818,13.961-8.662,23.178c0.181,1.432,0.434,2.857,0.646,4.285c0.805,5.428,1.038-8.672-0.018-1.006
+					c-0.481,3.492-2.194,6.803-4.127,9.686c-4.88,7.285-11.854,5.633-17.089-0.145c1.389,1.533-1.446,6.953,0,8.551
+					c11.031,12.18,21.348-1.6,21.557-13.752c0.066-3.957,0.164-7.955-0.324-11.887c-0.179-1.434-0.436-2.857-0.646-4.285
+					c-0.712-4.809-0.912,4.594,0.21,0.225c0.999-3.883,5.011-5.406,8.453-6.301c0.127-0.033,0.298-8.439,0-8.551
+					c-15.65-5.846-3.182-30.781-22.426-32.25C802.166,791.833,801.733,800.353,802.013,800.375L802.013,800.375z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" stroke-width="1.1402" d="M824.437,828.347c0,0,24.75,102-14.25,91.5"/>
+				<path d="M800.222,917.166c5.156-0.479,11.776-1.881,16.229-4.053l-4.955,7.088l0.727,8.617
+					C809.464,924.703,804.442,920.167,800.222,917.166z"/>
+			</g>
+		</g>
+		<rect x="606.187" y="772.847" fill="none" stroke="#000000" stroke-width="1.1402" width="231" height="197.5"/>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" stroke-width="1.1402" d="M601.687,813.347c0,0-51,58.5,0,91.5"/>
+				<path d="M610.354,910.455c-5.057-1.125-11.787-1.818-16.689-1.113l6.887-5.229l1.949-8.426
+					C603.868,900.449,607.256,906.304,610.354,910.455z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="432.65" y1="847.914" x2="445.059" y2="847.914"/>
+				<g>
+					<polygon points="455.65,847.914 440.726,854.009 444.267,847.914 440.726,841.816 					"/>
+				</g>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="257.648" y1="720.91" x2="141.34" y2="810.451"/>
+				<g>
+					<path d="M143.472,808.808l5.901,2.277l-0.072,0.211l-9.118,2.602c-2.845,1.338-5.688,2.676-8.534,4.014
+						c2.021-2.408,4.041-4.816,6.063-7.223l4.848-8.15l0.203-0.041L143.472,808.808z"/>
+				</g>
+			</g>
+		</g>
+		<rect x="447.645" y="473.908" fill="none" stroke="#000000" width="347.25" height="136.999"/>
+		<rect x="359.407" y="82.165" fill="none" stroke="#000000" width="246" height="189"/>
+		<rect x="448.395" y="615.658" fill="none" stroke="#000000" width="347.25" height="85.248"/>
+		<rect x="44.407" y="763.914" fill="none" stroke="#000000" width="885.75" height="252.75"/>
+		<rect x="42.157" y="14.521" fill="none" stroke="#1A171B" stroke-width="3" width="892.911" height="1262.836"/>
+	</g>
+	
+</a>
+</svg>

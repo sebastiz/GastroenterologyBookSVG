@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1049.416px" height="1171.469px" viewBox="0 0 1049.416 1171.469"
+	 enable-background="new 0 0 1049.416 1171.469" xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<a id="map-matrix" xlink:href="/PancreasPseudocysts.php"  transform="matrix(1 0 0 1 0 0)" xlink:show="new">
+	<g>
+		<text transform="matrix(1.1255 0 0 1 395.1589 143.772)" font-family="'MyriadPro-Regular'" font-size="11.4054">Idiopathic</text>
+		<text transform="matrix(1.1255 0 0 1 395.1589 157.4575)" font-family="'MyriadPro-Regular'" font-size="11.4054"> Diabetic</text>
+		<text transform="matrix(1.1255 0 0 1 395.1589 171.145)" font-family="'MyriadPro-Regular'" font-size="11.4054"> Drugs</text>
+		<text transform="matrix(1.1255 0 0 1 395.1589 184.8315)" font-family="'MyriadPro-Regular'" font-size="11.4054"> Post-operative</text>
+		<text transform="matrix(1.1255 0 0 1 395.1589 198.5171)" font-family="'MyriadPro-Regular'" font-size="11.4054"> Systemic</text>
+		<text transform="matrix(1.1255 0 0 1 395.1589 212.2046)" font-family="'MyriadPro-Regular'" font-size="11.4054"> </text>
+		<a xlink:href="/LiverRheum.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1.1255 0 0 1 397.8796 212.2046)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="11.4054">Rheum</text>
+		<text transform="matrix(1.1255 0 0 1 436.2371 212.2046)" font-family="'MyriadPro-Regular'" font-size="11.4054">atological</text>
+		<text transform="matrix(1.1255 0 0 1 395.1589 225.8911)" font-family="'MyriadPro-Regular'" font-size="11.4054"> Intestinal pseudo-obstruction</text>
+		<text transform="matrix(1.1255 0 0 1 395.1589 239.5767)" font-family="'MyriadPro-Regular'" font-size="11.4054"> Infection (eg Chaga&apos;s )</text>
+		<text transform="matrix(1.1255 0 0 1 395.1589 253.2642)" font-family="'MyriadPro-Regular'" font-size="11.4054"> Neurological</text>
+		<text transform="matrix(1.1255 0 0 1 190.8328 185.1704)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">Gastroparesis</text>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="344.882" y1="170.004" x2="390.881" y2="142.442"/>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="347.02" y1="175.708" x2="394.091" y2="155.747"/>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="347.02" y1="175.708" x2="393.02" y2="167.154"/>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="347.02" y1="178.559" x2="395.16" y2="179.511"/>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="343.811" y1="184.263" x2="393.02" y2="193.766"/>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="340.601" y1="186.163" x2="393.02" y2="205.17"/>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="337.392" y1="189.015" x2="394.091" y2="219.429"/>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="330.972" y1="189.963" x2="395.16" y2="232.735"/>
+		<line fill="none" stroke="#000000" x1="327.135" y1="193.874" x2="399.135" y2="247.874"/>
+		<text transform="matrix(1.1255 0 0 1 606.9739 166.2026)" font-family="'MyriadPro-Regular'" font-size="11.4054">Type 1: about 30% prevalence</text>
+		<text transform="matrix(1.1255 0 0 1 606.9739 179.8901)" font-family="'MyriadPro-Regular'" font-size="11.4054"> After &gt;10 years of DM</text>
+		<text transform="matrix(1.1255 0 0 1 606.9739 193.5757)" font-family="'MyriadPro-Regular'" font-size="11.4054"> Type 2: occurs with less than 10 years of DM</text>
+		<text transform="matrix(1.1255 0 0 1 606.9739 207.2612)" font-family="'MyriadPro-Regular'" font-size="11.4054"> Associated with neuropathy in both</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.5" x1="448.649" y1="153.847" x2="599.487" y2="160.5"/>
+				<path d="M604.006,160.701c-2.16,0.696-4.861,1.926-6.561,3.28l1.445-3.505l-1.131-3.62
+					C599.334,158.353,601.914,159.817,604.006,160.701z"/>
+			</g>
+		</g>
+		<text transform="matrix(1.1255 0 0 1 202.3894 281.7407)" font-family="'MyriadPro-BoldIt'" font-size="11.4054">Diagnosis: </text>
+		<text transform="matrix(1.1255 0 0 1 202.3894 295.4282)" font-family="'MyriadPro-Regular'" font-size="11.4054">Ba meal</text>
+		<text transform="matrix(1.1255 0 0 1 202.3894 309.1147)" font-family="'MyriadPro-Regular'" font-size="11.4054">Gastric scintigraphy (does not correlate well with symptoms)</text>
+		<text transform="matrix(1.1186 0 0 1 569.4778 588.627)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">Causes Of Rapid Gastric Emptying</text>
+		<text transform="matrix(1.1186 0 0 1 564.0344 629.9414)" font-family="'MyriadPro-Regular'" font-size="11.4765"> 1 - Post-surgical Dumping Syndrome</text>
+		<text transform="matrix(1.1186 0 0 1 564.0344 643.7148)" font-family="'MyriadPro-Regular'" font-size="11.4765"> 2 - Pancreatic insufficiency</text>
+		<text transform="matrix(1.1186 0 0 1 564.0344 657.4863)" font-family="'MyriadPro-Regular'" font-size="11.4765"> 3 - Thyrotoxicosis</text>
+		<text transform="matrix(1.1186 0 0 1 564.0344 671.2578)" font-family="'MyriadPro-Regular'" font-size="11.4765"> 4 - Newly diagnosed diabetics.</text>
+		<text transform="matrix(1.1255 0 0 1 198.6023 590.7207)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="22.8108">Gastric outlet obstruction</text>
+		<text transform="matrix(1.1255 0 0 1 198.6023 632.4941)" font-family="'MyriadPro-Regular'" font-size="12">PUD</text>
+		<text transform="matrix(1.1255 0 0 1 198.6023 646.8926)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Polyp</text>
+		<text transform="matrix(1.1255 0 0 1 230.0984 646.8926)" font-family="'MyriadPro-Regular'" font-size="12">s.php&quot; xlink:show=&quot;new&quot; style=&quot;fill:orange&quot;&gt;Gastric </text>
+		<text transform="matrix(1.1255 0 0 1 521.7683 646.8926)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Polyps</text>
+		<text transform="matrix(1.1255 0 0 1 198.6023 661.2949)" font-family="'MyriadPro-Regular'" font-size="12">Ingestion of caustics,</text>
+		<text transform="matrix(1.1255 0 0 1 198.6023 675.6934)" font-family="'MyriadPro-Regular'" font-size="12">Pyloric stenosis,</text>
+		<text transform="matrix(1.1255 0 0 1 198.6023 690.0957)" font-family="'MyriadPro-Regular'" font-size="12">Congenital duodenal webs,</text>
+		<text transform="matrix(1.1255 0 0 1 198.6023 704.4941)" font-family="'MyriadPro-Regular'" font-size="12">Gallstone obstruction (Bouveret syndrome),</text>
+		<text transform="matrix(1.1255 0 0 1 198.6023 718.8926)" font-family="'MyriadPro-Regular'" font-size="12">Pancreatic </text>
+		<text transform="matrix(1.1255 0 0 1 259.5408 718.8926)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Pseudocysts</text>
+		<text transform="matrix(1.1255 0 0 1 198.6023 733.2949)" font-family="'MyriadPro-Regular'" font-size="12">Bezoars.</text>
+		<text transform="matrix(0.9563 0 0 1 198.6033 747.6934)" font-family="'MyriadPro-Regular'" font-size="12">Hypertrophic pyloric stenosis</text>
+		<rect x="180.135" y="110.125" fill="none" stroke="#000000" width="789.888" height="408.575"/>
+		<rect x="188.486" y="269.452" fill="none" stroke="#000000" width="766.536" height="44.962"/>
+		<rect x="542.637" y="563.642" fill="none" stroke="#000000" width="403.305" height="119.756"/>
+		<text transform="matrix(1.1255 0 0 1 199.1814 354.9224)" font-family="'MyriadPro-BoldIt'" font-size="11.4054">Treatments</text>
+		<text transform="matrix(1.1255 0 0 1 265.2019 354.9224)" font-family="'MyriadPro-Regular'" font-size="11.4054">:</text>
+		<text transform="matrix(1.1255 0 0 1 199.1814 368.6089)" font-family="'MyriadPro-Regular'" font-size="11.4054">Cisapride</text>
+		<text transform="matrix(1.1255 0 0 1 199.1814 382.2954)" font-family="'MyriadPro-Regular'" font-size="11.4054">Metoclopramide</text>
+		<text transform="matrix(1.1255 0 0 1 199.1814 395.9819)" font-family="'MyriadPro-Regular'" font-size="11.4054">Domperidone</text>
+		<text transform="matrix(1.1255 0 0 1 199.1814 409.6685)" font-family="'MyriadPro-Regular'" font-size="11.4054">Erythromycin</text>
+		<text transform="matrix(1.1255 0 0 1 199.1814 423.355)" font-family="'MyriadPro-Regular'" font-size="11.4054">Avoid high fat diet</text>
+		<text transform="matrix(1.1255 0 0 1 199.1814 437.0415)" font-family="'MyriadPro-Regular'" font-size="11.4054">Electrical Stimulation</text>
+		<text transform="matrix(1 0 0 1 199.1824 458.6401)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="18">Gastric pacing</text>
+		<text transform="matrix(1 0 0 1 310.4558 458.6401)" fill="#FF0000" font-family="'MyriadPro-Regular'" font-size="18">—</text>
+		<text transform="matrix(1 0 0 1 199.1824 473.0405)" font-family="'MyriadPro-Regular'" font-size="12">Indications:</text>
+		<text transform="matrix(1 0 0 1 199.1824 487.4409)" font-family="'MyriadPro-Regular'" font-size="12">For individuals with chronic, unrelenting symptoms of at least one year in duration. Only licensed for diabetic and idiopathic gastroparesis</text>
+		<text transform="matrix(1 0 0 1 199.1824 501.8413)" font-family="'MyriadPro-Regular'" font-size="12">Complications including infection, lead dislodgement, and bowel obstruction have necessitated removal of the device in &gt; 10%.</text>
+		<rect x="188.486" y="344.511" fill="none" width="346.604" height="82.688"/>
+		<rect x="188.138" y="561.899" fill="none" stroke="#000000" width="315.131" height="193.552"/>
+		<rect x="213.635" y="792.49" fill="none" width="388.4" height="55.061"/>
+		<text transform="matrix(0.9937 0 0 1 213.6375 808.6895)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="22.815">Visual representation of the causes of </text>
+		<text transform="matrix(0.9937 0 0 1 213.6375 836.0684)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="22.815">gastroparesis</text>
+		<rect x="202.385" y="783.92" fill="none" stroke="#000000" width="767.638" height="363.75"/>
+		<rect x="188.486" y="343.011" fill="none" stroke="#000000" width="766.536" height="167.681"/>
+		<rect x="46.436" y="25.699" fill="none" width="1002" height="39"/>
+		<text transform="matrix(1.1255 0 0 1 46.4363 51.2593)" font-family="'MyriadPro-Regular'" font-size="36">Gastroparesis/gastric dysmotility/gastric outlet obstruction</text>
+		<g>
+			<g>
+				<path d="M485.094,853.723c-0.934,22.18,3.991,43.561,6.369,65.482c1.15,10.615,0.974,21.756-5.896,31.258
+					c-7.318,10.121-21.135,11.906-32.66,11.908c-15.121,0.002-29.076-6.508-42.512-12.752
+					c-11.861-5.512-24.641-12.229-38.111-11.279c-16.002,1.131-24.909,17.438-30.164,30.602c-4.47,11.201-5.214,23.629-4.619,35.57
+					c0.824,16.617,6.556,32.342,17.5,44.975c12.406,14.32,30.487,19.465,48.854,19.865c38.146,0.832,79.077-17.699,111.697,10.844
+					c-1.205-1.055,1.271-6.389,0-7.5c-29.764-26.043-67.892-13.127-103.133-11.031c-17.289,1.029-34.858-1.512-49.092-11.963
+					c-13.104-9.623-21.072-24.99-24.414-40.604c-3.849-17.984,2.748-37.725,13.875-52.006c8.616-11.057,21.124-13.031,34.035-9.578
+					c13.995,3.742,26.715,11.584,40.147,16.854c13.724,5.381,28.656,7.344,43.073,3.566c19.982-5.234,22.406-24.551,22.222-42.16
+					c-0.225-21.514-8.007-44.5-7.15-64.82C485.21,858.695,485.018,855.486,485.094,853.723L485.094,853.723z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path d="M494.345,851.412c-0.695,4.658-0.789,9.248-0.741,13.943c0.028,2.893,0.195,5.631,0.589,8.506
+					c0.335,2.453,1.122,4.809,1.907,7.143c1.599,4.742,1.891,4.695,5.916,2.283c14.248-8.533,27.65-21.471,45.008-22.607
+					c16.531-1.09,31.957,12.891,39.939,26.15c7.807,12.969,9.125,27.336,6.701,40.951c-4.947,27.789-22.678,55.176-47.572,68.953
+					c-15.371,8.508-33.594,8.98-50.652,7.154c-17.244-1.848-37.083-6.053-52.104-15.084c-12.994-7.811-24.834-19.512-39.842-23.365
+					c-11.509-2.955-26.158,5.371-27.454,17.424c-2.271,21.146,12.09,40.314,31.508,47.783
+					c39.526,15.203,118.392-10.77,133.011,44.656c-0.609-2.322,0.621-5.15,0-7.5c-6.99-26.51-31.824-34.221-56.418-36.756
+					c-25.187-2.594-52.385,0.768-76.593-7.902c-11.454-4.102-20.9-13.146-26.969-23.521c-1.446-2.473-2.53-5.131-3.414-7.85
+					c-0.412-1.27-0.658-2.58-0.896-3.893c-0.766-4.232-0.596,4.111,0.112,0.08c1.038-5.914,5.728-9.912,10.843-12.42
+					c15.062-7.385,28.172,1.848,40.472,10.205c6.07,4.125,11.982,8.506,18.361,12.156c7.626,4.359,16.868,6.605,25.286,8.873
+					c30.976,8.34,64.232,9.051,89.5-12.963c20.016-17.439,32.67-44.197,34.256-70.576c1.434-23.795-4.229-45.801-23.635-61.104
+					c-13.928-10.979-29.131-10.754-44.205-2.6c-7.484,4.051-14.352,9.242-21.471,13.883c-1.869,1.221-3.777,2.373-5.692,3.521
+					c-3.195,1.912-2.868-0.695-3.994-3.434c-1.944-4.721-2.505-9.588-1.757-14.592C494.713,856.461,493.982,853.85,494.345,851.412
+					L494.345,851.412z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path d="M666.153,890.559c-4.654-2.08-9.926-1.402-14.445-3.523c-2.404-1.131-3.273-4.066-3.918-6.387
+					c-0.703-2.533,0.773-4.717-2.535-3.59c-2.262,0.77-4.596,1.27-6.938,1.691c-11.15,2.016-20.891-2.875-24.912-13.514
+					c-0.893-2.355-1.316-4.869-1.631-7.355c-1.027-8.063-0.738,6.439,0.02-1.99c0.125-1.414,0.369-2.816,0.611-4.217
+					c1.082-6.258,3.465-12.252,6.563-17.77c6.139-10.924,16.914-19.07,27.82-24.799c19.305-10.148,48.842-14.654,64.637,4.014
+					c3.652,4.316,5.715,9.727,6.969,15.168c0.365,1.582,0.564,3.199,0.768,4.807c1.145,9.127,1.016-5.477-0.068,5.912
+					c-0.43,4.537-1.623,8.955-3.227,13.207c-4.973,13.178-16.818,21.715-27.139,30.5c-15.9,13.535-26.914,31.389-27.039,52.773
+					c-0.127,21.512,7.475,40.342,13.236,60.771c3.197,11.334,4.449,22.176,3.693,33.895c-0.561,8.686-1.15,17.33-1.15,26.037
+					c0,18.018,3.4,34.52,20.223,44.119c-1.031-0.59,1.119-6.861,0-7.5c-28.02-15.99-18.232-49.822-18.498-76.457
+					c-0.166-16.584-5.531-32.234-10.6-47.85c-2.775-8.547-5.234-17.152-6.408-26.08c-1.271-9.676,2.895-21.74,8.428-31.551
+					c7.383-13.084,19.775-21.531,30.682-31.371c11.246-10.148,17.234-22.432,18.156-37.58c1.322-21.816-4.895-43.031-28.703-48.092
+					c-34.84-7.408-75.871,20.229-79.08,55.953c-1.08,12.021-0.699,27.455,10.867,34.371c3.336,1.992,7.334,2.496,11.141,2.52
+					c2.115,0.016,4.221-0.348,6.297-0.723c1.166-0.236,2.322-0.52,3.469-0.844c2.77-0.729,3.518-2.537,3.977,1.09
+					c1.449,11.41,10.682,8.256,18.74,11.857C665.27,897.664,667.131,890.996,666.153,890.559L666.153,890.559z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path d="M663.969,895.75c0.955,23.84-6.713,47.424-6.951,71.309c-0.156,15.498,2.109,30.684,3.41,46.096
+					c2.846,33.689,2.904,81.945,43.238,92.594c-0.564-0.15,0.668-7.324,0-7.5c-39.627-10.465-40.291-57.264-43.066-90.545
+					c-0.662-7.939-1.305-15.889-2.385-23.783c-2.043-14.941-0.047-29.592,2.127-44.379c2.508-17.025,4.336-33.809,3.646-51.023
+					C664.059,890.283,663.877,893.488,663.969,895.75L663.969,895.75z"/>
+			</g>
+		</g>
+		<path fill="none" stroke="#000000" d="M671.047,872.561c0,0-23.922,23.379-115.807,4.35"/>
+		<path fill="none" stroke="#000000" d="M611.53,884.371c0,0-42.152,68.656-74.23,55.605"/>
+		<path fill="none" stroke="#000000" d="M598.199,903.252c0,0-7.619,50.318-42.961,67.172"/>
+		<rect x="392.132" y="916.6" fill="none" width="86.448" height="12.207"/>
+		<text transform="matrix(1 0 0 1 392.1321 925.8652)" font-family="'MyriadPro-BoldIt'" font-size="13.0486">Medications</text>
+		<rect x="333.415" y="847.551" fill="none" width="139.729" height="14.137"/>
+		<text transform="matrix(1 0 0 1 333.4128 856.8164)" font-family="'MyriadPro-BoldIt'" font-size="13.0486">Idiopathic gastroparesis</text>
+		<rect x="219.239" y="1038.889" fill="none" width="136.469" height="48.932"/>
+		<text transform="matrix(1 0 0 1 219.2366 1048.1543)" font-family="'MyriadPro-BoldIt'" font-size="13.0486">Infiltrative process</text>
+		<text transform="matrix(1 0 0 1 219.2366 1063.8105)" font-family="'MyriadPro-Regular'" font-size="13.0486">Scleroderma</text>
+		<text transform="matrix(1 0 0 1 219.2366 1079.4688)" font-family="'MyriadPro-Regular'" font-size="13.0486">Amyloidosis</text>
+		<rect x="511.744" y="1080.252" fill="none" width="171.264" height="67.416"/>
+		<text transform="matrix(1 0 0 1 511.7449 1089.5156)" font-family="'MyriadPro-BoldIt'" font-size="13.0486">Dysautonomia</text>
+		<text transform="matrix(1 0 0 1 511.7449 1105.1719)" font-family="'MyriadPro-Regular'" font-size="13.0486">Diabetic neuropathy</text>
+		<text transform="matrix(1 0 0 1 511.7449 1120.832)" font-family="'MyriadPro-Regular'" font-size="13.0486">Amyloid neuropathy</text>
+		<text transform="matrix(1 0 0 1 511.7449 1136.4902)" font-family="'MyriadPro-Regular'" font-size="13.0486">Primary autonomic neuropathy</text>
+		<rect x="673.764" y="961.998" fill="none" width="103.303" height="13.592"/>
+		<text transform="matrix(1 0 0 1 673.7649 971.2637)" font-family="'MyriadPro-BoldIt'" font-size="13.0486">Spinal cord injury</text>
+		<rect x="736.834" y="789.92" fill="none" width="157.67" height="105.477"/>
+		<text transform="matrix(1 0 0 1 736.8333 799.1855)" font-family="'MyriadPro-BoldIt'" font-size="13.0486">CNS Disorder</text>
+		<text transform="matrix(1 0 0 1 736.8333 830.5)" font-family="'MyriadPro-Regular'" font-size="13.0486">Stress</text>
+		<text transform="matrix(1 0 0 1 736.8333 846.1582)" font-family="'MyriadPro-Regular'" font-size="13.0486">Psychiatric disease</text>
+		<text transform="matrix(1 0 0 1 736.8333 861.8164)" font-family="'MyriadPro-Regular'" font-size="13.0486">Brainstem CVA/ tumour</text>
+		<text transform="matrix(1 0 0 1 736.8333 877.4746)" font-family="'MyriadPro-Regular'" font-size="13.0486">Parkinsonism</text>
+		<text transform="matrix(1 0 0 1 736.8333 893.1348)" font-family="'MyriadPro-Regular'" font-size="13.0486">Multiple sclerosis</text>
+	</g>
+	
+</a>
+</svg>

@@ -1,0 +1,378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1349.25px" height="1975.734px" viewBox="292 -20.984 1349.25 1975.734"
+	 enable-background="new 292 -20.984 1349.25 1975.734" xml:space="preserve">
+<script  type="text/ecmascript">
+	<![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    
+		]]>
+</script>
+<a id="map-matrix" xlink:href="/LiverVaricesDevelopment.php"  transform="matrix(1.5 0 0 1.5 0 0)" xlink:show="new">
+	<g>
+		<rect x="693.653" y="179.649" opacity="0.25" stroke="#000000" enable-background="new    " width="301.485" height="69.747"/>
+		<rect x="698.405" y="53.334" opacity="0.25" stroke="#000000" enable-background="new    " width="311.484" height="54.861"/>
+		<rect x="693.656" y="928.085" opacity="0.25" stroke="#000000" enable-background="new    " width="287.844" height="326.917"/>
+		<rect x="690.287" y="301.27" fill="none" width="385.204" height="598.52"/>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 314.0501)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="27">Primary prophylaxis against variceal hemorrhage </text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 335.6501)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="27">in patients with </text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(0.6667 0 0 0.6667 813.5666 335.6501)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="27">Cirrhosis</text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 364.4502)" font-family="'MyriadPro-BoldIt'" font-size="18">Endoscopic Variceal Ligation</text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 378.8496)" font-family="'MyriadPro-Regular'" font-size="18">Role of beta blockers if had EVL for primary prophylaxis unkown (no dec. in </text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 393.2507)" font-family="'MyriadPro-Regular'" font-size="18">rebleed rate but less likely to get recurrent varices)</text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 407.6501)" font-family="'MyriadPro-BoldIt'" font-size="18">Surgical Portal Decompression</text>
+		<text transform="matrix(0.6667 0 0 0.6667 848.6708 407.6501)" font-family="'MyriadPro-Regular'" font-size="18">—Abandoned as medical treatment does </text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 422.0502)" font-family="'MyriadPro-Regular'" font-size="18">better and high encephalopathy rates</text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 436.4502)" font-family="'MyriadPro-BoldIt'" font-size="18">Nitrates — N</text>
+		<text transform="matrix(0.6667 0 0 0.6667 756.3114 436.4502)" font-family="'MyriadPro-Regular'" font-size="18">ot recommended for primary prophylaxis</text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 450.8496)" font-family="'MyriadPro-BoldIt'" font-size="18">Combination Therapy:</text>
+		<text transform="matrix(0.6667 0 0 0.6667 806.301 450.8496)" font-family="'MyriadPro-Regular'" font-size="18"> </text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 465.2507)" font-family="'MyriadPro-Regular'" font-size="18">Beta blockers lead to unopposed alpha adrenergic activity, which inc. </text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 479.6501)" font-family="'MyriadPro-Regular'" font-size="18">splanchnic arterial pressure (with reduced portal pressure) but also causes </text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 494.0502)" font-family="'MyriadPro-Regular'" font-size="18">inc. portohepatic outflow resistance (reducing net benefit on portal </text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 508.4502)" font-family="'MyriadPro-Regular'" font-size="18">pressure)- this can be counteracted with nitrates </text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 522.8496)" font-family="'MyriadPro-Regular'" font-size="18">Nitrates alone may be non-inferior to beta-blocker alone.</text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 537.2507)" font-family="'MyriadPro-BoldIt'" font-size="18">Endoscopic Sclerotherapy-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 827.2267 537.2507)" font-family="'MyriadPro-Regular'" font-size="18"> Not recommended</text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 551.6501)" font-family="'MyriadPro-BoldIt'" font-size="18">TIPS</text>
+		<text transform="matrix(0.6667 0 0 0.6667 712.728 551.6501)" font-family="'MyriadPro-Regular'" font-size="18"> should not be used for primary prophylaxis of variceal hemorrhage</text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 566.0502)" font-family="'MyriadPro-BoldIt'" font-size="18">Beta blockers:</text>
+		<text transform="matrix(0.6667 0 0 0.6667 763.0692 566.0502)" font-family="'MyriadPro-Regular'" font-size="18"> Block dilation in mesenteric arteries - hepatoportal venous </text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 580.4503)" font-family="'MyriadPro-Regular'" font-size="18">gradient reduced by 15%</text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 594.8497)" font-family="'MyriadPro-Regular'" font-size="18">Only used for prophylaxis against a first variceal hemorrhage</text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 609.2507)" font-family="'MyriadPro-Regular'" font-size="18">Reduces the risk of first variceal bleeding by 50 %.</text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 623.6498)" font-family="'MyriadPro-Regular'" font-size="18">Reduces the likelihood of progression of small to large varices.</text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 638.0502)" font-family="'MyriadPro-Regular'" font-size="18">Death due to variceal bleed less</text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 652.4506)" font-family="'MyriadPro-Regular'" font-size="18">Failure of beta blocker to prevent bleeding was associated with younger age, </text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 666.8497)" font-family="'MyriadPro-Regular'" font-size="18">large variceal size, advanced liver failure, and lower doses of propranolol </text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 681.2474)" font-family="'MyriadPro-BoldIt'" font-size="18">Monitoring response —</text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 695.6498)" font-family="'MyriadPro-Regular'" font-size="18">Ideally monitor HVPG to &lt;12 mmHg/ resting heart rate 55- 60 bpm </text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 710.0502)" font-family="'MyriadPro-Regular'" font-size="18">Beta blockers can decrease renal blood flow; thus, renal function should be </text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 724.4506)" font-family="'MyriadPro-Regular'" font-size="18">monitored</text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 738.8497)" font-family="'MyriadPro-Regular'" font-size="18">In those patients in whom the pulse rate remains high despite large doses of </text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 753.2474)" font-family="'MyriadPro-Regular'" font-size="18">beta blockers, measurement of the HVPG should be considered to guide </text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 767.6498)" font-family="'MyriadPro-Regular'" font-size="18">further therapy</text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 782.0502)" font-family="'MyriadPro-Regular'" font-size="18">Consider poor compliance in these individuals</text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 810.8497)" font-family="'MyriadPro-BoldIt'" font-size="18">Side effects —</text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+			<text transform="matrix(0.6667 0 0 0.6667 690.288 825.2474)" font-family="'MyriadPro-Regular'" font-size="18">In </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 702.4794 825.2474)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Cirrhosis</text>
+		</a>
+		<text transform="matrix(0.6667 0 0 0.6667 745.715 825.2474)" font-family="'MyriadPro-Regular'" font-size="18">- bronchoconstriction, heart failure, and impotence</text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 839.6498)" font-family="'MyriadPro-Regular'" font-size="18">Beta blockers rarely induce liver failure from decreased portal blood flow </text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 854.0502)" font-family="'MyriadPro-Regular'" font-size="18">because total hepatic blood flow is usually maintained by an increase in </text>
+		<text transform="matrix(0.6667 0 0 0.6667 690.288 868.4506)" font-family="'MyriadPro-Regular'" font-size="18">hepatic arterial flow</text>
+		<rect x="219.512" y="295.965" fill="none" width="428.035" height="213.87"/>
+		<a xlink:href="/LiverVascularProbsPortalHypertension.php"  xlink:show="new">
+			<text transform="matrix(0.6667 0 0 0.6667 219.5119 304.4834)" font-family="'MyriadPro-BoldIt'" font-size="18">Formation Of Varices</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 219.5119 318.8835)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18"> Portal Hypertension</text>
+		</a>
+		<text transform="matrix(0.6667 0 0 0.6667 322.0861 318.8835)" font-family="'MyriadPro-Regular'" font-size="18"> (= hydrostatic pressure &gt;5 mmHg) due to obstructed portal </text>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 333.2849)" font-family="'MyriadPro-Regular'" font-size="18">venous outflow which can be presinusoidal (portal vein thrombosis, portal fibrosis, or </text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+			<text transform="matrix(0.6667 0 0 0.6667 219.5119 347.6843)" font-family="'MyriadPro-Regular'" font-size="18">infiltrative lesions), sinusoidal (</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 371.8374 347.6843)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18"> Cirrhosis</text>
+		</a>
+		<text transform="matrix(0.6667 0 0 0.6667 417.6164 347.6843)" font-family="'MyriadPro-Regular'" font-size="18">), or postsinusoidal (veno-occlusive disease, </text>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 362.084)" font-family="'MyriadPro-Regular'" font-size="18">Budd Chiari syndrome)</text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+			<text transform="matrix(0.6667 0 0 0.6667 219.5119 376.4834)" font-family="'MyriadPro-Regular'" font-size="18">Most comon cause =</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 323.0109 376.4834)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18"> Cirrhosis</text>
+		</a>
+		<text transform="matrix(0.6667 0 0 0.6667 368.7896 376.4834)" font-family="'MyriadPro-Regular'" font-size="18">.</text>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 390.8835)" font-family="'MyriadPro-Regular'" font-size="18">Varices occur when the pressure difference between portal and hepatic veins &gt; 12 </text>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 405.2849)" font-family="'MyriadPro-Regular'" font-size="18">mmHg .</text>
+		<rect x="318.498" y="1119.06" fill="none" width="305.355" height="116.941"/>
+		<text transform="matrix(0.6667 0 0 0.6667 318.4992 1127.5795)" font-family="'MyriadPro-BoldIt'" font-size="18">Predictive factors For 1st Bleed</text>
+		<text transform="matrix(0.6667 0 0 0.6667 477.0965 1127.5795)" font-family="'MyriadPro-Regular'" font-size="18"> —</text>
+		<text transform="matrix(0.6667 0 0 0.6667 318.4992 1141.9812)" font-family="'MyriadPro-BoldIt'" font-size="18">Clinical features </text>
+		<text transform="matrix(0.6667 0 0 0.6667 404.2007 1141.9812)" font-family="'MyriadPro-Regular'" font-size="18">—</text>
+		<text transform="matrix(0.6667 0 0 0.6667 318.4992 1156.3802)" font-family="'MyriadPro-Regular'" font-size="18">Child-Pugh score</text>
+		<text transform="matrix(0.6667 0 0 0.6667 318.4992 1170.7793)" font-family="'MyriadPro-Regular'" font-size="18">Endoscopic red wale signs</text>
+		<text transform="matrix(0.6667 0 0 0.6667 318.4992 1185.1791)" font-family="'MyriadPro-Regular'" font-size="18">1/3rd rebleed within 6wks (50% of these occur in the first 48 </text>
+		<text transform="matrix(0.6667 0 0 0.6667 318.4992 1199.5795)" font-family="'MyriadPro-Regular'" font-size="18">hours), 1/3rd after 6 weeks</text>
+		<text transform="matrix(0.6667 0 0 0.6667 318.4992 1213.9812)" font-family="'MyriadPro-Regular'" font-size="18">The risk of early rebleeding is greatest in the first 48 hours </text>
+		<text transform="matrix(0.6667 0 0 0.6667 318.4992 1228.3802)" font-family="'MyriadPro-Regular'" font-size="18">after admission and declines subsequently</text>
+		<rect x="705.134" y="66.627" fill="none" width="249.13" height="36.059"/>
+		<text transform="matrix(0.6667 0 0 0.6667 705.1343 81.5371)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5">Recommendation:</text>
+		<text transform="matrix(0.6667 0 0 0.6667 871.3036 81.5371)" font-family="'MyriadPro-Regular'" font-size="18"> Need OGD as </text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+			<text transform="matrix(0.6667 0 0 0.6667 705.1343 95.9365)" font-family="'MyriadPro-Regular'" font-size="18">soon as </text>
+			<text transform="matrix(0.6667 0 0 0.6667 745.3452 95.9365)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Cirrhosis</text>
+		</a>
+		<text transform="matrix(0.6667 0 0 0.6667 788.5809 95.9365)" font-family="'MyriadPro-Regular'" font-size="18"> diagnosis made</text>
+		<rect x="703.074" y="184.877" fill="none" width="270.938" height="59.62"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 703.0744 199.7858)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5">Recommendations</text>
+		<text transform="matrix(0.6667 0 0 0.6667 703.0744 214.1872)" font-family="'MyriadPro-Regular'" font-size="18">Cirrhotics without varices need 3 yearly OGD only and </text>
+		<text transform="matrix(0.6667 0 0 0.6667 703.0744 228.5866)" font-family="'MyriadPro-Regular'" font-size="18">no beta-blockers</text>
+		<text transform="matrix(0.6667 0 0 0.6667 703.0744 242.9863)" font-family="'MyriadPro-Regular'" font-size="18">If decompensated, screening OGD yearly</text>
+		<path fill="none" stroke="#000000" d="M710.786,126.585c8.337,0.419,16.803,0.906,24.651,4.325
+			c7.473,3.258,13.555,8.961,19.012,15.32c4.934,5.749,9.438,12.063,15.12,16.971c4.608,3.981,9.842,6.369,15.344,8.426"/>
+		<path d="M793.392,174.797c-4.543-0.01-10.438,0.664-14.506,2.191l4.913-5.778l0.083-7.584
+			C785.949,167.448,789.955,171.825,793.392,174.797z"/>
+		<line fill="none" stroke="#000000" x1="547.244" y1="897.696" x2="547.244" y2="998.832"/>
+		<path d="M547.244,1007.885c-1.581-4.26-4.278-9.545-7.132-12.821l7.132,2.58l7.133-2.58
+			C551.52,998.34,548.823,1003.624,547.244,1007.885z"/>
+		<path fill="none" stroke="#000000" d="M574.994,1064.945c8.415,17.764,24.096,29.562,39.857,39.159
+			c11.111,6.765,23.012,12.512,35.499,15.544c9.476,2.301,18.905,2.334,28.542,1.67"/>
+		<path d="M687.921,1120.698c-4.141,1.869-9.228,4.922-12.299,7.995l2.084-7.292l-3.063-6.939
+			C678.106,1117.086,683.564,1119.413,687.921,1120.698z"/>
+		<rect x="696.324" y="931.973" fill="none" width="280.676" height="357.861"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 696.3244 946.8842)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5">Recommendations</text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 961.2833)" font-family="'MyriadPro-Regular'" font-size="18">-Use beta blockers if small varices present (&lt;5mm) and </text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 975.683)" font-family="'MyriadPro-Regular'" font-size="18">increased risk of bleeding (Child-Pugh B/C, red whale </text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 990.0827)" font-family="'MyriadPro-Regular'" font-size="18">marks). Consider using if not increased risk of bleeding. </text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 1004.4825)" font-family="'MyriadPro-Regular'" font-size="18">Dont need follow up OGD</text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 1018.8842)" font-family="'MyriadPro-Regular'" font-size="18">-If cant have beta blockers, repeat OGD every 2 years </text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 1033.2832)" font-family="'MyriadPro-Regular'" font-size="18">and annually if decompensated</text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 1076.4824)" font-family="'MyriadPro-Regular'" font-size="18">-Medium/large varices with bleeding risk-can give </text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 1090.8842)" font-family="'MyriadPro-Regular'" font-size="18">either beta blocker or banding</text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 1105.2832)" font-family="'MyriadPro-Regular'" font-size="18">-If not high risk for bleeding, give beta-blockers first, </text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 1119.683)" font-family="'MyriadPro-Regular'" font-size="18">and band if beta blockers contraindicated</text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 1134.0828)" font-family="'MyriadPro-Regular'" font-size="18">-Patients on beta blockers dont need follow-up OGD</text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 1148.4824)" font-family="'MyriadPro-Regular'" font-size="18">-If a patient is treated with EVL, it should berepeated </text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 1162.8842)" font-family="'MyriadPro-Regular'" font-size="18">every 1-2 weeks until obliteration with the first </text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 1177.2845)" font-family="'MyriadPro-Regular'" font-size="18">surveillance EGD performed 1-3 months afteroblitera</text>
+		<text transform="matrix(0.6667 0 0 0.6667 960.2118 1177.2845)" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 1191.683)" font-family="'MyriadPro-Regular'" font-size="18">tion and then every 6-12 months to check for variceal </text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 1206.0828)" font-family="'MyriadPro-Regular'" font-size="18">recurrence.</text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 1220.4824)" font-family="'MyriadPro-Regular'" font-size="18">-Nitrates (either alone or in combination with </text>
+		<text transform="matrix(0.6667 0 0 0.6667 960.8687 1220.4824)" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 1234.8842)" font-family="'MyriadPro-Regular'" font-size="18">ers), shunt therapy, or sclerotherapy should not be used </text>
+		<text transform="matrix(0.6667 0 0 0.6667 696.3244 1249.2832)" font-family="'MyriadPro-Regular'" font-size="18">in the primary prophylaxis of variceal hemorrhage.</text>
+		<rect x="225.386" y="912.405" fill="none" width="333.5" height="88.5"/>
+		<text transform="matrix(0.6667 0 0 0.6667 225.3872 920.9239)" font-family="'MyriadPro-Regular'" font-size="18">Small varices progressed in size at a rate of 12 % in year one, and </text>
+		<text transform="matrix(0.6667 0 0 0.6667 225.3872 935.3236)" font-family="'MyriadPro-Regular'" font-size="18">31 % at year three. </text>
+		<text transform="matrix(0.6667 0 0 0.6667 225.3872 949.7233)" font-family="'MyriadPro-BoldIt'" font-size="18">Progression was predicted by:</text>
+		<text transform="matrix(0.6667 0 0 0.6667 225.3872 964.1257)" font-family="'MyriadPro-Regular'" font-size="18">Child-Pugh score</text>
+		<text transform="matrix(0.6667 0 0 0.6667 225.3872 978.5248)" font-family="'MyriadPro-Regular'" font-size="18">Presence of red wale marks on the first examination</text>
+		<text transform="matrix(0.6667 0 0 0.6667 225.3872 992.9239)" font-family="'MyriadPro-Regular'" font-size="18">Alcoholic cause of </text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(0.6667 0 0 0.6667 317.9419 992.9239)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Cirrhosis</text>
+		<text transform="matrix(0.6667 0 0 0.6667 361.1769 992.9239)" font-family="'MyriadPro-Regular'" font-size="18">.</text>
+		<line fill="none" stroke="#000000" x1="489.246" y1="245.832" x2="490.246" y2="278.203"/>
+		<path d="M490.524,287.251c-1.713-4.209-4.57-9.408-7.525-12.594l7.209,2.358l7.049-2.799
+			C494.504,277.579,491.972,282.945,490.524,287.251z"/>
+		<rect x="459.669" y="1018.057" fill="none" width="206.99" height="33.749"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 459.6694 1032.9668)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5">Increasing size of varix</text>
+		<path fill="none" stroke="#000000" d="M677.907,1045.055c0,9.942-8.059,18-18,18H459.671c-9.942,0-18-8.058-18-18v-24.745
+			c0-9.942,8.058-18,18-18h200.238c9.94,0,18,8.058,18,18v24.745H677.907z"/>
+		<line fill="none" stroke="#000000" x1="547.414" y1="1063.053" x2="545.165" y2="1110.904"/>
+		<path d="M544.74,1119.947c-1.378-4.329-3.825-9.735-6.523-13.141l7.003,2.911l7.247-2.243
+			C549.461,1110.612,546.518,1115.766,544.74,1119.947z"/>
+		<polygon fill="none" points="687.743,150.695 506.746,150.695 509.746,115.693 690.743,115.693 		"/>
+		<text transform="matrix(0.6667 0 0 0.6667 509.6721 124.2139)" font-family="'MyriadPro-Regular'" font-size="18">New varices developed in 5 % at </text>
+		<text transform="matrix(0.6667 0 0 0.6667 508.4377 138.614)" font-family="'MyriadPro-Regular'" font-size="18">year one, and 28 % at year three.</text>
+		<rect x="400.744" y="214.695" fill="none" width="210" height="30"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 400.7437 229.6048)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5">Duration of </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 508.9546 229.6048)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="31.5">Cirrhosis</text>
+		<rect x="248.744" y="71.696" fill="none" width="126" height="94.999"/>
+		<text transform="matrix(0.6667 0 0 0.6667 248.7437 86.6052)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5">New varices </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 248.7437 111.8057)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5">incidence </text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+			
+				<text transform="matrix(0.6667 0 0 0.6667 248.7437 137.0046)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5">once </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 295.6147 137.0046)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="31.5">Cirrhosis</text>
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 375.5601 137.0046)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5"> </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 248.7437 162.2051)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5">established</text>
+		<line fill="none" stroke="#000000" x1="394.744" y1="40.695" x2="394.744" y2="169.695"/>
+		<path fill="none" stroke="#000000" d="M505.744,79.695c-8.169,7.446-12.382,20.337-20.225,28.977
+			c-5.082,5.597-11.188,9.531-15.801,15.242c-3.492,4.322-5.576,9.715-9.699,14.055c-17.832,18.768-35.719,28.562-62.275,28.725"/>
+		<line fill="none" stroke="#000000" x1="394.744" y1="169.695" x2="591.744" y2="168.695"/>
+		<line fill="none" stroke="#000000" x1="427.744" y1="153.695" x2="427.744" y2="181.695"/>
+		<line fill="none" stroke="#000000" x1="475.744" y1="109.695" x2="476.744" y2="181.695"/>
+		<rect x="219.512" y="595.446" fill="none" width="379.501" height="163.001"/>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 603.9655)" font-family="'MyriadPro-BoldIt'" font-size="18">Location of varices</text>
+		<text transform="matrix(0.6667 0 0 0.6667 316.4572 603.9655)" font-family="'MyriadPro-Regular'" font-size="18"> —</text>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 618.3646)" font-family="'MyriadPro-Regular'" font-size="18">Oesophageal: Deep within the submucosa in the mid-esophagus; </text>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 632.765)" font-family="'MyriadPro-Regular'" font-size="18">progressively more superficial in distal esophagus (more likely to bleed)</text>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 647.1661)" font-family="'MyriadPro-Regular'" font-size="18">Gastric: Location correlates risk of hemorrhage:</text>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 661.5658)" font-family="'MyriadPro-Regular'" font-size="18">Isolated gastric varices in the fundus (IGV1) less frequent than GOVs (10 v </text>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 675.9655)" font-family="'MyriadPro-Regular'" font-size="18">90 %). IGV1 is the most likely to bleed</text>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 690.3666)" font-family="'MyriadPro-BoldIt'" font-size="18">Size</text>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 704.765)" font-family="'MyriadPro-Regular'" font-size="18">F1: Small straight varices </text>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 719.1661)" font-family="'MyriadPro-Regular'" font-size="18">F2: Enlarged tortuous varices that occupy less than one-third of the lumen </text>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 733.5658)" font-family="'MyriadPro-Regular'" font-size="18">F3: Large coil-shaped varices that occupy more than one-third of the lumen</text>
+		<path fill="none" d="z"/>
+		<rect x="219.512" y="510.582" fill="none" width="440.988" height="85.503"/>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 519.1006)" font-family="'MyriadPro-BoldIt'" font-size="18">Appearance of varices</text>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 533.5007)" font-family="'MyriadPro-Regular'" font-size="18">Red wale marks are longitudinal red streaks on varices that resemble red corduroy </text>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 547.902)" font-family="'MyriadPro-Regular'" font-size="18">wales. </text>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 562.3015)" font-family="'MyriadPro-Regular'" font-size="18">Cherry red spots are discrete red cherry-colored spots that are flat and overlie varices. </text>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 576.7012)" font-family="'MyriadPro-Regular'" font-size="18">Hematocystic spots are raised discrete red spots overlying varices that resemble &quot;blood </text>
+		<text transform="matrix(0.6667 0 0 0.6667 219.5119 591.1006)" font-family="'MyriadPro-Regular'" font-size="18">blisters.&quot;</text>
+		<path d="M245.012,758.273c-0.228,3.495-0.357,6.977-0.39,10.476c0,0.16,0.528,0.069,0.587,0.057
+			c7.419-1.381,11.492,6.419,9.975,12.644c-1.278,5.245-8.8,6.741-13.177,8.124c-6.45,2.038-10.229,4.608-12.246,11.45
+			c-0.078,0.264,1.323,0.089,1.426-0.264c3.839-13.02,18.222-8.827,24.84-18.291c2.864-4.096,0.029-9.734-3.005-12.736
+			c-1.491-1.476-3.345-1.65-5.262-1.82c-2.958-0.262-1.417-8.197-1.301-10.026C246.472,757.706,245.039,757.86,245.012,758.273
+			L245.012,758.273z"/>
+		<path d="M247.996,758.068c-2.832,6.522,2.602,7.029,7.99,8.896c9.132,3.167,16.867,9.486,17.985,19.59
+			c1.648,14.895-19.85,15.068-29.995,15.479c-4.974,0.202-9.024,1.448-12.48,5.104c-0.335,0.354,1.066,0.191,1.321-0.077
+			c6.308-6.671,20.727-4.262,29.258-6.277c5.07-1.199,9.198-4.032,11.994-8.398c4.134-6.451-0.74-14.775-5.275-19.428
+			c-2.661-2.73-6.099-4.372-9.56-5.818c-4.729-1.977-12.879-2.229-9.805-9.307C249.557,757.536,248.165,757.677,247.996,758.068
+			L247.996,758.068z"/>
+		<path fill="#ED1C24" d="M475.73,766.12c-0.219,0.188-0.21,0.189,0.029,0.005c0.23-0.195,0.462-0.389,0.691-0.585
+			c0.36-0.306,0.621-0.762,0.802-1.191c-1.878,0.186-3.757,0.374-5.637,0.559c0.306,0.594,0.598,1.163,0.775,1.811
+			c0.284,1.044,1.698,1.212,2.581,1.127c1.174-0.114,2.415-0.654,3.055-1.686c0.138-0.282,0.188-0.355,0.154-0.221
+			c-0.623,0.72-2.615,0.557-3.09,0.156c0.239,0.202,0.24,0.652,0.276,1.014c0.075,0.782,1.242,1.088,1.842,1.134
+			c1.163,0.094,2.643-0.306,3.438-1.216c-0.232,0.267,0.574-0.561,0.648-0.648c-1.76,0.029-3.521,0.056-5.28,0.083
+			c0.15,0.513,0.232,1.02,0.258,1.553c0.061,1.368,2.595,1.189,3.369,0.98c1.24-0.333,2.488-1.138,2.425-2.533
+			c-0.024-0.533-0.106-1.04-0.258-1.553c-0.605-2.07-4.293-1.046-5.28,0.083c0.232-0.267-0.573,0.561-0.648,0.648
+			c1.759-0.027,3.52-0.055,5.28-0.082c-0.197-2.058-1.771-2.933-3.729-2.871c-2.052,0.064-3.833,1.35-4.883,3.042
+			c1.878-0.186,3.758-0.373,5.637-0.559c-0.176-0.648-0.469-1.218-0.775-1.811c-0.977-1.9-4.836-1.324-5.637,0.559
+			c-0.225,0.53-0.121,0.23,0.06,0.095c-0.301,0.223-0.587,0.472-0.867,0.721c-0.999,0.883-0.497,2.148,0.666,2.487
+			C473.08,767.641,474.642,767.083,475.73,766.12L475.73,766.12z"/>
+		<path d="M339.201,765.867c-0.225,3.495-0.354,6.977-0.389,10.476c-0.001,0.16,0.528,0.069,0.587,0.057
+			c7.419-1.382,11.492,6.418,9.975,12.643c-1.278,5.245-8.801,6.741-13.176,8.124c-6.451,2.039-10.23,4.608-12.247,11.45
+			c-0.078,0.264,1.323,0.089,1.426-0.264c3.84-13.02,18.224-8.827,24.84-18.291c2.863-4.096,0.028-9.733-3.005-12.736
+			c-1.49-1.476-3.344-1.65-5.262-1.82c-2.958-0.262-1.419-8.197-1.299-10.026C340.664,765.3,339.23,765.456,339.201,765.867
+			L339.201,765.867z"/>
+		<path d="M342.186,765.663c-2.832,6.522,2.602,7.029,7.99,8.896c9.132,3.167,16.868,9.486,17.985,19.591
+			c1.648,14.895-19.849,15.067-29.995,15.479c-4.975,0.202-9.022,1.447-12.48,5.103c-0.335,0.354,1.066,0.192,1.322-0.077
+			c6.307-6.671,20.727-4.262,29.257-6.277c5.07-1.199,9.197-4.032,11.994-8.398c4.134-6.45-0.741-14.775-5.277-19.428
+			c-2.66-2.73-6.098-4.372-9.558-5.818c-4.73-1.977-12.88-2.229-9.806-9.307C343.746,765.132,342.356,765.273,342.186,765.663
+			L342.186,765.663z"/>
+		<path fill="#ED1C24" d="M346.574,772.716c-0.219,0.188-0.21,0.189,0.029,0.005c0.231-0.194,0.462-0.39,0.691-0.585
+			c0.36-0.306,0.621-0.762,0.803-1.191c-1.878,0.186-3.758,0.373-5.637,0.559c0.305,0.594,0.597,1.163,0.775,1.811
+			c0.284,1.044,1.699,1.212,2.582,1.125c1.174-0.113,2.415-0.652,3.055-1.685c0.138-0.282,0.188-0.355,0.153-0.22
+			c-0.622,0.72-2.615,0.557-3.09,0.156c0.238,0.202,0.24,0.652,0.276,1.014c0.075,0.781,1.242,1.086,1.842,1.134
+			c1.12,0.09,2.7-0.286,3.438-1.217c-0.252,0.158-0.252,0.145-0.003-0.04c0.26-0.16,0.475-0.363,0.651-0.606
+			c-1.76,0.029-3.52,0.054-5.28,0.083c0.15,0.513,0.232,1.02,0.258,1.553c0.062,1.367,2.595,1.189,3.369,0.981
+			c1.24-0.333,2.488-1.139,2.426-2.534c-0.024-0.533-0.108-1.04-0.258-1.553c-0.59-2.021-4.337-1.111-5.28,0.083
+			c0.252-0.156,0.252-0.143,0.003,0.042c-0.26,0.159-0.476,0.361-0.651,0.604c1.759-0.029,3.52-0.054,5.28-0.083
+			c-0.197-2.058-1.77-2.934-3.729-2.872c-2.052,0.066-3.831,1.35-4.882,3.044c1.878-0.186,3.757-0.374,5.637-0.559
+			c-0.175-0.648-0.469-1.218-0.775-1.811c-0.977-1.9-4.836-1.324-5.637,0.559c-0.225,0.528-0.122,0.23,0.06,0.094
+			c-0.301,0.224-0.587,0.473-0.867,0.722c-0.999,0.883-0.497,2.148,0.666,2.487C343.925,774.236,345.488,773.678,346.574,772.716
+			L346.574,772.716z"/>
+		<path d="M473.709,762.171c-0.225,3.493-0.354,6.975-0.388,10.476c-0.002,0.159,0.528,0.067,0.586,0.055
+			c7.419-1.382,11.492,6.419,9.975,12.643c-1.278,5.246-8.801,6.742-13.176,8.124c-6.452,2.038-10.23,4.609-12.247,11.449
+			c-0.078,0.264,1.323,0.089,1.426-0.264c3.84-13.02,18.223-8.827,24.84-18.291c2.863-4.096,0.029-9.734-3.005-12.736
+			c-1.49-1.477-3.344-1.65-5.262-1.82c-2.958-0.262-1.419-8.197-1.299-10.027C475.172,761.602,473.738,761.758,473.709,762.171
+			L473.709,762.171z"/>
+		<path d="M476.693,761.967c-2.832,6.522,2.602,7.029,7.99,8.896c9.132,3.167,16.868,9.486,17.985,19.59
+			c1.648,14.895-19.849,15.067-29.995,15.478c-4.975,0.203-9.022,1.448-12.48,5.104c-0.335,0.354,1.066,0.192,1.322-0.077
+			c6.307-6.671,20.727-4.262,29.257-6.277c5.07-1.199,9.197-4.032,11.994-8.398c4.134-6.45-0.741-14.775-5.277-19.428
+			c-2.66-2.73-6.098-4.372-9.558-5.818c-4.73-1.977-12.88-2.229-9.806-9.307C478.253,761.434,476.864,761.577,476.693,761.967
+			L476.693,761.967z"/>
+		<path d="M545.709,766.671c-0.225,3.493-0.354,6.975-0.388,10.476c-0.002,0.159,0.528,0.067,0.586,0.055
+			c7.419-1.382,11.492,6.419,9.975,12.643c-1.278,5.246-8.801,6.742-13.176,8.124c-6.452,2.038-10.23,4.609-12.247,11.449
+			c-0.078,0.264,1.323,0.089,1.426-0.264c3.84-13.02,18.223-8.827,24.84-18.291c2.863-4.096,0.029-9.734-3.005-12.736
+			c-1.49-1.477-3.344-1.65-5.262-1.82c-2.958-0.262-1.419-8.198-1.299-10.027C547.172,766.102,545.738,766.258,545.709,766.671
+			L545.709,766.671z"/>
+		<path d="M548.693,766.467c-2.832,6.522,2.602,7.029,7.99,8.896c9.132,3.167,16.868,9.486,17.985,19.59
+			c1.648,14.895-19.849,15.067-29.995,15.478c-4.975,0.203-9.022,1.448-12.48,5.104c-0.335,0.354,1.066,0.192,1.322-0.077
+			c6.307-6.671,20.727-4.262,29.257-6.277c5.07-1.199,9.197-4.032,11.994-8.398c4.134-6.45-0.741-14.775-5.277-19.428
+			c-2.66-2.73-6.098-4.372-9.558-5.818c-4.73-1.977-12.88-2.229-9.806-9.307C550.253,765.934,548.864,766.077,548.693,766.467
+			L548.693,766.467z"/>
+		<path fill="#ED1C24" d="M490.73,772.87c-0.219,0.188-0.21,0.189,0.029,0.005c0.23-0.193,0.463-0.39,0.691-0.585
+			c0.36-0.306,0.621-0.762,0.802-1.191c-1.878,0.186-3.757,0.374-5.637,0.559c0.305,0.594,0.597,1.163,0.775,1.811
+			c0.284,1.044,1.698,1.212,2.581,1.125c1.174-0.113,2.415-0.652,3.055-1.684c0.138-0.282,0.188-0.355,0.154-0.221
+			c-0.623,0.72-2.615,0.557-3.09,0.156c0.239,0.202,0.24,0.652,0.276,1.014c0.075,0.782,1.242,1.087,1.842,1.134
+			c1.12,0.09,2.7-0.286,3.438-1.216c-0.252,0.158-0.252,0.144-0.003-0.04c0.261-0.161,0.477-0.363,0.651-0.606
+			c-1.76,0.028-3.521,0.054-5.28,0.083c0.15,0.512,0.234,1.02,0.258,1.552c0.061,1.367,2.595,1.189,3.369,0.981
+			c1.24-0.333,2.488-1.139,2.425-2.534c-0.024-0.533-0.108-1.039-0.258-1.552c-0.591-2.022-4.337-1.112-5.28,0.082
+			c0.252-0.156,0.252-0.142,0.003,0.042c-0.26,0.159-0.476,0.361-0.651,0.605c1.759-0.029,3.52-0.054,5.28-0.083
+			c-0.197-2.058-1.77-2.934-3.729-2.872c-2.052,0.066-3.833,1.35-4.883,3.044c1.878-0.186,3.758-0.374,5.637-0.56
+			c-0.176-0.648-0.469-1.218-0.775-1.811c-0.977-1.9-4.838-1.324-5.637,0.56c-0.225,0.528-0.121,0.229,0.06,0.094
+			c-0.301,0.223-0.587,0.473-0.867,0.721c-0.999,0.883-0.497,2.148,0.666,2.487C488.08,774.391,489.642,773.833,490.73,772.87
+			L490.73,772.87z"/>
+		<path fill="#ED1C24" d="M542.48,803.62c-0.219,0.188-0.21,0.189,0.029,0.005c0.23-0.193,0.463-0.39,0.691-0.585
+			c0.36-0.306,0.621-0.762,0.802-1.191c-1.878,0.186-3.757,0.374-5.637,0.559c0.305,0.594,0.597,1.163,0.775,1.811
+			c0.284,1.044,1.698,1.212,2.581,1.125c1.174-0.113,2.415-0.652,3.055-1.684c0.138-0.282,0.188-0.355,0.154-0.221
+			c-0.623,0.72-2.615,0.557-3.09,0.156c0.239,0.202,0.24,0.652,0.276,1.014c0.075,0.782,1.242,1.087,1.842,1.134
+			c1.12,0.09,2.7-0.286,3.438-1.216c-0.252,0.158-0.252,0.144-0.003-0.04c0.261-0.161,0.477-0.363,0.651-0.606
+			c-1.76,0.028-3.521,0.054-5.28,0.083c0.15,0.512,0.234,1.02,0.258,1.552c0.061,1.367,2.595,1.189,3.369,0.981
+			c1.24-0.333,2.488-1.139,2.425-2.534c-0.024-0.533-0.108-1.039-0.258-1.552c-0.591-2.022-4.337-1.112-5.28,0.082
+			c0.252-0.156,0.252-0.142,0.003,0.042c-0.26,0.159-0.476,0.361-0.651,0.605c1.759-0.029,3.52-0.054,5.28-0.083
+			c-0.197-2.058-1.77-2.934-3.729-2.872c-2.052,0.066-3.833,1.35-4.883,3.044c1.878-0.186,3.758-0.374,5.637-0.56
+			c-0.176-0.648-0.469-1.218-0.775-1.811c-0.977-1.9-4.838-1.324-5.637,0.56c-0.225,0.528-0.121,0.229,0.06,0.094
+			c-0.301,0.223-0.587,0.473-0.867,0.721c-0.999,0.883-0.497,2.148,0.666,2.487C539.83,805.141,541.392,804.583,542.48,803.62
+			L542.48,803.62z"/>
+		<rect x="235.16" y="815.184" fill="none" width="67.5" height="82.5"/>
+		<text transform="matrix(0.6667 0 0 0.6667 235.1606 823.7038)" font-family="'MyriadPro-Regular'" font-size="18">GOV1: </text>
+		<text transform="matrix(0.6667 0 0 0.6667 235.1606 838.1049)" font-family="'MyriadPro-Regular'" font-size="18">Continuous </text>
+		<text transform="matrix(0.6667 0 0 0.6667 235.1606 852.5033)" font-family="'MyriadPro-Regular'" font-size="18">with </text>
+		<text transform="matrix(0.6667 0 0 0.6667 235.1606 866.9037)" font-family="'MyriadPro-Regular'" font-size="18">oesophagus </text>
+		<text transform="matrix(0.6667 0 0 0.6667 235.1606 881.3041)" font-family="'MyriadPro-Regular'" font-size="18">lesser curve</text>
+		<rect x="310.262" y="821.832" fill="none" width="88.5" height="54.75"/>
+		<text transform="matrix(0.6667 0 0 0.6667 310.2619 830.351)" font-family="'MyriadPro-Regular'" font-size="18">GOV2: Continu</text>
+		<text transform="matrix(0.6667 0 0 0.6667 384.4204 830.351)" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 310.2619 844.752)" font-family="'MyriadPro-Regular'" font-size="18">ous with </text>
+		<text transform="matrix(0.6667 0 0 0.6667 310.2619 859.1517)" font-family="'MyriadPro-Regular'" font-size="18">oesophagus </text>
+		<text transform="matrix(0.6667 0 0 0.6667 310.2619 873.5515)" font-family="'MyriadPro-Regular'" font-size="18">greater curve</text>
+		<rect x="467.012" y="829.332" fill="none" width="39.75" height="42.75"/>
+		<text transform="matrix(0.6667 0 0 0.6667 467.0119 837.851)" font-family="'MyriadPro-Regular'" font-size="18">Isolated </text>
+		<text transform="matrix(0.6667 0 0 0.6667 467.0119 852.252)" font-family="'MyriadPro-Regular'" font-size="18">gastric </text>
+		<text transform="matrix(0.6667 0 0 0.6667 467.0119 866.6517)" font-family="'MyriadPro-Regular'" font-size="18">varix 1</text>
+		<rect x="536.762" y="830.082" fill="none" width="39.75" height="45"/>
+		<text transform="matrix(0.6667 0 0 0.6667 536.7619 838.601)" font-family="'MyriadPro-Regular'" font-size="18">Isolated </text>
+		<text transform="matrix(0.6667 0 0 0.6667 536.7619 853.002)" font-family="'MyriadPro-Regular'" font-size="18">gastric </text>
+		<text transform="matrix(0.6667 0 0 0.6667 536.7619 867.4017)" font-family="'MyriadPro-Regular'" font-size="18">varix 2</text>
+		<rect x="399.17" y="3.917" fill="none" width="339.324" height="35.278"/>
+		<text transform="matrix(0.6667 0 0 0.6667 399.1691 29.4763)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="54">Varices Development</text>
+		<rect x="456.743" y="96.195" fill="none" width="25.999" height="28.104"/>
+		<text transform="matrix(0.6667 0 0 0.6667 456.7424 104.7158)" font-family="'MyriadPro-BoldIt'" font-size="18">Year </text>
+		<text transform="matrix(0.6667 0 0 0.6667 456.7424 119.1152)" font-family="'MyriadPro-BoldIt'" font-size="18">2</text>
+		<rect x="414.744" y="134.695" fill="none" width="25.999" height="28.104"/>
+		<text transform="matrix(0.6667 0 0 0.6667 414.7433 143.2155)" font-family="'MyriadPro-BoldIt'" font-size="18">Year </text>
+		<text transform="matrix(0.6667 0 0 0.6667 414.7433 157.6152)" font-family="'MyriadPro-BoldIt'" font-size="18">1</text>
+		<rect x="208.407" y="273.704" fill="none" stroke="#000000" width="872.093" height="621.586"/>
+	</g>
+</a>
+
+</svg>

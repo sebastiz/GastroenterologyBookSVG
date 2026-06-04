@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<text transform="matrix(0.9214 0 0 1 363.3423 264.209)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">IPSID (Mediterannean Disease/ alpha heavy chain disease)</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8"> Developing countries only</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8"> Present in young adulthood</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8"> Possibly caused by infectious agent</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8"> Tetracycline can induce remission if caught early</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8"> Afterwards treatment with Anthracycline</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="8"> Poor prognosis</tspan></text>
+<rect x="408.419" y="415.183" fill="none" width="211.455" height="162.1"/>
+<text transform="matrix(1 0 0 1 408.4189 420.8623)" font-family="'MyriadPro-Regular'" font-size="8">To be a primary GI lymphoma the following must be satisfied:</text>
+<text transform="matrix(0.9214 0 0 1 408.4189 430.2432)" font-family="'MyriadPro-Regular'" font-size="7.8172">-No LN</text>
+<text transform="matrix(0.9214 0 0 1 408.4189 439.624)" font-family="'MyriadPro-Regular'" font-size="7.8172">-No HS megaly[2]</text>
+<text transform="matrix(0.9214 0 0 1 408.4189 449.0049)" font-family="'MyriadPro-Regular'" font-size="7.8172">-Normal leucocyte count</text>
+<text transform="matrix(1 0 0 1 408.4189 458.6045)" font-family="'MyriadPro-Regular'" font-size="8">-Lymphoma mainly in GI tract</text>
+<text transform="matrix(1 0 0 1 408.4189 477.8047)" font-family="'MyriadPro-Regular'" font-size="8">Common sites</text>
+<text transform="matrix(1 0 0 1 408.4189 487.4043)" font-family="'MyriadPro-Regular'" font-size="8">Stomach — 75 % </text>
+<text transform="matrix(1 0 0 1 408.4189 497.0049)" font-family="'MyriadPro-Regular'" font-size="8">Small bowel (including duodenum) — 9 % </text>
+<text transform="matrix(1 0 0 1 408.4189 506.6045)" font-family="'MyriadPro-Regular'" font-size="8">Ileocecal region — 7 % </text>
+<text transform="matrix(1 0 0 1 408.4189 516.2041)" font-family="'MyriadPro-Regular'" font-size="8">More than one GI site — 6 % </text>
+<text transform="matrix(1 0 0 1 408.4189 525.8047)" font-family="'MyriadPro-Regular'" font-size="8">Rectum — 2 % </text>
+<text transform="matrix(1 0 0 1 408.4189 535.4043)" font-family="'MyriadPro-Regular'" font-size="8">Diffuse colonic involvement — 1 % </text>
+<rect x="23.697" y="304.495" fill="none" width="343.333" height="12.667"/>
+<text transform="matrix(1 0 0 1 23.6968 313.0146)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="12">1)Extranodal marginal zone B-Cell (MALT)</tspan><tspan x="216.13" y="0" font-family="'MyriadPro-Regular'" font-size="8"> lymphoma (stomach) </tspan></text>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" x1="271.406" y1="302.16" x2="355" y2="274.5"/>
+		<path d="M360.729,272.604c-2.365,1.893-5.146,4.706-6.62,7.199l0.139-5.054l-3.126-3.974
+			C353.793,271.896,357.703,272.496,360.729,272.604z"/>
+	</g>
+</g>
+<rect x="362.862" y="244.828" fill="none" width="202.501" height="12.332"/>
+<text transform="matrix(1 0 0 1 362.8623 253.3481)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="12">IPSID(MALT variant see small bowel)</text>
+<rect x="360.787" y="165.465" fill="none" width="183.334" height="47.333"/>
+<text transform="matrix(1 0 0 1 360.7871 173.9854)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="12">Diffuse large B-cell </tspan><tspan x="0" y="14.4" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="12">lymphoma (high grade MALT)</tspan></text>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="0.8793" x1="272.942" y1="301.274" x2="353.191" y2="212.354"/>
+		<path d="M356.747,208.415c-0.985,2.475-1.888,5.834-1.931,8.381l-2.092-3.925l-4.117-1.678
+			C351.137,210.889,354.387,209.648,356.747,208.415z"/>
+	</g>
+</g>
+<rect x="25.028" y="374.495" fill="none" width="252.186" height="14.103"/>
+<text transform="matrix(1 0 0 1 25.0278 383.0146)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="12">2)Mantle cell lymphoma</tspan><tspan x="124.835" y="0" font-family="'MyriadPro-Regular'" font-size="12"> </tspan><tspan x="127.379" y="0" font-family="'MyriadPro-Regular'" font-size="8">(usually colon and small bowel)</tspan></text>
+<rect x="24.363" y="391.83" fill="none" width="226.667" height="11.333"/>
+<text transform="matrix(1 0 0 1 24.3633 400.3496)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="12">3)Burkitt’s and Burkitt-like lymphomas</text>
+<rect x="22.362" y="425.828" fill="none" width="99.627" height="13.345"/>
+<text transform="matrix(1 0 0 1 22.3618 434.3477)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="12">5)T-cell lymphoma</text>
+<rect x="154.195" y="412.328" fill="none" width="53.334" height="42.667"/>
+<text transform="matrix(1 0 0 1 154.1953 420.8486)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="12">EATL</tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="12">non-EATL</tspan></text>
+<line fill="none" stroke="#000000" x1="135.848" y1="429.173" x2="150.815" y2="417.162"/>
+<line fill="none" stroke="#000000" x1="135.694" y1="436.662" x2="151.028" y2="441.662"/>
+<text transform="matrix(1 0 0 1 361.1938 196.8418)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">High-grade gastric MALT lymphoma manifested </tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">as carcinoma-like ulcerative lesion (large arrow)</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8"> and several variably sized nodules (small arrows)</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8"> in adjacent mucosa. Courtesy of Paul C Schroy, III, MD. </tspan></text>
+<text transform="matrix(1 0 0 1 24.3545 83.1729)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Predisposing disorders to primary gastrointestinal lymphoma</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8"> </tspan><tspan x="1.696" y="9.6" font-family="'MyriadPro-BoldIt'" font-size="8">a)<a xlink:href="/StomachHpylori.php" xlink:show="new" style="fill:orange"> Helicobacter pylori</a> infection </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-BoldIt'" font-size="8">b)Immunodeficiency syndromes and immunosuppression</tspan><tspan x="196.429" y="19.2" font-family="'MyriadPro-Regular'" font-size="8"> </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Autoimmune diseases, probably due to immunosuppression </tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8"><a xlink:href="/LiverRheum.php" xlink:show="new" style="fill:orange"> Rheum</a>atoid arthritis </tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">Systemic lupus erythematosus </tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="8">Sjögren&apos;s syndrome </tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">Wegener&apos;s granulomatosis </tspan><tspan x="0" y="76.8" font-family="'MyriadPro-Regular'" font-size="8">Posttransplantation immunosuppression, especially OKT3 </tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="8">Acquired immunodeficiency syndrome (AIDS) </tspan><tspan x="0" y="96" font-family="'MyriadPro-Regular'" font-size="8">Congenital immunodeficiency syndromes </tspan><tspan x="0" y="105.6" font-family="'MyriadPro-Regular'" font-size="8">Wiskott-Aldrich syndrome </tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="8">Severe combined immunodeficiency syndrome </tspan><tspan x="0" y="124.8" font-family="'MyriadPro-Regular'" font-size="8">Ataxia-telangiectasia </tspan><tspan x="0" y="134.4" font-family="'MyriadPro-Regular'" font-size="8">X-linked agammaglobulinemia </tspan><tspan x="0" y="144" font-family="'MyriadPro-BoldIt'" font-size="8">c)Celiac disease </tspan><tspan x="0" y="153.6" font-family="'MyriadPro-BoldIt'" font-size="8">d)Inflammatory bowel disease </tspan><tspan x="0" y="163.2" font-family="'MyriadPro-Regular'" font-size="8">Ulcerativ<a xlink:href="/ColonEcoli.php" xlink:show="new" style="fill:orange">E coli</a>tis </tspan><tspan x="0" y="172.8" font-family="'MyriadPro-Regular'" font-size="8">Crohn&apos;s disease</tspan><tspan x="0" y="182.4" font-family="'MyriadPro-BoldIt'" font-size="8">e)Nodular lymphoid hyperplasia </tspan></text>
+<rect x="26.362" y="317.827" fill="none" width="238" height="57.334"/>
+<text transform="matrix(1 0 0 1 26.3618 323.5068)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="8">Treatment</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">H. pylori eradication</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Single agent chemotherapy or radiotherapy</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">If advanced, or diffuse large B-cell....</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">CVP or CHOP (cyclophosphamide, doxorubicin, vincristine, and </tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">prednisone), with rituximab</tspan></text>
+<rect x="22.926" y="284.777" fill="none" width="192.365" height="15.186"/>
+<text transform="matrix(1.0642 0 0 1 22.9263 293.2969)" font-family="'MyriadPro-BoldIt'" font-size="12">Non-Hodgkin&apos;s gastric lymphoma</text>
+<rect x="16.976" y="12.015" fill="none" width="288.313" height="25.439"/>
+<text transform="matrix(1 0 0 1 16.9756 29.0547)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="24">Primary GI tract lymphoma </tspan><tspan x="284.3" y="0" font-family="'MyriadPro-Regular'" font-size="24"> </tspan></text>
+<rect x="5.884" y="61.907" fill="none" stroke="#000000" stroke-width="1.3683" width="617.116" height="502.093"/>
+<g>
+	<path fill="none" stroke="#000000" d="M746.217,144.661c-2.671,7.376-0.008,17.998,0.162,25.606
+		c58.729,4.099,56.936,58.254,8.568,72.607c-20.234,6.005-45.385-6.593-60.09,8.852c-25.519,26.801,16.768,20.83,30.078,29.646
+		c33.012,21.865,32.488,29.425,18.051,69.081"/>
+	<path fill="none" stroke="#000000" d="M731.145,147.779c-0.012,10,4.361,20.203,7.762,29.921
+		c2.915,9.231,4.859,19.435,0.486,28.665c-11.176,16.034-30.609,20.406-46.643,31.581c-5.345,3.887-10.203,7.774-14.576,13.118
+		c-0.486,0.972-1.457,2.43-2.43,3.401c-4.858,5.83-6.802,14.09-1.039,20.095"/>
+</g>
+<path fill="none" stroke="#000000" d="M730.626,350.672c-64.481-57.665-33.388,101.86,7.574,30.438
+	c3.577-6.238,0.591-16.354,1.771-23.149"/>
+<rect x="749.548" y="388.263" fill="none" width="75" height="30"/>
+<text transform="matrix(1 0 0 1 749.5488 393.9424)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">70 %  &gt; 5 cm in </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">diameter at presenta</tspan><tspan x="69.385" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">-</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">tion.</tspan></text>
+<path fill="none" stroke="#000000" d="M674.752,274.392c42.11,7.006,59.343,28.443,55.874,76.28"/>
+<rect x="628.881" y="360.597" fill="none" width="47.4" height="47.367"/>
+<text transform="matrix(1 0 0 1 628.8809 366.2764)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">More </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">common in </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">ileum (more </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">lymphoid </tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">follicles</tspan></text>
+<rect x="635.881" y="182.263" fill="none" width="95" height="51.5"/>
+<text transform="matrix(1 0 0 1 635.8809 192.2021)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Presentation</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">Pain/ weight loss/ ulceration</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Perforation in 25%</tspan></text>
+<rect x="637.881" y="289.263" fill="none" width="55" height="9"/>
+<text transform="matrix(1 0 0 1 637.8809 294.9424)" font-family="'MyriadPro-Regular'" font-size="8">5yr survival 25%</text>
+<rect x="756.381" y="246.763" fill="none" width="76.4" height="87.701"/>
+<text transform="matrix(1 0 0 1 756.3809 256.7021)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Treatment</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Laparotomy and en </tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="8">bloc resection of </tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">mesentery</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">5yr survival about 25%</tspan><tspan x="0" y="57.601" font-family="'MyriadPro-Regular'" font-size="8">Role of adjuvant </tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">therapy unclear</tspan></text>
+<rect x="630.873" y="425.782" fill="none" width="162.627" height="26.218"/>
+<text transform="matrix(0.9214 0 0 1 630.873 431.332)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="7.8172"> Can be annular ulcerating multiple or diffuse</tspan><tspan x="0" y="9.381" font-family="'MyriadPro-Regular'" font-size="7.8172"> Resection of transmural lymphoma can reduce risk of </tspan><tspan x="0" y="18.762" font-family="'MyriadPro-Regular'" font-size="7.8172">perforation when chemotherapy started</tspan></text>
+<path fill="none" stroke="#000000" d="M620.541,533.25c0,5.172-5.373,9.364-12,9.364h-197c-6.627,0-12-4.192-12-9.364V416.979
+	c0-5.172,5.374-9.364,12-9.364h197c6.627,0,12,4.192,12,9.364V533.25z"/>
+<rect x="363.604" y="338.116" fill="none" width="198.834" height="37.333"/>
+<text transform="matrix(0.9214 0 0 1 363.604 343.7959)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8"> NB: Causes of Multiple <a xlink:href="/ColonPolyp.php" xlink:show="new" style="fill:orange"> Polyp</a>s in the Small Bowel</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8"> Lymphoid (nodular lymphoid hyperplasia)</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8"> Hamartomas (Peutz-Jeghers)</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8"> Adenomatous (Conchite-Canada Syndrome).</tspan></text>
+<rect x="358.775" y="239.608" fill="none" stroke="#000000" stroke-width="0.9655" width="194.725" height="85.892"/>
+<rect x="23.608" y="410.607" fill="none" width="138" height="12"/>
+<text transform="matrix(1 0 0 1 23.6079 419.127)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="12">4) Follicular lymphoma</text>
+<rect x="356.766" y="163.62" fill="none" stroke="#000000" stroke-width="0.8225" width="187.419" height="68.233"/>
+<g>
+	<g>
+		<path d="M230.947,399.65c3.275,0.259,6.566,0.697,9.498,2.272c1.002,0.539,1.814,1.332,2.471,2.25
+			c1.113,1.559,0.443,4.07,0.895-0.072c-0.547,5.01-3.84,9.782-6.191,14.102c-3.155,5.8-8.279,18.343,1.328,20.764
+			c0-1.667,0-3.333,0-5c-6.547,1.684-5.763,9.057-4.49,14.452c0.39,1.648,0.877,3.272,1.257,4.923
+			c0.188,0.817,0.316,1.643,0.421,2.474c-0.43-3.449-0.027-1.396-0.746,0.16c-2.447,5.288-10.941,5.688-15.773,6.009
+			c-0.148,0.01,0.072,4.995,0,5c5.191-0.345,12.189-0.777,15.478-5.494c1.713-2.455,1.179-6.32,1.13-9.124
+			c-0.055-3.274-1.16-6.383-1.905-9.54c-0.178-0.751-0.3-1.51-0.396-2.275c0.559,4.507-0.325,2.954,0.597,1.128
+			c0.824-1.631,2.796-2.292,4.429-2.712c0.112-0.028,0.107-4.974,0-5c-1.936-0.488-3.748-1.224-4.764-3.036
+			c-0.212-0.374-0.305-0.804-0.399-1.217c0.658,2.888-0.19,3.466,0.224,1.652c0.261-1.144,0.721-2.243,1.181-3.318
+			c2.096-4.916,5.175-9.348,7.26-14.274c1.591-3.757,1.682-7.682,1.427-11.703c-0.388-6.093-8.282-7.052-12.928-7.419
+			C231.041,394.658,230.779,399.637,230.947,399.65L230.947,399.65z"/>
+	</g>
+</g>
+<rect x="245.275" y="410.108" fill="none" stroke="#000000" stroke-width="0.7473" width="152.338" height="40.357"/>
+<rect x="248.28" y="412.466" fill="none" width="149.333" height="38"/>
+<text transform="matrix(0.9214 0 0 1 248.2808 418.1455)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="8"> Called Primary <a xlink:href="/SBLymphoma.php" xlink:show="new" style="fill:orange">Small Bowel Lymphoma</a></tspan><tspan x="136.342" y="0" font-family="'MyriadPro-Regular'" font-size="8"> </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">Occur in the Western <a xlink:href="/NutritionElderly.php" xlink:show="new" style="fill:orange"> Elderly</a> males (60% M)</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">5y survival about 50% if resectable (with post-op </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">chemotherapy)</tspan></text>
+<rect x="626.5" y="142" fill="none" stroke="#000000" width="207" height="331.5"/>
+<rect fill="none" stroke="#1A171B" stroke-width="3" width="841.89" height="595.275"/>
+ </g>
+</svg>
+

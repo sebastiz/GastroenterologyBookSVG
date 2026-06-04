@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">    
+<rect x="71.242" y="180.176" fill="none" width="165.898" height="181.274"/>
+<text transform="matrix(1 0 0 1 71.2417 190.1152)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Clinical Symptoms</tspan><tspan x="0" y="16.8" font-family="'MyriadPro-Regular'" font-size="8">1. HearTBurn= retrosternal burning usually </tspan><tspan x="0" y="26.4" font-family="'MyriadPro-Regular'" font-size="8">postprandial.</tspan><tspan x="0" y="36" font-family="'MyriadPro-Regular'" font-size="8">2. Regurgitation of acidic material mixed with </tspan><tspan x="0" y="45.6" font-family="'MyriadPro-Regular'" font-size="8">small amounts of undigested food. </tspan><tspan x="0" y="55.2" font-family="'MyriadPro-Regular'" font-size="8">3. <a xlink:href="/OesophDysphagia.php" xlink:show="new" style="fill:orange"> Dysphagia</a> </tspan><tspan x="0" y="64.8" font-family="'MyriadPro-Regular'" font-size="8">4.Chest pain</tspan><tspan x="0" y="74.4" font-family="'MyriadPro-Regular'" font-size="8">5. Water brash (secreting as much as 10 mL of </tspan><tspan x="0" y="84" font-family="'MyriadPro-Regular'" font-size="8">saliva per minute)</tspan><tspan x="0" y="93.6" font-family="'MyriadPro-Regular'" font-size="8">6. Globus sensation (almost constant perception </tspan><tspan x="0" y="103.2" font-family="'MyriadPro-Regular'" font-size="8">of a lump in the throat (irrespective of swallow</tspan><tspan x="154.445" y="103.2" font-family="'MyriadPro-Regular'" font-size="8">-</tspan><tspan x="0" y="112.8" font-family="'MyriadPro-Regular'" font-size="8">ing).</tspan><tspan x="0" y="122.4" font-family="'MyriadPro-Regular'" font-size="8">7. Odynophagia, and nausea.</tspan><tspan x="0" y="139.199" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Epidemiology:</tspan><tspan x="0" y="148.8" font-family="'MyriadPro-Regular'" font-size="8">GORD prevalence 15% in West</tspan><tspan x="0" y="158.4" font-family="'MyriadPro-Regular'" font-size="8">5% of people get clinically significant hearTBurn </tspan><tspan x="0" y="168" font-family="'MyriadPro-Regular'" font-size="8">or regurg twice a week</tspan></text>
+<line fill="none" x1="62.318" y1="177.485" x2="144.524" y2="177.485"/>
+<rect x="61.563" y="425.424" fill="none" width="280.743" height="155.798"/>
+<text transform="matrix(1 0 0 1 61.5635 433.9434)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="12">Chest pain of esophageal origin</tspan><tspan x="163.102" y="0" font-family="'MyriadPro-Regular'" font-size="12"> </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-BoldIt'" font-size="8">Pathophysiology of oesophageal chest pain</tspan><tspan x="149.971" y="9.601" font-family="'MyriadPro-Regular'" font-size="8"> </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">GORD most common cause non-cardiac chest pain (50% of non cardiac chest pain).</tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="8">Hypotensive LES (61% of patients) most common motor abnormality</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">Nutcracker esophagus and nonspecific motility disorders were present in only 10 % </tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">of patients each.</tspan><tspan x="0" y="57.601" font-family="'MyriadPro-BoldIt'" font-size="8">Approach to the patient</tspan><tspan x="81.879" y="57.601" font-family="'MyriadPro-Regular'" font-size="8">— </tspan><tspan x="0" y="67.2" font-family="'MyriadPro-BoldIt'" font-size="8">1. Exclude cardiac cause</tspan><tspan x="0" y="76.801" font-family="'MyriadPro-BoldIt'" font-size="8">2. Rule out GORD (by OGD/ trial of PPI and if not successful, ambulatory pH </tspan><tspan x="0" y="86.4" font-family="'MyriadPro-BoldIt'" font-size="8">recording)</tspan><tspan x="0" y="96" font-family="'MyriadPro-BoldIt'" font-size="8">4.Rule out spasm- manometry/ provocation testing/ impedance testing</tspan><tspan x="0" y="105.601" font-family="'MyriadPro-BoldIt'" font-size="8">6. Role of antidepressants — </tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="8">Particularly if have Oesophageal hyperalgesia syndrome.</tspan><tspan x="0" y="124.801" font-family="'MyriadPro-Regular'" font-size="8">Imipramine and related TCA’s have shown the most encouraging results in </tspan><tspan x="0" y="134.4" font-family="'MyriadPro-Regular'" font-size="8">long-term evaluations . </tspan><tspan x="0" y="144" font-family="'MyriadPro-Regular'" font-size="8">SSRI’s may also be effective</tspan></text>
+<rect x="356.307" y="425.424" fill="none" width="342.692" height="159.583"/>
+<text transform="matrix(1 0 0 1 356.3066 433.9434)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="12">Medication-induced esophagitis </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="6"> </tspan><tspan x="1.272" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">Causes: (Usually at sites of hold up: aortic arch (most common), GOJ, or an enlarged left atrium).</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Tetracyclines esp. doxycycline. </tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="8">All <a xlink:href="/STOMACHNSAID.php" xlink:show="new"> NSAID</a>’s esp aspirin.</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">Others include: KCl, quinidine preparations, and Fe compounds , and alendronate </tspan><tspan x="0" y="48" font-family="'MyriadPro-BoldIt'" font-size="8">Clin Pres</tspan><tspan x="29.647" y="48" font-family="'MyriadPro-Regular'" font-size="8">: Odonyphagia and retrosternal pain. Can be severe. Usually assoc. by patient with medication</tspan><tspan x="0" y="57.601" font-family="'MyriadPro-BoldIt'" font-size="8">Diagnosis: </tspan><tspan x="37.768" y="57.601" font-family="'MyriadPro-Regular'" font-size="8">Endoscopy: discrete ulcer (single or multiple) with normal surrounding mucosa.</tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">Strictures are rare- usually <a xlink:href="/STOMACHNSAID.php" xlink:show="new"> NSAID</a> related</tspan><tspan x="0" y="76.801" font-family="'MyriadPro-Regular'" font-size="8">Biopsy shows inflammation only</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-BoldIt'" font-size="8">Bisphosphenate induced oesophageal injury</tspan><tspan x="0" y="96" font-family="'MyriadPro-Regular'" font-size="8">Complications occur during the 1st month of alendronate.</tspan><tspan x="0" y="105.601" font-family="'MyriadPro-Regular'" font-size="8">Reduce risk if upright with plenty of water</tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="8">Incidence of severe or serious esophageal effects is &lt; 1%.</tspan><tspan x="0" y="124.801" font-family="'MyriadPro-Regular'" font-size="8">Use with caution in pre-existing oesophageal disease, stop if get oesophagitis</tspan><tspan x="0" y="134.4" font-family="'MyriadPro-Regular'" font-size="8">Risedronate and etidronate have no GI effects</tspan><tspan x="0" y="144" font-family="'MyriadPro-BoldIt'" font-size="8">Treatment: </tspan><tspan x="39.895" y="144" font-family="'MyriadPro-Regular'" font-size="8">Usually heal spontatneously in a few days- No specific therapy is useful (including PPI’s)</tspan></text>
+<rect x="242.15" y="165.474" fill="none" width="163.739" height="89.639"/>
+<text transform="matrix(1 0 0 1 242.1499 175.4136)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Histology</tspan><tspan x="57.861" y="0" fill="#FF0000" font-family="'MyriadPro-Regular'" font-size="14"> </tspan><tspan x="60.829" y="0" font-family="'MyriadPro-Regular'" font-size="14">— </tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">Get basal cell layer thickening and elongation  of  </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">papillae of  epithelium</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Presence of neutrophils and eosinophils</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">Dilated vascular channels in papillae of lamina </tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">propria</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="8">Distended, pale squamous (&quot;balloon&quot;) cells. </tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">None of these findings is specific for GORD.</tspan><tspan x="0" y="76.8" font-family="'MyriadPro-Regular'" font-size="8">66% with GORD have histological findings only.</tspan></text>
+<rect x="73.554" y="9.933" fill="none" width="359.167" height="144.498"/>
+<text transform="matrix(1 0 0 1 73.5537 19.8726)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Endoscopy</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-It'" font-size="8">Grading schemes</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-BoldIt'" font-size="8">Savary-Miller classification</tspan><tspan x="93.03" y="19.2" font-family="'MyriadPro-Regular'" font-size="8"> —</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Grade I exhibits one or more supravestibular, non-confluent reddish spots, with or without exudate</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">Grade II demonstrates erosive and exudative lesions in the distal esophagus that may be confluent, but not </tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">circumferential</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="8">Grade III is characterized by circumferential erosions in the distal esophagus, covered by hemorrhagic and </tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">pseudomembranous exudate </tspan><tspan x="0" y="76.8" font-family="'MyriadPro-Regular'" font-size="8">Grade IV is defined by the presence of chronic complications such as deep ulcers, stenosis, or scarring with </tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="8">Barrett&apos;s metaplasia</tspan><tspan x="0" y="96" font-family="'MyriadPro-BoldIt'" font-size="8">Los Angeles classification </tspan><tspan x="88.599" y="96" font-family="'MyriadPro-Regular'" font-size="8">— </tspan><tspan x="0" y="105.6" font-family="'MyriadPro-Regular'" font-size="8">Grade A — one or more mucosal breaks each ≤5 mm in length</tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="8">Grade B — &gt;1 mucosal break &gt;5 mm long;not continuous between tops of adjacent mucosal folds</tspan><tspan x="0" y="124.8" font-family="'MyriadPro-Regular'" font-size="8">Grade C — &gt;1 mucosal break continuous between the tops of adjacent mucosal folds; not circumferential</tspan><tspan x="0" y="134.4" font-family="'MyriadPro-Regular'" font-size="8">Grade D — mucosal break involving &gt;75% luminal circumference</tspan></text>
+<rect x="560.375" y="78.458" fill="none" width="214.173" height="104.99"/>
+<text transform="matrix(1 0 0 1 560.375 86.9775)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="12">Ambulatory esophageal pH monitoring</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-BoldIt'" font-size="6">Role:</tspan><tspan x="13.008" y="14.4" font-family="'MyriadPro-Regular'" font-size="6"> </tspan><tspan x="0" y="21.6" font-family="'MyriadPro-Regular'" font-size="6">Symptoms but no endoscopic findings- especially if failed PPI trial</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="6">Assessment of chronic cough/ laryngitis</tspan><tspan x="0" y="36" font-family="'MyriadPro-BoldIt'" font-size="6">Methods:</tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="6">Trans-nasally placed catheter with pH electrode5 cm above the manometrically </tspan><tspan x="0" y="50.4" font-family="'MyriadPro-Regular'" font-size="6">defined upper limit of the LES </tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="6">24hr recordings taken with a normal diet</tspan><tspan x="0" y="64.8" font-family="'MyriadPro-BoldIt'" font-size="6">Results: </tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="6">Defined as the % time with pH &lt;4 in the oesophagus</tspan><tspan x="0" y="79.2" font-family="'MyriadPro-Regular'" font-size="6">For cough/ laryngitis- pharnygeal pH which drop by 2units during oesophageal </tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="6">acidification to &lt;4 in 30 seconds (=regurgitation)</tspan></text>
+<rect x="559.047" y="20.972" fill="none" width="197.332" height="51.003"/>
+<text transform="matrix(1 0 0 1 559.0459 29.4917)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="12">Esophageal manometry</tspan><tspan x="123.442" y="0" font-family="'MyriadPro-Regular'" font-size="6"> —</tspan><tspan x="0" y="7.2" font-family="'MyriadPro-Regular'" font-size="6">Esophageal manometry is of minimal use in the diagnosis of GORD apart from </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="6">for the evaluation of peristaltic function before antireflux surgery to exclude </tspan><tspan x="0" y="21.6" font-family="'MyriadPro-Regular'" font-size="6">major motor disorders. </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="6">It can also be used to ensure that ambulatory pH probes are placed correctly.</tspan></text>
+<rect x="564.549" y="193.409" fill="none" width="196.45" height="55.68"/>
+<text transform="matrix(1 0 0 1 564.5488 201.9292)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="12">Bernstein test</tspan><tspan x="70.87" y="0" font-family="'MyriadPro-Regular'" font-size="6"> — </tspan><tspan x="0" y="7.2" font-family="'MyriadPro-BoldIt'" font-size="6">Role:</tspan><tspan x="13.008" y="7.2" font-family="'MyriadPro-Regular'" font-size="6"> Symptom correlation with esophageal acidification in patients without </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="6">endoscopic evidence of esophagitis. </tspan><tspan x="0" y="21.6" font-family="'MyriadPro-BoldIt'" font-size="6">Method: </tspan><tspan x="22.775" y="21.6" font-family="'MyriadPro-Regular'" font-size="6">Saline or 0.1N HCl infused into mid-oesophagus via NG.</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-BoldIt'" font-size="6">Results:</tspan><tspan x="0" y="36" font-family="'MyriadPro-Regular'" font-size="6">Positive: Reproduction of the patient&apos;s symptoms with acid perfusion but not </tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="6">with saline. </tspan></text>
+<rect x="243.57" y="326.829" fill="none" width="111.737" height="82.787"/>
+<text transform="matrix(1 0 0 1 243.5703 332.5088)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">1.Granular or nodular appear</tspan><tspan x="96.254" y="0" font-family="'MyriadPro-Regular'" font-size="8">-</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">ance of the mucosa of the distal </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">third of the esophagus with </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">numerous ill-defined, 1 to 3 mm </tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">lucencies</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">3.Shallow ulcers and erosions</tspan><tspan x="0" y="57.601" font-family="'MyriadPro-Regular'" font-size="8">4.Smooth, tapered, concentric </tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">narrowing in distal oesophagus </tspan><tspan x="0" y="76.8" font-family="'MyriadPro-Regular'" font-size="8">suggestive of peptic stricture</tspan></text>
+<rect x="558.172" y="188.758" fill="none" stroke="#000000" stroke-width="1.0593" width="207.133" height="61.363"/>
+<rect x="239.307" y="163.121" fill="none" stroke="#000000" stroke-width="0.7498" width="164.248" height="131.135"/>
+<rect x="556.497" y="17.802" fill="none" stroke="#000000" stroke-width="0.8993" width="205.491" height="46.83"/>
+<rect x="557.545" y="75.353" fill="none" stroke="#000000" stroke-width="0.6282" width="207" height="109"/>
+<rect x="240.374" y="299.589" fill="none" stroke="#000000" stroke-width="0.7288" width="174.491" height="114.994"/>
+<rect x="69.19" y="5.422" fill="none" stroke="#000000" stroke-width="0.8002" width="363.143" height="151.658"/>
+<rect x="576.506" y="291.205" fill="none" width="119.131" height="57.586"/>
+<text transform="matrix(1 0 0 1 576.5059 308.2441)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="24">GORD </tspan><tspan x="0" y="28.801" font-family="'MyriadPro-BoldIt'" font-size="24">Diagnosis</tspan></text>
+<rect x="64.781" y="0" fill="none" stroke="#000000" stroke-width="0.6431" width="750.746" height="420.37"/>
+
+	<path fill="none" stroke="#000000" stroke-width="3.2606" d="M444.705,71.864c-9.512,14.645-3.274,45.99-3.223,62.672
+		c0.076,24.717-0.828,49.549-0.182,74.248c1.225,46.824-3.201,100.996,12.601,145.914c6.552,18.617,11.816,38.35,20.147,56.264"/>
+	<path fill="none" stroke="#000000" stroke-width="3.2606" d="M535.617,73.495c9.512,14.643,3.273,45.989,3.222,62.671
+		c-0.075,24.717,0.829,49.55,0.183,74.249c-1.227,46.822,3.199,100.996-12.604,145.912c-6.549,18.619-11.816,38.35-20.146,56.264"/>
+	<path fill="none" stroke="#000000" stroke-width="3.2606" d="M452.855,78.386c0,56.984-0.066,114.807,3.344,170.436
+		c0.959,15.646,0.019,31.809-0.115,47.496c2.732-3.799,1.865-0.738,6.309-2.488c1.346,5.391-0.029,10.793-4.127,14.51
+		c1.234-0.271,2.465-0.219,3.693,0.156c0.021,7.313,4.371,15.652,1.283,22.742c1.299,0.037,2.779,0.066,4.051,0.088
+		c0.131,7.58-0.555,15.029,4.881,20.541c-1.151,1.07-2.041,2.411-2.848,3.341c1.924,0.065,4.168,0.62,6.102,0.565
+		c0.092-0.393,0.299,4.936-0.039,4.378c-17.451,6.108-8.029,31.315,9.829,29.858c2.392,6.855,3.728,20.088,0.242,25.844"/>
+	<path fill="none" stroke="#000000" stroke-width="3.2606" d="M526.218,81.646c-0.008,47.771,1.559,95.238,1.684,142.682
+		c0.056,21.631-2.913,40.582-8.997,60.309c-5.82,18.864-11.595,34.967-13.878,55.949c-2.663,24.466-8.083,45.368-8.154,70.377"/>
+
+<rect x="356.807" y="327.329" fill="none" width="54.763" height="49.287"/>
+<text transform="matrix(1 0 0 1 356.8071 333.0088)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">2.Thickened, </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">tortuous </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">oesophageal</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">folds (&gt;3mm is </tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">abnormal)</tspan></text>
+<rect x="242.903" y="303.329" fill="none" width="124" height="20.5"/>
+<text transform="matrix(1 0 0 1 242.9028 311.8496)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="12">Radiologic techniques</tspan><tspan x="113.984" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="6"> </tspan><tspan x="115.088" y="0" font-family="'MyriadPro-Regular'" font-size="6">— </tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">Double contrast barium swallow </tspan></text>
+
+	
+		
+			
+				<rect x="367.822" y="256.165" fill="none" stroke="#000000" stroke-width="1.3496" width="7.438" height="18"/>
+				<ellipse stroke="#000000" stroke-width="1.3496" cx="371.275" cy="265.594" rx="1.859" ry="6"/>
+			
+		
+		
+			
+				<rect x="358.375" y="256.165" fill="none" stroke="#000000" stroke-width="1.3496" width="7.438" height="18"/>
+				<ellipse stroke="#000000" stroke-width="1.3496" cx="361.828" cy="265.594" rx="1.859" ry="6"/>
+			
+		
+		
+			
+				<rect x="348.928" y="256.165" fill="none" stroke="#000000" stroke-width="1.3496" width="7.438" height="18"/>
+				<ellipse stroke="#000000" stroke-width="1.3496" cx="352.381" cy="265.594" rx="1.859" ry="6"/>
+			
+		
+		
+			
+				<rect x="339.48" y="256.165" fill="none" stroke="#000000" stroke-width="1.3496" width="7.438" height="18"/>
+				<ellipse stroke="#000000" stroke-width="1.3496" cx="342.934" cy="265.594" rx="1.859" ry="6"/>
+			
+		
+		
+			
+				<rect x="330.033" y="256.165" fill="none" stroke="#000000" stroke-width="1.3496" width="7.438" height="18"/>
+				<ellipse stroke="#000000" stroke-width="1.3496" cx="333.486" cy="265.594" rx="1.859" ry="6"/>
+			
+		
+		
+			
+				<rect x="320.586" y="256.165" fill="none" stroke="#000000" stroke-width="1.3496" width="7.438" height="18"/>
+				<ellipse stroke="#000000" stroke-width="1.3496" cx="324.039" cy="265.594" rx="1.859" ry="6"/>
+			
+		
+	
+	
+		<rect x="375.805" y="263.165" fill="none" stroke="#000000" width="7" height="10.5"/>
+		<ellipse stroke="#000000" cx="379.055" cy="268.665" rx="1.75" ry="3.5"/>
+	
+	
+		<rect x="383.305" y="262.665" fill="none" stroke="#000000" width="7" height="10.5"/>
+		<ellipse stroke="#000000" cx="386.555" cy="268.165" rx="1.75" ry="3.5"/>
+	
+	
+		<rect x="305.555" y="263.665" fill="none" stroke="#000000" width="7" height="10.5"/>
+		<ellipse stroke="#000000" cx="308.805" cy="269.165" rx="1.75" ry="3.5"/>
+	
+	
+		<rect x="313.055" y="263.165" fill="none" stroke="#000000" width="7" height="10.5"/>
+		<ellipse stroke="#000000" cx="316.305" cy="268.665" rx="1.75" ry="3.5"/>
+	
+	
+		<circle fill="none" stroke="#000000" stroke-width="0.413" cx="381.555" cy="279.48" r="4.75"/>
+		<ellipse stroke="#000000" stroke-width="0.413" cx="381.555" cy="282.165" rx="1.239" ry="1.033"/>
+	
+	
+		<circle fill="none" stroke="#000000" stroke-width="0.413" cx="370.815" cy="279.481" r="4.75"/>
+		<ellipse stroke="#000000" stroke-width="0.413" cx="370.815" cy="282.165" rx="1.239" ry="1.033"/>
+	
+	
+		<circle fill="none" stroke="#000000" stroke-width="0.413" cx="360.815" cy="279.981" r="4.75"/>
+		<ellipse stroke="#000000" stroke-width="0.413" cx="360.815" cy="282.665" rx="1.239" ry="1.033"/>
+	
+	
+		<circle fill="none" stroke="#000000" stroke-width="0.413" cx="390.555" cy="280.48" r="4.75"/>
+		<ellipse stroke="#000000" stroke-width="0.413" cx="390.555" cy="283.165" rx="1.239" ry="1.033"/>
+	
+	
+		<circle fill="none" stroke="#000000" stroke-width="0.413" cx="377.555" cy="288.98" r="4.75"/>
+		<ellipse stroke="#000000" stroke-width="0.413" cx="377.555" cy="291.665" rx="1.239" ry="1.033"/>
+	
+	<path fill="none" stroke="#FF0000" stroke-width="0.413" d="M317.055,284.665c4.984-5.228,7.595-3.623,12.687-0.232
+		c4.065,2.709,8.911,1.818,12.813-0.268"/>
+	<path fill="none" stroke="#FF0000" stroke-width="0.413" d="M331.055,284.665c1.681-2.221,2.238-3.029,5.239-3.502
+		c2.527-0.398,5.083,0.892,6.761-1.498"/>
+	<path fill="none" stroke="#FF0000" stroke-width="0.413" d="M334.055,282.165c4.217-0.119,6.945,3.193,11.5,1.5"/>
+	<path fill="none" stroke="#FF0000" stroke-width="0.413" d="M299.804,276.411c-0.482,0.166-0.984,0.254-1.499,0.254
+		c-3.728,0-6.75-4.588-6.75-10.25c0-5.66,3.022-10.25,6.75-10.25s6.75,4.59,6.75,10.25c0,2.559-0.597,5.344-2.104,7.461
+		c-0.639,0.896-1.395,1.521-2.287,2.115c-1.026,0.683-1.07,1.475,0.42,1.67c1.075,0.141,1.613-0.254,2.211,0.85
+		c0.565,1.043,0.415,2.256,0.947,3.316c0.613,1.223,1.594,1.451,2.938,1.463"/>
+	<ellipse fill="#FF0000" stroke="#FF0000" stroke-width="0.413" cx="301.867" cy="268.602" rx="1.438" ry="1.938"/>
+
+<line fill="none" stroke="#000000" stroke-width="0.5" x1="441.301" y1="208.784" x2="403.555" y2="191.612"/>
+<line fill="none" stroke="#000000" stroke-width="0.5" x1="441.301" y1="208.784" x2="403.555" y2="255.331"/>
+
+	<path fill="none" stroke="#000000" stroke-width="0.8993" d="M521.611,12.984c-0.168,13.5-8.406,26.652-12.423,39.259
+		c-5.954,18.703-11.847,38.662-14.048,58.224c-3.739,33.198-2.868,66.907,1.898,99.821c4.638,32.027,2.833,65.873,3.574,98.182"/>
+	<path fill="none" stroke="#000000" stroke-width="0.8993" d="M530.107,12.991c-0.169,13.5-8.408,26.652-12.423,39.26
+		c-5.954,18.703-11.85,38.662-14.05,58.223c-3.737,33.199-2.865,66.907,1.9,99.821c4.637,32.027,2.832,65.874,3.574,98.182"/>
+
+<line fill="none" stroke="#000000" stroke-width="0.5" x1="460.617" y1="321.967" x2="414.865" y2="299.589"/>
+<line fill="none" stroke="#000000" stroke-width="0.5" x1="460.617" y1="321.967" x2="415" y2="389.424"/>
+	
+		<linearGradient id="SVGID_66_" gradientUnits="userSpaceOnUse" x1="448.2783" y1="172.832" x2="488.8301" y2="172.832">
+			<stop  offset="0" style="stop-color:#FFFFFF"/>
+			<stop  offset="1" style="stop-color:#000000"/>
+		</linearGradient>
+		<path fill="url(#SVGID_66_)" d="M488.83,315.326l-15.77,4.506c-2.794-16.941-4.54-34.063-4.551-51.219
+			c-0.022-44.235,2.253-88.211,2.286-132.469c0.012-18.428,0.845-37.826-1.464-56.04c-1.396-10.926-6.905-44.427-21.054-46.387
+			l21.402-7.885c15.478,14.486,15.827,48.73,15.793,68.273c-0.022,17.989,0.012,35.979-0.011,53.979
+			c-0.023,17.921-3.391,34.773-3.402,52.875c-0.011,20.265-0.226,40.698,1.115,60.659
+			C484.403,279.799,487.186,297.292,488.83,315.326z"/>
+	
+	
+		<path fill="none" stroke="#000000" stroke-width="1.013" d="M448.278,33.717c14.148,1.96,19.657,35.46,21.054,46.387
+			c2.309,18.214,1.476,37.612,1.464,56.04c-0.033,44.258-2.309,88.234-2.286,132.469c0.011,17.156,1.757,34.277,4.551,51.219"/>
+		<path fill="none" stroke="#000000" stroke-width="1.013" d="M469.681,25.832c15.478,14.486,15.827,48.73,15.793,68.273
+			c-0.022,17.989,0.012,35.979-0.011,53.979c-0.023,17.921-3.391,34.773-3.402,52.875c-0.011,20.265-0.226,40.698,1.115,60.659
+			c1.228,18.181,4.01,35.674,5.654,53.708"/>
+		<line fill="none" stroke="#FFFFFF" stroke-width="1.013" x1="469.681" y1="25.832" x2="448.278" y2="33.717"/>
+		<line fill="none" stroke="#FFFFFF" stroke-width="1.013" x1="488.83" y1="315.326" x2="473.061" y2="319.832"/>
+	
+
+<rect x="703.5" y="425.424" fill="none" width="120.75" height="113.25"/>
+<text transform="matrix(1.0895 0 0 1 703.5 433.9434)" font-family="'MyriadPro-BoldIt'" font-size="12">Complications</text>
+<text transform="matrix(1.0895 0 0 1 703.5 443.5439)" font-family="'MyriadPro-Regular'" font-size="8">Reflux Oesophagitis</text>
+<text transform="matrix(1.0895 0 0 1 703.5 453.1436)" font-family="'MyriadPro-Regular'" font-size="8">(erosive reflux disease)</text>
+<text transform="matrix(1.0895 0 0 1 703.5 462.7441)" font-family="'MyriadPro-Regular'" font-size="8">Ulcers</text>
+<text transform="matrix(1.0895 0 0 1 703.5 472.3438)" font-family="'MyriadPro-Regular'" font-size="8">Stricture</text>
+<text transform="matrix(1.0895 0 0 1 703.5 481.9434)" font-family="'MyriadPro-Regular'" font-size="8">Poor Oesophageal Motility</text>
+<text transform="matrix(1 0 0 1 703.5 491.5439)" font-family="'MyriadPro-Regular'" font-size="8">Asthma</text>
+<text transform="matrix(1 0 0 1 703.5 501.1436)" font-family="'MyriadPro-Regular'" font-size="8">Otolaryngotopic manifestations</text>
+<text transform="matrix(1 0 0 1 703.5 510.7441)" font-family="'MyriadPro-Regular'" font-size="8">Laryngitis</text>
+<text transform="matrix(1 0 0 1 703.5 520.3438)" font-family="'MyriadPro-Regular'" font-size="8">Laryngeal cancer</text>
+<text transform="matrix(1 0 0 1 703.5 529.9434)" font-family="'MyriadPro-Regular'" font-size="8">Non-erosive reflux Disease (NERD)</text>
+<rect x="4" y="422.5" fill="none" stroke="#000000" width="812" height="166.5"/>
+<text transform="matrix(1 0 0 1 19 425)" writing-mode="TB"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14" glyph-orientation-vertical="0">Special</tspan><tspan x="0" y="98" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14" glyph-orientation-vertical="1">  </tspan><tspan x="0" y="103.151" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14" glyph-orientation-vertical="0">Case</tspan></text>
+<rect x="-0.001" y="2.324" fill="none" stroke="#1A171B" stroke-width="3" width="841.89" height="595.275"/>
+</g>
+
+
+
+ <style>
+  .compass{
+    fill:  #fff;
+    stroke:  #000;
+    stroke-width:  1.5;
+  }
+  .button{
+    fill:  #225EA8;
+    stroke:  #0C2C84;
+    stroke-miterlimit:	6;
+    stroke-linecap:  round;
+  }
+  .button:hover{
+    stroke-width:  2;
+  }
+  .plus-minus{
+    fill:  #fff;
+    pointer-events: none;
+  }
+</style>
+ 
+</svg>
+

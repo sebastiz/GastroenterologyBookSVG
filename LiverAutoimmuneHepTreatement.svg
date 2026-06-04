@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="908.766px" height="1184.187px" viewBox="0 0 908.766 1184.187"
+	 enable-background="new 0 0 908.766 1184.187" xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<g>
+	<g id="map-matrix" transform="matrix(1 0 0 1 0 0)">
+		<rect x="160.797" y="482.702" fill="none" width="356.176" height="177.551"/>
+		<text transform="matrix(1 0 0 1 160.7976 497.6118)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Predictors of Response to Treament</text>
+		<text transform="matrix(1 0 0 1 160.7976 541.0933)" font-family="'MyriadPro-Regular'" font-size="18.117">90% patients show decrease bilirubin/ AST/ </text>
+		<text transform="matrix(1 0 0 1 160.7976 562.8335)" font-family="'MyriadPro-Regular'" font-size="18.117">gammaglob in 2 weeks</text>
+		<text transform="matrix(1 0 0 1 160.7976 584.5757)" font-family="'MyriadPro-Regular'" font-size="18.117">If not then death in 2/52</text>
+		<text transform="matrix(1 0 0 1 160.7976 606.3159)" font-family="'MyriadPro-Regular'" font-size="18.117">If no remission in 2 years- 43% decompensate</text>
+		<text transform="matrix(1 0 0 1 160.7976 628.0562)" font-family="'MyriadPro-Regular'" font-size="18.117">If no remission in 4 years 63% decompensate</text>
+		<rect x="584.187" y="742.712" fill="none" width="202.286" height="297.537"/>
+		<text transform="matrix(1 0 0 1 584.1838 755.5757)" font-family="'MyriadPro-BoldIt'" font-size="18.117">65% Remission</text>
+		<text transform="matrix(1 0 0 1 584.1838 842.5386)" font-family="'MyriadPro-BoldIt'" font-size="18.117">13 % </text>
+		<a xlink:href="/LiverDrugToxicity.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 626.1975 842.5386)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="18.117">Drug Toxicity</text>
+		<text transform="matrix(1 0 0 1 584.1838 929.4985)" font-family="'MyriadPro-BoldIt'" font-size="18.117">13% Incomplete response</text>
+		<text transform="matrix(1 0 0 1 584.1838 1016.4624)" font-family="'MyriadPro-BoldIt'" font-size="18.117">9% Treatment failure</text>
+		<rect x="289.78" y="754.792" fill="none" width="153.996" height="83.037"/>
+		<text transform="matrix(1 0 0 1 289.7795 767.6558)" font-family="'MyriadPro-BoldIt'" font-size="18.117">20% Improvement</text>
+		<text transform="matrix(1 0 0 1 289.7795 832.8774)" font-family="'MyriadPro-BoldIt'" font-size="18.117">80% Active Disease</text>
+		<line fill="none" stroke="#000000" x1="573.408" y1="845.81" x2="445.284" y2="769.89"/>
+		<line fill="none" stroke="#000000" x1="569.97" y1="846.744" x2="443.777" y2="833.3"/>
+		<line fill="none" stroke="#000000" x1="578.145" y1="919.355" x2="443.654" y2="897.892"/>
+		<line fill="none" stroke="#000000" x1="578.145" y1="920.865" x2="445.023" y2="958.64"/>
+		<rect x="284.885" y="889.142" fill="none" width="172.372" height="84.547"/>
+		<text transform="matrix(1 0 0 1 284.8855 902.0054)" font-family="'MyriadPro-BoldIt'" font-size="18.117">Sustained remission</text>
+		<text transform="matrix(1 0 0 1 284.8855 967.228)" font-family="'MyriadPro-BoldIt'" font-size="18.117">Indefinate therapy</text>
+		<line fill="none" stroke="#000000" x1="273.174" y1="955.589" x2="196.173" y2="955.589"/>
+		<rect x="87.475" y="946.533" fill="none" width="104.174" height="16.604"/>
+		<text transform="matrix(1 0 0 1 87.4719 959.3979)" font-family="'MyriadPro-Regular'" font-size="18.117">Deterioration</text>
+		<rect x="221.843" y="961.628" fill="none" width="39.25" height="19.629"/>
+		<text transform="matrix(1 0 0 1 221.843 974.4937)" font-family="'MyriadPro-Regular'" font-size="18.117">65%</text>
+		<rect x="291.291" y="1031.08" fill="none" width="132.856" height="128.328"/>
+		<text transform="matrix(1 0 0 1 291.2898 1043.9429)" font-family="'MyriadPro-BoldIt'" font-size="18.117">No benefit</text>
+		<text transform="matrix(1 0 0 1 291.2898 1130.9038)" font-family="'MyriadPro-BoldIt'" font-size="18.117">Better but ster</text>
+		<text transform="matrix(1 0 0 1 402.1829 1130.9038)" font-family="'MyriadPro-BoldIt'" font-size="18.117">-</text>
+		<text transform="matrix(1 0 0 1 291.2898 1152.646)" font-family="'MyriadPro-BoldIt'" font-size="18.117">oid dependence</text>
+		<line fill="none" stroke="#000000" x1="576.691" y1="1008.748" x2="443.919" y2="1035.414"/>
+		<line fill="none" stroke="#000000" x1="575.735" y1="1012.947" x2="445.284" y2="1118.642"/>
+		<line fill="none" stroke="#000000" x1="274.687" y1="1052.216" x2="155.413" y2="1130.72"/>
+		<line fill="none" stroke="#000000" x1="271.662" y1="1147.328" x2="152.394" y2="1133.744"/>
+		<rect x="47.808" y="1118.304" fill="none" width="93.688" height="39.021"/>
+		<text transform="matrix(1 0 0 1 47.8059 1131.1694)" font-family="'MyriadPro-Regular'" font-size="18.117">Liver trans</text>
+		<text transform="matrix(1 0 0 1 126.032 1131.1694)" font-family="'MyriadPro-Regular'" font-size="18.117">-</text>
+		<text transform="matrix(1 0 0 1 47.8059 1152.9097)" font-family="'MyriadPro-Regular'" font-size="18.117">plantation</text>
+		<rect x="572.107" y="714.031" fill="none" stroke="#000000" width="212.877" height="448.396"/>
+		<rect x="273.174" y="720.072" fill="none" stroke="#000000" width="173.624" height="443.865"/>
+		<rect x="158.319" y="106.652" fill="none" width="410.37" height="289.469"/>
+		<text transform="matrix(1 0 0 1 158.3181 121.564)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Indicators For Treatment</text>
+		<text transform="matrix(1 0 0 1 158.3181 165.0444)" font-family="'MyriadPro-BoldIt'" font-size="18.117">Absolute:</text>
+		<text transform="matrix(1 0 0 1 158.3181 186.7856)" font-family="'MyriadPro-Regular'" font-size="18.117">AST &gt; 10 fold normal</text>
+		<text transform="matrix(1 0 0 1 158.3181 208.5269)" font-family="'MyriadPro-Regular'" font-size="18.117">AST &gt; 5 fold normal and gammaglob &gt; 2 fold normal</text>
+		<text transform="matrix(1 0 0 1 158.3181 230.2671)" font-family="'MyriadPro-Regular'" font-size="18.117">Histological findings</text>
+		<text transform="matrix(1 0 0 1 158.3181 252.0063)" font-family="'MyriadPro-Regular'" font-size="18.117">Incapactitating symptoms</text>
+		<text transform="matrix(1 0 0 1 158.3181 295.4878)" font-family="'MyriadPro-BoldIt'" font-size="18.117">Relative</text>
+		<text transform="matrix(1 0 0 1 158.3181 338.9702)" font-family="'MyriadPro-Regular'" font-size="18.117">Persistent symptoms</text>
+		<text transform="matrix(1 0 0 1 158.3181 360.7075)" font-family="'MyriadPro-Regular'" font-size="18.117">Disease progression</text>
+		<text transform="matrix(1 0 0 1 158.3181 382.4487)" font-family="'MyriadPro-Regular'" font-size="18.117">Mild- mod changes</text>
+		<rect x="599.973" y="102.13" fill="none" width="285.766" height="354.384"/>
+		<text transform="matrix(1 0 0 1 599.9729 117.0405)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Criteria for Treatment Selection</text>
+		<text transform="matrix(1 0 0 1 599.9729 160.521)" font-family="'MyriadPro-BoldIt'" font-size="18.117">Pred only:</text>
+		<text transform="matrix(1 0 0 1 599.9729 204.0024)" font-family="'MyriadPro-Regular'" font-size="18.117">Severe cytopoenia</text>
+		<text transform="matrix(1 0 0 1 599.9729 225.7437)" font-family="'MyriadPro-Regular'" font-size="18.117">TPMT deficiency</text>
+		<text transform="matrix(1 0 0 1 599.9729 247.4839)" font-family="'MyriadPro-Regular'" font-size="18.117">Active neoplasia</text>
+		<text transform="matrix(1 0 0 1 599.9729 269.2241)" font-family="'MyriadPro-Regular'" font-size="18.117">Short term trial</text>
+		<text transform="matrix(1 0 0 1 599.9729 312.7046)" font-family="'MyriadPro-BoldIt'" font-size="18.117">Combination regime</text>
+		<text transform="matrix(1 0 0 1 599.9729 334.4448)" font-family="'MyriadPro-Regular'" font-size="18.117">Preferred</text>
+		<text transform="matrix(1 0 0 1 599.9729 356.1851)" font-family="'MyriadPro-Regular'" font-size="18.117">Postmenopausal</text>
+		<text transform="matrix(1 0 0 1 599.9729 377.9243)" font-family="'MyriadPro-Regular'" font-size="18.117">Obesity</text>
+		<text transform="matrix(1 0 0 1 599.9729 399.6675)" font-family="'MyriadPro-Regular'" font-size="18.117">Osteopoenia</text>
+		<text transform="matrix(1 0 0 1 599.9729 421.4077)" font-family="'MyriadPro-Regular'" font-size="18.117">DM/ HTN</text>
+		<text transform="matrix(1 0 0 1 599.9729 443.1479)" font-family="'MyriadPro-Regular'" font-size="18.117">Long term treatment</text>
+		<rect x="142.941" y="92.661" fill="none" stroke="#000000" width="738.271" height="363.85"/>
+		<rect x="163.416" y="29.125" fill="none" width="557.11" height="39.252"/>
+		<text transform="matrix(1 0 0 1 163.4148 54.8511)" font-family="'MyriadPro-BoldIt'" font-size="36.2341">Treatment of Autoimmune hepati</text>
+		<text transform="matrix(1 0 0 1 685.6077 54.8511)" font-family="'MyriadPro-BoldIt'" font-size="36.2341">-</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="564.473" y1="482.254" x2="564.473" y2="646.029"/>
+				<g>
+					<path d="M564.473,643.333l5.404-3.287l0.123,0.188l-3.501,8.813c-0.675,3.07-1.351,6.141-2.026,9.213
+						c-0.675-3.072-1.35-6.143-2.024-9.213l-3.501-8.813l0.094-0.188L564.473,643.333z"/>
+				</g>
+			</g>
+		</g>
+	</g>
+	
+</g>
+</svg>

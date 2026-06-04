@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<g id="XMLID_6_">
+	<g>
+		<path fill="#8C6239" d="M407.201,222.856l6.511-0.075c8.249,30.632,1.487,66.038,1.575,97.383
+			c0.063,23.471,10.061,93.245-18.584,100.207c-28.095,6.823-85.06-75.574-104.894-93.733
+			c-22.309-20.409-64.976-44.305-30.495-77.961C284.96,225.593,373.944,222.906,407.201,222.856z"/>
+	</g>
+	<g>
+		<path fill="none" stroke="#000000" d="M409.388,222.856c-0.7,0-1.425,0-2.187,0c-33.257,0.05-122.241,2.737-145.887,25.82
+			c-34.481,33.657,8.186,57.552,30.495,77.961c19.834,18.159,76.799,100.557,104.894,93.733
+			c28.646-6.962,18.647-76.736,18.584-100.207c-0.087-31.345,6.674-66.751-1.575-97.383c-0.25-0.95-0.513-1.887-0.8-2.825"/>
+		<polyline fill="none" stroke="#FFFFFF" stroke-miterlimit="10" points="413.724,222.781 413.712,222.781 407.201,222.856 		"/>
+	</g>
+</g>
+<rect x="59.658" y="35.239" fill="none" width="366.36" height="82.442"/>
+<text transform="matrix(1 0 0 1 59.6582 52.2783)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="24">Gastrointestinal sarcoidosis  </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="24">(noncaseating granulomas)</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">GI involved in 0.9% of sarcoidosis</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="8">Stomach most commonly involved</tspan></text>
+<rect x="506.417" y="219.461" fill="none" width="89.658" height="62.916"/>
+<text transform="matrix(1 0 0 1 506.417 229.4009)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Gastric</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Bold'" font-size="8">Presentation</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Gastric outlet obstruction</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">Peptic ulceration</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">Weight loss</tspan></text>
+<rect x="262.386" y="454.081" fill="none" width="127.687" height="83.419"/>
+<text transform="matrix(1 0 0 1 262.3857 464.0205)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Small Bowel:</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">Very rare</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Multi-system in 50%</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Bold'" font-size="8">Diagnosis: </tspan><tspan x="38.8" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">Enteroscopy and small </tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">bowel biopsy should be considered in </tspan><tspan x="0" y="57.601" font-family="'MyriadPro-Regular'" font-size="8">any patient with sarcoidosis and </tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">persistent diarrhea. </tspan></text>
+<rect x="596.075" y="501.157" fill="none" width="110.812" height="67.569"/>
+<text transform="matrix(1 0 0 1 596.0752 511.0967)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Colonic:</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">Very rare</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Usually diagnosed by rectal </tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="8">biopsy</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-BoldIt'" font-size="8">Appendiceal</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">Very rare. F&gt;M</tspan></text>
+<rect x="476.93" y="62.071" fill="none" width="347.021" height="126.227"/>
+<text transform="matrix(1 0 0 1 476.9297 72.0107)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Coexistence with IBD: </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Bold'" font-size="8">Crohn&apos;s disease:</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Coexistance very rare.</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">The duodenum, jejunum, and ileum are usually involved in Crohn&apos;s disease with concurrent sarcoidosis.</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Bold'" font-size="8">Ulcerativ<a xlink:href="/ColonEcoli.php" xlink:show="new" style="fill:orange">E coli</a>tis: </tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">More commonly associated than with Crohn’s but probably independent</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Bold'" font-size="8">GI autoimmunity</tspan><tspan x="60.405" y="86.4" font-family="'MyriadPro-Regular'" font-size="8"> — 40% sarcoidosis have serological evidence of gastric autoimmunity and gluten-</tspan><tspan x="0" y="96" font-family="'MyriadPro-Regular'" font-size="8">associated immune reactivity, however, the incidence of pernicious anemia or celiac disease in patients </tspan><tspan x="0" y="105.6" font-family="'MyriadPro-Regular'" font-size="8">with sarcoidosis remains low.</tspan></text>
+<rect x="608.359" y="345.249" fill="none" width="180.802" height="115.906"/>
+<text transform="matrix(1 0 0 1 608.3594 355.1885)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Pancreatic:</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">Rare</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">F&gt;M</tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Bold'" font-size="8">Presentation</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">60%- acute abdominal pain</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">75% BHL</tspan><tspan x="0" y="57.601" font-family="'MyriadPro-Bold'" font-size="8">Diagnosis</tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">Mass on USS/CT but nature of mass cant be discerned</tspan><tspan x="0" y="76.801" font-family="'MyriadPro-Regular'" font-size="8">Confirm by biopsy</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Bold'" font-size="8">Treatment:</tspan><tspan x="0" y="96" font-family="'MyriadPro-Regular'" font-size="8">80% improve with steroids</tspan></text>
+<rect x="66.916" y="272.57" fill="none" width="179.303" height="35.671"/>
+<text transform="matrix(1 0 0 1 66.9155 282.5103)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Hepatic:</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">Liver always involved in GI sarcoidosis</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Usually only presents with biochemical abnormalities</tspan></text>
+<rect x="172.5" y="347.5" fill="none" width="105.712" height="32.383"/>
+<text transform="matrix(1 0 0 1 172.5 357.4395)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Peritoneal</tspan><tspan x="62.789" y="0" font-family="'MyriadPro-Regular'" font-size="8">— Very rare- </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">usually with lymphocytic fluid</tspan></text>
+<g id="GITractWhole">
+	<path fill="none" stroke="#000000" stroke-width="0.4433" d="M447.433,71.93c-9.245,52-4.899,118.322-0.831,171.901"/>
+	<path fill="none" stroke="#000000" stroke-width="0.4433" d="M458.232,81.25c-5.478,51.59-0.719,105.409,0,157.404"/>
+	<path fill="none" stroke="#000000" stroke-width="0.4433" d="M458.232,237.617c21.593,14.864,36.134,51.243,27.659,82.668
+		c-10.445,38.728-15.824,15.149-33.131,29.862c-10.659,9.062-26.501-5.294-29.152,28.396c-2.917,37.073,39.992,13.466,23.877,58.227
+		c-10.898,30.266-44.639-9.69-39.826,46.34c13.732-0.041,27.173-6.112,40.479-13.371c-4.232,19.695-15.022,31.182-18.818,52.449
+		c0.292,0.096,1.637,1.698,1.662,2.072c42.437,6.209,10.695-77.974,53.301-99.414c11.057-5.564,34.607,0.607,43.796,3.602
+		c68.915-39.188,53.051,39.086,52.062,82.461c-0.315,13.754,2.066,28.284,1.883,41.519"/>
+	<path fill="none" stroke="#000000" stroke-width="0.4433" d="M577.037,556.567c-30.704-27.715-8.482-73.246-46.654-82.882
+		c-54.692-13.807-39.602,87.259-89.85,59.69c-17.306-9.494-27.262-17.982-8.996-44.995c-18.404,6.324-40.469-5.514-30.695-33.944
+		c8.355-24.308,34.669,2.986,40.737-27.343c2.335-11.673-23.115-31.142-23.935-48.146c-1.473-30.528,18.191-34.249,25.47-59.153
+		c6.974-23.869,2.957-56,3.487-81.142"/>
+</g>
+<g id="XMLID_5_">
+	<g>
+		<path fill="#FCEE21" d="M511.569,410.348v-4.074l-102.894,12.785c0,0,73.424-46.305,188.154-23.658l4.012,3.849
+			c-106.106,50.566-189.054,23.483-189.054,23.483L511.569,410.348z"/>
+	</g>
+	<g>
+		<path fill="none" stroke="#000000" stroke-miterlimit="10" d="M408.675,419.059c0,0,73.424-46.305,188.154-23.658
+			c0.3,0.063,0.587,0.112,0.888,0.175"/>
+		<path fill="none" stroke="#000000" stroke-miterlimit="10" d="M411.787,422.732c0,0,82.947,27.083,189.054-23.483"/>
+		<line fill="none" stroke="#000000" stroke-miterlimit="10" x1="408.675" y1="419.059" x2="511.569" y2="406.273"/>
+		<polyline fill="none" stroke="#000000" stroke-miterlimit="10" points="411.787,422.732 511.569,410.348 512.069,410.285 		"/>
+		<line fill="none" stroke="#000000" stroke-miterlimit="10" x1="596.829" y1="395.4" x2="600.841" y2="399.249"/>
+		<polyline fill="none" stroke="#FFFFFF" stroke-miterlimit="10" points="511.569,406.273 511.569,410.348 511.569,411.022 		"/>
+	</g>
+</g>
+<g>
+	<g id="XMLID_4_">
+		<g>
+			<path fill="#FFFFFF" d="M404.841,393.089l3.474,26.857c0-0.013-0.012-0.025-0.012-0.038c-1.962-6.036-4.375-21.121-3.5-27.069
+				L404.841,393.089z"/>
+			<path fill="#FFFFFF" d="M408.303,419.908l-0.125,0.038c-0.975,0.1-2.037,0.35-2.925,0.7l-0.012-0.051l-1.55-10.585
+				c-0.288-3.462-0.538-6.937-1.075-10.236c-0.45-2.687-1.025-5.386-1.587-8.099l-2.399-16.384c0.075,0.087,0.15,0.188,0.225,0.274
+				l-17.185-43.904c-0.188-0.412-0.375-0.825-0.563-1.25c5.512,10.036,13.185,21.946,18.284,28.895
+				c-2.325-37.88-11.811-72.624-27.095-101.256l0.013-0.013l8.773-2.962c4.312,17.984,9.298,30.645,15.597,45.792
+				c1.012-19.259,2.362-38.743,1.587-58.339l6.349,7.411h0.25c0,47.729,0,95.433,0,143.15h-0.025l-0.038-0.25
+				C403.928,398.787,406.34,413.872,408.303,419.908z"/>
+			<path fill="#FFFFFF" d="M408.178,419.946l-3.237,0.813c0.1-0.038,0.2-0.088,0.313-0.112
+				C406.141,420.296,407.203,420.046,408.178,419.946z"/>
+			<path fill="#FFFFFF" d="M403.691,410.011l1.55,10.585C404.391,417.209,404.016,413.622,403.691,410.011z"/>
+			<path fill="#FFFFFF" d="M403.691,410.011l-2.662-18.335c0.563,2.713,1.137,5.412,1.587,8.099
+				C403.153,403.074,403.403,406.549,403.691,410.011z"/>
+			<path fill="#FFFFFF" d="M398.629,375.292l2.399,16.384C399.892,386.277,398.754,380.815,398.629,375.292z"/>
+			<path fill="#FFFFFF" d="M398.629,375.292c-12.66-15.86-16.635-14.66-31.27-16.672c-25.558-3.513-61.689,68.962-60.889-27.808
+				c0.763-93.684,53.978-45.517,74.612-0.45c0.012,0.013,0.012,0.037,0.025,0.05c0.188,0.425,0.375,0.838,0.563,1.25l17.185,43.904
+				C398.779,375.479,398.704,375.379,398.629,375.292z"/>
+		</g>
+		<g>
+			<path fill="none" stroke="#000000" d="M381.083,330.362c-20.634-45.067-73.849-93.233-74.612,0.45
+				c-0.8,96.77,35.331,24.295,60.889,27.808c14.635,2.012,18.609,0.812,31.27,16.672c0.075,0.087,0.15,0.188,0.225,0.274"/>
+			<path fill="none" stroke="#000000" d="M381.67,331.662c-0.188-0.412-0.375-0.825-0.563-1.25"/>
+			<path fill="none" stroke="#000000" d="M381.083,330.362c0.012,0.013,0.012,0.037,0.025,0.05
+				c5.512,10.036,13.185,21.946,18.284,28.895c-2.325-37.88-11.811-72.624-27.095-101.256c-0.15-0.288-0.3-0.587-0.462-0.875"/>
+			<path fill="none" stroke="#000000" d="M381.083,255.076c4.312,17.984,9.298,30.645,15.597,45.792
+				c1.012-19.259,2.362-38.743,1.587-58.339"/>
+			<path fill="none" stroke="#000000" d="M404.866,248.802c0,0.375,0,0.762,0,1.137c0,47.729,0,95.433,0,143.15"/>
+			<path fill="none" stroke="#000000" d="M398.629,375.292c0.125,5.523,1.262,10.985,2.399,16.384
+				c0.563,2.713,1.137,5.412,1.587,8.099c0.537,3.3,0.787,6.774,1.075,10.236c0.325,3.611,0.7,7.198,1.55,10.585"/>
+			<line fill="none" stroke="#000000" x1="398.629" y1="375.292" x2="398.629" y2="375.254"/>
+			<path fill="none" stroke="#000000" d="M404.803,392.839c-0.875,5.948,1.537,21.033,3.5,27.069c0,0.013,0.012,0.025,0.012,0.038"
+				/>
+			<path fill="none" stroke="#000000" d="M408.178,419.946c-0.975,0.1-2.037,0.35-2.925,0.7c-0.112,0.024-0.212,0.074-0.313,0.112"
+				/>
+			<line fill="none" stroke="#FFFFFF" x1="381.083" y1="255.076" x2="372.309" y2="258.038"/>
+			<line fill="none" stroke="#FFFFFF" x1="398.267" y1="242.528" x2="404.616" y2="249.939"/>
+		</g>
+	</g>
+</g>
+<rect x="602.948" y="240.51" fill="none" width="155.178" height="54.99"/>
+<text transform="matrix(1 0 0 1 602.9482 246.1895)"><tspan x="0" y="0" font-family="'MyriadPro-Bold'" font-size="8">Endoscopy:</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">Nodules (most common)</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8"><a xlink:href="/ColonPolyp.php" xlink:show="new" style="fill:orange"> Polyp</a>s</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8"><a xlink:href="/StomachGastritis.php" xlink:show="new" style="fill:orange"> Gastritis</a></tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">Thickened mucosa- can look like linitis plastica</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">Benign or malignant-appearing ulcers</tspan></text>
+<rect x="503.195" y="214.333" fill="none" stroke="#000000" width="269.307" height="89.131"/>
+<rect x="602.948" y="340.561" fill="none" stroke="#000000" width="188.636" height="113.521"/>
+<rect x="588.993" y="496.782" fill="none" stroke="#000000" width="117.894" height="64.218"/>
+<rect x="259.052" y="448.041" fill="none" stroke="#000000" width="135.601" height="86.901"/>
+<rect x="167.5" y="345.249" fill="none" stroke="#000000" width="110.712" height="34.634"/>
+<rect x="63.462" y="268.005" fill="none" stroke="#000000" width="182.465" height="36.312"/>
+<rect x="470.264" y="54.361" fill="none" stroke="#000000" width="353.687" height="126.639"/>
+<rect x="55.429" y="9.478" fill="none" stroke="#000000" width="782.27" height="557.917"/>
+<rect x="63" y="128.88" fill="none" width="129" height="54"/>
+<text transform="matrix(1 0 0 1 63 138.8198)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Treatment:</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">Steroids and monitor with serum ACE</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">PPIs can be ueful for related dyspepsia</tspan></text>
+<rect x="-0.658" fill="none" stroke="#1A171B" stroke-width="3" width="841.89" height="595.275"/>
+ 
+</g></svg>
+

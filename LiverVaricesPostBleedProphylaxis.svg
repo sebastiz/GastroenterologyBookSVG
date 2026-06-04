@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript">
+    <![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    ]]>
+  </script>
+   <g id="map-matrix" transform="matrix(1.5 0 0 1.5 0 0)">
+
+<rect x="308.104" y="355.681" opacity="0.25" stroke="#000000" width="252.473" height="191.403"/>
+<rect x="308.104" y="91.199" opacity="0.25" stroke="#000000" width="252.473" height="167.801"/>
+<rect x="48.965" y="356.52" fill="none" stroke="#000000" width="253.626" height="189.064"/>
+<rect x="80.235" y="562.811" fill="none" width="412.001" height="136"/>
+<text transform="matrix(1 0 0 1 80.2354 572.75)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Pharmacological Therapy</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Recommend beta blockers with banding as primary therapy for secondary prophylaxis of esophageal variceal hemorrhage</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-BoldIt'" font-size="8">Beta blockers plus band ligation —</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">Combination therapy reduced overall bleeding reduced variceal rebleeding and variceal recurrence more than EVL alone </tspan><tspan x="0" y="57.601" font-family="'MyriadPro-Regular'" font-size="8">but no mortality reduction</tspan><tspan x="0" y="76.801" font-family="'MyriadPro-BoldIt'" font-size="8">Beta blockers plus sclerotherapy —</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="8">More effective in preventing rebleeding than sclerotherapy alone  but band ligation is preferred to sclerotherapy</tspan><tspan x="0" y="105.601" font-family="'MyriadPro-BoldIt'" font-size="8">Beta blockers plus oral nitrates —</tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="8">Possibly small survival benefit over beta blockers alone.</tspan></text>
+
+	
+		<line fill="none" stroke="#000000" x1="151.003" y1="61.108" x2="151.003" y2="339.02"/>
+		<path d="M151.003,345.055c-1.054-2.84-2.852-6.363-4.755-8.547l4.755,1.72l4.755-1.72
+			C153.854,338.691,152.056,342.215,151.003,345.055z"/>
+	
+
+<rect x="315.602" y="362.517" fill="none" width="244.976" height="180.068"/>
+<text transform="matrix(1 0 0 1 315.6016 372.4565)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Recommendations</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">-All patients need secondary prophylaxis</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">-Combination of nonselective B-blockers at maximum tolerated dse plus </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">EVL is the best option</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">-EVL should be repeated every 1-2 weeks until obliteration with the first </tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">surveillance EGD performed 1-3 months after obliteration and then every </tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="8">6-12 months to check for variceal recurrence.</tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">-Consider TIPS in Child A or B patients if not responsive to medical and </tspan><tspan x="0" y="76.799" font-family="'MyriadPro-Regular'" font-size="8">endoscopic treatment</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="8">-In centers where the expertise is available, surgical shunt can be </tspan><tspan x="0" y="96" font-family="'MyriadPro-Regular'" font-size="8">considered in Child A patients.</tspan><tspan x="0" y="105.6" font-family="'MyriadPro-Regular'" font-size="8">-Patients who are otherwise transplant candidates should be referred to a </tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="8">transplant center</tspan></text>
+<rect x="318.387" y="105.873" fill="none" width="235.613" height="148.127"/>
+<text transform="matrix(1 0 0 1 318.3867 115.813)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Recommendations</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">13. Short-term (maximum 7 days) antibiotic prophylaxis with oral </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">norfloxacin or iv cipro</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">should be instituted in any patient with <a xlink:href="/LiverCirrhosis.php" xlink:show="new" style="fill:orange"> Cirrhosis</a></tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">and GI hemorrhage.</tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">Give terlipressin for 3-5 days after diagnosis confirmed</tspan><tspan x="0" y="76.8" font-family="'MyriadPro-Regular'" font-size="8">TIPS indicated for uncontrolled bleeding/rebleeding with balloon </tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="8">tamponade should be used as a temporizing</tspan><tspan x="0" y="96" font-family="'MyriadPro-Regular'" font-size="8">measure (maximum 24 hours) </tspan><tspan x="0" y="124.8" font-family="'MyriadPro-Regular'" font-size="8">Gastric fundal varices- use tissue adhesives or EVL</tspan><tspan x="0" y="134.4" font-family="'MyriadPro-Regular'" font-size="8">TIPS if cant control it</tspan></text>
+<text transform="matrix(1.1986 0 0 1 152.4922 153.0596)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Risk for death</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">  1)  Severity of liver disease</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">  2)  Severity of bleeding</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">  3)  Early re-bleeding</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">  4)  Infection</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">  5)  Renal dysfunction</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="8">  6)  Cardiorespiratory disease</tspan></text>
+
+	
+		<path fill="none" stroke="#000000" d="M151.965,83.023c11.338,17.967,32.46,29.897,53.691,39.604
+			c14.967,6.842,30.998,12.653,47.818,15.721c12.767,2.328,25.466,2.361,38.449,1.689"/>
+		<path d="M297.951,139.725c-2.782,1.199-6.208,3.177-8.29,5.19l1.472-4.837l-1.963-4.66
+			C291.449,137.207,295.061,138.82,297.951,139.725z"/>
+	
+
+<rect x="51.668" y="358" fill="none" width="247.923" height="204.084"/>
+<text transform="matrix(1 0 0 1 51.668 367.9395)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Failure=</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-BoldIt'" font-size="8">Within six hours</tspan><tspan x="55.063" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">: </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">a)Transfusion of &gt;4 units of blood and </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">b) Inability to achieve an increase in systolic blood pressure of 20 mmHg </tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">or to 70 mmHg or more, and/or </tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">c)A pulse reduction to &lt;100/min or a reduction of 20/min from the </tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="8">baseline pulse rate. </tspan><tspan x="0" y="67.2" font-family="'MyriadPro-BoldIt'" font-size="8">After six hours:</tspan><tspan x="0" y="76.8" font-family="'MyriadPro-Regular'" font-size="8">a)Haematemesis,</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="8">b)Reduction in bp&gt; 20 mmHg from the 6h point and/or </tspan><tspan x="0" y="96" font-family="'MyriadPro-Regular'" font-size="8">c)Increase of pulse rate &gt; 20/min from the 6 hour point on 2 readings 1 </tspan><tspan x="0" y="105.6" font-family="'MyriadPro-Regular'" font-size="8">hour apart, </tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="8">d)Transfusion of &gt;2 units of blood (over and above the previous transfu</tspan><tspan x="236.742" y="115.2" font-family="'MyriadPro-Regular'" font-size="8">-</tspan><tspan x="0" y="124.8" font-family="'MyriadPro-Regular'" font-size="8">sions) required to increase the hct &gt;27 % or Hb to &gt; 9g/dL. </tspan><tspan x="0" y="134.4" font-family="'MyriadPro-BoldIt'" font-size="8">Rebleeding</tspan><tspan x="38.855" y="134.4" font-family="'MyriadPro-Regular'" font-size="8">= Any bleeding &gt; 48 hours after tadmission for variceal </tspan><tspan x="0" y="144" font-family="'MyriadPro-Regular'" font-size="8">hemorrhage and is separated by &gt; 24 hour bleed-free</tspan><tspan x="0" y="153.6" font-family="'MyriadPro-Regular'" font-size="8">Early rebleeding= if occurred within 6 weeks</tspan><tspan x="0" y="163.2" font-family="'MyriadPro-Regular'" font-size="8">The highest risk for failure to control bleeding or early rebleeding is in the </tspan><tspan x="0" y="172.8" font-family="'MyriadPro-Regular'" font-size="8">first 72 hours after the onset of bleeding.</tspan></text>
+<rect x="155.5" y="252.667" fill="none" width="143.834" height="92"/>
+<text transform="matrix(1.1986 0 0 1 155.5 262.6069)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Risk for re-bleeding</tspan><tspan x="117.402" y="0" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="14"> </tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">(highest risk if within 6 weeks after </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">initial bleed)</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">  1)  Severity of liver disease</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">  2)  Active bleeding in endoscopy</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">  3)  Increased HVPG (&gt;16 mmHg)</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="8">  4)  Bacterial infections</tspan></text>
+<rect x="125.599" y="13.111" fill="none" width="241.489" height="26.999"/>
+<text transform="matrix(1 0 0 1 125.5991 30.1504)" font-family="'MyriadPro-BoldIt'" font-size="24"> Post Bleed Prophylaxis</text>
+<rect x="93.599" y="208" fill="none" width="51" height="32"/>
+<text transform="matrix(1.1986 0 0 1 93.5991 213.6797)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">  40% recur </tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">after </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">obliteration</tspan></text>
+<rect x="75.965" y="557" fill="none" stroke="#000000" width="416.271" height="141.811"/>
+
+<path class="button" onclick="pan(0,50)"
+  d="M50 10 l12 20 a40,70 0 0,0 -24,0z" />
+<path class="button" onclick="pan(50,0)"
+  d="M10 50 l20 -12 a70,40 0 0,0 0,24z" />
+<path class="button" onclick="pan(0,-50)"
+  d="M50 90 l12 -20 a40,70 0 0,1 -24,0z" />
+<path class="button" onclick="pan(-50,0)"
+  d="M90 50 l-20 -12 a70,40 0 0,1 0,24z" />
+  
+<circle class="compass" cx="50" cy="50" r="20"/>
+<circle class="button"  cx="50" cy="41" r="8"
+  onclick="zoom(0.8)"/>
+<circle class="button"  cx="50" cy="59" r="8"
+  onclick="zoom(1.25)"/>
+
+<rect class="plus-minus" x="46" y="39.5"
+  width="8" height="3"/>
+<rect class="plus-minus" x="46" y="57.5"
+  width="8" height="3"/>
+<rect class="plus-minus" x="48.5" y="55"
+ width="3" height="8"/></svg>
+
+
+

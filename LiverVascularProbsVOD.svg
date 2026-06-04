@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1862.834px" height="1387.25px" viewBox="0 0 1862.834 1387.25"
+	 enable-background="new 0 0 1862.834 1387.25" xml:space="preserve">
+<script  type="text/ecmascript">
+	<![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    
+		
+		
+		]]>
+</script>
+<g>
+	<g id="map-matrix" transform="matrix(1.5 0 0 1.5 0 0)">
+		
+			<text transform="matrix(0.6667 0 0 0.6667 295.1848 432.1625)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5032">Prognosis</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 295.1848 453.7627)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Survival at day +100 was 91 % with mild VOD and 77 % with </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 295.1848 475.3623)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">moderate disease.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 295.1848 496.9626)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Recovery is usually without complications</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 295.1848 543.7614)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5032">Incidence:</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 295.1848 565.3624)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">54 % of allogeneic transplants </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 295.1848 586.9626)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">40% of autologous transplants.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 295.1848 608.5648)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028"> 30 % of cases are severe, and mortality in these patients is almost </text>
+		<a xlink:href="/LiverALF.php"  xlink:show="new">
+			
+				<text transform="matrix(0.6667 0 0 0.6667 295.1848 630.1625)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">universal with fulminant </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 480.7798 630.1625)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="27.0028">Acute Liver Failure</text>
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 295.1848 676.9626)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5032">Risk factors for disease progression and death:</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 295.1848 698.5648)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Serum bilirubin and % of weight gain within 1 to 2 weeks of trans</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 781.8446 698.5648)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 295.1848 720.1625)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">plantation.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 295.1848 741.7614)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Poor renal function.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 295.1848 763.363)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Acute rise in the D-dimer</text>
+		<a xlink:href="/LiverHaemochromatosis.php"  xlink:show="new">
+			
+				<text transform="matrix(0.6667 0 0 0.6667 295.1848 784.9626)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">History of viral hepatitis, and </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 512.4595 784.9626)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="27.0028">Haemochromatosis</text>
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 658.2391 784.9626)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028"> allele carrier </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 295.1848 806.5648)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">(C282Y)</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 295.1848 828.1625)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Polymorphisms of the glutathione S-transferase gene </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 295.1848 849.7614)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Previous treatment also has an impact of the risk of developing </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 295.1848 871.363)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">VOD.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 295.1848 892.962)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Prior use of Gemtuzumab ozogamicin (Myelotarg)</text>
+		<rect x="795.217" y="16.001" fill="none" width="433.254" height="895.5"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 30.9118)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5032">Treatment</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 52.5114)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">The two major modalities that have been assessed for the </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 74.1123)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">treatment of VOD are human tissue-type plasminogen </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 95.7126)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">activator and defibrotide.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 138.9118)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="27.0028">Alteplase</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 160.5114)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Response rate of 35% </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 182.1123)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Rarely used as significant risk of hemorrhage especially if </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 203.7126)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">already have multi-organ failure</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 246.9118)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="27.0028">Defibrotide</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 268.5121)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Defibrotide (DF) is a polydeoxyribonucleotide derived </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 290.1123)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">from mammalian tissue with multiple antithrombotic, </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 311.7126)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">fibrinolytic, and angiogenic properties.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 333.3122)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Haas little systemic anticoagulant activity, suggesting </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 354.9118)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">that it might have a therapeutic advantage over the use </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 376.5121)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">of altplase and heparin.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 419.7126)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="27.0028">Antithrombin</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 441.3122)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Antithrombin (AT) concentrate has been used in patients </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 462.9118)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">with VOD who have documented deficiency of AT.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 484.5121)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="27.0028">Prostaglandins</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 506.1123)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Prostaglandin E1 Prostaglandin E1, which has both vaso</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 1212.4182 506.1123)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 527.7126)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">dilator and antiplatelet activity, and low-dose heparin </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 549.3109)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">were used to successfully treat three infants with VOD </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 570.9118)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">confirmed by duplex ultrasound.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 614.113)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="27.0028">Glutathione</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 635.7126)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">To the extent that free radical damage is an important </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 657.3109)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">component of VOD, glutathione depletion may occur.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 678.9118)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Glutamine infusion in animal studies has been shown to </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 700.5121)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">maintain glutathione levels.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 743.7126)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="27.0028">Transjugular intrahepatic portosystemic stent-shunt</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 765.3109)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Mild disease more likely to respond</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 786.9118)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Long-term survival appears to be uncommon, but has </text>
+		<a xlink:href="/LiverTransplantation.php"  xlink:show="new">
+			
+				<text transform="matrix(0.6667 0 0 0.6667 795.2164 808.5121)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">been reported.</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 795.2164 851.712)" fill="#FFA500" font-family="'MyriadPro-Bold'" font-size="27.0028"> Liver Transplantation</text>
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 873.3122)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Has been done successfully, but patients usually too </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 795.2164 894.9112)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">unwell</text>
+		<rect x="288.717" y="24.502" fill="none" width="387" height="360"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 288.716 39.4131)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5032">Prevention</text>
+		<text transform="matrix(0.6667 0 0 0.6667 288.716 82.6117)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="27.0028">Ursodeoxycholic acid</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 288.716 104.2126)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Incidence of VOD is lower, and possibly reduces </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 288.716 125.8122)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">mortality</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 288.716 147.4131)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="27.0028">Heparin</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 288.716 169.0114)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">May be some benefit from fractionated and unfra</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 665.3596 169.0114)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 288.716 190.6117)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">tionated heparin, but is unproven</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 288.716 212.2126)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="27.0028">Defibrotide</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 288.716 233.8122)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">May be useful but awaits RCT</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 288.716 255.4131)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="27.0028">Peripheral blood progenitor cells</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 288.716 277.0121)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Use of these as stem cell source for patients under</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 662.6571 277.0121)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 288.716 298.6117)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">going autologous transplant can reduce the likeli</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 656.2534 298.6117)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 288.716 320.2126)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">hood of developing VOD.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 288.716 341.8122)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="27.0028">T-cell depleted donor marrow</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 288.716 363.4131)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0028">Can reduce incidence of VOD</text>
+		<rect x="13.465" y="353.254" fill="none" width="279.001" height="306.001"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 13.466 378.8148)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="54.0054">Hepatic sinusoi</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 249.5845 378.8148)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="54.0054">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 13.466 422.0147)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="54.0054">dal obstruction </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 13.466 465.2139)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="54.0054">syndrome (veno-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 13.466 508.4144)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="54.0054">occlusive disease) </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 13.466 551.6143)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="54.0054">following hemat</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 268.2342 551.6143)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="54.0054">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 13.466 594.8148)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="54.0054">opoietic cell </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 13.466 638.0114)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="54.0054">transplantation</text>
+	</g>
+	<path onclick="pan(0,50)" d="M88.513,27.313l18,30c-11.72-6.448-24.283-6.448-36,0L88.513,27.313z"/>
+	<path onclick="pan(50,0)" d="M28.513,87.313l30-18c-6.449,11.717-6.449,24.283,0,36L28.513,87.313z"/>
+	<path onclick="pan(0,-50)" d="M88.513,147.313l18-30c-11.72,6.448-24.283,6.448-36,0L88.513,147.313z"/>
+	<path onclick="pan(-50,0)" d="M148.513,87.313l-30-18c6.446,11.717,6.446,24.283,0,36L148.513,87.313z"/>
+	
+</g>
+</svg>

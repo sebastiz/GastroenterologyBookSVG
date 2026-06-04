@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript">
+    <![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    ]]>
+  </script>
+  <g id="map-matrix" transform="matrix(2 0 0 2 0 0)">   
+<rect x="4.939" y="26" fill="#FFFFFF" stroke="#010101" width="588.341" height="111.113"/>
+<rect x="7.367" y="28.971" fill="none" width="559.331" height="108.143"/>
+<text transform="matrix(1 0 0 1 7.3672 38.9102)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Definitions </tspan><tspan x="0" y="14.417" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12.0134"> Localised disease</tspan><tspan x="91.577" y="14.417" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134"> Intestinal CD affecting &lt;30 cm in extent</tspan><tspan x="0" y="28.833" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12.0134"> Extensive Crohn’s disease</tspan><tspan x="0" y="43.249" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134"> Intestinal Crohn’s disease affecting &gt;100 cm in extent whatever the location</tspan><tspan x="0" y="57.665" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134"> This applies to the sum of inflammation in discontinuous segments</tspan><tspan x="0" y="72.081" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134"> While there is clearly a ‘‘grey area’’ of disease extent (between 30 and 100 cm) and the length is arbitrary, this </tspan><tspan x="0" y="86.497" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">definition of extensive disease recognises the greater inflammatory burden.</tspan></text>
+<rect x="276.861" y="563.443" fill="none" width="129.139" height="211.557"/>
+<text transform="matrix(1 0 0 1 276.8613 573.3828)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Crohn’s Disease </tspan><tspan x="0" y="16.801" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Presentation</tspan><tspan x="0" y="26.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Chronic diarrhoea-Most common .</tspan><tspan x="0" y="36" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Abdominal pain and LOW 60%</tspan><tspan x="0" y="45.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Blood and/or mucus PR 40%</tspan><tspan x="0" y="55.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Extraintestinal manifestations are </tspan><tspan x="0" y="64.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">most common in colonic CD</tspan><tspan x="0" y="74.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Perianal fistulas are present in 10% at </tspan><tspan x="0" y="84" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">diagnosis</tspan><tspan x="0" y="103.2" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="8">Diagnosis </tspan><tspan x="0" y="112.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Change in diagnosis to UC in 1st year </tspan><tspan x="0" y="122.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">in about 10%–15% of cases</tspan><tspan x="0" y="132" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">If cant classify then called colitis </tspan><tspan x="0" y="141.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">unclassified.</tspan><tspan x="0" y="151.2" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="8"> Initial laboratory investigations </tspan><tspan x="0" y="160.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">-Anaemia and thrombocytosis.</tspan><tspan x="0" y="170.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8"> -The CRP broadly correlates with </tspan><tspan x="0" y="180" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">disease activity of CD ;ESR better </tspan><tspan x="0" y="189.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">correlated with colonic disease </tspan><tspan x="0" y="199.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">activity.</tspan></text>
+<rect x="11.02" y="566.811" fill="none" width="244.98" height="270.079"/>
+<text transform="matrix(1 0 0 1 11.0195 576.75)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Classification</tspan><tspan x="0" y="9.601" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="8">Classified by disease phenotype (Rome or Vienna classification, </tspan><tspan x="0" y="19.2" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="8">modified in Montreal) </tspan><tspan x="0" y="28.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Scored by age at diagnosis (A), disease location (L), and disease behaviour </tspan><tspan x="0" y="38.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">(B).</tspan><tspan x="0" y="48" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="8">Classification by Disease Activity</tspan><tspan x="112.144" y="48" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8"> (mostly according to the CDAI)  </tspan><tspan x="0" y="57.601" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="8">Classification by genetic or other markers</tspan><tspan x="142.214" y="57.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8"> eg NOD2/CARD15 mutations </tspan><tspan x="0" y="67.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">assoc with ileal and stricturing CD but less important in non-whites</tspan><tspan x="0" y="76.801" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="8">Classification by CRP or other indicators of inflammation</tspan><tspan x="193.971" y="76.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8"> </tspan><tspan x="0" y="86.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">50% raised CRP correlated with increased CDAI</tspan><tspan x="0" y="96" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">30% have raised CRP but no sx and 30% have normal CRP with high CDAI</tspan><tspan x="0" y="105.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Higher chance of relapse with high CRP</tspan><tspan x="0" y="115.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">If both CRP (&gt;20 mg/l) and ESR (&gt;15 mm 1st h)raised, relapse risk inc x10.</tspan><tspan x="0" y="124.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">If both negative, have a 97% chance of not relapsing in the next 6 weeks. </tspan><tspan x="0" y="134.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8"> Very high CRP levels are indicative of bacterial complication (such as an </tspan><tspan x="0" y="144" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">abscess).</tspan><tspan x="0" y="153.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">A variety of other markers (orosomucoid, IL6, sIL2R, intestinal permeabil</tspan><tspan x="237.852" y="153.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">-</tspan><tspan x="0" y="163.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">ity) may have similar capability</tspan><tspan x="0" y="172.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Stool markers such as calprotectin, lactoferrin, or tumour necrosis factor </tspan><tspan x="0" y="182.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">are related to the extent of ulcerated intestinal surface and to the degree </tspan><tspan x="0" y="192" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">of inflammation These may have a high predictive value for the presence </tspan><tspan x="0" y="201.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">of ileocolonic inflammation and for upcoming clinical relapse</tspan><tspan x="0" y="220.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">(ASCA+/ANCA-)  high sp for CD</tspan><tspan x="0" y="230.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Clinical permeability scores using inert macromolecules (such as </tspan><tspan x="0" y="240" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">lactulose, L-rhamnose, or mannitol) show abnormal values in a fraction of </tspan><tspan x="0" y="249.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">patients</tspan><tspan x="0" y="259.201" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Neither of predictive value in CD</tspan></text>
+<rect x="4" y="562" fill="none" stroke="#010101" width="261" height="276.25"/>
+<rect x="271.001" y="561" fill="none" stroke="#010101" width="132.999" height="277.25"/>
+<rect x="373.927" y="238.626" fill="#FFFFFF" stroke="#010101" stroke-width="0.8141" width="217.237" height="192.374"/>
+<rect x="376.598" y="241.97" fill="none" width="203.69" height="186.03"/>
+<text transform="matrix(1 0 0 1 376.5977 251.9097)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">-Relapse</tspan><tspan x="51.855" y="0" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="14"> </tspan><tspan x="54.822" y="0" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">= CDAI  &gt;150 with an </tspan><tspan x="0" y="14.416" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">increase of more than 70 points.</tspan><tspan x="0" y="28.832" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">or CDAI &gt;150 with an increase of 100 </tspan><tspan x="0" y="43.249" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">points from baseline</tspan><tspan x="0" y="72.081" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12.0134">-Early relapse.</tspan><tspan x="73.737" y="72.081" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134"> Relapse&lt; 3 months of </tspan><tspan x="0" y="86.497" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">remission</tspan><tspan x="0" y="115.329" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12.0134">-Pattern of relapse</tspan><tspan x="0" y="129.745" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">  </tspan><tspan x="5.094" y="129.745" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12.0134">Pattern of relapse </tspan><tspan x="0" y="144.161" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">Infrequent (&gt;1/year), </tspan><tspan x="0" y="158.578" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">Frequent (&gt;2 relapses/ year)</tspan><tspan x="0" y="172.994" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">Continuous (no remission)</tspan></text>
+<rect x="10.243" y="147.238" fill="none" width="431.201" height="86.877"/>
+<text transform="matrix(1 0 0 1 10.2432 155.7676)"><tspan x="0" y="0" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12.0134"> Steroid-refractory colitis</tspan><tspan x="128.411" y="0" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134"> </tspan><tspan x="0" y="14.416" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">Active disease despite prednisolone up to 0.75 mg/kg/day over a period of 4 weeks</tspan><tspan x="0" y="28.833" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12.0134">Steroid-dependent colitis </tspan><tspan x="0" y="43.249" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">i) Unable to reduce steroids below the equivalent of prednisolone 10 mg/day within 3 </tspan><tspan x="0" y="57.665" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">months of starting steroids, without recurrent active disease, or </tspan><tspan x="0" y="72.081" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">ii) Relapse &lt;3 months after stopping steroids</tspan></text>
+<rect x="4" y="143" fill="none" stroke="#010101" stroke-width="0.7807" width="437.444" height="91.7"/>
+<rect x="372.926" y="450.433" fill="none" width="212.238" height="30.9"/>
+<text transform="matrix(1 0 0 1 372.9258 460.3721)"><tspan x="0" y="0" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134"> </tspan><tspan x="2.547" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">-Remission</tspan><tspan x="68.639" y="0" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="14"> </tspan><tspan x="71.607" y="0" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">= CDAI &lt;150 </tspan><tspan x="0" y="14.417" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">Response = Decrease in CDAI &gt;100 points</tspan></text>
+<rect x="370.578" y="447.771" fill="none" stroke="#010101" width="222.813" height="40.726"/>
+
+	<rect x="7" y="427" fill="#FFFFFF" stroke="#010101" width="250" height="66"/>
+	<rect x="10.068" y="433.018" fill="none" width="242.932" height="58.982"/>
+	<text transform="matrix(1 0 0 1 10.0684 442.957)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Active disease</tspan><tspan x="85.062" y="0" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="14"> </tspan><tspan x="0" y="14.416" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">Clinical disease activity is grouped into mild, </tspan><tspan x="0" y="28.832" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">moderate, and severe </tspan><tspan x="0" y="43.248" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134"> Active disease= (CDAI) &gt;220 with CRP &gt;10 mg/l</tspan></text>
+
+<rect x="6.867" y="242.597" fill="none" width="371.133" height="173.903"/>
+<text transform="matrix(1 0 0 1 6.8672 252.5371)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">-Recurrence</tspan><tspan x="71.972" y="0" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134"> Refers to post surgical recurrence of lesions</tspan><tspan x="0" y="14.416" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12.0134">-Endoscopic recurrence</tspan><tspan x="119.927" y="14.416" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134"> Rutgeerts et al criteria:</tspan><tspan x="0" y="28.832" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134"> 0: no lesions; </tspan><tspan x="0" y="43.248" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">1: &lt; 5 aphthous lesions; </tspan><tspan x="0" y="57.665" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">2: &gt; 5 aphthous lesions with normal mucosa between the lesions, or skip </tspan><tspan x="0" y="72.081" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">areas of larger lesions, or lesions confined to the ileocolonic anastomotic </tspan><tspan x="0" y="86.497" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">lining; </tspan><tspan x="0" y="100.913" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">3: diffuse aphthous ileitis with diffusely inflamed mucosa; </tspan><tspan x="0" y="115.329" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">4: diffuse ileal inflammation with larger ulcers, nodules, or narrowing</tspan><tspan x="0" y="129.745" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">Hyperaemia and oedema alone are not considered as signs of recurrence</tspan><tspan x="0" y="144.161" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12.0134">- Clinical recurrence</tspan><tspan x="102.003" y="144.161" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134"> The appearance of CD symptoms after complete </tspan><tspan x="0" y="158.577" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12.0134">resection of macroscopic disease.</tspan></text>
+<rect x="4.736" y="238.59" fill="none" stroke="#010101" stroke-width="0.8419" width="367.264" height="176.41"/>
+<rect x="200.049" y="4.099" fill="none" width="187.031" height="19.897"/>
+<text transform="matrix(1 0 0 1 200.0488 21.1387)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="24">Crohn’s Overview</text>
+
+	
+		
+			<path fill="#010101" d="M73.678,562.646c6.943-0.723,12.475-4.951,17.417-9.59c5.326-5,10.534-10.573,14.971-16.358
+				c7.333-9.563,9.835-21.684,17.363-31.028c3.192-3.962,7.106-5.962,12.067-4.366c5.827,1.873,11.081,6.148,15.881,9.808
+				c10.083,7.685,19.037,19.119,32.102,21.372c-0.242-0.042,0.315-4.945,0-5c-12.785-2.204-21.525-13.198-31.332-20.779
+				c-4.897-3.787-9.962-7.556-15.672-10.027c-5.356-2.318-9.426-0.149-13.047,3.993c-3.569,4.085-5.907,9.3-8.046,14.229
+				c-2.378,5.479-4.899,10.542-8.353,15.482c-4.263,6.098-9.745,11.492-14.991,16.756c-5.038,5.054-11.051,9.748-18.361,10.509
+				C73.469,557.667,73.812,562.632,73.678,562.646L73.678,562.646z"/>
+		
+	
+	
+		
+			<path fill="#010101" d="M181.991,532.458c8.811,4.51,17.923,6.148,27.475,3.083c8.733-2.803,16.045-9.29,22.599-15.446
+				c8.155-7.66,15.975-15.978,21.854-25.541c3.501-5.696,5.338-12.197,9.232-17.673c4.667-6.563,10.882-8.207,18.175-5.51
+				c6.855,2.535,13.322,6.417,19.785,9.805c9.646,5.055,18.93,8.372,29.962,7.607c11.438-0.792,22.391-5.043,33.709-6.681
+				c0.273-0.039-0.199-4.972,0-5c-11.359,1.644-22.265,5.536-33.709,6.681c-10.928,1.094-20.446-2.7-29.962-7.607
+				c-6.532-3.368-12.951-7.074-19.785-9.805c-7.428-2.969-13.309-0.756-18.175,5.51c-4.065,5.235-5.925,11.968-9.232,17.673
+				c-5.614,9.684-13.857,17.834-21.854,25.541c-6.597,6.357-13.907,12.277-22.599,15.446c-9.293,3.388-18.928,1.292-27.475-3.083
+				C182.637,527.789,181.286,532.097,181.991,532.458L181.991,532.458z"/>
+		
+	
+
+<line fill="none" stroke="#010101" x1="50" y1="496" x2="50" y2="510"/>
+<line fill="none" stroke="#010101" x1="50" y1="510" x2="109" y2="503"/>
+<line fill="none" stroke="#010101" x1="274" y1="417" x2="274" y2="520"/>
+<line fill="none" stroke="#010101" x1="371" y1="424" x2="349.5" y2="445.5"/>
+<line fill="none" stroke="#010101" x1="368" y1="460" x2="356" y2="460"/>
+<rect x="416" y="565" fill="none" width="137.654" height="225.329"/>
+<text transform="matrix(1 0 0 1 416 574.9395)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Epidemiology</tspan><tspan x="0" y="9.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Crohn&apos;s</tspan><tspan x="0" y="19.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Age of onset Peak: 15-30</tspan><tspan x="0" y="28.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Sex M = F </tspan><tspan x="0" y="38.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Race Whites &gt; Blacks </tspan><tspan x="0" y="48" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Ethnic Jewish &gt; Non-Jewish</tspan><tspan x="0" y="57.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Incidence, per 100,000 (North America) </tspan><tspan x="0" y="67.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">3-14</tspan><tspan x="0" y="76.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Prevalence, per 100,000 (North America) </tspan><tspan x="0" y="86.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">100  </tspan><tspan x="0" y="96" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8"> 70-80% need 1 operation</tspan><tspan x="0" y="105.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8"> Child with affected parents have 10% </tspan><tspan x="0" y="115.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">chance of getting it</tspan><tspan x="0" y="124.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8"> 44% monozygotic concordance</tspan><tspan x="0" y="134.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8"> Nod2/CARD 15 accounts for 40% of </tspan><tspan x="0" y="144" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">small bowel Crohn&apos;s</tspan><tspan x="0" y="153.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8"> Small decrease in fertility (normal in UC)</tspan></text>
+<rect x="406" y="560.333" fill="none" stroke="#010101" width="168" height="277.917"/>
+
+ 
+<circle cx="50" cy="50" r="42" fill="white" opacity="0.75"/>
+<path class="button" onclick="pan(0,50)"
+  d="M50 10 l12 20 a40,70 0 0,0 -24,0z" />
+<path class="button" onclick="pan(50,0)"
+  d="M10 50 l20 -12 a70,40 0 0,0 0,24z" />
+<path class="button" onclick="pan(0,-50)"
+  d="M50 90 l12 -20 a40,70 0 0,1 -24,0z" />
+<path class="button" onclick="pan(-50,0)"
+  d="M90 50 l-20 -12 a70,40 0 0,1 0,24z" />
+  
+<circle class="compass" cx="50" cy="50" r="20"/>
+<circle class="button"  cx="50" cy="41" r="8"
+  onclick="zoom(0.8)"/>
+<circle class="button"  cx="50" cy="59" r="8"
+  onclick="zoom(1.25)"/>
+
+<rect class="plus-minus" x="46" y="39.5"
+  width="8" height="3"/>
+<rect class="plus-minus" x="46" y="57.5"
+  width="8" height="3"/>
+<rect class="plus-minus" x="48.5" y="55"
+ width="3" height="8"/>
+ <style>
+  .compass{
+    fill:  #fff;
+    stroke:  #000;
+    stroke-width:  1.5;
+  }
+  .button{
+    fill:  #225EA8;
+    stroke:  #0C2C84;
+    stroke-miterlimit:	6;
+    stroke-linecap:  round;
+  }
+  .button:hover{
+    stroke-width:  2;
+  }
+  .plus-minus{
+    fill:  #fff;
+    pointer-events: none;
+  }
+</style></svg>
+

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<rect x="185.875" y="497.205" fill="none" width="202.201" height="59.416"/>
+<text transform="matrix(1.0847 0 0 1 185.875 505.7236)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="12">b) Palliative procedures </tspan><tspan x="0" y="19.739" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8.2244">i) Duodenal obstruction-gastrojejunostomy </tspan><tspan x="0" y="29.608" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8.2244">ii) Analgesia(-a; radiotherapy b; <a xlink:href="/SBCoeliac.php" xlink:show="new" style="fill:orange">Coeliac</a> plexus block )</tspan><tspan x="0" y="39.478" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8.2244">iii) Obstructive jaundice-stenting </tspan></text>
+<rect x="253.538" y="576.8" fill="none" width="254.242" height="96.637"/>
+<text transform="matrix(1.0847 0 0 1 253.5386 586.7393)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Tests        Sensitivity</tspan><tspan x="0" y="9.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">USS                                     70% </tspan><tspan x="0" y="19.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">CT                                       80%</tspan><tspan x="0" y="28.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8"> EUS/ERCP                        90% </tspan><tspan x="0" y="38.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">brushings                          30% </tspan><tspan x="0" y="48" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">CA19-9                               90% (low specificity, normal in early stages.                  </tspan><tspan x="0" y="57.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Used to assess prognosis and monitor response after neoadjuvant </tspan><tspan x="0" y="67.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">chemotherapy)</tspan></text>
+<path fill="none" stroke="#0067A6" stroke-miterlimit="2.613" d="M134.876,361.588"/>
+<text transform="matrix(1.3459 0 0 1 108.7773 342.0811)" fill="#231F20" font-family="'ArialMT'" font-size="1.5772">1</text>
+<rect x="8.923" y="315.188" fill="none" width="135.167" height="55"/>
+<text transform="matrix(1 0 0 1 8.9229 323.708)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="12">Presentation</tspan><tspan x="0" y="24" fill="#1B181C" font-family="'MyriadPro-Regular'" font-size="8">Mass </tspan><tspan x="0" y="33.6" fill="#1B181C" font-family="'MyriadPro-Regular'" font-size="8">Jaundice(if jaundiced needs a stent)</tspan><tspan x="0" y="43.2" fill="#1B181C" font-family="'MyriadPro-Regular'" font-size="8">Cholangitis</tspan></text>
+<rect x="165.923" y="315.854" fill="none" width="125.334" height="139.333"/>
+<text transform="matrix(1 0 0 1 165.9229 324.3745)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="12">Resectability</tspan><tspan x="0" y="24" fill="#1B181C" font-family="'MyriadPro-Regular'" font-size="8">Resectable</tspan><tspan x="0" y="43.2" fill="#1B181C" font-family="'MyriadPro-Regular'" font-size="8">Borderline</tspan><tspan x="0" y="81.6" fill="#1B181C" font-family="'MyriadPro-Regular'" font-size="8">Unresectable</tspan><tspan x="0" y="100.799" fill="#1B181C" font-family="'MyriadPro-Regular'" font-size="8">Mets/Recurrence</tspan></text>
+<rect x="287.924" y="421.188" fill="none" width="68.667" height="62.664"/>
+<text transform="matrix(1 0 0 1 287.9238 426.8682)"><tspan x="0" y="0" fill="#1B181C" font-family="'MyriadPro-BoldIt'" font-size="8">Good performance </tspan><tspan x="0" y="9.601" fill="#1B181C" font-family="'MyriadPro-BoldIt'" font-size="8">Status</tspan><tspan x="21.889" y="9.601" fill="#1B181C" font-family="'MyriadPro-Regular'" font-size="8">-</tspan><tspan x="0" y="19.2" fill="#1B181C" font-family="'MyriadPro-Regular'" font-size="8">Gemcitabine + </tspan><tspan x="0" y="28.8" fill="#1B181C" font-family="'MyriadPro-BoldIt'" font-size="8">Poor Performance </tspan><tspan x="0" y="38.4" fill="#1B181C" font-family="'MyriadPro-BoldIt'" font-size="8">Status</tspan><tspan x="0" y="48" fill="#1B181C" font-family="'MyriadPro-Regular'" font-size="8">Gemcitabine only</tspan></text>
+<rect x="8.923" y="374.021" fill="none" width="113.357" height="35.479"/>
+<text transform="matrix(1 0 0 1 8.9229 379.7012)"><tspan x="0" y="0" fill="#1B181C" font-family="'MyriadPro-Regular'" font-size="8">If unable to say whether has </tspan><tspan x="0" y="9.6" fill="#1B181C" font-family="'MyriadPro-Regular'" font-size="8">cancer, may need a repeat biopsy </tspan><tspan x="0" y="19.2" fill="#1B181C" font-family="'MyriadPro-Regular'" font-size="8">or laparoscopy</tspan></text>
+<line fill="none" stroke="#1B181C" x1="233.924" y1="425.188" x2="283" y2="422.521"/>
+<rect x="287.924" y="375.353" fill="none" width="91.667" height="72.666"/>
+<text transform="matrix(1 0 0 1 287.9238 381.0322)"><tspan x="0" y="0" fill="#1B181C" font-family="'MyriadPro-BoldIt'" font-size="8">Good performance Status</tspan><tspan x="88.236" y="0" fill="#1B181C" font-family="'MyriadPro-Regular'" font-size="8">-</tspan><tspan x="0" y="9.6" fill="#1B181C" font-family="'MyriadPro-Regular'" font-size="8">Gemcitabine + and radio </tspan><tspan x="0" y="19.2" fill="#1B181C" font-family="'MyriadPro-BoldIt'" font-size="8">Poor Performance Status</tspan><tspan x="0" y="28.8" fill="#1B181C" font-family="'MyriadPro-Regular'" font-size="8">Gemcitabine only</tspan></text>
+<line fill="none" stroke="#1B181C" x1="216.587" y1="407.836" x2="283.5" y2="401.5"/>
+<rect x="287.924" y="356.511" fill="none" width="109.576" height="20.5"/>
+<text transform="matrix(1 0 0 1 287.9238 362.1904)"><tspan x="0" y="0" fill="#1B181C" font-family="'MyriadPro-BoldIt'" font-size="8">Neoadjuvant chemo with stent </tspan><tspan x="0" y="9.6" fill="#1B181C" font-family="'MyriadPro-BoldIt'" font-size="8">placement then surgery</tspan></text>
+<line fill="none" stroke="#1B181C" x1="202.06" y1="366.805" x2="279.5" y2="367.5"/>
+<rect x="287.924" y="325.521" fill="none" width="161.334" height="28.666"/>
+<text transform="matrix(1 0 0 1 287.9238 331.2012)"><tspan x="0" y="0" fill="#1B181C" font-family="'MyriadPro-BoldIt'" font-size="8">Surgery then adjuvant chemo (5FU based </tspan><tspan x="0" y="9.6" fill="#1B181C" font-family="'MyriadPro-BoldIt'" font-size="8">chemo rad with gem, or chemo alone </tspan><tspan x="0" y="19.2" fill="#1B181C" font-family="'MyriadPro-BoldIt'" font-size="8">(gem/5FU/capcitabone)</tspan></text>
+<line fill="none" stroke="#1B181C" x1="204.471" y1="348.693" x2="277.923" y2="346.41"/>
+<rect x="487.257" y="315.687" fill="none" width="104.666" height="37.5"/>
+<text transform="matrix(1 0 0 1 487.2568 324.207)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="12">Follow-up</tspan><tspan x="0" y="19.2" fill="#1B181C" font-family="'MyriadPro-Regular'" font-size="8">CT/ CA19-9 every 4/12 for 2 </tspan><tspan x="0" y="28.8" fill="#1B181C" font-family="'MyriadPro-Regular'" font-size="8">years then annual</tspan></text>
+<line fill="none" stroke="#1B181C" x1="448.514" y1="340.52" x2="481.924" y2="340.52"/>
+<rect x="414.59" y="388.539" fill="none" width="60.19" height="8.109"/>
+<text transform="matrix(1 0 0 1 414.5898 394.2188)" fill="#1B181C" font-family="'MyriadPro-BoldIt'" font-size="8">Salvage with 5FU</text>
+<line fill="none" stroke="#1B181C" x1="385.447" y1="389.834" x2="412.78" y2="390.5"/>
+<rect x="414.923" y="416.769" fill="none" width="61.857" height="7.484"/>
+<text transform="matrix(1 0 0 1 414.9229 422.4482)" fill="#1B181C" font-family="'MyriadPro-BoldIt'" font-size="8">Salvage with 5FU</text>
+<line fill="none" stroke="#1B181C" x1="384.924" y1="419.188" x2="407.59" y2="419.188"/>
+<rect x="56.404" y="577.287" fill="none" width="175.096" height="73.213"/>
+<text transform="matrix(1 0 0 1 56.4043 587.2266)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">3 year Prognosis if resection</tspan><tspan x="0" y="19.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Stage IA 41 %</tspan><tspan x="0" y="28.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Stage IB 35 %</tspan><tspan x="0" y="38.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Stage IIA 24 %</tspan><tspan x="0" y="48" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Stage IIB 14 %</tspan><tspan x="0" y="57.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Stage III 11 %</tspan></text>
+<rect x="129.286" y="9.019" fill="none" width="377.714" height="29.249"/>
+<text transform="matrix(1.0847 0 0 1 129.2861 26.0596)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="24">Treatment  of <a xlink:href="/SBAdenocarcinoma.php" xlink:show="new" style="fill:orange">Adenocarcinoma</a>s</text>
+<rect x="167.88" y="71.242" fill="none" width="123.078" height="12.103"/>
+<text transform="matrix(1 0 0 1 167.8799 79.7617)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="12">a) Surgery- Whipple’s</text>
+<rect x="12.985" y="107" fill="none" width="212" height="209"/>
+<text transform="matrix(1 0 0 1 12.9849 116.9399)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Resectable</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-BoldIt'" font-size="8">Head/body/tail</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-BoldIt'" font-size="8">-No distant mets</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-BoldIt'" font-size="8">-Clear fat plane around <a xlink:href="/SBCoeliac.php" xlink:show="new" style="fill:orange">Coeliac</a> and SMA</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-BoldIt'" font-size="8">Patent SMV/ portal vein</tspan><tspan x="0" y="64.8" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Borderline resectable</tspan><tspan x="0" y="74.4" font-family="'MyriadPro-BoldIt'" font-size="8">Head/ Body</tspan><tspan x="0" y="84" font-family="'MyriadPro-Regular'" font-size="8">-Severe unilateral SMV/ PV impingment</tspan><tspan x="0" y="93.6" font-family="'MyriadPro-Regular'" font-size="8">-Tumour abutting SMA</tspan><tspan x="0" y="103.2" font-family="'MyriadPro-Regular'" font-size="8">-GDA ancasement up to origin at hepatic artery</tspan><tspan x="0" y="112.8" font-family="'MyriadPro-Regular'" font-size="8">-Tumours with limited IVC involvement</tspan><tspan x="0" y="122.4" font-family="'MyriadPro-Regular'" font-size="8">-SMV occlusion, if of a short segment, with open vein both  </tspan><tspan x="0" y="132" font-family="'MyriadPro-Regular'" font-size="8">segment, with open vein both proximally and distally (If the </tspan><tspan x="0" y="141.6" font-family="'MyriadPro-Regular'" font-size="8">proximal SMV were occluded upto the portal vein branches </tspan><tspan x="0" y="151.2" font-family="'MyriadPro-Regular'" font-size="8">then it would be unresectable)</tspan><tspan x="0" y="160.8" font-family="'MyriadPro-Regular'" font-size="8">Colon or mesocolon invasion</tspan><tspan x="0" y="170.4" font-family="'MyriadPro-BoldIt'" font-size="8">Tail</tspan><tspan x="0" y="180" font-family="'MyriadPro-BoldIt'" font-size="8">-</tspan><tspan x="2.576" y="180" font-family="'MyriadPro-Regular'" font-size="8">Adrenal, colon or mesocolon, or kidney invasion.</tspan></text>
+<rect x="316.47" y="119.51" fill="none" width="229" height="165"/>
+<text transform="matrix(1 0 0 1 316.4697 129.4497)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Unresectable</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-BoldIt'" font-size="8">Head</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Distant metastases</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">SMA, celiac encasementSMV/portal occlusion</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">Aortic, Inferior vena cava (IVC) invasion or encasement</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">Invasion of SMV below transverse mesocolon</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-BoldIt'" font-size="8">Body</tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">Distant metastases</tspan><tspan x="0" y="76.8" font-family="'MyriadPro-Regular'" font-size="8">SMA, celiac, hepatic encasementSMV/portal occlusion</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="8">Aortic invasion</tspan><tspan x="0" y="96" font-family="'MyriadPro-BoldIt'" font-size="8">Tail</tspan><tspan x="0" y="105.6" font-family="'MyriadPro-Regular'" font-size="8">Distant metastasesSMA, celiac encasement</tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="8">Rib, vertebral invasion</tspan><tspan x="0" y="124.8" font-family="'MyriadPro-BoldIt'" font-size="8">Nodal status</tspan><tspan x="0" y="134.4" font-family="'MyriadPro-Regular'" font-size="8">Metastases to lymph nodes beyond the field of resection should </tspan><tspan x="0" y="144" font-family="'MyriadPro-Regular'" font-size="8">beconsidered unresectable.</tspan></text>
+<rect x="6" y="64" fill="none" stroke="#000000" width="584.923" height="241"/>
+<rect x="4.923" y="310.687" fill="none" stroke="#000000" width="586" height="170"/>
+<rect x="5.923" y="491.89" fill="none" stroke="#000000" width="586" height="188.11"/>
+
+ </g>
+</svg>
+

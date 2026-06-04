@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1011.479px" height="1059.312px" viewBox="0 0 1011.479 1059.312"
+	 enable-background="new 0 0 1011.479 1059.312" xml:space="preserve">
+<script  type="text/ecmascript">
+	<![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    
+		
+		
+		
+		
+		]]>
+</script>
+<g id="map-matrix" transform="matrix(1.5 0 0 1.5 0 0)">
+	<text transform="matrix(0.7835 0 0 0.6667 264.8436 298.0062)" font-family="'MyriadPro-Regular'" font-size="27.5386">Splenomegaly</text>
+	<text transform="matrix(0.7835 0 0 0.6667 262.5571 309.0186)" font-family="'MyriadPro-BoldIt'" font-size="13.7694"> Massive</text>
+	<text transform="matrix(0.7835 0 0 0.6667 262.5571 320.0335)" font-family="'MyriadPro-Regular'" font-size="13.7694"> Malaria</text>
+	<text transform="matrix(0.7835 0 0 0.6667 262.5571 331.0446)" font-family="'MyriadPro-Regular'" font-size="13.7694"> CML</text>
+	<text transform="matrix(0.7835 0 0 0.6667 262.5571 342.0602)" font-family="'MyriadPro-Regular'" font-size="13.7694"> Myelofibrosis</text>
+	<text transform="matrix(0.7835 0 0 0.6667 262.5571 353.0726)" font-family="'MyriadPro-BoldIt'" font-size="13.7694"> Moderate</text>
+	<a xlink:href="/LiverVascularProbsPortalHypertension.php"  xlink:show="new">
+		<text transform="matrix(0.7835 0 0 0.6667 262.5571 364.0856)" font-family="'MyriadPro-Regular'" font-size="13.7694"> </text>
+		
+			<text transform="matrix(0.7835 0 0 0.6667 264.8436 364.0856)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="13.7694">Portal Hypertension</text>
+	</a>
+	<text transform="matrix(0.7835 0 0 0.6667 262.5571 375.098)" font-family="'MyriadPro-Regular'" font-size="13.7694"> Lymphoproliferative disorders</text>
+	<text transform="matrix(0.7835 0 0 0.6667 262.5571 386.111)" font-family="'MyriadPro-BoldIt'" font-size="13.7694"> Mild</text>
+	<text transform="matrix(0.7835 0 0 0.6667 262.5571 397.126)" font-family="'MyriadPro-Regular'" font-size="13.7694"> EBV/hepatitis/endocarditis</text>
+	<text transform="matrix(0.7835 0 0 0.6667 262.5571 408.139)" font-family="'MyriadPro-Regular'" font-size="13.7694"> Sarcoidosis/collagenous disorders</text>
+	<text transform="matrix(0.7835 0 0 0.6667 262.5571 419.152)" font-family="'MyriadPro-Regular'" font-size="13.7694"> ITP/spherocytosis/PCV</text>
+	<rect x="245.48" y="272.8" fill="none" stroke="#000000" width="183.359" height="160.609"/>
+</g>
+</svg>

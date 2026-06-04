@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1279.834px" height="839.565px" viewBox="-12 -12 1279.834 839.565"
+	 enable-background="new -12 -12 1279.834 839.565" xml:space="preserve">
+<script  type="text/ecmascript">
+	<![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    
+		]]>
+</script>
+<g id="map-matrix" transform="matrix(1.5 0 0 1.5 0 0)">
+	<path opacity="0.25" enable-background="new    " d="M831.89,461.864c0,4.666-2.781,8.45-6.215,8.45h-61.107
+		c-3.433,0-6.215-3.784-6.215-8.45v-332.35c0-4.666,2.782-8.45,6.215-8.45h61.107c3.433,0,6.215,3.784,6.215,8.45V461.864z"/>
+	<path opacity="0.25" enable-background="new    " d="M510.79,463.272c0,4.667-3.581,8.45-7.998,8.45H17.584
+		c-4.417,0-7.998-3.783-7.998-8.45V128.105c0-4.667,3.581-8.45,7.998-8.45h485.208c4.417,0,7.998,3.784,7.998,8.45V463.272
+		L510.79,463.272z"/>
+	<path opacity="0.25" enable-background="new    " d="M748.787,464.681c0,4.667-3.783,8.45-8.449,8.45h-211.24
+		c-4.666,0-8.45-3.783-8.45-8.45v-333.76c0-4.666,3.784-8.449,8.45-8.449h211.24c4.666,0,8.449,3.783,8.449,8.449V464.681z"/>
+	<path fill="none" d="z"/>
+	<rect x="24.959" y="224.504" fill="none" width="204.176" height="40.203"/>
+	<text transform="matrix(0.6667 0 0 0.6667 24.9585 230.5026)" font-family="'MyriadPro-Regular'" font-size="12.6744">Polymorphisms of ADH do not predict the susceptibility </text>
+	<text transform="matrix(0.6667 0 0 0.6667 24.9585 240.6419)" font-family="'MyriadPro-Regular'" font-size="12.6744">to alcoholic liver disease, but could explain variations in </text>
+	<text transform="matrix(0.6667 0 0 0.6667 24.9585 250.7806)" font-family="'MyriadPro-Regular'" font-size="12.6744">blood alcohol levels among individuals ingesting the </text>
+	<text transform="matrix(0.6667 0 0 0.6667 24.9585 260.9206)" font-family="'MyriadPro-Regular'" font-size="12.6744">same amount of ethanol.</text>
+	<rect x="439.216" y="30.034" fill="none" width="211.836" height="34.591"/>
+	<a xlink:href="/LIVERALCOHOLMETABOLISM.php"  xlink:show="new">
+	</a>
+	
+		<text transform="matrix(0.6667 0 0 0.6667 439.215 42.0316)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="25.3488">ALCOHOL METABOLISM</text>
+	<text transform="matrix(0.6667 0 0 0.6667 439.215 62.3109)" font-family="'MyriadPro-BoldIt'" font-size="25.3488">3 Routes</text>
+	<rect x="554.563" y="298.037" fill="none" width="185.07" height="50.463"/>
+	<text transform="matrix(0.6667 0 0 0.6667 554.5627 304.0358)" font-family="'MyriadPro-Regular'" font-size="12.6744">Induction of microsomal enzyme oxidation system </text>
+	<text transform="matrix(0.6667 0 0 0.6667 554.5627 314.1751)" font-family="'MyriadPro-Regular'" font-size="12.6744">(MEOS)= intracellular membrane compartments, </text>
+	<text transform="matrix(0.6667 0 0 0.6667 554.5627 324.3145)" font-family="'MyriadPro-Regular'" font-size="12.6744">such as smooth endoplasmic reticulum) due to </text>
+	<text transform="matrix(0.6667 0 0 0.6667 554.5627 334.4551)" font-family="'MyriadPro-Regular'" font-size="12.6744">spillover from the ADH pathway.</text>
+	<path fill="none" d="z"/>
+	<rect x="544.706" y="153.689" fill="#FFFFFF" width="191.524" height="73.934"/>
+	<rect x="546.583" y="182.559" fill="none" width="186.126" height="50.229"/>
+	<text transform="matrix(0.6667 0 0 0.6667 546.5835 188.5573)" font-family="'MyriadPro-Regular'" font-size="12.6744">Polymorphisms of P4502E1 may correlate with </text>
+	<text transform="matrix(0.6667 0 0 0.6667 546.5835 198.6979)" font-family="'MyriadPro-Regular'" font-size="12.6744">differences in susceptibility to alcoholic liver disease.</text>
+	<text transform="matrix(0.6667 0 0 0.6667 546.5835 208.8366)" font-family="'MyriadPro-Regular'" font-size="12.6744">Both ADH and P4502E1 are more concentrated in </text>
+	<text transform="matrix(0.6667 0 0 0.6667 546.5835 218.9759)" font-family="'MyriadPro-Regular'" font-size="12.6744">the centrizonal region of the hepatic lobule, the area </text>
+	<text transform="matrix(0.6667 0 0 0.6667 546.5835 229.1159)" font-family="'MyriadPro-Regular'" font-size="12.6744">in which alcoholic liver injury is most prominent.</text>
+	<path fill="none" stroke="#000000" d="M585.546,250.156c-4.514,6.629-8.617,13.615-9.301,21.79
+		c-0.697,8.329,2.884,14.844,7.893,21.161"/>
+	<path d="M587.888,297.837c-2.591-1.571-6.188-3.216-9.036-3.743l4.794-1.605l2.657-4.302
+		C586.168,291.079,586.948,294.957,587.888,297.837z"/>
+	<rect x="528.041" y="488.739" fill="none" width="210.173" height="49.638"/>
+	<text transform="matrix(0.6667 0 0 0.6667 528.0405 494.7376)" font-family="'MyriadPro-BoldIt'" font-size="12.6744">Gastric metabolism of ethanol —</text>
+	<text transform="matrix(0.6667 0 0 0.6667 528.0405 504.877)" font-family="'MyriadPro-Regular'" font-size="12.6744">Stomach can metabolize alcohol via ADH.</text>
+	<text transform="matrix(0.6667 0 0 0.6667 528.0405 515.0156)" font-family="'MyriadPro-Regular'" font-size="12.6744">More gastric ADH in men than women</text>
+	<text transform="matrix(0.6667 0 0 0.6667 528.0405 525.1556)" font-family="'MyriadPro-Regular'" font-size="12.6744">Stomach pathology can reduce gastric ADH (</text>
+	<a xlink:href="/StomachGastritis.php"  xlink:show="new">
+	</a>
+	
+		<text transform="matrix(0.6667 0 0 0.6667 685.2684 525.1556)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12.6744"> Gastritis</text>
+	<text transform="matrix(0.6667 0 0 0.6667 715.6948 525.1556)" font-family="'MyriadPro-Regular'" font-size="12.6744"> etc)</text>
+	<rect x="26.346" y="271.515" fill="none" width="214.057" height="141.765"/>
+	<text transform="matrix(0.6667 0 0 0.6667 26.3452 277.513)" font-family="'MyriadPro-Regular'" font-size="12.6744">Occurs in the mitochondria</text>
+	<text transform="matrix(0.6667 0 0 0.6667 26.3452 287.653)" font-family="'MyriadPro-Regular'" font-size="12.6744">ALDH has multiple isoforms with differing activities.</text>
+	<text transform="matrix(0.6667 0 0 0.6667 26.3452 297.7923)" font-family="'MyriadPro-Regular'" font-size="12.6744">The flushing reaction in Asians is due to relative deficiency of </text>
+	<text transform="matrix(0.6667 0 0 0.6667 26.3452 307.933)" font-family="'MyriadPro-Regular'" font-size="12.6744">the ALDH2 isozyme, which results in the accumulation of </text>
+	<text transform="matrix(0.6667 0 0 0.6667 26.3452 318.0723)" font-family="'MyriadPro-Regular'" font-size="12.6744">acetaldehyde.</text>
+	<text transform="matrix(0.6667 0 0 0.6667 26.3452 328.2116)" font-family="'MyriadPro-Regular'" font-size="12.6744">Disulfiram inhibits this and, after alcohol ingestion, results in </text>
+	<text transform="matrix(0.6667 0 0 0.6667 26.3452 338.3509)" font-family="'MyriadPro-Regular'" font-size="12.6744">plasma acetaldehyde levels 5 to 10 times that seen in the </text>
+	<text transform="matrix(0.6667 0 0 0.6667 26.3452 348.4902)" font-family="'MyriadPro-Regular'" font-size="12.6744">absence of disulfiram.</text>
+	<text transform="matrix(0.6667 0 0 0.6667 26.3452 358.6295)" font-family="'MyriadPro-Regular'" font-size="12.6744">The accumulation of acetaldehyde leads to facial flushing, </text>
+	<text transform="matrix(0.6667 0 0 0.6667 26.3452 368.7689)" font-family="'MyriadPro-Regular'" font-size="12.6744">tachycardia, hypotension, dyspnea, nausea, vomiting, </text>
+	<text transform="matrix(0.6667 0 0 0.6667 26.3452 378.9095)" font-family="'MyriadPro-Regular'" font-size="12.6744">headache, blurred vision, vertigo, and anxiety within 15 to </text>
+	<text transform="matrix(0.6667 0 0 0.6667 26.3452 389.0488)" font-family="'MyriadPro-Regular'" font-size="12.6744">30 minutes of alcohol ingestion.</text>
+	<text transform="matrix(0.6667 0 0 0.6667 26.3452 399.1881)" font-family="'MyriadPro-Regular'" font-size="12.6744">The syndrome lasts for several hours and the inhibitory </text>
+	<text transform="matrix(0.6667 0 0 0.6667 26.3452 409.3275)" font-family="'MyriadPro-Regular'" font-size="12.6744">activity lasts for several days.</text>
+	<rect x="317.857" y="156.271" fill="none" width="90.129" height="18.309"/>
+	<text transform="matrix(0.6667 0 0 0.6667 317.8569 162.2692)" font-family="'MyriadPro-BoldIt'" font-size="12.6744">Acetaldehyde Pathway</text>
+	<rect x="546.935" y="171.686" fill="none" width="168.304" height="9.16"/>
+	<text transform="matrix(0.6667 0 0 0.6667 546.9338 177.6849)" font-family="'MyriadPro-BoldIt'" font-size="12.6744">Microsomal enzyme oxidation system (MEOS)</text>
+	<rect x="763.118" y="162.054" fill="none" width="68.771" height="9.789"/>
+	<text transform="matrix(0.6667 0 0 0.6667 763.118 168.0534)" font-family="'MyriadPro-BoldIt'" font-size="12.6744">Catalase Enzymes</text>
+	<rect x="533.322" y="353.428" fill="none" width="213.353" height="71.118"/>
+	<text transform="matrix(0.6667 0 0 0.6667 533.3218 359.4264)" font-family="'MyriadPro-BoldIt'" font-size="12.6744">Minor pathways of ethanol metabolism (ie microscomal) </text>
+	<text transform="matrix(0.6667 0 0 0.6667 533.3218 369.5664)" font-family="'MyriadPro-BoldIt'" font-size="12.6744">—</text>
+	<text transform="matrix(0.6667 0 0 0.6667 533.3218 379.7051)" font-family="'MyriadPro-Regular'" font-size="12.6744">Diversion of ethanol to minor pathways of oxidation in </text>
+	<text transform="matrix(0.6667 0 0 0.6667 533.3218 389.8457)" font-family="'MyriadPro-Regular'" font-size="12.6744">heavy drinkers may be a critical determinant of liver injury, </text>
+	<text transform="matrix(0.6667 0 0 0.6667 533.3218 399.985)" font-family="'MyriadPro-Regular'" font-size="12.6744">because these pathways are more likely to generate </text>
+	<text transform="matrix(0.6667 0 0 0.6667 533.3218 410.1244)" font-family="'MyriadPro-Regular'" font-size="12.6744">injurious reactive oxygen intermediates than ADH.</text>
+	<path d="M405.714,148.544c6.34-6.509,13.576-15.915,17.045-23.883l1.457,15.099l10.778,10.673
+		C426.628,148.085,414.765,147.745,405.714,148.544z"/>
+	<path d="M634.731,153.969c-6.776-6.054-16.485-12.877-24.596-16l15.022-2.107l10.198-11.229
+		C633.371,133.095,633.543,144.961,634.731,153.969z"/>
+	<path d="M801.165,151.123c-8.798-2.272-20.556-3.884-29.193-2.94l12.383-8.761l3.915-14.655
+		C790.384,133.196,795.978,143.662,801.165,151.123z"/>
+	<line fill="none" stroke="#000000" x1="617.114" y1="268.228" x2="636.83" y2="254.146"/>
+	<path d="M641.741,250.638c-1.698,2.508-3.521,6.019-4.191,8.837l-1.364-4.869l-4.163-2.869
+		C634.905,252.016,638.818,251.432,641.741,250.638z"/>
+	<line fill="none" stroke="#000000" x1="617.591" y1="272.782" x2="637.761" y2="286.206"/>
+	<path d="M642.785,289.55c-2.948-0.696-6.878-1.151-9.75-0.777l4.066-3.005l1.202-4.911
+		C639.067,283.65,641.004,287.1,642.785,289.55z"/>
+	<rect x="643.169" y="249.686" fill="none" width="16.43" height="10.328"/>
+	<text transform="matrix(0.6667 0 0 0.6667 643.1682 252.6862)" font-family="'MyriadPro-BoldIt'" font-size="6.3372">Oxygen </text>
+	<text transform="matrix(0.6667 0 0 0.6667 643.1682 257.7552)" font-family="'MyriadPro-BoldIt'" font-size="6.3372">radicals</text>
+	<rect x="644.577" y="287.24" fill="none" width="24.879" height="10.796"/>
+	<text transform="matrix(0.6667 0 0 0.6667 644.5764 290.2402)" font-family="'MyriadPro-BoldIt'" font-size="6.3372">Hydroxyethyl </text>
+	<text transform="matrix(0.6667 0 0 0.6667 644.5764 295.3092)" font-family="'MyriadPro-BoldIt'" font-size="6.3372">Radicals</text>
+</g>
+
+</svg>

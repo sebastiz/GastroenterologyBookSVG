@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="915.854px" height="1260.625px" viewBox="0 0 915.854 1260.625"
+	 enable-background="new 0 0 915.854 1260.625" xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<g>
+	<g id="map-matrix" transform="matrix(1 0 0 1 0 0)">
+		<path opacity="0.12" fill="#010101" enable-background="new    " d="M513.354,713.88c0,3.477,2.762,6.293,6.169,6.293h370.162
+			c3.406,0,6.168-2.816,6.168-6.293V550.211c0-3.478-2.762-6.296-6.168-6.296H519.524c-3.406,0-6.168,2.818-6.168,6.296V713.88
+			H513.354z"/>
+		<g>
+			<g>
+				<path fill="#010101" d="M274.193,673.882c-12.901,17.189-19.321,47.59-4.575,65.801c5.756,7.107,15.255,10.662,23.016,15.023
+					c8.277,4.654,15.248,11.482,20.561,19.309c12.593,18.545,0.042,38.123-10.65,54.141c-0.879,1.314,0.852,4.348,0,5.625
+					c8.579-12.854,16.658-26.131,16.701-42.045c0.039-14.627-5.97-25.574-16.633-35.451c-12.656-11.725-31.368-14.273-38.505-31.531
+					c-6.15-14.869,0.985-33.115,10.089-45.244C275.108,678.289,273.309,675.062,274.193,673.882L274.193,673.882z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#010101" d="M313.017,667.642c-13.313,17.471-22.479,58.645,2.677,71.707c14.758,7.666,30.326,16.641,38.287,31.885
+					c10.922,20.916-6.773,42.328-18.123,58.74c-0.891,1.287,0.862,4.377,0,5.625c10.313-14.914,21.741-29.65,21.853-48.6
+					c0.083-13.945-3.814-24.986-14.063-34.908c-11.979-11.602-31.005-15.486-39.262-30.463c-8.591-15.578-1.353-35.258,8.634-48.359
+					C313.937,672.062,312.129,668.806,313.017,667.642L313.017,667.642z"/>
+			</g>
+		</g>
+		<path fill="none" stroke="#3A53A4" stroke-width="5" d="M443.352,581.023c-2.155,28.938-4.747,58.023-3.241,87.062
+			c1.443,27.811,7.854,54.865,13.702,81.986c5.714,26.494,9.508,52.945,10.085,80.076"/>
+		<g>
+			<g>
+				<path fill="#3A53A4" d="M334.508,835.494c10.459-23.479,35.451-25.406,56.946-33.15c27.688-9.977,44.196-38.305,56.749-63.215
+					c0.764-1.512-0.742-4.146,0-5.625c-12.397,24.604-28.332,51.723-55.047,62.563c-21.829,8.857-47.758,9.35-58.648,33.801
+					C333.804,831.449,335.198,833.947,334.508,835.494L334.508,835.494z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#3A53A4" d="M434.328,835.771c10.029-13.188,22.059-25.131,25.662-41.873c0.389-1.801-0.384-3.844,0-5.625
+					c-3.604,16.742-15.633,28.688-25.662,41.873C433.41,831.355,435.218,834.603,434.328,835.771L434.328,835.771z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#3A53A4" d="M426.033,845.509c0.569-29.189,22.308-50.977,31.877-77.264c0.605-1.668-0.597-3.984,0-5.625
+					c-9.71,26.66-31.328,48.424-31.904,78.031C425.986,841.775,426.031,845.791,426.033,845.509L426.033,845.509z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#3A53A4" d="M419.088,782.81c18.184,0.656,24.401-16.887,32.585-29.814c0.856-1.357-0.836-4.307,0-5.625
+					c-8.184,12.93-14.401,30.471-32.585,29.814C419.113,777.187,418.977,782.804,419.088,782.81L419.088,782.81z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#010101" d="M745.508,94.407c-32.813,1.113-65.709-3.845-98.163-8.001c-36.492-4.676-73.119-9.494-109.97-9.66
+					c-30.274-0.138-64.603,2.469-90.678,19.431c-23.277,15.144-37.209,41.201-46.363,66.638
+					c-17.628,48.977-20.229,102.749-20.258,154.344c-0.01,19.156,1.337,46.002,22.273,54.252
+					c19.205,7.567,43.083-4.859,59.471-13.949c19.866-11.018,38.199-24.823,55.718-39.216
+					c23.287-19.131,45.846-39.156,69.105-58.347c64.437-53.167,129.423-105.715,192.082-160.99c0.36-0.32,0.336-7.271,0-7.5
+					c-17.009-11.655-35.286-8.327-53.979-3c-0.711,0.202,0.606,7.327,0,7.5c18.691-5.327,36.97-8.655,53.979,3c0-2.5,0-5,0-7.5
+					c-72.092,63.595-147.224,123.615-221.142,185.046c-21.211,17.626-41.385,36.353-63.677,52.661
+					c-19.762,14.46-41.629,28.915-65.652,34.977c-19.516,4.925-36.927-0.94-44.044-20.75c-4.725-13.149-4.175-27.565-3.893-41.313
+					c0.282-13.688,0.988-27.366,2.138-41.007c2.491-29.556,7.282-59.169,16.714-87.354c8.702-26.013,22.404-51.702,44.945-68.207
+					c18.314-13.412,42.359-17.871,64.471-20.008c26.946-2.605,54.254-0.861,81.134,1.685c51.653,4.89,103.719,16.537,155.787,14.772
+					C745.649,101.902,745.479,94.409,745.508,94.407L745.508,94.407z"/>
+			</g>
+		</g>
+		<path fill="#412312" stroke="#ED2224" stroke-width="0.75" d="M432.959,633.9c2.563,4.678,2.736,6.213-1.784,5.246
+			c5.47,3.719,5.9,4.711,0.425,5.324c6.521,1.303,7.137,2.227,3.428,6.998c5.037-2.338,5.773-1.266,7.064,3.887
+			c0.173-4.803,0.494-3.824,2.033,2.688c-0.423-5.844,0.375-6.15,4.681-2.029c-3.482-3.188-3.454-1.947-1.27,2.785
+			c-1.184-3.705-0.209-3.916,3.642-1.936c-3.022-1.176-3.171-0.158-1.62,2.395c-0.69-1.688,0.322-1.842,2.759-1.338
+			c-1.51-0.498-0.575-1.43,1.213-1.492c-0.79-1.826-0.729-2.779,0.911-2.373c-2.111-2.318-2.641-3.279,0.149-2.51
+			c-4.056-2.768-4.789-3.803-0.226-3.77c-6.475-3.326-7.264-4.826-3.196-9.807c-5.873,2.771-6.896,2.059-8.068-5.346
+			c-2.299,6.193-4.752,5.693-11.446,2.107"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" x1="452.855" y1="363.665" x2="411.5" y2="389.25"/>
+				<path fill="#010101" d="M403.802,394.013c2.791-3.585,5.866-8.66,7.149-12.812l1.56,7.423l5.946,4.708
+					C414.168,392.628,408.255,393.115,403.802,394.013z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="none" stroke="#ED2224" stroke-width="0.75" d="M457.457,650.271c4.233,0.809,7.773,2.094,11.313-0.238
+					c4.547-2.996,3.777-10.543,10.932-11.426"/>
+				<path fill="#ED2224" d="M486.44,637.773c-3.025,1.566-6.713,4.061-8.888,6.484l1.267-5.545l-2.577-5.072
+					C478.942,635.466,483.125,636.988,486.44,637.773z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="none" stroke="#ED2224" stroke-width="0.75" d="M446.66,650.837c3.996,0.938,5.244,3.469,8.167,5.174
+					c2.546,1.486,5.928,1.936,8.33,1.449c3.271-0.66,5.139-2.1,9.283-1.723c4.295,0.389,8.49,1.387,12.81,2.654"/>
+				<path fill="#ED2224" d="M491.768,660.304c-3.4,0.236-7.773,1.063-10.734,2.422l3.365-4.588l-0.349-5.678
+					C485.802,655.21,489.033,658.269,491.768,660.304z"/>
+			</g>
+		</g>
+		<path fill="#ED2224" d="M486.81,663.201c-3.178,0.738-7.794,7.309-8.146,10.26c-0.762,6.41,7.626,3.834,11.131,1.73
+			c3.948-2.371,7.854-4.428,12.868-4.516c5.2-0.09,8.392,0.705,10.781-4.217c2.222-4.572-0.358-5.982-5.44-6.201
+			c-2.228-0.096-5.271-0.521-7.425-0.307c-2.561,0.256-3.813,2.072-6.018,2.854C491.841,663.775,489.479,662.582,486.81,663.201z"/>
+		<g>
+			<path fill="none" stroke="#010101" stroke-width="0.75" d="M493.745,605.371c0,6.95,0,13.776,0,20.603"/>
+			<path fill="none" stroke="#010101" stroke-width="0.75" d="M497.555,606.761c0,6.492,0,13.009,0,19.525"/>
+			<path fill="none" stroke="#010101" stroke-width="0.75" d="M497.585,625.974c-0.249,1.893,1.734,3.621,2.484,5.286
+				c0.99,2.191,0.969,4.945-0.063,7.125c-1.132,2.398-2.317,2.779-5.023,3.213c-3.457,0.555-5.857,2.229-7.903,4.756"/>
+			<path fill="none" stroke="#010101" stroke-width="0.75" d="M493.777,625.663c0,1.354,0.342,3.178-0.105,4.442
+				c-0.468,1.312-2.146,2.292-3.041,3.396c-0.482,0.596-0.702,1.084-1.03,1.775c-1.782,3.762-2.52,8.221-5.401,11.385"/>
+		</g>
+		<path fill="#F6EB16" stroke="#010101" stroke-width="0.75" d="M373.656,784.283c-3.206,2.234-3.785,4.334-1.868,7.92
+			c-3.938,0.014-5.38,1.52-5.196,5.979c-3.634-2.354-5.644-1.748-7.786,2.43c-2.145-4.178-4.152-4.781-7.785-2.43
+			c0.183-4.461-1.259-5.967-5.197-5.979c1.918-3.588,1.339-5.686-1.868-7.92c3.206-2.236,3.785-4.334,1.868-7.918
+			c3.938-0.018,5.38-1.521,5.197-5.98c3.635,2.352,5.643,1.748,7.786-2.432c2.144,4.18,4.151,4.783,7.787,2.432
+			c-0.185,4.461,1.258,5.967,5.196,5.98C369.87,779.951,370.449,782.046,373.656,784.283z"/>
+		<path fill="#F6EB16" stroke="#010101" stroke-width="0.75" d="M427.73,773.886c-3.205,2.236-3.784,4.334-1.867,7.918
+			c-3.938,0.016-5.381,1.521-5.198,5.982c-3.634-2.355-5.641-1.75-7.785,2.428c-2.145-4.178-4.152-4.781-7.785-2.428
+			c0.184-4.465-1.258-5.969-5.197-5.98c1.917-3.588,1.338-5.684-1.867-7.92c3.205-2.236,3.784-4.334,1.867-7.92
+			c3.939-0.014,5.381-1.52,5.196-5.98c3.634,2.354,5.643,1.75,7.786-2.43c2.146,4.18,4.151,4.783,7.785,2.43
+			c-0.183,4.463,1.26,5.969,5.198,5.98C423.944,769.552,424.525,771.65,427.73,773.886z"/>
+		<g>
+			<g>
+				<path fill="none" stroke="#ED2224" stroke-width="0.75" d="M431.039,666.988c-13.892,13.234-20.51,31.039-20.513,47.664
+					c-0.003,10.523,5.838,25.164-1.282,34.275"/>
+				<path fill="#ED2224" d="M405.065,754.279c1.032-3.246,1.88-7.615,1.704-10.869l3.024,4.818l5.404,1.77
+					C412,750.613,407.966,752.492,405.065,754.279z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="none" stroke="#ED2224" stroke-width="0.75" d="M428.793,661.441c-29.929-0.672-41.629,34.154-47.536,52.934
+					c-2.736,8.699-4.793,15.648-9.966,23.605c-2.706,4.162-6.185,8.256-6.246,13.027"/>
+				<path fill="#ED2224" d="M364.955,757.796c-1.144-3.211-3.113-7.201-5.222-9.686l5.323,2.006l5.375-1.863
+					C368.258,750.681,366.183,754.617,364.955,757.796z"/>
+			</g>
+		</g>
+		<path fill="none" stroke="#010101" d="M490.703,1088.527c0,3.105-4.763,5.625-10.638,5.625H34.64
+			c-5.877,0-10.638-2.52-10.638-5.625V890.306c0-3.104,4.761-5.623,10.638-5.623h445.427c5.875,0,10.638,2.521,10.638,5.623
+			L490.703,1088.527L490.703,1088.527z"/>
+		<g>
+			<g>
+				<path fill="#3A53A4" d="M434.34,651.697c-11.547-14.982-12.822-29.719-12.022-48.082c0.472-10.819,0.306-21.691-1.844-32.337
+					c0.362,1.792-0.364,3.814,0,5.625c2.86,14.178,1.135,28.308,1.184,42.615c0.051,14.229,3.928,26.442,12.684,37.803
+					C433.448,656.167,435.261,652.892,434.34,651.697L434.34,651.697z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#3A53A4" d="M434.34,651.697c-6.865-7.053-13.212-14.896-14.715-24.898c-0.934-6.208,4.313-14.772,6.636-20.264
+					c5.192-12.27,6.999-24.849,5.306-38.03c0.237,1.839-0.237,3.776,0,5.625c2.223,17.301-10.088,30.598-12.011,47.075
+					c-1.694,14.523,4.787,25.849,14.783,36.117C433.424,656.382,435.297,652.681,434.34,651.697L434.34,651.697z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#3A53A4" d="M432.951,648.923c-7.149-11.496-10.068-22.453-6.633-35.731c2.863-11.063,8.174-21.462,12.182-32.129
+					c0.619-1.656-0.612-3.997,0-5.625c-5.396,14.363-13.902,29.166-14.267,44.856c-0.291,12.572,1.916,23.316,8.718,34.253
+					C432.125,653.218,433.806,650.294,432.951,648.923L432.951,648.923z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#3A53A4" d="M431.567,650.312c-9.189-4.711-19.424-10.527-23.166-20.754c-1.708-4.668,2.585-10.298,5.144-13.832
+					c3.034-4.192,7.189-6.169,11.784-8.146c6.591-2.833,7.807-9.837,7.788-16.291c-0.023-8.586-7.871-14.043-8.474-22.685
+					c0.093,1.319-0.132,3.735-0.015,5.426c0.563,8.06,7.608,13.131,8.461,20.817c0-1.875,0-3.75,0-5.625
+					c-0.841,9.127-5.436,11.352-12.731,14.944c-7.345,3.616-12.582,12.912-12.719,20.95c-0.069,4.015-0.078,7.763,1.326,11.599
+					c3.396,9.279,14.424,15.025,22.604,19.219C430.841,655.564,432.361,650.72,431.567,650.312L431.567,650.312z"/>
+			</g>
+		</g>
+		<path fill="none" stroke="#3A53A4" stroke-width="5" d="M444.045,583.796c10.401-27.249-3.787-59.938-16.604-84.967
+			c-9.915-19.363-15.563-34.887-16.601-56.114c-1.032-21.101-2.605-43.827-8.392-64.13"/>
+		<path fill="none" stroke="#3A53A4" stroke-width="0.75" d="M428.793,586.569c-0.717-12.332-8.578-22.244-6.966-36.045
+			c1.505-12.882,6.578-25.677,8.352-38.829"/>
+		<path fill="none" stroke="#3A53A4" stroke-width="0.75" d="M426.022,508.922c-1.843,11.119-11.381,19.636-11.093,33.278
+			c0.282,13.407,6.829,21.794,6.933,36.05"/>
+		<path fill="none" stroke="#3A53A4" stroke-width="0.75" d="M432.029,574.551c-0.069-20.345,2.601-34.789,6.935-54.075"/>
+		<path fill="none" stroke="#3A53A4" stroke-width="0.75" d="M438.5,578.25c0-16.176,0-32.354,0-48.529"/>
+		<path opacity="0.12" fill="#010101" enable-background="new    " d="M394.361,499.227c0,5.073-5.463,9.188-12.199,9.188H69.06
+			c-6.736,0-12.199-4.114-12.199-9.188V346.101c0-5.073,5.463-9.188,12.199-9.188h313.102c6.736,0,12.199,4.114,12.199,9.188
+			V499.227L394.361,499.227z"/>
+		<path opacity="0.12" fill="#010101" stroke="#010101" stroke-width="10" enable-background="new    " d="M703.355,508.161
+			c0,9.252-2.213,16.753-4.941,16.753H498.294c-2.728,0-4.939-7.501-4.939-16.753V360.169c0-9.252,2.213-16.753,4.939-16.753
+			h200.118c2.729,0,4.941,7.501,4.941,16.753L703.355,508.161L703.355,508.161z"/>
+		<path fill="none" stroke="#010101" d="M885.5,1230.826c0,5.271-3.995,9.549-8.925,9.549h-373.65c-4.932,0-8.925-4.277-8.925-9.549
+			V894.232c0-5.271,3.993-9.549,8.925-9.549h373.65c4.929,0,8.924,4.277,8.924,9.549L885.5,1230.826L885.5,1230.826z"/>
+		<rect x="60.607" y="341.915" fill="none" width="58.497" height="16.101"/>
+		<text transform="matrix(1 0 0 1 60.6042 356.8257)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Type:</text>
+		<rect x="499.013" y="893.429" fill="none" width="381.487" height="335.082"/>
+		<text transform="matrix(1 0 0 1 499.012 901.9487)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Chronic</text>
+		<text transform="matrix(1 0 0 1 499.012 916.3491)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">The treatment of chronic PVT depends upon the stage of the disease and </text>
+		<text transform="matrix(1 0 0 1 499.012 930.7476)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">the patient&apos;s comorbidities.</text>
+		<text transform="matrix(1 0 0 1 499.012 945.1479)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="12">Screen for varices</text>
+		<text transform="matrix(1 0 0 1 499.012 959.5483)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Can use beta-blockers in this setting</text>
+		<text transform="matrix(1 0 0 1 499.012 973.9487)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">There is no role for anticoagulation in patients who have already developed </text>
+		<text transform="matrix(1 0 0 1 499.012 988.3491)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">cavernous transformation.</text>
+		<text transform="matrix(1 0 0 1 499.012 1002.7476)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="12">Surgery </text>
+		<text transform="matrix(1 0 0 1 543.6633 1002.7476)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">if recurrent variceal bleeding/ isolated gastric or ectopic varices:</text>
+		<text transform="matrix(1 0 0 1 499.012 1017.1479)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">1.Splenectomy curative if splenic vein thrombosis and bleeding gastric </text>
+		<text transform="matrix(1 0 0 1 499.012 1031.5483)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">varices.</text>
+		<text transform="matrix(1 0 0 1 499.012 1045.9487)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">2. Diffuse thrombosis of the portal, mesenteric, and splenic veins, a shunt </text>
+		<text transform="matrix(1 0 0 1 499.012 1060.3491)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">operation may not be possible.</text>
+		<text transform="matrix(1 0 0 1 499.012 1074.7476)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Such patients isnefit from a nonshunting operation (eg. modified Sugiura </text>
+		<text transform="matrix(1 0 0 1 499.012 1089.1479)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">procedure)</text>
+		<text transform="matrix(1 0 0 1 499.012 1103.5474)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">3. If patent esenteric vein a mesocaval shunt combined with splenectomy </text>
+		<text transform="matrix(1 0 0 1 499.012 1117.9487)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">and left gastric vein ligature can be performed.</text>
+		<text transform="matrix(1 0 0 1 499.012 1132.3491)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Some patients may have a large spontaneous splenorenal collateral, which </text>
+		<text transform="matrix(1 0 0 1 499.012 1146.7476)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">must be tied off during the procedure.</text>
+		<text transform="matrix(1 0 0 1 499.012 1161.1479)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="12">TIPS. </text>
+		<text transform="matrix(1 0 0 1 528.0051 1161.1479)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Possible in patients without cavernous transformation in whom the </text>
+		<text transform="matrix(1 0 0 1 499.012 1175.5474)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">thrombosed vein can be accessed, dilated, and stented.</text>
+		<text transform="matrix(1 0 0 1 499.012 1189.9487)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Usually not reliable</text>
+		<text transform="matrix(1 0 0 1 499.012 1204.3491)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="12">Anticoagulation- </text>
+		<text transform="matrix(1 0 0 1 591.8625 1204.3491)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Consider long term if pro-coagulant condition. Initiate </text>
+		<text transform="matrix(1 0 0 1 499.012 1218.7476)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">only variceal prophylaxis started.</text>
+		<rect x="61.106" y="362.664" fill="none" width="321.733" height="147.062"/>
+		<text transform="matrix(1 0 0 1 61.1057 371.1851)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Acute</text>
+		<text transform="matrix(1 0 0 1 61.1057 385.5835)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Recurrence is rare</text>
+		<text transform="matrix(1 0 0 1 61.1057 399.9839)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">If septic consider pyelophlebitis</text>
+		<text transform="matrix(1 0 0 1 61.1057 414.3843)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">If abdo pain consider intestinal infarction</text>
+		<text transform="matrix(1 0 0 1 61.1057 428.7847)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Chronic</text>
+		<text transform="matrix(1 0 0 1 61.1057 443.1851)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Chronic PVT diagnosed when collaterals seen</text>
+		<text transform="matrix(1 0 0 1 61.1057 457.5835)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">1. Recent abdominal pain</text>
+		<text transform="matrix(1 0 0 1 61.1057 471.9839)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">2. No evidence of PHTN</text>
+		<text transform="matrix(1 0 0 1 61.1057 486.3843)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">3. Contrast-enhanced CT or duplex-Doppler ultrasound showing </text>
+		<text transform="matrix(1 0 0 1 61.1057 500.7847)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">no portoportal collaterals at the porta hepatis.</text>
+		<rect x="43.114" y="887.88" fill="none" width="366.387" height="45.955"/>
+		<text transform="matrix(1 0 0 1 43.1116 896.3999)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Acute</text>
+		<text transform="matrix(1 0 0 1 43.1116 910.8003)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Anticoagulation therapy for 3 months; continue long term if </text>
+		<text transform="matrix(1 0 0 1 43.1116 925.1987)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">pro-coagulation condition</text>
+		<rect x="42.863" y="955.617" fill="none" width="452.638" height="75.631"/>
+		<text transform="matrix(1 0 0 1 42.8616 964.1362)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Recent (between acute and chronic)</text>
+		<text transform="matrix(1 0 0 1 42.8616 978.5386)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Chronic anticoagulation is a reasonable option in a very select subset of patients who:</text>
+		<text transform="matrix(1 0 0 1 42.8616 992.936)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Do not have underlying liver disease</text>
+		<text transform="matrix(1 0 0 1 42.8616 1007.3374)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Have an acute or subacute symptomatic presentation</text>
+		<text transform="matrix(1 0 0 1 42.8616 1021.7358)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Do not have evidence of a recanalization already underway</text>
+		<rect x="244.625" y="547.653" fill="none" width="136.875" height="89.614"/>
+		<a xlink:href="/LiverImaging.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 244.6233 562.562)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Assessment</text>
+			<text transform="matrix(1 0 0 1 244.6233 576.9614)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12"> Imaging</text>
+		</a>
+		<text transform="matrix(1 0 0 1 288.7581 576.9614)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> (contrast </text>
+		<text transform="matrix(1 0 0 1 244.6233 591.3628)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">enhanced CT or colour </text>
+		<text transform="matrix(1 0 0 1 244.6233 605.7632)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">duplex)</text>
+		<text transform="matrix(1 0 0 1 244.6233 620.1616)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">OGD (for varices)</text>
+		<text transform="matrix(1 0 0 1 244.6233 634.562)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Assess for coagulopathy</text>
+		<rect x="443.236" y="108.232" fill="none" width="239.089" height="117.688"/>
+		<text transform="matrix(1 0 0 1 443.2332 123.1421)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Liver histology</text>
+		<text transform="matrix(1 0 0 1 443.2332 151.9429)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">25 % of patients have gross morphologic </text>
+		<text transform="matrix(1 0 0 1 443.2332 166.3433)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">abnormalities (primarily irregularity with some </text>
+		<text transform="matrix(1 0 0 1 443.2332 180.7437)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">surface nodularity)</text>
+		<text transform="matrix(1 0 0 1 443.2332 195.1421)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">50 % have histologic abnormalities (portal </text>
+		<text transform="matrix(1 0 0 1 443.2332 209.5425)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">fibrosis and nonspecific inflammatory </text>
+		<text transform="matrix(1 0 0 1 443.2332 223.9429)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">infiltrates- adults &gt;children)</text>
+		<rect x="515.844" y="556.175" fill="none" width="380.01" height="162.282"/>
+		<text transform="matrix(1 0 0 1 515.844 571.0845)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Complications:</text>
+		<text transform="matrix(1 0 0 1 515.844 585.4839)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Varices</text>
+		<text transform="matrix(1 0 0 1 515.844 599.8843)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Common (85% have oesophageal varices, and 35% also have gastric)</text>
+		<text transform="matrix(1 0 0 1 515.844 614.2847)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Commonly form ectopic varices.</text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 515.844 628.6851)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Variceal bleed occurs in 60% of chronic PVT but liver failure less likely if no </text>
+			<text transform="matrix(1 0 0 1 515.844 643.0845)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Cirrhosis</text>
+		</a>
+		<text transform="matrix(1 0 0 1 515.844 657.4839)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Splenomegaly </text>
+		<text transform="matrix(1 0 0 1 592.0413 657.4839)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">50 % if chronic PV T</text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 515.844 671.8843)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Usually more than in cirrhotics</text>
+			<text transform="matrix(1 0 0 1 515.844 686.2847)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12"> Ascites</text>
+		</a>
+		<text transform="matrix(1 0 0 1 553.26 686.2847)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">/ jaundice/ deranged LFT’s usually absent</text>
+		<text transform="matrix(1 0 0 1 515.844 700.6851)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Mesenteric infarction</text>
+		<text transform="matrix(1 0 0 1 625.7161 700.6851)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> (rare- consider if abdo pain</text>
+		<text transform="matrix(1 0 0 1 515.844 715.0845)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Pyelophlebitis</text>
+		<text transform="matrix(1 0 0 1 589.3557 715.0845)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> (consider if septic)</text>
+		<rect x="497.105" y="347.17" fill="none" width="206.896" height="176.319"/>
+		<text transform="matrix(1 0 0 1 497.1047 362.0815)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Aetiology</text>
+		<text transform="matrix(1 0 0 1 497.1047 376.481)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Children:</text>
+		<text transform="matrix(1 0 0 1 497.1047 390.8813)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Omphalitis (most common)</text>
+		<text transform="matrix(1 0 0 1 497.1047 405.2817)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Congenital agenesis or malformation of </text>
+		<text transform="matrix(1 0 0 1 497.1047 419.6812)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">the portal vein.</text>
+		<text transform="matrix(1 0 0 1 497.1047 434.0815)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Adults:</text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 497.1047 448.48)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">-</text>
+			<text transform="matrix(1 0 0 1 500.7883 448.48)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12"> Cirrhosis</text>
+		</a>
+		<text transform="matrix(1 0 0 1 546.5676 448.48)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> (25%, annual incidence of </text>
+		<text transform="matrix(1 0 0 1 497.1047 462.8804)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">&lt;1%)- correlates with severity of </text>
+		<text transform="matrix(1 0 0 1 497.1047 477.2808)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">underlying liver disease</text>
+		<text transform="matrix(1 0 0 1 497.1047 491.6812)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">50% have probable hypercoagulable </text>
+		<text transform="matrix(1 0 0 1 497.1047 506.0815)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">state.</text>
+		<text transform="matrix(1 0 0 1 497.1047 520.48)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">-Coagulopathy</text>
+		<rect x="117.5" y="33" fill="none" width="661.606" height="49.034"/>
+		<text transform="matrix(1 0 0 1 117.4993 58.5601)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="36">Extrahepatic portal vein obstruction (PVT)</text>
+		<rect x="356.027" y="860.246" fill="none" width="143" height="39"/>
+		<text transform="matrix(1 0 0 1 356.0251 875.1558)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Management</text>
+	</g>
+	
+</g>
+</svg>

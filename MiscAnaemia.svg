@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<text transform="matrix(0.9998 0 0 1 256.9307 79.3701)" font-family="'MyriadPro-Regular'" font-size="6.7023">FE++                             FE++ +</text>
+<text transform="matrix(0.9998 0 0 1 256.3721 115.2524)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="6.7023">DMT-1            H+</tspan><tspan x="0" y="24.128" font-family="'MyriadPro-Regular'" font-size="6.7023">HPE</tspan></text>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="307.742" y1="77.351" x2="274.804" y2="78.087"/>
+		<path d="M271.787,78.155c1.408-0.558,3.149-1.497,4.219-2.472l-0.806,2.396l0.913,2.357C275,79.509,273.218,78.649,271.787,78.155
+			z"/>
+	</g>
+</g>
+<line fill="none" stroke="#000000" stroke-width="0.5" x1="295.461" y1="107.879" x2="295.461" y2="79.953"/>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="261.397" y1="81.07" x2="261.397" y2="93.917"/>
+		<path d="M261.397,96.934c-0.527-1.42-1.426-3.182-2.377-4.273l2.377,0.86l2.377-0.86
+			C262.823,93.752,261.924,95.514,261.397,96.934z"/>
+	</g>
+</g>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="262.043" y1="133.013" x2="261.869" y2="119.051"/>
+		<path d="M261.832,116.033c0.544,1.414,1.465,3.164,2.431,4.244l-2.388-0.83l-2.367,0.889
+			C260.445,119.232,261.323,117.46,261.832,116.033z"/>
+	</g>
+</g>
+<text transform="matrix(0.9998 0 0 1 259.1641 173.2275)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="10.0535">Causes</tspan><tspan x="0" y="8.043" font-family="'MyriadPro-Regular'" font-size="6.7023">Anything that decreases acid</tspan><tspan x="0" y="16.085" font-family="'MyriadPro-Regular'" font-size="6.7023">Atrophic <a xlink:href="/StomachGastritis.php" xlink:show="new" style="fill:orange"> Gastritis</a>/PPI/gastrectomy/<a xlink:href="/SBCoeliac.php" xlink:show="new" style="fill:orange">Coeliac</a>/<a xlink:href="/SBTropicalSprue.php" xlink:show="new" style="fill:orange">Tropical Sprue</a>/bleed</tspan><tspan x="0" y="36.193" font-family="'MyriadPro-Regular'" font-size="10.0535">Investigation</tspan><tspan x="0" y="44.235" font-family="'MyriadPro-Regular'" font-size="6.7023">Increased transferrin</tspan><tspan x="0" y="52.278" font-family="'MyriadPro-Regular'" font-size="6.7023">Decreased ferritin and <a xlink:href="/NutritionIron.php" xlink:show="new" style="fill:orange"> Iron</a></tspan><tspan x="0" y="60.321" font-family="'MyriadPro-Regular'" font-size="6.7023">OGD + colon + small bowel biopsy</tspan><tspan x="0" y="76.407" font-family="'MyriadPro-Regular'" font-size="6.7023">Treatment - supplementation + treat underlying cause</tspan></text>
+<text transform="matrix(0.9998 0 0 1 181.6895 278.2896)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">B12 deficiency <a xlink:href="/MiscAnaemia.php" xlink:show="new" style="fill:orange">Anaemia</a></tspan><tspan x="0" y="40.214" font-family="'MyriadPro-Regular'" font-size="6.7023">B12 - protein</tspan><tspan x="0" y="56.3" font-family="'MyriadPro-Regular'" font-size="6.7023">     H +</tspan><tspan x="0" y="80.428" font-family="'MyriadPro-Regular'" font-size="6.7023">B12 - R    IF</tspan><tspan x="0" y="112.599" font-family="'MyriadPro-Regular'" font-size="6.7023">B12 - IF</tspan><tspan x="0" y="136.728" font-family="'MyriadPro-Regular'" font-size="6.7023">  </tspan></text>
+<line fill="none" x1="186.715" y1="320.179" x2="186.715" y2="348.664"/>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="186.157" y1="362.068" x2="186.157" y2="383.852"/>
+		<path d="M186.157,386.869c-0.527-1.42-1.426-3.182-2.377-4.273l2.377,0.859l2.377-0.859
+			C187.583,383.688,186.684,385.449,186.157,386.869z"/>
+	</g>
+</g>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="186.715" y1="320.179" x2="186.715" y2="348.664"/>
+		<path d="M186.715,351.682c-0.527-1.42-1.426-3.182-2.377-4.273l2.377,0.859l2.377-0.859
+			C188.141,348.5,187.242,350.262,186.715,351.682z"/>
+	</g>
+</g>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="205.702" y1="360.951" x2="191.183" y2="382.734"/>
+		<path d="M189.509,385.245c0.349-1.474,0.579-3.438,0.392-4.874l1.501,2.034l2.455,0.603
+			C192.46,383.389,190.735,384.355,189.509,385.245z"/>
+	</g>
+</g>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="0.5" x1="187.664" y1="390.93" x2="157.669" y2="413.362"/>
+		<path d="M155.252,415.17c0.822-1.272,1.694-3.048,1.999-4.464l0.735,2.419l2.113,1.389
+			C158.654,414.406,156.705,414.741,155.252,415.17z"/>
+	</g>
+</g>
+<text transform="matrix(0.9998 0 0 1 274.7954 302.4863)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="10.0535">Causes</tspan><tspan x="0" y="20.107" font-family="'MyriadPro-Regular'" font-size="6.7023">Stomach</tspan><tspan x="0" y="28.15" font-family="'MyriadPro-Regular'" font-size="6.7023">Pernicious <a xlink:href="/MiscAnaemia.php" xlink:show="new" style="fill:orange">Anaemia</a></tspan><tspan x="0" y="36.193" font-family="'MyriadPro-Regular'" font-size="6.7023">Atrophic <a xlink:href="/StomachGastritis.php" xlink:show="new" style="fill:orange"> Gastritis</a></tspan><tspan x="0" y="52.279" font-family="'MyriadPro-Regular'" font-size="6.7023">Small intestine</tspan><tspan x="0" y="60.322" font-family="'MyriadPro-Regular'" font-size="6.7023">Any pathology</tspan><tspan x="0" y="80.429" font-family="'MyriadPro-BoldIt'" font-size="10.0535">Investigations</tspan><tspan x="0" y="88.472" font-family="'MyriadPro-Regular'" font-size="6.7023"> -If not vegetarian IF and parietal cell antibodies</tspan></text>
+<text transform="matrix(0.9998 0 0 1 255.2549 67.666)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14"><a xlink:href="/NutritionIron.php" xlink:show="new" style="fill:orange"> Iron</a> deficiency <a xlink:href="/MiscAnaemia.php" xlink:show="new" style="fill:orange">Anaemia</a></text>
+<rect x="627.158" y="80.512" fill="none" width="55.842" height="186.549"/>
+<text transform="matrix(0.9998 0 0 1 627.1582 94.7876)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="20.107">A </tspan><tspan x="0" y="24.128" font-family="'MyriadPro-BoldIt'" font-size="20.107">N </tspan><tspan x="0" y="48.257" font-family="'MyriadPro-BoldIt'" font-size="20.107">A </tspan><tspan x="0" y="72.385" font-family="'MyriadPro-BoldIt'" font-size="20.107">E </tspan><tspan x="0" y="96.514" font-family="'MyriadPro-BoldIt'" font-size="20.107">M </tspan><tspan x="0" y="120.642" font-family="'MyriadPro-BoldIt'" font-size="20.107">I </tspan><tspan x="0" y="144.771" font-family="'MyriadPro-BoldIt'" font-size="20.107">A</tspan></text>
+<rect x="253.58" y="132.455" fill="none" stroke="#000000" width="17.311" height="7.819"/>
+<rect x="254.138" y="107.321" fill="none" stroke="#000000" width="22.336" height="8.378"/>
+<path fill="none" stroke="#000000" d="M232.36,132.251c19.506-2.966,20.403-40.559,34.865-36.968
+	c19.106,4.744,14.029,64.993,44.43,35.61"/>
+<rect x="264.19" y="116.258" fill="none" width="14.519" height="18.431"/>
+<text transform="matrix(0.9998 0 0 1 264.1899 130.5337)" font-family="'MyriadPro-Regular'" font-size="20.107">+</text>
+<g>
+	<path fill="none" stroke="#000000" stroke-width="0.5" d="M171.215,290.6c31.649,36.482-12.994,162.003-47.082,120.344"/>
+	<path fill="none" stroke="#000000" stroke-width="0.5" d="M192.03,287.226c24.618,30.387,72.522,82.945,48.667,127.612
+		c-31.494,58.97-74.125-0.498-105.482,5.596c-14.867,2.891-32.891,36.754-42.198,48.503c7.681,10.493,19.813,21.152,30.556,25.202
+		c-1.763,8.113-4.614,22.796-8.855,29.275"/>
+	<path fill="none" stroke="#000000" stroke-width="0.5" d="M126.116,413.193c-17.218-16.804-76.556,97.483-13.788,81.051
+		c-1.268,12.39-2.082,27.801-6.531,39.293"/>
+</g>
+<text transform="matrix(0.9998 0 0 1 122.498 517.8496)" font-family="'MyriadPro-Regular'" font-size="6.7023">   B12 absorbed here</text>
+<rect x="171.08" y="450.875" fill="none" width="56.4" height="6.702"/>
+<text transform="matrix(0.9998 0 0 1 171.0801 455.6338)" font-family="'MyriadPro-Regular'" font-size="6.7023">Pancreatic enzymes</text>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" x1="173.872" y1="448.641" x2="137.575" y2="424.065"/>
+		<path d="M132.578,420.682c2.942,0.72,6.868,1.206,9.743,0.854l-4.09,2.974l-1.242,4.901
+			C136.248,426.61,134.339,423.146,132.578,420.682z"/>
+	</g>
+</g>
+<rect x="162" y="47" fill="none" stroke="#000000" width="434.445" height="211.682"/>
+<rect x="79.5" y="261.533" fill="none" stroke="#000000" width="579.5" height="285.967"/>
+<rect x="418" y="270.29" fill="none" width="221.388" height="79"/>
+<text transform="matrix(0.9998 0 0 1 418 280.2285)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Folate deficiency <a xlink:href="/MiscAnaemia.php" xlink:show="new" style="fill:orange">Anaemia</a></tspan><tspan x="0" y="8.043" font-family="'MyriadPro-BoldIt'" font-size="6.7023">Causes </tspan><tspan x="21.542" y="8.043" font-family="'MyriadPro-Regular'" font-size="6.7023">- any <a xlink:href="/Spontaneous Bacterial PeritonitisathologyNew.php" xlink:show="new" style="fill:orange">Small Bowel Pathology</a></tspan><tspan x="0" y="28.15" font-family="'MyriadPro-Regular'" font-size="10.0535">NB</tspan><tspan x="12.064" y="28.15" font-family="'MyriadPro-Regular'" font-size="6.7023">. Liver disease <a xlink:href="/MiscAnaemia.php" xlink:show="new" style="fill:orange">Anaemia</a>. - Decreased FE/decreased transferrin/increased </tspan><tspan x="0" y="36.193" font-family="'MyriadPro-Regular'" font-size="6.7023">ferritin</tspan><tspan x="0" y="44.236" font-family="'MyriadPro-Regular'" font-size="6.7023">B12 and folate increase to due passaic necrosis</tspan></text>
+<rect x="0.416" fill="none" stroke="#1A171B" stroke-width="3" width="799.584" height="600"/>
+ 
+</g></svg>
+

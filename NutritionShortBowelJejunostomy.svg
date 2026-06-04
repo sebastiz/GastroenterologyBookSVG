@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="917.154px" height="1110.006px" viewBox="0 0 917.154 1110.006"
+	 enable-background="new 0 0 917.154 1110.006" xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<g>
+	<g id="map-matrix" transform="matrix(1 0 0 1 0 0)">
+		
+			<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="338.157" y1="-304.8721" x2="509.7712" y2="-304.8721" gradientTransform="matrix(1.5 0 0 1.5 -81.8275 1129.687)">
+			<stop  offset="0" style="stop-color:#FFFFFF"/>
+			<stop  offset="1" style="stop-color:#000000"/>
+		</linearGradient>
+		
+			<rect x="425.407" y="545.283" opacity="0.25" fill="url(#SVGID_1_)" stroke="#010101" stroke-width="0.5" enable-background="new    " width="257.422" height="254.19"/>
+		<text transform="matrix(0.8438 0 0 1 440.6067 573.9189)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="10.9714">Problems</text>
+		<text transform="matrix(0.8438 0 0 1 440.6067 587.084)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.9714"> 1. Water depletion (most water absorbed in upper jejunum</text>
+		<text transform="matrix(0.8438 0 0 1 440.6067 600.25)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.9714"> 2. Sodium depletion</text>
+		<text transform="matrix(0.8438 0 0 1 440.6067 613.417)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.9714"> 3. Mg depletion (due to reduced absorption</text>
+		<text transform="matrix(0.8438 0 0 1 440.6067 626.5811)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.9714">because of chelation with unabsorbed fatty acids in the bowel</text>
+		<text transform="matrix(0.8438 0 0 1 440.6067 639.748)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.9714">lumen and to increased renal excretion (consequent on</text>
+		<text transform="matrix(0.8438 0 0 1 440.6067 652.9131)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.9714">secondary hyperaldosteronism))</text>
+		<text transform="matrix(0.8438 0 0 1 440.6067 666.0771)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.9714"> 4. Nutrient malabsorption (mainly B12 and </text>
+		<a xlink:href="/NutritionFats.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(0.8438 0 0 1 607.9265 666.0771)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="10.9714">Fats</text>
+		<text transform="matrix(0.8438 0 0 1 623.1746 666.0771)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.9714"> -when over</text>
+		<text transform="matrix(0.8438 0 0 1 440.6067 679.2441)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.9714"> 60–100 cm of terminal ileum have been resected)</text>
+		<text transform="matrix(0.8438 0 0 1 440.6067 692.4102)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.9714"> 5. Gallstones</text>
+		<text transform="matrix(0.8438 0 0 1 440.6067 705.5752)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.9714"> 6. Large stomal losses</text>
+		<text transform="matrix(0.8438 0 0 1 440.6067 718.7422)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.9714"> 7. Fast small bowel transit as colonic brakes </text>
+		<text transform="matrix(0.8438 0 0 1 440.6067 731.9082)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.9714">(peptide YY and GLP2 high) not working</text>
+		<text transform="matrix(0.8438 0 0 1 440.6067 758.2393)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.9714"> </text>
+		<text transform="matrix(0.8438 0 0 1 442.5696 758.2393)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="10.9714">TPN problems</text>
+		<text transform="matrix(0.8438 0 0 1 440.6067 771.4043)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.9714"> Increased ALP increased ALT, never bilirubin</text>
+		<text transform="matrix(0.8438 0 0 1 440.6067 784.5713)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.9714"> Long term TPN - liver failure (more than 6 months)</text>
+		<text transform="matrix(0.8438 0 0 1 303.9114 343.6738)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">High volume output treatment</text>
+		<text transform="matrix(0.8438 0 0 1 303.9114 358.0742)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.9714"> </text>
+		<text transform="matrix(0.8438 0 0 1 305.8743 358.0742)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Decrease hypotonic or intake to 500ml/24hr</text>
+		<text transform="matrix(0.8438 0 0 1 303.9114 372.4736)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> OHS (more than 90mmNA[1] in it)</text>
+		<text transform="matrix(0.8438 0 0 1 303.9114 386.874)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> Anti-diarrhoeals (Loperamide)</text>
+		<text transform="matrix(0.8438 0 0 1 303.9114 401.2744)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> Anti-secretory (PPI/ H2 antag/Octreotide)</text>
+		<text transform="matrix(0.8438 0 0 1 303.9114 415.6738)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> Oral magnesium</text>
+		<text transform="matrix(0.8438 0 0 1 303.9114 430.0742)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> Nutrition (if less than 75cm need parenteral treatment)</text>
+		<text transform="matrix(0.8438 0 0 1 333.6731 105.1455)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="36">Jejunostomy</text>
+		<g>
+			
+				<image overflow="visible" enable-background="new    " width="361" height="200" xlink:href="3426D571.jpeg"  transform="matrix(0.4998 0 0 -0.5016 710.2732 668.8721)">
+			</image>
+		</g>
+		<line fill="none" stroke="#010101" x1="414.827" y1="611.75" x2="245.827" y2="565.25"/>
+		<rect x="306.452" y="437.75" fill="none" width="291" height="85.125"/>
+		<text transform="matrix(1 0 0 1 306.4524 446.2686)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Low serum [potassium level] usually secondary hyperal</text>
+		<text transform="matrix(1 0 0 1 580.7634 446.2686)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">-</text>
+		<text transform="matrix(1 0 0 1 306.4524 460.6689)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">dosteronism due to Na depletion</text>
+		<text transform="matrix(1 0 0 1 306.4524 475.0693)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">or hypomagnesaemia (inc. renal potassium excretion as </text>
+		<text transform="matrix(1 0 0 1 306.4524 489.4697)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">interferes with K transport)- resistant to K treatment but </text>
+		<text transform="matrix(1 0 0 1 306.4524 503.8682)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">responds to Mg replacement.</text>
+		<text transform="matrix(1 0 0 1 306.4524 518.2686)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Hypokalaemia hardly ever needs K supplements</text>
+		<line fill="none" stroke="#010101" x1="419.827" y1="553.25" x2="383.827" y2="522.751"/>
+		<g>
+			<g>
+				<path d="M386.349,129.569c-4.575,24.045,4.224,47.444,5.604,71.334c0.673,11.685-1.939,23.531-7.527,33.818
+					c-4.797,8.833-12.952,12.414-22.612,12.966c-14.625,0.834-28.382-0.754-42.137,5.538c-17.562,8.034-26.949,27.833-33.688,44.763
+					c-0.077,0.195,0.094,0.363,0.268,0.411c5.516,1.501,16.24,4.32,14.342,12.125c-1.781,7.307-13.442,11.208-19.472,13.317
+					c-1.937,0.677-0.131,1.341,1.072,0.919c7.598-2.658,17.981-6.55,21.276-14.676c1.104-2.723-0.383-5.307-2.206-7.229
+					c-1.57-1.653-3.876-2.611-5.912-3.542c-4.769-2.178-6.339-2.292-4.072-7.657c6.049-14.342,14.404-28.727,28.155-36.839
+					c10.666-6.291,23.763-5.682,35.67-5.629c6.864,0.03,14.409-0.207,20.635-3.481c8.853-4.659,13.196-13.299,16.206-22.493
+					c10.115-30.915-8.706-62.639-2.725-94.084C389.398,128.225,386.509,128.73,386.349,129.569L386.349,129.569z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path d="M396.722,129.161c1.276,15.199,4.105,30.132,7.496,44.988c0.117,0.513,1.309,0.222,1.595,0.155
+					c24.189-5.744,47.969,2.085,56.75,26.695c7.02,19.672,1.884,43.173-11.561,58.864c-19.056,22.241-51.686,20.675-76.354,9.971
+					c-7.769-3.371-15.896-8.004-24.603-8.021c-8.831-0.017-16.163,4.305-22.611,10.024c-8.436,7.483-15.996,17.319-20.457,27.69
+					c-1.998,4.646-3.372,9.528-5.416,14.157c-3.436,7.776-9.725,12.595-17.294,16.108c0.771-0.039,1.536-0.078,2.306-0.117
+					c-0.769-1.623-1.787-5.619-4.22-5.473c-0.633,0.037-1.724,0.248-2.041,0.894c-0.704,1.435-0.194,3.993,0.479,5.356
+					c0.402,0.814,3.195-0.174,2.897-0.777c-0.624-1.261-1.13-3.77-0.507-5.04c-0.68,0.298-1.361,0.595-2.04,0.894
+					c0.424-0.025,2.486,4.824,2.533,4.923c0.327,0.69,1.856,0.091,2.306-0.117c6.467-3,11.919-6.699,15.997-12.642
+					c3.807-5.547,5.397-12.451,7.871-18.628c5.34-13.328,19.014-31.307,33.605-35.361c9.735-2.706,20.253,3.564,28.839,7.344
+					c10.67,4.698,21.55,7.668,33.257,7.89c21.828,0.413,42.38-8.5,54.029-27.342c10.268-16.609,11.959-38.949,3.708-56.685
+					c-10.559-22.692-35.474-26.987-57.765-21.695c0.531,0.051,1.063,0.102,1.596,0.155c-3.393-14.856-6.221-29.789-7.497-44.988
+					C399.563,127.702,396.645,128.264,396.722,129.161L396.722,129.161z"/>
+			</g>
+		</g>
+		<rect x="33.827" y="516.751" fill="none" width="246" height="124.5"/>
+		<text transform="matrix(1 0 0 1 33.8274 531.6592)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Prevention/ Treatment of </text>
+		<text transform="matrix(1 0 0 1 33.8274 556.8594)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Hypomagnesaemia</text>
+		<text transform="matrix(1 0 0 1 33.8274 571.2607)" font-family="'MyriadPro-Regular'" font-size="12">1. Correct H20 and Na depletion</text>
+		<text transform="matrix(1 0 0 1 33.8274 585.6592)" font-family="'MyriadPro-Regular'" font-size="12">2. Oral Mg</text>
+		<text transform="matrix(1 0 0 1 33.8274 600.0596)" font-family="'MyriadPro-Regular'" font-size="12">3. Reduce / avoid excess dietary lipid</text>
+		<text transform="matrix(1 0 0 1 33.8274 614.46)" font-family="'MyriadPro-Regular'" font-size="12">4. Oral 1 alpha cholecalciferol</text>
+		<text transform="matrix(1 0 0 1 33.8274 628.8594)" font-family="'MyriadPro-Regular'" font-size="12">5. iv Mg</text>
+		<rect x="317.786" y="843.998" fill="none" width="269.545" height="227.258"/>
+		<text transform="matrix(1 0 0 1 317.7864 858.9072)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Summary of Management</text>
+		<text transform="matrix(1 0 0 1 317.7864 873.3076)" font-family="'MyriadPro-Regular'" font-size="12">1. Exclude causes other than short bowel eg infection</text>
+		<text transform="matrix(1 0 0 1 317.7864 887.7061)" font-family="'MyriadPro-Regular'" font-size="12">2. Correct dehydration with iv saline and 24 hrs nil by </text>
+		<text transform="matrix(1 0 0 1 317.7864 902.1084)" font-family="'MyriadPro-Regular'" font-size="12">mouth</text>
+		<text transform="matrix(1 0 0 1 317.7864 916.5068)" font-family="'MyriadPro-Regular'" font-size="12">3.Reduce oral hypotonic fluids to 500ml/day</text>
+		<text transform="matrix(1 0 0 1 317.7864 930.9072)" font-family="'MyriadPro-Regular'" font-size="12">4.Give glucose/ saline solution to sip ([na] &gt;90mmol/l</text>
+		<text transform="matrix(1 0 0 1 317.7864 945.3076)" font-family="'MyriadPro-Regular'" font-size="12">5.Add sodium chloride to liquid feeds to make [Na] </text>
+		<text transform="matrix(1 0 0 1 317.7864 959.7061)" font-family="'MyriadPro-Regular'" font-size="12">near to 100mmol while keeping osmolality near </text>
+		<text transform="matrix(1 0 0 1 317.7864 974.1084)" font-family="'MyriadPro-Regular'" font-size="12">300mosmol/kg</text>
+		<text transform="matrix(1 0 0 1 317.7864 988.5068)" font-family="'MyriadPro-Regular'" font-size="12">6.Give drugs to reduce motility before food</text>
+		<text transform="matrix(1 0 0 1 317.7864 1002.9072)" font-family="'MyriadPro-Regular'" font-size="12">7.If net secretory output, give drgs to reduce gastric </text>
+		<text transform="matrix(1 0 0 1 317.7864 1017.3076)" font-family="'MyriadPro-Regular'" font-size="12">acid secretion or octreotde</text>
+		<text transform="matrix(1 0 0 1 317.7864 1031.7061)" font-family="'MyriadPro-Regular'" font-size="12">8.Seperate solids from liquids (no drink for 30 mins </text>
+		<text transform="matrix(1 0 0 1 317.7864 1046.1084)" font-family="'MyriadPro-Regular'" font-size="12">before or after food)</text>
+		<text transform="matrix(1 0 0 1 317.7864 1060.5059)" font-family="'MyriadPro-Regular'" font-size="12">9.Correct hypomagnesaemia</text>
+	</g>
+	
+</g>
+</svg>

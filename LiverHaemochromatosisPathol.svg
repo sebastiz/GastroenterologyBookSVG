@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1295.508px" height="931.075px" viewBox="0 0 1295.508 931.075"
+	 enable-background="new 0 0 1295.508 931.075" xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<g>
+	<g id="map-matrix" transform="matrix(1 0 0 1 0 0)">
+		<g>
+			<g>
+				<path fill="#010101" d="M224.684,420.138c-22.755,29.081-26.677,65.017-23.334,100.679c2.063,21.971,7.589,43.533,13.478,64.742
+					c6.664,24.006,16.428,48.779,15.754,74.055c-0.061,2.262,0.066,5.463,0.021,7.23c0.44-16.654-0.719-32.914-4.581-49.188
+					c-4.993-21.031-12.098-41.549-17.219-62.566c-5.6-22.982-10.044-47.051-7.396-70.732c2.325-20.805,10.4-40.262,23.277-56.72
+					C225.918,426.06,223.494,421.659,224.684,420.138L224.684,420.138z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#010101" d="M167.784,435.099c12.946,19.325,30.043,35.437,42.589,55.054c6.071,9.492,10.345,19.869,12.461,30.936
+					c2.36,12.332-0.269,24.656-3.591,36.553c-6.251,22.385-17.189,43.1-21.521,66.061c-2.874,15.246-2.817,31.453-1.493,46.885
+					c-0.213-2.475,0.213-5.016,0-7.5c-2.225-25.902,5.312-49.258,14.39-73.096c7.153-18.785,13.294-37.457,13.414-57.738
+					c0.105-18.092-4.18-34.082-13.659-49.594c-12.126-19.847-29.659-35.755-42.589-55.057
+					C168.921,429.297,166.611,433.349,167.784,435.099L167.784,435.099z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#010101" d="M226.903,529.071c30.749,0.75,61.497,1.5,92.245,2.25c-0.004,0,0.119-7.496,0-7.5
+					c-30.748-0.75-61.496-1.5-92.245-2.25C226.908,521.571,226.786,529.069,226.903,529.071L226.903,529.071z"/>
+			</g>
+		</g>
+		<line fill="none" stroke="#010101" x1="509.12" y1="546.825" x2="578.11" y2="484.844"/>
+		<line fill="none" stroke="#010101" x1="509.588" y1="548.426" x2="559.502" y2="591.301"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" x1="875.934" y1="600.151" x2="988.424" y2="600.151"/>
+				<path fill="#010101" d="M997.475,600.151c-4.26,1.58-9.543,4.277-12.82,7.131l2.578-7.131l-2.578-7.135
+					C987.932,595.874,993.215,598.569,997.475,600.151z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="none" stroke="#010101" d="M272.634,540.491c0.843,24.938,17.66,44.521,6,70.5"/>
+				<path fill="#010101" d="M274.924,619.25c0.305-4.535,0.009-10.463-1.256-14.619l5.449,5.275l7.563,0.564
+					C282.736,612.293,278.11,616.01,274.924,619.25z"/>
+				<path fill="#010101" d="M272.326,531.442c1.726,4.203,4.6,9.395,7.563,12.572l-7.217-2.338l-7.04,2.818
+					C268.373,541.127,270.892,535.754,272.326,531.442z"/>
+			</g>
+		</g>
+		<rect x="42.524" y="28.104" fill="none" width="642.604" height="339.998"/>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 42.5237 38.7515)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15">Transfusional </text>
+			<text transform="matrix(1 0 0 1 133.5427 38.7515)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="15">Iron</text>
+		</a>
+		<text transform="matrix(1 0 0 1 160.0325 38.7515)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15"> overload</text>
+		<text transform="matrix(1 0 0 1 42.5237 56.7515)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">If transfusional </text>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 137.7122 56.7515)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15">Iron</text>
+		<text transform="matrix(1 0 0 1 162.7634 56.7515)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15"> overload in patient who no longer needs transfusion, can do phlebotomy</text>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 42.5237 74.7515)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">if still need transfusion, </text>
+			<text transform="matrix(1 0 0 1 189.4915 74.7515)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15">Iron</text>
+		</a>
+		<text transform="matrix(1 0 0 1 214.5427 74.7515)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15"> chelation.</text>
+		<text transform="matrix(1 0 0 1 42.5237 92.7515)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15">Neonatal or perinatal </text>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 184.7507 92.7515)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="15">Iron</text>
+		<text transform="matrix(1 0 0 1 211.2405 92.7515)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15"> overload—</text>
+		<text transform="matrix(1 0 0 1 42.5237 110.7515)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">=Neonatal hepatic siderosis of unknown cause</text>
+		<text transform="matrix(1 0 0 1 42.5237 128.7515)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15">Insulin resistance —</text>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 42.5237 146.7515)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">Insulin may have a role in hepatic </text>
+			<text transform="matrix(1 0 0 1 252.9705 146.7515)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15">Iron</text>
+		</a>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 278.0203 146.7515)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15"> overload by stimulating cellular </text>
+			<text transform="matrix(1 0 0 1 480.802 146.7515)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15">Iron</text>
+		</a>
+		<text transform="matrix(1 0 0 1 505.8518 146.7515)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15"> uptake through increased </text>
+		<text transform="matrix(1 0 0 1 42.5237 164.7515)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">transferrin receptor externalization.</text>
+		<a xlink:href="/MiscAnaemia.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 42.5237 182.7515)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="15">Anaemia</text>
+		<text transform="matrix(1 0 0 1 100.9177 182.7515)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15"> due to ineffective erythropoiesis—</text>
+		<text transform="matrix(1 0 0 1 42.5237 200.7515)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15">H</text>
+		<text transform="matrix(1 0 0 1 52.5149 200.7515)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">yperplastic erythroid marrows absorbs increased amounts of Fe leading to Fe overload.</text>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 42.5237 218.7515)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15"> Iron</text>
+		<text transform="matrix(1 0 0 1 70.7532 218.7515)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15"> absorption much higher with ineffective erythropoiesis-probably due to decreased hepcidin </text>
+		<text transform="matrix(1 0 0 1 42.5237 236.7515)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">production- the reasons for this are unclear</text>
+		<text transform="matrix(1 0 0 1 42.5237 254.7515)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15">Diagnosis —</text>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 42.5237 272.7524)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">Transferrin sats not useful as the rapid cycling of </text>
+			<text transform="matrix(1 0 0 1 344.6936 272.7524)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15">Iron</text>
+		</a>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 369.7434 272.7524)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15"> may lead to sats&gt; 60% even if normal </text>
+			<text transform="matrix(1 0 0 1 608.2395 272.7524)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15">Iron</text>
+		</a>
+		<text transform="matrix(1 0 0 1 633.2893 272.7524)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15"> levels</text>
+		<text transform="matrix(1 0 0 1 42.5237 290.7524)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">Ferritin much more useful</text>
+		<text transform="matrix(1 0 0 1 42.5237 308.7524)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15">Therapy —</text>
+		<text transform="matrix(1 0 0 1 42.5237 326.7524)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">If organ involvement, and Hb 10-12 g/dL phlebotomy + recombinant erythropoietin to force </text>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 618.9944 326.7524)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15">Iron</text>
+		<text transform="matrix(1 0 0 1 644.0432 326.7524)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15"> </text>
+		<text transform="matrix(1 0 0 1 42.5237 344.7515)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">mobilization</text>
+		<text transform="matrix(1 0 0 1 42.5237 362.7515)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">May need </text>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 107.0232 362.7515)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15">Iron</text>
+		<text transform="matrix(1 0 0 1 132.0725 362.7515)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15"> chelation if refractory</text>
+		<rect x="652.266" y="813.407" fill="none" width="329.844" height="91.721"/>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 652.262 826.1841)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="18">Iron</text>
+		<text transform="matrix(1 0 0 1 684.0491 826.1841)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18"> status in HH heterozygotes</text>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 652.262 847.7837)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Much less risk of </text>
+			<text transform="matrix(1 0 0 1 778.4221 847.7837)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Iron</text>
+		</a>
+		<text transform="matrix(1 0 0 1 808.4827 847.7837)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> overload.</text>
+		<text transform="matrix(1 0 0 1 652.262 869.3853)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Liver disease due to HH alone is rare in </text>
+		<text transform="matrix(1 0 0 1 652.262 890.9829)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">heterozygotes</text>
+		<rect x="652.266" y="411.746" fill="none" width="332.547" height="89.94"/>
+		<text transform="matrix(1 0 0 1 652.262 424.5239)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">83% of HH homozygous for cysteine-to-</text>
+		<text transform="matrix(1 0 0 1 652.262 446.1255)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">tyrosine substitution at amino acid 282- </text>
+		<text transform="matrix(1 0 0 1 652.262 467.7251)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">(C282Y)</text>
+		<rect x="287.634" y="571.997" fill="none" width="67.5" height="19.457"/>
+		<text transform="matrix(1 0 0 1 287.6311 584.7739)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Linked</text>
+		<rect x="233.634" y="619.997" fill="none" width="54" height="18.486"/>
+		<text transform="matrix(1 0 0 1 233.6311 632.7739)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">HLA-3</text>
+		<rect x="693.762" y="27.161" fill="none" width="482.725" height="294.453"/>
+		<text transform="matrix(1 0 0 1 693.76 37.8091)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15">Porphyria cutanea tarda</text>
+		<text transform="matrix(1 0 0 1 693.76 55.8091)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">Liver siderosis causes decrease in activity of uroporphyrinogen decarboxylase </text>
+		<text transform="matrix(1 0 0 1 693.76 73.8091)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">(UROD) in the liver-</text>
+		<text transform="matrix(1 0 0 1 693.76 91.8091)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">Cause unknown- may be HCV decompartmentalizing </text>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 1027.9709 91.8091)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15">Iron</text>
+		<text transform="matrix(1 0 0 1 1053.0198 91.8091)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15"> from within the </text>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 693.76 109.8091)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">hepatocyte, leading to the release of &quot;free&quot; </text>
+			<text transform="matrix(1 0 0 1 962.1956 109.8091)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15">Iron</text>
+		</a>
+		<text transform="matrix(1 0 0 1 693.76 127.8091)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">Sporadic PCT is associated with HCV in 70%</text>
+		<text transform="matrix(1 0 0 1 693.76 145.8091)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">There is also an association with HFE mutations</text>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 693.76 163.8091)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15">Liver </text>
+			<text transform="matrix(1 0 0 1 728.3938 163.8091)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="15">Iron</text>
+		</a>
+		<text transform="matrix(1 0 0 1 754.8831 163.8091)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15"> overload with normal transferrin sats—</text>
+		<text transform="matrix(1 0 0 1 693.76 181.8091)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">This has been described in patients with insulin resistance.</text>
+		<a xlink:href="/LiverAlcoholism.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 693.76 199.8091)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">Also in </text>
+			<text transform="matrix(1 0 0 1 738.8049 199.8091)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15">Alcoholism</text>
+		</a>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 693.76 217.8091)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">And in hereditary </text>
+			<text transform="matrix(1 0 0 1 805.6741 217.8091)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15">Iron</text>
+		</a>
+		<text transform="matrix(1 0 0 1 830.7229 217.8091)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15"> overload due to a ferroportin mutation and hereditary </text>
+		<text transform="matrix(1 0 0 1 693.76 235.8091)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">hyperferritinemia/cataract syndrome, although this condition is not associ</text>
+		<text transform="matrix(1 0 0 1 1155.1506 235.8091)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">-</text>
+		<text transform="matrix(1 0 0 1 693.76 253.8091)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">ated with </text>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 755.9788 253.8091)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15">Iron</text>
+		<text transform="matrix(1 0 0 1 781.0295 253.8091)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15"> overload.</text>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 693.76 271.8091)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15">African </text>
+			<text transform="matrix(1 0 0 1 743.3635 271.8091)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="15">Iron</text>
+		</a>
+		<text transform="matrix(1 0 0 1 769.8538 271.8091)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15"> overload—</text>
+		<text transform="matrix(1 0 0 1 693.76 289.8091)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">Possibly related to a polymorphism involving the ferroportin 1 gene and not </text>
+		<text transform="matrix(1 0 0 1 693.76 307.8091)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">beer being produced in big steel drums</text>
+		<rect x="328.251" y="513.829" fill="none" width="166.492" height="33.684"/>
+		<text transform="matrix(1 0 0 1 328.2522 536.1919)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="31.5">HFE Protein</text>
+		<rect x="1004.801" y="528.641" fill="none" width="270.707" height="152.775"/>
+		<text transform="matrix(1 0 0 1 1004.7991 543.5493)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">HH genotype and clinical </text>
+		<text transform="matrix(1 0 0 1 1004.7991 568.7505)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">disease:</text>
+		<text transform="matrix(1 0 0 1 1004.7991 590.3472)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">C282Y homozygotes have 72-99 % </text>
+		<text transform="matrix(1 0 0 1 1004.7991 611.9497)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">are phenotypically normal at time </text>
+		<text transform="matrix(1 0 0 1 1004.7991 633.5493)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">of diagnosis</text>
+		<text transform="matrix(1 0 0 1 1004.7991 655.1489)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Penetrance &lt;1 %.</text>
+		<rect x="524.75" y="613.452" fill="none" width="108.016" height="32.596"/>
+		<text transform="matrix(1 0 0 1 524.7502 635.8169)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="31.5">H63D</text>
+		<rect x="652.266" y="704.37" fill="none" width="308.057" height="121.186"/>
+		<text transform="matrix(1 0 0 1 652.262 717.147)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">C282Y/H63D compound heterozygotes </text>
+		<text transform="matrix(1 0 0 1 652.262 738.7476)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Penetrance &lt;1.5 %.</text>
+		<text transform="matrix(1 0 0 1 652.262 760.3501)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">60 % have intermediate Fe loading; 35 % </text>
+		<text transform="matrix(1 0 0 1 652.262 781.9497)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">normal Fe. </text>
+		<text transform="matrix(1 0 0 1 652.262 803.5493)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Liver disease due to HH alone unlikely</text>
+		<rect x="652.266" y="485.514" fill="none" width="329.338" height="217.947"/>
+		<text transform="matrix(1 0 0 1 652.262 498.2915)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Defects in HFE other than homozygosity </text>
+		<text transform="matrix(1 0 0 1 652.262 519.8911)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">for C282Y —</text>
+		<text transform="matrix(1 0 0 1 652.262 541.4946)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">37 % either H63D/H63D , or C282Y/H63D </text>
+		<text transform="matrix(1 0 0 1 652.262 563.0923)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">mutation, or compound heterozygotes.</text>
+		<text transform="matrix(1 0 0 1 652.262 584.6929)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">5 % compound heteozygotes (C282Y/wt </text>
+		<text transform="matrix(1 0 0 1 652.262 606.2915)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">and H63D/wt)</text>
+		<text transform="matrix(1 0 0 1 652.262 627.8911)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">1 % H63D/H63D.</text>
+		<text transform="matrix(1 0 0 1 652.262 649.4946)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">7 % heterozygotes for C282Y or H63D</text>
+		<text transform="matrix(1 0 0 1 652.262 671.0923)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">6 % with HH phenotype have no identif-</text>
+		<text transform="matrix(1 0 0 1 652.262 692.6929)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">able mutations</text>
+		<rect x="298.162" y="623.834" fill="none" width="189.835" height="110.557"/>
+		<text transform="matrix(1 0 0 1 298.1624 634.4829)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15">The HFE Gene:</text>
+		<text transform="matrix(1 0 0 1 298.1624 652.4829)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15">Prevalence</text>
+		<text transform="matrix(1 0 0 1 298.1624 670.4829)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">White 0.44 %;Native American </text>
+		<text transform="matrix(1 0 0 1 298.1624 688.4829)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">0.11 %; Hispanic 0.027 %; </text>
+		<text transform="matrix(1 0 0 1 298.1624 706.4829)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">Black 0.014 %; Pacific Islander </text>
+		<text transform="matrix(1 0 0 1 298.1624 724.4829)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15">0.012 %; Asian 0.00004 %</text>
+		<rect x="524.75" y="443.197" fill="none" width="92.021" height="32.833"/>
+		<text transform="matrix(1 0 0 1 524.7502 465.5601)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="31.5">C282Y</text>
+		<rect x="653.678" y="388.582" fill="none" width="101.447" height="19.907"/>
+		<text transform="matrix(1 0 0 1 653.676 403.4897)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Mutations</text>
+		<rect x="249.131" y="490.172" fill="none" width="60.635" height="13.564"/>
+		<text transform="matrix(1 0 0 1 249.1311 499.4419)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="13.0601">HFE Gene</text>
+		<rect x="109.911" y="378.279" fill="none" width="204.738" height="19.456"/>
+		<text transform="matrix(1 0 0 1 109.9104 391.0571)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Chromosome 6</text>
+		<rect x="20" y="788.709" fill="none" width="397.126" height="122.115"/>
+		<a xlink:href="/NutritionIron.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 20.0007 814.2661)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="36">Iron</text>
+		<text transform="matrix(1 0 0 1 83.575 814.2661)" font-family="'MyriadPro-BoldIt'" font-size="36"> overload syndromes </text>
+		<text transform="matrix(1 0 0 1 20.0007 857.4673)" font-family="'MyriadPro-BoldIt'" font-size="36">other than hereditary </text>
+		<text transform="matrix(1 0 0 1 20.0007 900.6685)" font-family="'MyriadPro-BoldIt'" font-size="36">hemochromatosis</text>
+		<rect x="291.123" y="617.239" fill="none" stroke="#000000" width="203.621" height="112.652"/>
+		<rect x="644.09" y="374.254" fill="none" stroke="#000000" width="325.033" height="526"/>
+		<rect x="32.123" y="20.25" fill="none" stroke="#000000" width="1201.998" height="347.852"/>
+	</g>
+	
+</g>
+</svg>

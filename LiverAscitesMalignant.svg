@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="935.17px" height="1314.907px" viewBox="0 0 935.17 1314.907" enable-background="new 0 0 935.17 1314.907"
+	 xml:space="preserve">
+<script  type="text/ecmascript">
+	<![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    
+		
+		
+		
+		]]>
+</script>
+<a id="map-matrix" xlink:href="/LiverAscites.php"  transform="matrix(1 0 0 1 0 0)" xlink:show="new">
+	<g>
+		<polyline fill="none" points="328.372,978.675 328.372,898.306 908.97,898.306 908.97,1284.279 328.372,1284.279 328.372,978.675 
+					"/>
+		<text transform="matrix(1 0 0 1 328.3704 913.2134)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Management </text>
+		<text transform="matrix(1 0 0 1 328.3704 934.813)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">General approach —</text>
+		<text transform="matrix(1 0 0 1 328.3704 956.4136)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Usually need repeated paracentesis</text>
+		<text transform="matrix(1 0 0 1 328.3704 978.0112)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Dont need albumin</text>
+		<text transform="matrix(1 0 0 1 328.3704 999.6147)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Peritoneal ports and catheters can also be placed to facilitate repeated </text>
+		<text transform="matrix(1 0 0 1 328.3704 1021.2134)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">paracentesis</text>
+		<a xlink:href="/LiverVascularProbsPortalHypertension.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 328.3704 1042.814)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Diuretics only work if </text>
+			<text transform="matrix(1 0 0 1 489.2532 1042.814)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Portal Hypertension</text>
+		</a>
+		<text transform="matrix(1 0 0 1 328.3704 1086.0132)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Tumor-targeted treatment —</text>
+		<text transform="matrix(1 0 0 1 328.3704 1107.6147)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Depending in part upon the tumor type, specific tumor-targeted treatments </text>
+		<a xlink:href="/PancPancreaticCancer.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 328.3704 1129.2124)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">may be appropriate.</text>
+			<text transform="matrix(1 0 0 1 328.3704 1150.814)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Pancreatic Cancer</text>
+		</a>
+		<text transform="matrix(1 0 0 1 461.427 1150.814)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> -systemic administration of gemcitabine may be of benefit, </text>
+		<text transform="matrix(1 0 0 1 328.3704 1172.4136)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">and the success of such treatment appears to correlate with ascitic fluid VEGF </text>
+		<text transform="matrix(1 0 0 1 328.3704 1194.0132)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">levels . </text>
+		<text transform="matrix(1 0 0 1 328.3704 1215.6147)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">CML </text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 365.5945 1215.6147)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Ascites</text>
+		<text transform="matrix(1 0 0 1 417.9016 1215.6147)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">- Intraperitoneal administration of imatinib mesylate</text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 328.3704 1237.2124)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Lymphoma </text>
+			<text transform="matrix(1 0 0 1 417.4871 1237.2124)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Ascites</text>
+		</a>
+		<text transform="matrix(1 0 0 1 469.7961 1237.2124)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">- Rituximab</text>
+		<text transform="matrix(1 0 0 1 328.3704 1258.814)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Peritoneal mesothelioma - aggressive cytoreductive therapy combined with </text>
+		<text transform="matrix(1 0 0 1 328.3704 1280.4126)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">intraperitoneal hyperthermic chemotherapy</text>
+		<rect x="20.453" y="898.306" fill="none" width="307.919" height="397.221"/>
+		<text transform="matrix(1 0 0 1 20.4529 913.2134)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Aetiology and Pathogenesis</text>
+		<text transform="matrix(1 0 0 1 20.4529 956.4136)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Ovaries, bladder, peritoneal mesothe</text>
+		<text transform="matrix(1 0 0 1 302.3621 956.4136)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 20.4529 978.0112)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">lioma: peritoneal carcinomatosis. with </text>
+		<text transform="matrix(1 0 0 1 20.4529 999.6147)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">blockage of the draining lymphatic </text>
+		<text transform="matrix(1 0 0 1 20.4529 1021.2134)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">channels.</text>
+		<text transform="matrix(1 0 0 1 20.4529 1042.814)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Colonic, gastric, breast, pancreatic, and </text>
+		<text transform="matrix(1 0 0 1 20.4529 1064.4136)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">lung cancers: peritoneal carcinomatosis </text>
+		<text transform="matrix(1 0 0 1 20.4529 1086.0132)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">and/or massive liver metastases</text>
+		<text transform="matrix(1 0 0 1 20.4529 1107.6147)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Most lymphomas tend to cause lymph </text>
+		<text transform="matrix(1 0 0 1 20.4529 1129.2144)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">node obstruction and the accumulation </text>
+		<text transform="matrix(1 0 0 1 20.4529 1150.814)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">of chylous </text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 100.6951 1150.814)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Ascites</text>
+		<text transform="matrix(1 0 0 1 153.0037 1150.814)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">. </text>
+		<text transform="matrix(1 0 0 1 20.4529 1172.4136)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-The malignant cells of primary effusion </text>
+		<text transform="matrix(1 0 0 1 20.4529 1194.0132)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">lymphoma involve the serosal surface </text>
+		<text transform="matrix(1 0 0 1 20.4529 1215.6147)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">leading to symptomatic serous effusions </text>
+		<text transform="matrix(1 0 0 1 20.4529 1237.2144)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">containing high-grade, malignant </text>
+		<text transform="matrix(1 0 0 1 20.4529 1258.814)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">lymphocytes, but with no detectable </text>
+		<text transform="matrix(1 0 0 1 20.4529 1280.4126)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">mass lesion.</text>
+		<rect x="229.473" y="25.193" fill="none" width="423" height="54"/>
+		<text transform="matrix(1 0 0 1 229.4705 50.7505)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="36">Malignant </text>
+		<text transform="matrix(1 0 0 1 397.949 50.7505)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="36">Ascites</text>
+		<rect x="21.048" y="454.693" fill="none" width="161.003" height="35.001"/>
+		<text transform="matrix(1 0 0 1 21.0486 469.6001)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Appearance</text>
+		<rect x="21.872" y="64.193" fill="none" width="887.1" height="391.003"/>
+		<text transform="matrix(1 0 0 1 21.8704 79.1011)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Ascitic fluid tests</text>
+		<text transform="matrix(1 0 0 1 21.8704 100.6987)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Cell count and differential —</text>
+		<text transform="matrix(1 0 0 1 21.8704 122.3022)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">The total WBC count is &gt;500 cells/mm3 in approximately 75 % of patients with peritoneal carcinomatosis, 80 % of </text>
+		<text transform="matrix(1 0 0 1 21.8704 143.9009)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">those with peritoneal carcinomatosis plus massive liver metastases, and two-thirds of those with </text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 743.9661 143.9009)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Cirrhosis</text>
+		<text transform="matrix(1 0 0 1 808.8196 143.9009)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> and HCC.- </text>
+		<text transform="matrix(1 0 0 1 21.8704 165.5034)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">predominantely lymphocytic but can still have an absolute neutrophil counts &gt;250 cells/mm3</text>
+		<text transform="matrix(1 0 0 1 21.8704 187.1011)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Serum-to-</text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 99.9529 187.1011)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="18"> Ascites</text>
+		<text transform="matrix(1 0 0 1 157.2102 187.1011)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18"> albumin gradient —</text>
+		<a xlink:href="/LiverVascularProbsPortalHypertension.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 21.8704 208.6987)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Gradient &gt;1.1 g/dL (11 g/L) = </text>
+			<text transform="matrix(1 0 0 1 242.0779 208.6987)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Portal Hypertension</text>
+		</a>
+		<text transform="matrix(1 0 0 1 392.1223 208.6987)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> (97 % accurate)</text>
+		<text transform="matrix(1 0 0 1 21.8704 230.3022)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">A gradient &lt;1.1 g/dL (&lt;11 g/L) = no </text>
+		<a xlink:href="/LiverVascularProbsPortalHypertension.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 289.6506 230.3022)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Portal Hypertension</text>
+		<text transform="matrix(1 0 0 1 439.696 230.3022)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">.</text>
+		<text transform="matrix(1 0 0 1 21.8704 251.9009)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Cultures —</text>
+		<text transform="matrix(1 0 0 1 108.0334 251.9009)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Unusual to have SBP if have peritoneal carcinomatosis</text>
+		<text transform="matrix(1 0 0 1 21.8704 273.5034)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Protein —</text>
+		<text transform="matrix(1 0 0 1 100.1516 273.5034)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">The ascitic fluid [protein] may provide a clue as to the cause of the malignancy-related </text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 745.2083 273.5034)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Ascites</text>
+		<text transform="matrix(1 0 0 1 21.8704 295.1011)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Peritoneal carcinomatosis: Mean ascitic fluid total protein= 4.0 g/dL, (95 % had &gt;2.5 g/dL)</text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 21.8704 316.7007)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">&lt;2.5 g/dL more usual with massive liver metastases/ HCC complicating </text>
+			<text transform="matrix(1 0 0 1 552.7903 316.7007)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Cirrhosis</text>
+		</a>
+		<text transform="matrix(1 0 0 1 617.6438 316.7007)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">.</text>
+		<text transform="matrix(1 0 0 1 21.8704 338.3013)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">LDH—</text>
+		<text transform="matrix(1 0 0 1 72.8792 338.3013)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">If the fluid to serum LDH ratio is &gt; 1.0, LDH is being produced in or released intothe peritoneal cavity, usually </text>
+		<text transform="matrix(1 0 0 1 21.8704 359.9009)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">because of the presence of tumor cells or infection.</text>
+		<text transform="matrix(1 0 0 1 21.8704 381.5034)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Cytology —</text>
+		<text transform="matrix(1 0 0 1 112.7703 381.5034)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">58 to 75 % sensitivity</text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 21.8704 403.1001)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Only get malignant cells in fluid if have peritoneal carcinomatosis (occurs in 2/3rds of malignant </text>
+			<text transform="matrix(1 0 0 1 739.0325 403.1001)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Ascites</text>
+		</a>
+		<text transform="matrix(1 0 0 1 791.3411 403.1001)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">).</text>
+		<text transform="matrix(1 0 0 1 21.8704 424.6987)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Cytology is 100% sensitive for peritoneal carcinomatosis </text>
+		<text transform="matrix(1 0 0 1 21.8704 446.3013)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Cytology is not sensitive for non-peritoneal carcinomatosis related malignant ascite</text>
+		<rect x="25.034" y="476.703" fill="none" width="330.998" height="168"/>
+		<text transform="matrix(1 0 0 1 25.033 489.481)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Pink or bloody —</text>
+		<text transform="matrix(1 0 0 1 25.033 511.0806)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Pink fluid usually has a red cell concentr</text>
+		<text transform="matrix(1 0 0 1 330.9016 511.0806)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 25.033 532.6831)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">tion of &gt;10,000 cells/mm3. </text>
+		<text transform="matrix(1 0 0 1 25.033 554.2827)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Frankly bloody fluid typically has a red cell </text>
+		<text transform="matrix(1 0 0 1 25.033 575.8823)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">count of tens of thousands of cells/ mm3. .</text>
+		<text transform="matrix(1 0 0 1 25.033 597.4819)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Ascitic fluid is bloody in about one-half of </text>
+		<text transform="matrix(1 0 0 1 25.033 619.0815)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">patients with HCC and in about 20 % of </text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 25.033 640.6831)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">malignancy-related </text>
+			<text transform="matrix(1 0 0 1 174.5208 640.6831)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Ascites</text>
+		</a>
+		<text transform="matrix(1 0 0 1 226.8289 640.6831)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> overall.</text>
+		<rect x="349.033" y="463.203" fill="none" width="199.5" height="135.968"/>
+		<text transform="matrix(1 0 0 1 349.033 475.981)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Milky —</text>
+		<text transform="matrix(1 0 0 1 349.033 497.5806)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Occurs if triglycerides&gt; </text>
+		<text transform="matrix(1 0 0 1 349.033 519.1831)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">200 mg/dL (2.26 mmol/L), </text>
+		<text transform="matrix(1 0 0 1 349.033 540.7827)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">and often &gt; 1000 mg/dL </text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 349.033 562.3823)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">=chylous </text>
+			<text transform="matrix(1 0 0 1 421.0496 562.3823)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Ascites</text>
+		</a>
+		<rect x="546.033" y="463.203" fill="none" width="173.039" height="163.018"/>
+		<text transform="matrix(1 0 0 1 546.0325 475.981)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Turbid or cloudy —</text>
+		<text transform="matrix(1 0 0 1 546.0325 497.5806)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Cloudiness due to </text>
+		<text transform="matrix(1 0 0 1 546.0325 519.1831)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">cells. </text>
+		<text transform="matrix(1 0 0 1 546.0325 540.7827)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Protein does not make </text>
+		<text transform="matrix(1 0 0 1 546.0325 562.3823)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">it cloudy/ turbid</text>
+		<text transform="matrix(1 0 0 1 546.0325 583.9819)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Turbid if infected or </text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 546.0325 605.5815)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">pancreatic </text>
+			<text transform="matrix(1 0 0 1 628.3821 605.5815)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Ascites</text>
+		</a>
+		<rect x="726.033" y="463.203" fill="none" width="189" height="262.5"/>
+		<text transform="matrix(1 0 0 1 726.0325 475.981)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Clear fluid —</text>
+		<text transform="matrix(1 0 0 1 726.0325 497.5806)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">If uninfected- usually </text>
+		<text transform="matrix(1 0 0 1 726.0325 519.1831)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">translucent and yellow</text>
+		<text transform="matrix(1 0 0 1 726.0325 540.7827)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Water clear if the ascitic </text>
+		<text transform="matrix(1 0 0 1 726.0325 562.3823)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">fluid bilirubin concentr</text>
+		<text transform="matrix(1 0 0 1 906.05 562.3823)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 726.0325 583.9819)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">tion is normal and the </text>
+		<text transform="matrix(1 0 0 1 726.0325 605.5815)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">protein concentration is </text>
+		<text transform="matrix(1 0 0 1 726.0325 627.1831)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">very low (eg, &lt;1 g/dL).</text>
+		<rect x="26.1" y="659.507" fill="none" width="393.538" height="221.563"/>
+		<text transform="matrix(1 0 0 1 26.0994 674.4155)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Tumor markers CEA and CA 125 — </text>
+		<text transform="matrix(1 0 0 1 26.0994 742.8159)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">CA 125 usually elevated in all causes of </text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 319.4041 742.8159)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Ascites</text>
+		<text transform="matrix(1 0 0 1 371.7117 742.8159)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> (due </text>
+		<text transform="matrix(1 0 0 1 26.0994 764.4155)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">to shear forces on mesothelial cells)</text>
+		<text transform="matrix(1 0 0 1 26.0994 786.0151)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Patients with chronic liver disease and </text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 314.2029 786.0151)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Ascites</text>
+		<text transform="matrix(1 0 0 1 366.51 786.0151)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> have </text>
+		<text transform="matrix(1 0 0 1 26.0994 807.6167)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">average serum CA 125 of 321 U/mL .</text>
+		<text transform="matrix(1 0 0 1 26.0994 829.2134)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Ascitic fluid CA 125 levels can’t differentiate </text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 26.0994 850.8159)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">between ovarian cancer from </text>
+			<text transform="matrix(1 0 0 1 249.134 850.8159)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Ascites</text>
+		</a>
+		<text transform="matrix(1 0 0 1 301.4417 850.8159)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> due to tumors </text>
+		<text transform="matrix(1 0 0 1 26.0994 872.4155)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">or benign causes</text>
+		<rect x="485.599" y="658.112" fill="none" width="423.371" height="222.958"/>
+		<text transform="matrix(1 0 0 1 485.5989 673.019)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Omental biopsy </text>
+		<text transform="matrix(1 0 0 1 485.5989 694.6177)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Successful diagnosis of the cause of </text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 755.2708 694.6177)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Ascites</text>
+		<text transform="matrix(1 0 0 1 807.5793 694.6177)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> has been </text>
+		<text transform="matrix(1 0 0 1 485.5989 716.2202)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">described using transabdominal ultrasound-guided </text>
+		<text transform="matrix(1 0 0 1 485.5989 737.8198)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">biopsy of the greater omentum in patients with a radio</text>
+		<text transform="matrix(1 0 0 1 895.7942 737.8198)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 485.5989 759.4194)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">logically thickened greater omentum in whom the cause </text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 485.5989 781.019)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">of </text>
+			<text transform="matrix(1 0 0 1 504.552 781.019)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Ascites</text>
+		</a>
+		<text transform="matrix(1 0 0 1 556.8606 781.019)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> remained unclear after a more conventional </text>
+		<text transform="matrix(1 0 0 1 485.5989 802.6177)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">evaluation</text>
+		<text transform="matrix(1 0 0 1 485.5989 827.8198)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Laparoscopy </text>
+		<text transform="matrix(1 0 0 1 485.5989 849.4194)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Laparoscopy + biopsy of peritoneal implants has a </text>
+		<text transform="matrix(1 0 0 1 485.5989 871.019)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">sensitivity for peritoneal carcinomatosis 100 %.</text>
+		<line fill="none" stroke="#010101" x1="25.034" y1="649.203" x2="889.539" y2="649.203"/>
+		<line fill="none" stroke="#010101" x1="21.288" y1="56.693" x2="885.794" y2="56.693"/>
+		<rect x="374.551" y="579.037" fill="#FFFFFF" stroke="#000000" width="102.772" height="135.656"/>
+		
+			<image overflow="visible" enable-background="new    " width="371" height="383" xlink:href="5C343F2B.png"  transform="matrix(0.3557 0 0 0.3557 375.0959 524.125)">
+		</image>
+		<line fill="none" stroke="#010101" x1="389.524" y1="673.681" x2="420.796" y2="673.681"/>
+		<line fill="none" stroke="#010101" x1="419.82" y1="673.681" x2="427.638" y2="669.287"/>
+		<line fill="none" stroke="#010101" x1="419.82" y1="673.681" x2="427.15" y2="677.105"/>
+		<line fill="none" stroke="#010101" x1="395.877" y1="672.705" x2="392.455" y2="669.287"/>
+		<line fill="none" stroke="#010101" x1="395.877" y1="674.171" x2="392.455" y2="678.08"/>
+		<path fill="none" stroke="#010101" d="M404.671,673.195c1.729-8.102,9.5-8.254,9.771,0.484"/>
+		<ellipse fill="none" stroke="#010101" cx="383.906" cy="673.439" rx="5.13" ry="3.174"/>
+		<line fill="none" stroke="#010101" x1="410.535" y1="668.308" x2="385.616" y2="592.082"/>
+		<line fill="none" stroke="#010101" x1="410.535" y1="668.308" x2="470.15" y2="584.264"/>
+		<path fill="none" stroke="#010101" d="M427.81,620.161c-4.441,5.342-8.939,10.646-13.326,16.029
+			c-1.449,1.777-3.871,3.932-2.604,6.146c0.7,1.231,4.141,3.254,5.434,3.729c6.527-6.978,11.486-15.396,17.65-22.466"/>
+		<path fill="none" stroke="#010101" d="M419.494,629.999c-0.145,0.783,0.688,0.711,1.261,0.618c0.76-0.123,0.858-0.229,1.319-0.896
+			c0.22,1.097,2.689,1.153,2.795-0.02c1.58,0.152,2.048,0.421,2.882-1.011c-0.063,0.274,0.026,0.601,0.012,0.876
+			c1.127-0.017,2.274,0.736,2.977-0.604"/>
+		<line fill="none" stroke="#010101" x1="410.845" y1="633.83" x2="394.063" y2="605.498"/>
+		<g id="XMLID_2_">
+			<path fill="#F15C27" d="M399.476,590.215c0.846-0.013,1.709,0.412,2.381,0.049c-4.164,5.529-8.084,11.369-12.836,16.446
+				c-1.291-0.474-4.729-2.496-5.432-3.729c-1.264-2.218,1.154-4.367,2.606-6.146c1.651-2.026,3.317-4.039,4.993-6.049
+				c-0.021,0.636,0.736,0.561,1.277,0.474c0.757-0.12,0.857-0.222,1.319-0.891c0.22,1.093,2.688,1.153,2.793-0.021
+				c1.58,0.156,2.047,0.426,2.881-1.011C399.4,589.612,399.49,589.938,399.476,590.215z"/>
+			<path fill="none" stroke="#010101" d="M399.521,580.802c-2.771,3.333-5.56,6.651-8.332,9.981
+				c-1.675,2.01-3.342,4.021-4.993,6.049c-1.452,1.779-3.87,3.932-2.606,6.148c0.701,1.23,4.141,3.256,5.433,3.729
+				c4.752-5.079,8.673-10.917,12.835-16.445c1.553-2.064,3.141-4.095,4.816-6.016"/>
+			<path fill="none" stroke="#010101" d="M391.205,590.639c-0.012,0.058-0.017,0.104-0.017,0.146
+				c-0.021,0.636,0.738,0.561,1.28,0.474c0.754-0.12,0.854-0.222,1.316-0.891c0.22,1.094,2.688,1.153,2.793-0.021
+				c1.58,0.156,2.046,0.426,2.881-1.011c-0.063,0.276,0.028,0.603,0.014,0.879c0.846-0.012,1.709,0.412,2.381,0.051
+				c0.219-0.12,0.422-0.319,0.594-0.655"/>
+		</g>
+		<g id="XMLID_3_">
+			<path fill="#FDF5A4" d="M423.64,590.37c0.846-0.009,1.707,0.413,2.375,0.055c-4.164,5.528-8.078,11.366-12.832,16.441
+				c-1.291-0.478-4.73-2.496-5.432-3.729c-1.269-2.215,1.153-4.369,2.604-6.146c1.648-2.026,3.316-4.042,4.994-6.055
+				c-0.021,0.639,0.736,0.569,1.272,0.479c0.761-0.124,0.863-0.227,1.32-0.891c0.221,1.089,2.688,1.147,2.797-0.021
+				c1.576,0.152,2.047,0.42,2.881-1.012C423.564,589.772,423.654,590.1,423.64,590.37z"/>
+			<path fill="none" stroke="#010101" d="M423.685,580.963c-2.771,3.329-5.563,6.647-8.332,9.978
+				c-1.676,2.012-3.344,4.026-4.994,6.054c-1.451,1.777-3.873,3.934-2.604,6.146c0.698,1.229,4.141,3.252,5.432,3.729
+				c4.754-5.075,8.668-10.913,12.832-16.441c1.551-2.071,3.145-4.097,4.82-6.02"/>
+			<path fill="none" stroke="#010101" d="M415.369,590.8c-0.008,0.05-0.018,0.095-0.018,0.14c-0.021,0.639,0.736,0.569,1.273,0.479
+				c0.762-0.124,0.862-0.227,1.319-0.891c0.222,1.089,2.689,1.147,2.797-0.021c1.576,0.152,2.047,0.42,2.881-1.012
+				c-0.063,0.275,0.027,0.604,0.015,0.875c0.846-0.009,1.709,0.412,2.375,0.054c0.223-0.12,0.426-0.321,0.598-0.657"/>
+		</g>
+		<line fill="none" stroke="#010101" x1="416.345" y1="626.404" x2="412.769" y2="609.35"/>
+		<line fill="none" stroke="#010101" x1="428.448" y1="617.05" x2="430.921" y2="606.324"/>
+		<line fill="none" stroke="#010101" x1="435.323" y1="622.001" x2="450.453" y2="607.699"/>
+		<path fill="none" stroke="#010101" d="M470.169,582.889c-4.439,5.345-8.937,10.646-13.322,16.028
+			c-1.451,1.781-3.871,3.933-2.605,6.15c0.703,1.229,4.138,3.252,5.431,3.728c6.53-6.975,11.489-15.396,17.655-22.464"/>
+		<path fill="none" stroke="#010101" d="M461.857,592.727c-0.145,0.782,0.685,0.711,1.262,0.617c0.759-0.123,0.859-0.226,1.32-0.892
+			c0.219,1.093,2.688,1.15,2.795-0.021c1.576,0.156,2.045,0.422,2.881-1.012c-0.063,0.278,0.027,0.603,0.011,0.877
+			c1.127-0.014,2.276,0.739,2.979-0.604"/>
+		<line fill="none" stroke="#010101" x1="414.935" y1="667.818" x2="481.548" y2="658.112"/>
+		<line fill="none" stroke="#010101" x1="414.935" y1="667.818" x2="481.548" y2="876.689"/>
+	</g>
+	
+</a>
+</svg>

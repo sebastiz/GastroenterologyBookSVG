@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<g>
+	<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="115.6509" y1="317.1729" x2="605.3242" y2="317.1729">
+		<stop  offset="0" style="stop-color:#FFFFFF"/>
+		<stop  offset="1" style="stop-color:#000000"/>
+	</linearGradient>
+	<path opacity="0.46" fill="url(#SVGID_1_)" stroke="#000000" d="M115.651,298.421c2.978-48.223,48.828-61.238,70.996-20.453
+		c3.984-80.749,131.258-114.717,136.802-27.934c20.956-58.334,108.579-85.064,123.495-7.328
+		c57.934-65.213,93.823,44.059,158.381,45.848c-56.283,27.418-30.88,90.5-111.018,52.434
+		c-32.49,59.52-96.131,118.887-132.689,35.049c-30.087,46.42-106.231,104.145-130.229,23.363
+		c-46.689,32.234-73.078-34.805-103.067-60.729"/>
+	<g opacity="0.78">
+		<path fill="none" stroke="#000000" d="M164.715,309.879c19.545-2.574,40.666-6.613,55.755-20.561"/>
+		<path fill="none" stroke="#000000" d="M168.432,329.756c52.416-14.244,117.557-8.68,171.559,0.709
+			c25.072-9.584,50.862-22.924,77.35-24.121c15.673-0.707,31.183,7.732,48.451,4.906"/>
+		<path fill="none" stroke="#000000" d="M231.621,296.171c-5.131,4.997-10.895,10.311-16.355,15.079"/>
+		<path fill="none" stroke="#000000" d="M215.266,309.879c68.975-1.555,136.26-19.25,203.709-17.167
+			c14.137,0.438,28.17,0.473,42.355,1.403"/>
+	</g>
+</g>
+<path fill="none" stroke="#000000" d="M320.355,190.613c0.432-12.627,2.641-3.301,5.08-0.847c3.411,3.433,3.554-3.29,5.998-7.007
+	c1.408,2.1,2.354,5.209,3.588,7.735"/>
+<g>
+	<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.4059" stroke-miterlimit="3.8637" d="
+		M313.801,162.538c-1.979,0.523-3.152,0.393-5.132,0c0-2.097,0-3.144,0-5.24c0-1.703,0.733-3.406,1.687-3.406
+		c0.879,0,1.466,0.655,2.272,1.048c-0.44,2.228-1.467,3.275-2.786,3.275c-1.247,0-1.833-2.62-1.833-4.848
+		c0-3.799,1.32-7.729,3.446-7.729c1.026,0,1.539,0,2.566,0c0,1.31,0,2.096,0,3.405c0,1.966-1.101,2.751-1.98,3.669
+		c-0.586-1.835-1.246-3.145-1.246-5.372c0-3.274,1.613-5.633,3.446-5.633c1.612,0,2.42,3.144,2.565,6.026
+		c-0.513,0-0.88,0.655-1.393,0.655c-1.319,0-1.393-3.145-1.393-5.503c0-3.275,1.393-6.157,3.226-6.157
+		c1.612,0,1.687,4.062,1.687,6.943c-0.44-3.668-0.367-6.419,0.66-9.563c1.1,0.524,2.419,1.048,2.419,3.145c0,3.275,0,4.978,0,8.253
+		h-3.079v-7.599c0.953-0.261,1.466-0.523,2.419-0.523c2.2,0,4.106,2.882,4.106,6.813c0,3.668-1.687,4.979-2.786,7.991
+		c0-4.979,0.66-7.729,0.953-12.708c1.173,0,1.76,0,2.933,0c1.246,0,1.612,2.228,2.272,3.931l-1.832,0.524
+		c1.393-6.682,3.959-11.398,7.918-11.398c3.519,0,5.498,6.157,5.865,12.446c-0.807,0.393-1.394,1.179-2.272,1.179
+		c-2.127,0-3.3-0.131-5.427-0.131c0-1.834,0-2.882,0-4.717c0-5.371,3.887-6.157,6.893-6.157c2.273,0,4.766,1.835,4.766,5.896
+		c0,4.586,0,7.074,0,11.66c-0.513,0-0.733,0.523-1.246,0.523c-1.467,0-2.127-3.014-2.127-5.633c0-3.537,1.247-6.943,3.227-6.943
+		c1.687,0,1.979,3.799,1.979,6.812c0,3.8-2.126,6.42-4.253,6.42c-0.806,0-0.953-1.834-0.953-3.275c0-1.965,0.367-3.406,1.247-4.454
+		h6.085c1.761,2.751,2.42,5.633,2.42,9.825c0,5.109-2.933,7.991-5.793,7.991c-2.125,0-3.372-4.061-3.372-7.859
+		c0-3.275,1.687-5.634,3.52-5.634c2.713,0,4.473,4.848,4.473,9.694c0,4.192-1.687,8.254-4.032,8.254
+		c-2.347,0-3.594-4.586-3.594-8.777c0-3.275,0.588-7.468,2.42-7.468c1.394,0,2.127,1.572,3.3,2.751l0.659,1.703
+		c-3.959-1.31-6.672-7.86-5.791-14.935v4.979c-1.32,0-1.98,0-3.3,0c-2.42,0-4.399-3.537-4.399-7.86c0-2.228,0-3.538,0-5.765
+		c0.513-0.262,1.54-0.262,1.54,0.786c0,4.454-2.64,6.813-5.133,6.813c-1.393,0-2.493-2.097-2.493-4.585
+		c0-4.848,2.127-9.04,4.84-9.04c1.613,0,2.786,2.62,2.786,5.502c0,5.634-0.587,12.97-3.739,12.97c-2.2,0-3.52,0-5.719,0
+		c-0.733-1.048-1.247-1.965-1.833-3.275l0.293-3.799l0.88-1.703c0.073,0.655,0.66,0.918,0.66,1.703c0,4.454-1.906,8.254-4.399,8.254
+		c-1.394,0-2.199,0-3.593,0c0-1.966,0.073-3.014,0.294-4.979v3.144c-1.834-0.393-2.787-0.523-4.62,0.132"/>
+	
+		<ellipse fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-miterlimit="3.8637" cx="327.875" cy="174.923" rx="18.492" ry="30.645"/>
+</g>
+<ellipse fill="none" stroke="#000000" cx="323.021" cy="164.486" rx="2" ry="6"/>
+<ellipse fill="none" stroke="#000000" cx="333.021" cy="163.486" rx="2" ry="6"/>
+<rect x="49.083" y="166.314" fill="none" width="252.266" height="23"/>
+<text transform="matrix(1 0 0 1 49.083 183.354)" font-family="'MyriadPro-BoldIt'" font-size="24"><a xlink:href="/PancreasCystMucinousCystadenoma.php" xlink:show="new">Mucinous Cystadenoma</a></text>
+<g>
+	<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="392.08" cy="250.955" rx="30.5" ry="28.5"/>
+	<g>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="376.89" cy="244.15" rx="7.787" ry="12.167"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="369.772" cy="241.754" rx="0.524" ry="0.948"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="381.089" cy="235.255" rx="0.524" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="382.096" cy="236.726" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="383.143" cy="238.434" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="383.747" cy="240.474" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="384.23" cy="242.845" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="384.069" cy="245.407" rx="0.523" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="383.667" cy="247.779" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="370.739" cy="237.959" rx="0.523" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="382.217" cy="251.194" rx="0.523" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="381.25" cy="252.617" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="380.123" cy="253.851" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="378.833" cy="254.609" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="377.465" cy="254.989" rx="0.524" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="376.176" cy="254.894" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="374.967" cy="254.705" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="373.92" cy="253.945" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="372.954" cy="253.281" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="371.907" cy="252.048" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="371.021" cy="250.53" rx="0.523" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="370.296" cy="248.728" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="369.813" cy="246.545" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="369.611" cy="244.031" rx="0.523" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="371.584" cy="236.869" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="372.47" cy="235.446" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="373.518" cy="234.498" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="374.565" cy="233.833" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="375.692" cy="233.359" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="376.82" cy="233.169" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="378.028" cy="233.359" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="378.995" cy="233.833" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="380.123" cy="234.402" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="383.103" cy="249.866" rx="0.523" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="370.135" cy="239.81" rx="0.524" ry="1.186"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.25" x1="370.618" y1="241.754" x2="372.792" y2="241.945"/>
+				<path d="M374.295,242.076c-0.73,0.201-1.646,0.572-2.232,0.998l0.532-1.146l-0.325-1.222
+					C372.773,241.227,373.611,241.751,374.295,242.076z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.25" x1="370.514" y1="245.232" x2="373.138" y2="244.064"/>
+				<path d="M374.516,243.449c-0.541,0.53-1.163,1.299-1.468,1.956l-0.091-1.261l-0.877-0.91
+					C372.772,243.446,373.76,243.498,374.516,243.449z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.25" x1="372.498" y1="250.176" x2="373.732" y2="246.14"/>
+				<path d="M374.173,244.697c0.044,0.756,0.217,1.729,0.512,2.391l-1.011-0.758l-1.262,0.063
+					C373.026,246.009,373.714,245.298,374.173,244.697z"/>
+			</g>
+		</g>
+		<rect x="374.995" y="242.964" fill="none" width="2.819" height="1.139"/>
+		<text transform="matrix(0.849 0 0 1 374.9956 243.7725)" font-family="'MyriadPro-BoldIt'" font-size="1.1384">Mucin</text>
+	</g>
+	<g>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="395.15" cy="264.417" rx="7.787" ry="12.167"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="388.031" cy="262.021" rx="0.523" ry="0.949"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="399.349" cy="255.523" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="400.355" cy="256.993" rx="0.523" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="401.402" cy="258.701" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="402.007" cy="260.74" rx="0.523" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="402.49" cy="263.112" rx="0.523" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="402.329" cy="265.673" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="401.926" cy="268.045" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="388.998" cy="258.226" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="400.477" cy="271.46" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="399.51" cy="272.884" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="398.383" cy="274.117" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="397.094" cy="274.876" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="395.725" cy="275.255" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="394.436" cy="275.161" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="393.227" cy="274.97" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="392.18" cy="274.212" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="391.213" cy="273.548" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="390.166" cy="272.314" rx="0.523" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="389.28" cy="270.796" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="388.555" cy="268.994" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="388.072" cy="266.812" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="387.871" cy="264.298" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="389.844" cy="257.135" rx="0.523" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="390.73" cy="255.712" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="391.777" cy="254.763" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="392.824" cy="254.099" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="393.952" cy="253.625" rx="0.524" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="395.08" cy="253.435" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="396.288" cy="253.625" rx="0.524" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="397.254" cy="254.099" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="398.383" cy="254.669" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="401.362" cy="270.132" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="388.395" cy="260.076" rx="0.523" ry="1.187"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.25" x1="388.877" y1="262.021" x2="391.053" y2="262.21"/>
+				<path d="M392.556,262.342c-0.73,0.2-1.646,0.571-2.232,0.998l0.532-1.146l-0.325-1.222
+					C391.033,261.494,391.872,262.018,392.556,262.342z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.25" x1="388.773" y1="265.5" x2="391.397" y2="264.33"/>
+				<path d="M392.776,263.716c-0.542,0.529-1.163,1.299-1.468,1.955l-0.091-1.261l-0.876-0.911
+					C391.032,263.712,392.02,263.765,392.776,263.716z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.25" x1="390.758" y1="270.443" x2="391.992" y2="266.406"/>
+				<path d="M392.434,264.963c0.044,0.756,0.216,1.729,0.512,2.392l-1.011-0.76l-1.262,0.064
+					C391.287,266.277,391.974,265.566,392.434,264.963z"/>
+			</g>
+		</g>
+		<rect x="393.422" y="262.898" fill="none" width="2.818" height="1.139"/>
+		<text transform="matrix(0.849 0 0 1 393.4214 263.7061)" font-family="'MyriadPro-BoldIt'" font-size="1.1384">Mucin</text>
+	</g>
+	<g>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="398.515" cy="239.183" rx="7.787" ry="12.167"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="391.396" cy="236.788" rx="0.523" ry="0.948"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="402.713" cy="230.289" rx="0.524" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="403.72" cy="231.759" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="404.767" cy="233.467" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="405.371" cy="235.507" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="405.854" cy="237.878" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="405.693" cy="240.44" rx="0.523" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="405.29" cy="242.812" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="392.362" cy="232.993" rx="0.523" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="403.841" cy="246.227" rx="0.523" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="402.874" cy="247.65" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="401.747" cy="248.884" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="400.458" cy="249.642" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="399.089" cy="250.022" rx="0.523" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="397.8" cy="249.927" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="396.591" cy="249.738" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="395.544" cy="248.978" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="394.578" cy="248.314" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="393.53" cy="247.082" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="392.645" cy="245.563" rx="0.523" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="391.919" cy="243.761" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="391.437" cy="241.579" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="391.235" cy="239.064" rx="0.523" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="393.208" cy="231.902" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="394.095" cy="230.479" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="395.142" cy="229.531" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="396.188" cy="228.867" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="397.316" cy="228.392" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="398.444" cy="228.203" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="399.652" cy="228.392" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="400.619" cy="228.867" rx="0.524" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="401.747" cy="229.435" rx="0.523" ry="1.186"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="404.727" cy="244.899" rx="0.523" ry="1.187"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.25" cx="391.759" cy="234.843" rx="0.523" ry="1.186"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.25" x1="392.241" y1="236.788" x2="394.417" y2="236.978"/>
+				<path d="M395.92,237.109c-0.73,0.201-1.646,0.572-2.232,0.998l0.532-1.146l-0.325-1.222
+					C394.397,236.26,395.236,236.785,395.92,237.109z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.25" x1="392.138" y1="240.265" x2="394.762" y2="239.097"/>
+				<path d="M396.14,238.483c-0.542,0.529-1.163,1.298-1.468,1.955l-0.091-1.261l-0.876-0.911
+					C394.396,238.479,395.384,238.531,396.14,238.483z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.25" x1="394.122" y1="245.209" x2="395.356" y2="241.173"/>
+				<path d="M395.798,239.73c0.044,0.756,0.216,1.73,0.512,2.391l-1.011-0.758l-1.262,0.063
+					C394.651,241.042,395.338,240.332,395.798,239.73z"/>
+			</g>
+		</g>
+		<rect x="396.62" y="237.832" fill="none" width="2.818" height="1.139"/>
+		<text transform="matrix(0.849 0 0 1 396.6187 238.6387)" font-family="'MyriadPro-BoldIt'" font-size="1.1384">Mucin</text>
+	</g>
+</g>
+<g>
+	<rect x="338.918" y="283.075" fill="#FFFFFF" width="179.259" height="42.373"/>
+	<rect x="342.588" y="286.744" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="182.267" height="53.018"/>
+	<text transform="matrix(1 0 0 1 342.5879 292.4238)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Macrocystic spaces lined by mucous-secreting cells</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">Very cellular collagenous and sometimes calcified </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">stromal layer beneath epithelium with </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">oestrogen/progesterone staining spindle cells</tspan></text>
+</g>
+<rect x="361.75" y="123.79" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="248" height="70.265"/>
+<text transform="matrix(1 0 0 1 361.75 133.729)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Epidemiology</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">Malignant/ potential to be malignant</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Middle aged woman</tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="8">Most common</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">Macrocystic spaces producing mucin within a mass is characteristic</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">Murderously difficult to make difficult from biopsy (cells often denuded)</tspan><tspan x="0" y="57.601" font-family="'MyriadPro-Regular'" font-size="8">Located in body or tail</tspan></text>
+<rect x="579.831" y="212.472" fill="none" width="238" height="94.12"/>
+<text transform="matrix(1 0 0 1 579.8311 222.4111)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Classification:</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Categories based upon the degree of epithelial dysplasia</tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="8">-MCN with low-grade dysplasia</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">-MCN with moderate dysplasia</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">-MCN with high-grade dysplasia (which can be in situ or invasive- (17% </tspan><tspan x="0" y="57.601" font-family="'MyriadPro-Regular'" font-size="8">of HGD and behaves as ductal <a xlink:href="/SBAdenocarcinoma.php" xlink:show="new">Adenocarcinoma</a>)</tspan></text>
+<path fill="none" stroke="#000000" stroke-width="0.25" d="M403.208,259.939c-0.276,1.373,1.109,2.624,1.156,3.99
+	c0.024,0.721,0.126,1.765-0.281,2.385"/>
+<path fill="none" stroke="#000000" stroke-width="0.25" d="M402.833,257.689c-0.019,1.07,1.542,1.422,2.01,2.208
+	c0.252,0.424,0.246,1.057,0.24,1.542"/>
+<path fill="none" stroke="#000000" stroke-width="0.25" d="M403.833,260.189c0.323,1.198,1.055,2.723,0.779,3.985
+	c-0.213,0.975-0.917,1.774-1.154,2.765"/>
+<path fill="none" stroke="#000000" stroke-width="0.25" d="M402.208,255.564c-0.451,1.294,1.719,2.813,2.856,2.769
+	c0.079,0.611,0.138,1.243,0.144,1.856"/>
+<path fill="none" stroke="#000000" stroke-width="0.25" d="M405.458,261.814c0.017,0.458-0.454,1.027-0.587,1.474
+	c-0.2,0.663-0.262,1.335-0.346,2.017c-0.071,0.581,0.024,1.203-0.153,1.761c-0.156,0.487-0.745,0.774-0.813,1.225
+	c-0.067,0.02-0.135,0.034-0.204,0.043c-0.054,0.273-0.02,0.573-0.021,0.856"/>
+<path fill="none" stroke="#000000" stroke-width="0.25" d="M403.708,255.814c0,0.77-0.084,1.59,0.019,2.351
+	c0.778,0.354,0.946,1.686,0.896,2.443c-0.057,0.863-0.6,1.62-0.79,2.456"/>
+<path fill="none" stroke="#000000" stroke-width="0.25" d="M405.333,264.814c0.271,1.693,0.48,2.985-1.005,4.09
+	c-1.175,0.874-1.239,2-1.745,3.285"/>
+
+ </g>
+</svg>
+

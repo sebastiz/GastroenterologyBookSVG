@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1380.367px" height="1957.046px" viewBox="0 0 1380.367 1957.046"
+	 enable-background="new 0 0 1380.367 1957.046" xml:space="preserve">
+<script  type="text/ecmascript">
+	<![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    
+		
+		
+		]]>
+</script>
+<g>
+	<g id="map-matrix" transform="matrix(1.5 0 0 1.5 0 0)">
+		
+			<rect x="318.914" y="124.049" opacity="0.12" stroke="#000000" stroke-width="1.1291" enable-background="new    " width="249" height="146.045"/>
+		<text transform="matrix(0.6067 0 0 0.6667 28.4383 49.4014)" font-family="'MyriadPro-BoldIt'" font-size="64.639">Diseases of the appendix</text>
+		
+			<text transform="matrix(0.6067 0 0 0.6667 28.4383 91.8363)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="31.5032">Demographics</text>
+		<text transform="matrix(0.6067 0 0 0.6667 28.4383 109.072)" font-family="'MyriadPro-Regular'" font-size="21.5464">Aged 15-19</text>
+		<text transform="matrix(0.6667 0 0 0.6667 28.439 130.6729)" font-family="'MyriadPro-Regular'" font-size="27.0028">M:F ratio of 1.4:1</text>
+		<text transform="matrix(0.6667 0 0 0.6667 28.439 152.2725)" font-family="'MyriadPro-Regular'" font-size="27.0028">Lifetime incidence of 8%</text>
+		
+			<text transform="matrix(0.6067 0 0 0.6667 363.9338 73.695)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="31.5032">Mimickers</text>
+		<text transform="matrix(0.6067 0 0 0.6667 363.9338 95.2953)" font-family="'MyriadPro-Regular'" font-size="27.0028"> Mesenteric lymphadenitis</text>
+		<text transform="matrix(0.6067 0 0 0.6667 363.9338 116.8949)" font-family="'MyriadPro-Regular'" font-size="27.0028">-gastroenteritis</text>
+		<rect x="238.794" y="273.949" fill="none" width="373.878" height="113.025"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 238.7944 288.8591)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="31.5032">Anatomy</text>
+		<text transform="matrix(0.6667 0 0 0.6667 238.7944 310.4587)" font-family="'MyriadPro-Regular'" font-size="27.0028">Can be in the retrocecal (65 %) or pelvic (30 %) </text>
+		<text transform="matrix(0.6667 0 0 0.6667 238.7944 332.0596)" font-family="'MyriadPro-Regular'" font-size="27.0028">positions.</text>
+		<text transform="matrix(0.6667 0 0 0.6667 238.7944 353.6592)" font-family="'MyriadPro-Regular'" font-size="27.0028">9 to 10 cm in length with a diameter up to 1.0 cm</text>
+		<rect x="463.594" y="589.507" fill="none" width="153.074" height="127.803"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 463.5936 604.4177)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="31.5032">Labs</text>
+		<text transform="matrix(0.6667 0 0 0.6667 463.5936 626.0173)" font-family="'MyriadPro-Regular'" font-size="27.0028">Microscopic hema</text>
+		<text transform="matrix(0.6667 0 0 0.6667 600.2095 626.0173)" font-family="'MyriadPro-Regular'" font-size="27.0028">-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 463.5936 647.6188)" font-family="'MyriadPro-Regular'" font-size="27.0028">turia and pyuria in </text>
+		<text transform="matrix(0.6667 0 0 0.6667 463.5936 669.2184)" font-family="'MyriadPro-Regular'" font-size="27.0028">1/3rd</text>
+		<text transform="matrix(0.6667 0 0 0.6667 463.5936 690.8194)" font-family="'MyriadPro-Regular'" font-size="27.0028">Normal WCC in </text>
+		<text transform="matrix(0.6667 0 0 0.6667 463.5936 712.4177)" font-family="'MyriadPro-Regular'" font-size="27.0028">30%.</text>
+		<rect x="713.635" y="485.639" fill="none" width="118.507" height="24.738"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 713.6366 500.5492)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="31.5032">Clin Pres:</text>
+		<rect x="632.207" y="39.078" fill="none" width="272.871" height="477.558"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 632.2095 53.9893)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="31.5032">Radiographic Tests</text>
+		<text transform="matrix(0.6667 0 0 0.6667 632.2095 86.3897)" font-family="'MyriadPro-Regular'" font-size="27.0028">USS:Sen 94% and spec 95%.</text>
+		<text transform="matrix(0.6667 0 0 0.6667 632.2095 107.9893)" font-family="'MyriadPro-Regular'" font-size="27.0028">CT </text>
+		<text transform="matrix(0.6667 0 0 0.6667 655.4113 107.9893)" font-family="'MyriadPro-BoldIt'" font-size="27.0028">1. Standard CT scan</text>
+		<text transform="matrix(0.6667 0 0 0.6667 632.2095 129.5889)" font-family="'MyriadPro-Regular'" font-size="27.0028">A thick walled appendix (&gt;2 </text>
+		<text transform="matrix(0.6667 0 0 0.6667 632.2095 151.1898)" font-family="'MyriadPro-Regular'" font-size="27.0028">mm);Appendicolith (25%)</text>
+		<text transform="matrix(0.6667 0 0 0.6667 632.2095 172.7894)" font-family="'MyriadPro-Regular'" font-size="27.0028">;Target structure (concentric thick</text>
+		<text transform="matrix(0.6667 0 0 0.6667 884.5637 172.7894)" font-family="'MyriadPro-Regular'" font-size="27.0028">-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 632.2095 194.3897)" font-family="'MyriadPro-Regular'" font-size="27.0028">ening of the inflamed appendiceal </text>
+		<text transform="matrix(0.6667 0 0 0.6667 632.2095 215.9893)" font-family="'MyriadPro-Regular'" font-size="27.0028">wall);Phlegmon;Abscess;Free </text>
+		<text transform="matrix(0.6667 0 0 0.6667 632.2095 237.5889)" font-family="'MyriadPro-Regular'" font-size="27.0028">fluid;Fat stranding/right lower </text>
+		<text transform="matrix(0.6667 0 0 0.6667 632.2095 259.1898)" font-family="'MyriadPro-Regular'" font-size="27.0028">quadrant inflammation;Air in the </text>
+		<text transform="matrix(0.6667 0 0 0.6667 632.2095 280.7894)" font-family="'MyriadPro-Regular'" font-size="27.0028">appendix or a contrast filled lumen </text>
+		<text transform="matrix(0.6667 0 0 0.6667 632.2095 302.3897)" font-family="'MyriadPro-Regular'" font-size="27.0028">in a normal appearing appendix </text>
+		<text transform="matrix(0.6667 0 0 0.6667 632.2095 323.9893)" font-family="'MyriadPro-Regular'" font-size="27.0028">virtually excludes the diagnosis.</text>
+		<text transform="matrix(0.6667 0 0 0.6667 632.2095 345.5889)" font-family="'MyriadPro-Regular'" font-size="27.0028">Nonvisualized appendix doesn’t </text>
+		<text transform="matrix(0.6667 0 0 0.6667 632.2095 367.1891)" font-family="'MyriadPro-Regular'" font-size="27.0028">rule out appendicitis (normal </text>
+		<text transform="matrix(0.6667 0 0 0.6667 632.2095 388.7894)" font-family="'MyriadPro-Regular'" font-size="27.0028">appendix not seen in 25%)</text>
+		<text transform="matrix(0.6667 0 0 0.6667 632.2095 410.3897)" font-family="'MyriadPro-BoldIt'" font-size="27.0028">Appendiceal CT scan (</text>
+		<text transform="matrix(0.6667 0 0 0.6667 800.1444 410.3897)" font-family="'MyriadPro-Regular'" font-size="27.0028">rectal </text>
+		<text transform="matrix(0.6667 0 0 0.6667 632.2095 431.9893)" font-family="'MyriadPro-Regular'" font-size="27.0028">contrast alone +thin cuts through </text>
+		<text transform="matrix(0.6667 0 0 0.6667 632.2095 453.5876)" font-family="'MyriadPro-Regular'" font-size="27.0028">the RIF)</text>
+		<rect x="20.716" y="473.087" fill="none" width="210.521" height="818.278"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 20.7163 487.9991)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="31.5032">Treatment</text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 509.5987)" font-family="'MyriadPro-BoldIt'" font-size="27.0028">General </text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 531.2002)" font-family="'MyriadPro-BoldIt'" font-size="27.0028">measures:</text>
+		<text transform="matrix(0.6667 0 0 0.6667 100.077 531.2002)" font-family="'MyriadPro-Regular'" font-size="27.0028">Supportive; </text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 552.7979)" font-family="'MyriadPro-Regular'" font-size="27.0028">Postoperative antibiotics </text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 574.4001)" font-family="'MyriadPro-Regular'" font-size="27.0028">unnecessary.</text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 595.9977)" font-family="'MyriadPro-BoldIt'" font-size="27.0028">Late presentation</text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 617.5987)" font-family="'MyriadPro-Regular'" font-size="27.0028">24-72 hrs after symptom </text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 639.2009)" font-family="'MyriadPro-Regular'" font-size="27.0028">onset usually undergo </text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 660.7985)" font-family="'MyriadPro-Regular'" font-size="27.0028">immediate appendectomy.</text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 682.3988)" font-family="'MyriadPro-Regular'" font-size="27.0028">If &gt;72 hours with RIF pain, </text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 703.9977)" font-family="'MyriadPro-Regular'" font-size="27.0028">treat conservatively as may </text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 725.5987)" font-family="'MyriadPro-Regular'" font-size="27.0028">have a localised abscess </text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 747.2009)" font-family="'MyriadPro-Regular'" font-size="27.0028">that can be drained percu</text>
+		<text transform="matrix(0.6667 0 0 0.6667 213.7632 747.2009)" font-family="'MyriadPro-Regular'" font-size="27.0028">-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 768.7985)" font-family="'MyriadPro-Regular'" font-size="27.0028">taneously with appendec</text>
+		<text transform="matrix(0.6667 0 0 0.6667 210.4533 768.7985)" font-family="'MyriadPro-Regular'" font-size="27.0028">-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 790.3988)" font-family="'MyriadPro-Regular'" font-size="27.0028">tomy 8-10 weeks later.</text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 811.9977)" font-family="'MyriadPro-Regular'" font-size="27.0028">Older patients should have </text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 833.5987)" font-family="'MyriadPro-Regular'" font-size="27.0028">a colonoscopy or barium </text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 855.2009)" font-family="'MyriadPro-Regular'" font-size="27.0028">enema to rule out cecal </text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 876.7972)" font-family="'MyriadPro-Regular'" font-size="27.0028">pathology.</text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 898.3988)" font-family="'MyriadPro-Regular'" font-size="27.0028">If no appendectomy, need a </text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 919.9977)" font-family="'MyriadPro-Regular'" font-size="27.0028">follow-up CT</text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 941.598)" font-family="'MyriadPro-BoldIt'" font-size="27.0028">Operative approach</text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 963.1996)" font-family="'MyriadPro-Regular'" font-size="27.0028">Laporoscopic vs open</text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 984.7972)" font-family="'MyriadPro-Regular'" font-size="27.0028">Less pain, shorter hospital </text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 1006.4001)" font-family="'MyriadPro-Regular'" font-size="27.0028">stay, earlier return to work </text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 1027.9978)" font-family="'MyriadPro-Regular'" font-size="27.0028">after laparoscopic</text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 1049.598)" font-family="'MyriadPro-Regular'" font-size="27.0028">BUT..... More expensive and </text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 1071.1996)" font-family="'MyriadPro-Regular'" font-size="27.0028">longer procedure</text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 1092.7972)" font-family="'MyriadPro-BoldIt'" font-size="27.0028">Complications of opera</text>
+		<text transform="matrix(0.6667 0 0 0.6667 200.8387 1092.7972)" font-family="'MyriadPro-BoldIt'" font-size="27.0028">-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 1114.3988)" font-family="'MyriadPro-BoldIt'" font-size="27.0028">tion</text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 1135.9978)" font-family="'MyriadPro-Regular'" font-size="27.0028">Wound infection/ intrab</text>
+		<text transform="matrix(0.6667 0 0 0.6667 201.2372 1135.9978)" font-family="'MyriadPro-Regular'" font-size="27.0028">-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 1157.598)" font-family="'MyriadPro-Regular'" font-size="27.0028">dominal abscess (usually if </text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 1179.1996)" font-family="'MyriadPro-Regular'" font-size="27.0028">have perforation-very rare </text>
+		<text transform="matrix(0.6667 0 0 0.6667 20.7163 1200.7972)" font-family="'MyriadPro-Regular'" font-size="27.0028">in those with simple appen</text>
+		<text transform="matrix(0.6667 0 0 0.6667 223.5913 1200.7972)" font-family="'MyriadPro-Regular'" font-size="27.0028">-</text>
+		<a xlink:href="/LiverVascularProbsPylephlebitis.php"  xlink:show="new">
+			<text transform="matrix(0.6667 0 0 0.6667 20.7163 1222.3988)" font-family="'MyriadPro-Regular'" font-size="27.0028">dicitis).</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 20.7163 1243.9978)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="27.0028"> Pylephlebitis</text>
+		</a>
+		<path fill="none" d="M428.914,198.049c-20.568-37.999-50.932,9-74.439,10.001c-25.466,1-42.115-35-68.562-18"/>
+		<path fill="#FF0000" d="M428.914,194.337c-7.451-13.11-17.875-17.841-31.921-11.726c-12.301,5.354-22.238,14.998-34.746,19.981
+			c-28.602,11.397-47.326-33.768-76.333-16.256c-1.135,0.686,1.053,6.787,0,7.423c28.482-17.198,46.66,25.453,75.01,16.724
+			c12.652-3.896,22.947-13.908,34.674-19.796c14.252-7.157,25.602-2.504,33.316,11.071
+			C427.865,199.915,429.99,196.231,428.914,194.337L428.914,194.337z"/>
+		<path fill="none" d="M437.914,251.049c-10.999-19-9-36-10.999-57c-1.999-22-10.999-44.001,6-63"/>
+		<path fill="#FF0000" d="M437.914,247.299c-9.457-17.094-9.319-35.43-10.77-54.396c-0.729-9.522-2.685-18.882-3.828-28.352
+			c-1.359-11.248,2.434-21.244,9.597-29.753c1.254-1.489-1.208-6.066,0-7.5c-12.327,14.642-11.294,33.86-8.66,51.713
+			c2.016,13.656,3.16,27.14,4.109,40.907c0.85,12.38,3.511,23.967,9.55,34.881C436.869,252.91,438.985,249.236,437.914,247.299
+			L437.914,247.299z"/>
+		<rect x="433.914" y="208.363" fill="none" width="122.083" height="21.051"/>
+		<text transform="matrix(0.6667 0 0 0.6667 433.9142 221.1436)" font-family="'MyriadPro-Regular'" font-size="27.0028">Ileocolic artery</text>
+		<rect x="325.916" y="217.049" fill="none" width="97.998" height="42.856"/>
+		<text transform="matrix(0.6667 0 0 0.6667 325.9142 229.8298)" font-family="'MyriadPro-Regular'" font-size="27.0028">Appendiceal </text>
+		<text transform="matrix(0.6667 0 0 0.6667 325.9142 251.4294)" font-family="'MyriadPro-Regular'" font-size="27.0028">artery</text>
+		<rect x="430.914" y="200.498" fill="none" stroke="#000000" width="125.083" height="28.467"/>
+		<rect x="323.414" y="214.8" fill="none" stroke="#000000" stroke-width="1.1308" width="100.499" height="45.105"/>
+		<rect x="327.917" y="145.049" fill="none" width="53.997" height="42"/>
+		<text transform="matrix(0.6667 0 0 0.6667 327.9155 157.8298)" font-family="'MyriadPro-BoldIt'" font-size="27.0028">Blood </text>
+		<text transform="matrix(0.6667 0 0 0.6667 327.9155 179.4294)" font-family="'MyriadPro-BoldIt'" font-size="27.0028">supply</text>
+		<line fill="none" stroke="#000000" stroke-width="0.4956" x1="729.881" y1="536.665" x2="729.881" y2="592.231"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4956" x1="715.611" y1="548.861" x2="750.269" y2="548.861"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4956" x1="729.881" y1="592.231" x2="709.086" y2="614.255"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4956" x1="729.881" y1="592.231" x2="748.233" y2="614.932"/>
+		<polygon fill="#FFFFFF" stroke="#000000" stroke-width="0.4956" points="741.298,588.842 717.176,589.005 704.941,571.725 
+			716.834,554.283 740.961,554.12 753.194,571.4 		"/>
+		<ellipse fill="#FFFFFF" stroke="#000000" stroke-width="0.9728" cx="729.272" cy="528.689" rx="10.803" ry="8.314"/>
+		<path fill="none" stroke="#000000" stroke-width="0.9728" d="M723.767,533.277c3.833-4.018,7.178-4.094,8.97,0.676"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.9728" cx="724.581" cy="526.161" rx="2.447" ry="1.354"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.9728" cx="733.144" cy="526.161" rx="2.447" ry="1.695"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4956" x1="816.91" y1="536.882" x2="816.91" y2="592.449"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4956" x1="802.638" y1="549.078" x2="837.298" y2="549.078"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4956" x1="816.91" y1="592.449" x2="796.114" y2="614.471"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4956" x1="816.91" y1="592.449" x2="835.259" y2="615.147"/>
+		<polygon fill="#FFFFFF" stroke="#000000" stroke-width="0.4956" points="828.325,589.059 804.2,589.223 791.97,571.943 
+			803.863,554.501 827.989,554.337 840.22,571.617 		"/>
+		<ellipse fill="#FFFFFF" stroke="#000000" stroke-width="0.9728" cx="816.299" cy="528.905" rx="10.806" ry="8.314"/>
+		<path fill="none" stroke="#000000" stroke-width="0.9728" d="M810.794,533.494c3.837-4.017,7.18-4.094,8.969,0.676"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.9728" cx="811.609" cy="526.379" rx="2.447" ry="1.354"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.9728" cx="820.173" cy="526.379" rx="2.447" ry="1.695"/>
+		<polygon fill="#FF0000" stroke="#000000" stroke-width="1.963" points="820.838,583.953 814.627,579.242 807.224,581.69 
+			809.785,574.326 805.169,568.044 812.963,568.203 817.513,561.872 819.772,569.333 827.198,571.703 820.798,576.156 		"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4956" x1="689.558" y1="798.369" x2="689.558" y2="853.934"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4956" x1="675.288" y1="810.565" x2="709.946" y2="810.565"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4956" x1="689.558" y1="853.934" x2="668.763" y2="875.957"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4956" x1="689.558" y1="853.934" x2="707.909" y2="876.636"/>
+		<polygon fill="#FFFFFF" stroke="#000000" stroke-width="0.4956" points="700.975,850.546 676.85,850.707 664.62,833.43 
+			676.513,815.986 700.637,815.825 712.871,833.102 		"/>
+		<ellipse fill="#FFFFFF" stroke="#000000" stroke-width="0.9728" cx="688.949" cy="790.392" rx="10.806" ry="8.315"/>
+		<path fill="none" stroke="#000000" stroke-width="0.9728" d="M683.444,794.98c3.837-4.017,7.182-4.092,8.97,0.676"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.9728" cx="684.262" cy="787.864" rx="2.445" ry="1.355"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.9728" cx="692.823" cy="787.864" rx="2.447" ry="1.695"/>
+		<polygon fill="#FF0000" stroke="#000000" stroke-width="1.963" points="681.953,855.203 675.743,850.494 668.34,852.942 
+			670.901,845.578 666.286,839.295 674.078,839.453 678.63,833.121 680.888,840.582 688.312,842.955 681.914,847.407 		"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4956" x1="824.228" y1="803.078" x2="824.228" y2="858.645"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4956" x1="809.956" y1="815.274" x2="844.617" y2="815.274"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4956" x1="824.228" y1="858.645" x2="803.432" y2="880.667"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4956" x1="824.228" y1="858.645" x2="842.575" y2="881.344"/>
+		<polygon fill="#FFFFFF" stroke="#000000" stroke-width="0.4956" points="835.643,855.256 811.519,855.418 799.289,838.14 
+			811.181,820.697 835.306,820.533 847.538,837.813 		"/>
+		<polygon fill="#FF0000" stroke="#000000" stroke-width="1.963" points="816.624,859.913 810.407,855.203 803.009,857.65 
+			805.568,850.287 800.95,844.004 808.749,844.163 813.298,837.832 815.555,845.293 822.982,847.663 816.582,852.116 		"/>
+		<path fill="none" d="M831.582,798.866c12.75-9.75,27.75-9,36,6"/>
+		<path d="M831.582,800.741c12.87-9.311,27.543-8.245,36,6c-0.543-0.91,0.556-2.814,0-3.75c-8.457-14.245-23.13-15.311-36-6
+			C830.97,797.434,832.156,800.326,831.582,800.741L831.582,800.741z"/>
+		<path fill="none" d="M832.876,796.542c8.544-20.004,23.105-11.03,38.197-7.059"/>
+		<path d="M832.876,798.417c3.423-7.375,8.126-12.522,16.643-12.521c7.292,0,14.631,3.555,21.553,5.462
+			c-0.292-0.081,0.345-3.656,0-3.75c-7.134-1.964-14.107-4.945-21.553-5.462c-8.391-0.583-13.421,5.577-16.643,12.521
+			C832.394,795.706,833.349,797.4,832.876,798.417L832.876,798.417z"/>
+		<path fill="none" d="M832.332,801.866c11.25-9,19.5,3,26.25,10.5"/>
+		<path d="M832.332,803.741c11.082-8.109,19.221,2.587,26.25,10.5c-0.608-0.684,0.634-3.038,0-3.75
+			c-7.029-7.913-15.168-18.609-26.25-10.5C831.716,800.442,832.907,803.319,832.332,803.741L832.332,803.741z"/>
+		<path fill="none" stroke="#000000" stroke-width="0.3468" d="M827.473,782.658c2.616-0.155,3.09,2.013,3.832,3.168
+			c0.952,1.477,1.395,2.387,3.363,3.539c-3.592,1.378-3.551,2.147-3.836,5c-7.451-0.206,1.457,4.715,2.13,5.72
+			c1.37,2.048-2.48,5.849-6.169,5.844"/>
+		<path fill="none" stroke="#000000" stroke-width="0.3468" d="M827.814,782.658c-6.667-0.62-12.587,0.319-13.564,4.888
+			c-0.53,2.474-0.132,5.342,1.452,7.652c1.341,1.962,4.031,3.201,5.673,5.005c1.707,1.872,1.647,4.057,1.663,6.146"/>
+		<line fill="none" stroke="#000000" stroke-width="0.3468" x1="826.332" y1="787.736" x2="834.582" y2="782.486"/>
+		<line fill="none" stroke="#000000" stroke-width="0.3468" x1="823.332" y1="790.736" x2="826.332" y2="782.486"/>
+		<line fill="none" stroke="#000000" stroke-width="0.3468" x1="818.832" y1="790.736" x2="816.582" y2="782.486"/>
+		<line fill="none" stroke="#000000" stroke-width="0.3468" x1="815.832" y1="784.736" x2="808.332" y2="782.486"/>
+		<line fill="none" stroke="#000000" x1="761.548" y1="568.592" x2="785.548" y2="568.592"/>
+		<path d="M794.6,568.592c-4.258,1.581-9.544,4.278-12.819,7.133l2.581-7.133l-2.581-7.133
+			C785.056,564.315,790.342,567.014,794.6,568.592z"/>
+		<line fill="none" stroke="#000000" x1="846.298" y1="568.592" x2="870.298" y2="568.592"/>
+		<path d="M879.35,568.592c-4.258,1.581-9.544,4.278-12.819,7.133l2.581-7.133l-2.581-7.133
+			C869.806,564.315,875.092,567.014,879.35,568.592z"/>
+		<line fill="none" stroke="#000000" x1="738.249" y1="830.831" x2="762.249" y2="830.831"/>
+		<path d="M771.302,830.831c-4.263,1.581-9.546,4.277-12.82,7.13l2.578-7.13l-2.578-7.134
+			C761.756,826.552,767.039,829.25,771.302,830.831z"/>
+		<rect x="656.633" y="626.342" fill="none" width="96.561" height="65.043"/>
+		<text transform="matrix(0.6667 0 0 0.6667 656.6313 639.1227)" font-family="'MyriadPro-Regular'" font-size="27.0028">Nonspecific </text>
+		<text transform="matrix(0.6667 0 0 0.6667 656.6313 660.7237)" font-family="'MyriadPro-Regular'" font-size="27.0028">sense of not </text>
+		<text transform="matrix(0.6667 0 0 0.6667 656.6313 682.3259)" font-family="'MyriadPro-Regular'" font-size="27.0028">feeling well.</text>
+		<rect x="766.048" y="626.342" fill="none" width="87.835" height="128.022"/>
+		<text transform="matrix(0.6667 0 0 0.6667 766.048 639.1227)" font-family="'MyriadPro-Regular'" font-size="27.0028">Then get </text>
+		<text transform="matrix(0.6667 0 0 0.6667 766.048 660.7237)" font-family="'MyriadPro-Regular'" font-size="27.0028">poorly </text>
+		<text transform="matrix(0.6667 0 0 0.6667 766.048 682.3259)" font-family="'MyriadPro-Regular'" font-size="27.0028">localizable </text>
+		<text transform="matrix(0.6667 0 0 0.6667 766.048 703.9235)" font-family="'MyriadPro-Regular'" font-size="27.0028">central </text>
+		<text transform="matrix(0.6667 0 0 0.6667 766.048 725.5238)" font-family="'MyriadPro-Regular'" font-size="27.0028">abdominal </text>
+		<text transform="matrix(0.6667 0 0 0.6667 766.048 747.1227)" font-family="'MyriadPro-Regular'" font-size="27.0028">discomfort</text>
+		<rect x="645.914" y="875.74" fill="none" width="154.707" height="273.09"/>
+		<text transform="matrix(0.6667 0 0 0.6667 645.9126 888.5199)" font-family="'MyriadPro-Regular'" font-size="27.0028">Localises to RIF</text>
+		<text transform="matrix(0.6667 0 0 0.6667 645.9126 910.1202)" font-family="'MyriadPro-Regular'" font-size="27.0028">Can get pain on </text>
+		<text transform="matrix(0.6667 0 0 0.6667 645.9126 931.7217)" font-family="'MyriadPro-Regular'" font-size="27.0028">rectal and pelvic </text>
+		<text transform="matrix(0.6667 0 0 0.6667 645.9126 953.3194)" font-family="'MyriadPro-Regular'" font-size="27.0028">exam unless retro</text>
+		<text transform="matrix(0.6667 0 0 0.6667 778.6418 953.3194)" font-family="'MyriadPro-Regular'" font-size="27.0028">-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 645.9126 974.921)" font-family="'MyriadPro-Regular'" font-size="27.0028">caecal appendix</text>
+		<text transform="matrix(0.6667 0 0 0.6667 645.9126 996.5199)" font-family="'MyriadPro-Regular'" font-size="27.0028">Pelvic apendix </text>
+		<text transform="matrix(0.6667 0 0 0.6667 645.9126 1018.1202)" font-family="'MyriadPro-Regular'" font-size="27.0028">complain of urinary </text>
+		<text transform="matrix(0.6667 0 0 0.6667 645.9126 1039.7224)" font-family="'MyriadPro-Regular'" font-size="27.0028">frequency and </text>
+		<text transform="matrix(0.6667 0 0 0.6667 645.9126 1061.3193)" font-family="'MyriadPro-Regular'" font-size="27.0028">dysuria/rectal </text>
+		<text transform="matrix(0.6667 0 0 0.6667 645.9126 1082.9209)" font-family="'MyriadPro-Regular'" font-size="27.0028">symptoms </text>
+		<text transform="matrix(0.6667 0 0 0.6667 645.9126 1104.5199)" font-family="'MyriadPro-Regular'" font-size="27.0028">(tenesmus and </text>
+		<text transform="matrix(0.6667 0 0 0.6667 645.9126 1126.1201)" font-family="'MyriadPro-Regular'" font-size="27.0028">diarrhea)</text>
+		<rect x="804.661" y="899.831" fill="none" width="94.417" height="181.638"/>
+		<text transform="matrix(0.6667 0 0 0.6667 804.6613 912.6085)" font-family="'MyriadPro-Regular'" font-size="27.0028">N&amp;V </text>
+		<text transform="matrix(0.6667 0 0 0.6667 841.2551 912.6085)" font-family="'MyriadPro-It'" font-size="27.0028">follow</text>
+		<text transform="matrix(0.6667 0 0 0.6667 886.1099 912.6085)" font-family="'MyriadPro-Regular'" font-size="27.0028"> </text>
+		<text transform="matrix(0.6667 0 0 0.6667 804.6613 934.2087)" font-family="'MyriadPro-Regular'" font-size="27.0028">pain not </text>
+		<text transform="matrix(0.6667 0 0 0.6667 804.6613 955.8102)" font-family="'MyriadPro-Regular'" font-size="27.0028">before</text>
+		<text transform="matrix(0.6667 0 0 0.6667 804.6613 988.2087)" font-family="'MyriadPro-Regular'" font-size="27.0028">Subsequent </text>
+		<text transform="matrix(0.6667 0 0 0.6667 804.6613 1009.8102)" font-family="'MyriadPro-Regular'" font-size="27.0028">low grade </text>
+		<text transform="matrix(0.6667 0 0 0.6667 804.6613 1031.4092)" font-family="'MyriadPro-Regular'" font-size="27.0028">fever and </text>
+		<text transform="matrix(0.6667 0 0 0.6667 804.6613 1053.0107)" font-family="'MyriadPro-Regular'" font-size="27.0028">mild leuko</text>
+		<text transform="matrix(0.6667 0 0 0.6667 883.6093 1053.0107)" font-family="'MyriadPro-Regular'" font-size="27.0028">-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 804.6613 1074.6084)" font-family="'MyriadPro-Regular'" font-size="27.0028">cytosis.</text>
+		<rect x="28.438" y="172.919" fill="none" width="194.729" height="302.048"/>
+		
+			<text transform="matrix(0.5989 0 0 0.6667 28.4377 187.8298)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="31.5032">Signs</text>
+		<text transform="matrix(0.5989 0 0 0.6667 28.4377 209.4307)" font-family="'MyriadPro-Regular'" font-size="27.0028">-Rosvigs</text>
+		<text transform="matrix(0.6581 0 0 0.6667 87.8075 209.4307)" font-family="'MyriadPro-Regular'" font-size="27.0028">RIF pain with LIF</text>
+		<text transform="matrix(0.6581 0 0 0.6667 28.4364 231.0303)" font-family="'MyriadPro-Regular'" font-size="27.0028">palpation</text>
+		<text transform="matrix(0.5989 0 0 0.6667 28.4377 252.6293)" font-family="'MyriadPro-Regular'" font-size="27.0028">-Valentinos</text>
+		<text transform="matrix(0.5989 0 0 0.6667 28.4377 274.2302)" font-family="'MyriadPro-Regular'" font-size="27.0028">-McBurney&apos;s point</text>
+		<text transform="matrix(0.5989 0 0 0.6667 28.4377 295.8298)" font-family="'MyriadPro-Regular'" font-size="27.0028">-Ileopsoas-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 105.1265 295.8298)" font-family="'MyriadPro-Regular'" font-size="27.0028">Pain in the RLQ</text>
+		<text transform="matrix(0.6667 0 0 0.6667 28.4377 317.4307)" font-family="'MyriadPro-Regular'" font-size="27.0028">brought on by extension</text>
+		<text transform="matrix(0.6667 0 0 0.6667 28.4377 339.029)" font-family="'MyriadPro-Regular'" font-size="27.0028">of the right hip -assoc.</text>
+		<text transform="matrix(0.6667 0 0 0.6667 28.4377 360.6299)" font-family="'MyriadPro-Regular'" font-size="27.0028">with retrocecal appendix.</text>
+		<text transform="matrix(0.5989 0 0 0.6667 28.4377 382.2302)" font-family="'MyriadPro-Regular'" font-size="27.0028">-Obturator sign</text>
+		<text transform="matrix(0.6581 0 0 0.6667 132.2209 382.2302)" font-family="'MyriadPro-Regular'" font-size="27.0028">-Pain on</text>
+		<text transform="matrix(0.6581 0 0 0.6667 28.4364 403.8298)" font-family="'MyriadPro-Regular'" font-size="27.0028">internal hip rotation</text>
+		<text transform="matrix(0.6581 0 0 0.6667 28.4364 425.4307)" font-family="'MyriadPro-Regular'" font-size="27.0028">assoc. with a pelvic</text>
+		<text transform="matrix(0.6581 0 0 0.6667 28.4364 447.0303)" font-family="'MyriadPro-Regular'" font-size="27.0028">appendix.</text>
+		<path fill="none" stroke="#000000" stroke-width="0.5215" d="M352.348,394.8c13.905,10.779,16.48,25.428,20.508,39.829
+			c1.719,6.147,4.482,22.732,15.546,14.795c8.236-5.909,7.693-21.345,9.156-29.106c2.578-13.683,6.063-27.096,11.637-40.225"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5215" d="M397.055,382.1c-11.641-0.568-11.003,14.918-3.542,18.167
+			c0.089,0.734-0.125,1.783,0.02,2.457c-11.193-2.019-6.071,10.053-1.68,13.339c-6.262,1.83-5.61,10.632-1.673,14.039
+			c-8.704-0.842-8.63,2.083-8.398,7.952c1.288-5.497,2.091-14.277-6.494-15.94c2.686-4.016,6.298-14.52-4.408-10.848
+			c-0.813-4.729,5.281-8.115,0.628-12.805c-3.414-3.441-13.201-1.743-11.784-7.669"/>
+		<rect x="247.289" y="453.551" fill="none" width="165.844" height="108.981"/>
+		<text transform="matrix(0.6667 0 0 0.6667 247.2879 466.3324)" font-family="'MyriadPro-Regular'" font-size="27.0028">Lymphoid follicular </text>
+		<text transform="matrix(0.6667 0 0 0.6667 247.2879 487.932)" font-family="'MyriadPro-Regular'" font-size="27.0028">hyperplasia initiated </text>
+		<text transform="matrix(0.6667 0 0 0.6667 247.2879 509.5329)" font-family="'MyriadPro-Regular'" font-size="27.0028">by viral or bacterial </text>
+		<text transform="matrix(0.6667 0 0 0.6667 247.2879 531.1318)" font-family="'MyriadPro-Regular'" font-size="27.0028">infection and subse</text>
+		<text transform="matrix(0.6667 0 0 0.6667 393.7515 531.1318)" font-family="'MyriadPro-Regular'" font-size="27.0028">-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 247.2879 552.7334)" font-family="'MyriadPro-Regular'" font-size="27.0028">quent dehydration</text>
+		<path fill="none" stroke="#000000" stroke-width="0.5215" d="M438.347,395.917c13.906,10.779,16.48,25.428,20.508,39.83
+			c1.72,6.145,4.484,22.732,15.547,14.796c8.237-5.908,7.694-21.346,9.156-29.107c2.577-13.683,6.063-27.094,11.637-40.225"/>
+		<ellipse cx="465.617" cy="408.504" rx="12.303" ry="11.031"/>
+		<path fill="#754C24" d="M485.558,427.223c-2.277,0.493-2.448,1.001-0.496,1.84c-2.333,0.123-2.479,0.622-0.893,1.702
+			c-2.298-0.238-2.781,0.138-1.681,1.361c-2.098-0.528-2.604-0.169-1.974,1.158c-1.857-0.831-2.594-0.711-2.461,0.633
+			c-1.534-1.077-2.289-1.033-2.674,0.326c-1.109-1.359-1.841-1.615-2.676-0.326c-0.513-1.546-1.107-1.844-2.465-0.633
+			c0.219-1.67-0.137-2.141-1.973-1.158c0.943-1.602,0.663-2.025-1.682-1.361c1.725-1.393,1.689-1.861-0.893-1.702
+			c2.259-0.975,2.173-1.409-0.495-1.84c2.668-0.439,2.777-0.874,0.495-1.842c2.604,0.153,2.661-0.312,0.893-1.701
+			c2.387,0.665,2.681,0.249,1.682-1.361c1.888,0.993,2.254,0.53,1.973-1.158c1.406,1.231,2.007,0.94,2.465-0.633
+			c0.879,1.319,1.599,1.068,2.676-0.326c0.405,1.394,1.148,1.436,2.674,0.326c-0.139,1.374,0.585,1.488,2.461,0.633
+			c-0.66,1.345-0.161,1.69,1.974,1.158c-1.147,1.219-0.656,1.583,1.681,1.361c-1.632,1.056-1.466,1.542,0.893,1.701
+			C483.082,426.182,483.281,426.684,485.558,427.223z"/>
+		<path fill="#744C24" d="M454.166,430.951c-3.598,1.658-7.766,5.247-5.037,9.696c3.032,4.945,15.667,5.242,20.7,5.542
+			c6.262,0.374,17.625-3.243,21.396-8.566c0.712-1.007,0.309-3.146,0.297-4.271c-0.031-3.235-5.479-2.952-7.659-3.07
+			c0.043,0.001-0.095,3.906,0,3.911c1.905,0.102,7.104-0.15,7.646,2.497c0-1.303,0-2.607,0-3.911
+			c-0.474,3.156-5.753,5.012-8.208,6.107c-4.091,1.822-8.934,3.573-13.47,3.393c-4.01-0.16-20.871-1.057-21.141-6.858
+			c-0.002,1.281-0.003,2.561-0.005,3.841c0.558-2.382,3.508-3.489,5.484-4.399C454.684,434.622,453.694,431.167,454.166,430.951
+			L454.166,430.951z"/>
+		<path fill="#744C24" d="M481.616,436.869c3.906,0.474,7.286,1.807,8.19,5.96c0-1.281-0.005-2.563-0.005-3.842
+			c-0.561,9.816-15.48,8.256-22.376,7.594c-4.318-0.413-15.766-1.445-16.459-7.26c0,1.303,0,2.607,0,3.91
+			c0.378-3.124,3.605-4.895,6.042-6.363c0.597-0.36-0.555-3.576,0-3.911c-4.756,2.868-6.237,5.012-6.048,10.204
+			c0.214,5.87,12.455,6.861,16.463,7.331c5.583,0.654,21.828,2.102,22.303-6.307c0.352-6.15-0.74-10.332-8.113-11.228
+			C481.742,432.973,481.43,436.846,481.616,436.869L481.616,436.869z"/>
+		<rect x="436.123" y="456.936" fill="none" width="91.584" height="63.594"/>
+		<text transform="matrix(0.6667 0 0 0.6667 436.1239 469.7178)" font-family="'MyriadPro-Regular'" font-size="27.0028">Fibrosis, </text>
+		<text transform="matrix(0.6667 0 0 0.6667 436.1239 491.3194)" font-family="'MyriadPro-Regular'" font-size="27.0028">fecaliths, or </text>
+		<text transform="matrix(0.6667 0 0 0.6667 436.1239 512.9189)" font-family="'MyriadPro-Regular'" font-size="27.0028">neoplasia</text>
+		<path fill="none" stroke="#000000" stroke-width="0.5215" d="M396.016,592.051c11.235,11.053,13.317,26.077,16.57,40.844
+			c1.388,6.303,3.62,23.313,12.561,15.173c6.656-6.061,6.217-21.891,7.4-29.848c2.083-14.031,4.899-27.786,9.403-41.251"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5215" d="M409.19,611.677c1.404,3.188,5.451,4.219,6.322,0.07
+			c2.686,2.921,5.009,1.919,5.522-2.073c0.63,2.941,4.092,7.086,5.98,2.688"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5215" d="M412.628,656.514c1.402,3.188,5.451,4.219,6.322,0.069
+			c2.685,2.919,5.01,1.919,5.523-2.073c0.63,2.943,4.09,7.086,5.98,2.689"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5215" d="M416.768,604.805c1.404,3.19,5.451,4.221,6.322,0.07
+			c2.685,2.921,5.01,1.919,5.523-2.073c0.63,2.941,4.09,7.086,5.98,2.688"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5215" d="M413.276,624.068c1.404,3.189,5.451,4.221,6.322,0.07
+			c2.685,2.921,5.01,1.919,5.523-2.072c0.63,2.94,4.091,7.087,5.979,2.688"/>
+		<rect x="392.884" y="682.112" fill="none" width="57.49" height="35.197"/>
+		<text transform="matrix(0.6667 0 0 0.6667 392.883 692.1117)" font-family="'MyriadPro-BoldIt'" font-size="21.1218">Fills with </text>
+		<text transform="matrix(0.6667 0 0 0.6667 392.883 709.0069)" font-family="'MyriadPro-BoldIt'" font-size="21.1218">fluid</text>
+		<path fill="none" stroke="#000000" stroke-width="0.5215" d="M389.335,757.184c7.875,7.747,11.901,17.165,14.682,27.186
+			c0.464,1.669,0.888,3.355,1.294,5.053c-5.807,9.932-13.815,21.146-7.407,33.426c4.272,8.542,13.348,13.882,22.959,12.814
+			c7.475-1.068,14.415-5.341,18.154-12.281c5.874-11.214,1.066-23.494-6.942-32.57c-0.534-0.533,0-2.135-0.069-3.06
+			c0.245-1.641,0.5-3.279,0.761-4.908c2.353-14.694,5.493-29.124,10.227-43.281"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5215" d="M405.71,803.145c1.638,3.724,6.369,4.93,7.386,0.083
+			c3.136,3.411,5.852,2.241,6.451-2.419c0.737,3.435,4.779,8.276,6.986,3.138"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5215" d="M388.44,816.095c2.401,5.456,9.329,7.221,10.819,0.12
+			c4.595,4.999,8.573,3.283,9.452-3.546c1.077,5.034,7.001,12.124,10.232,4.598"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5215" d="M407.891,791.116c1.638,3.723,6.368,4.93,7.385,0.083
+			c3.137,3.411,5.852,2.24,6.452-2.421c0.736,3.436,4.779,8.279,6.986,3.138"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5215" d="M405.755,810.335c1.638,3.725,6.369,4.931,7.386,0.083
+			c3.137,3.413,5.852,2.241,6.451-2.419c0.737,3.436,4.779,8.277,6.986,3.139"/>
+		<rect x="276.123" y="847.852" fill="none" width="315.301" height="171.505"/>
+		<text transform="matrix(0.6667 0 0 0.6667 276.1239 860.6319)" font-family="'MyriadPro-Regular'" font-size="27.0028">-Lumen distends, increasing luminal and </text>
+		<text transform="matrix(0.6667 0 0 0.6667 276.1239 882.2335)" font-family="'MyriadPro-Regular'" font-size="27.0028">intramural pressure resulting in thrombo</text>
+		<text transform="matrix(0.6667 0 0 0.6667 581.5389 882.2335)" font-family="'MyriadPro-Regular'" font-size="27.0028">-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 276.1239 903.8337)" font-family="'MyriadPro-Regular'" font-size="27.0028">sis and occlusion of the small vessels, and </text>
+		<text transform="matrix(0.6667 0 0 0.6667 276.1239 925.4313)" font-family="'MyriadPro-Regular'" font-size="27.0028">stasis of lymphatic flow.</text>
+		<text transform="matrix(0.6667 0 0 0.6667 276.1239 947.0329)" font-family="'MyriadPro-Regular'" font-size="27.0028">-Wall of the appendix becomes ischemic </text>
+		<text transform="matrix(0.6667 0 0 0.6667 276.1239 968.6319)" font-family="'MyriadPro-Regular'" font-size="27.0028">and then necrotic.</text>
+		<text transform="matrix(0.6667 0 0 0.6667 276.1239 990.2335)" font-family="'MyriadPro-Regular'" font-size="27.0028">-</text>
+		<a xlink:href="/SBBacterialOvergrowth2.php"  xlink:show="new">
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 281.6486 990.2335)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="27.0028">Bacterial Overgrowth</text>
+		<text transform="matrix(0.6667 0 0 0.6667 440.659 990.2335)" font-family="'MyriadPro-Regular'" font-size="27.0028"> occurs within the </text>
+		<text transform="matrix(0.6667 0 0 0.6667 276.1239 1011.8337)" font-family="'MyriadPro-Regular'" font-size="27.0028">diseased appendix.</text>
+		<path fill="none" stroke="#000000" stroke-width="5.2147" d="M402.71,791.882c-4.725,8.979-9.286,19.039-4.971,29.108
+			c3.729,8.702,12.786,14.453,22.269,13.461c5.038-0.53,9.713-2.93,14.114-5.284c6.154-10.223,11.286-28.65-0.977-36.749"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5711" d="M350.817,534.43c1.201,13.143,14.85,28.452,26.595,32.852"/>
+		<path d="M382.253,569.096c-2.595-0.007-5.961,0.375-8.284,1.247l2.809-3.298l0.049-4.331
+			C378.005,564.896,380.292,567.398,382.253,569.096z"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5711" d="M476.47,519.874c-1.199,13.143-14.845,28.454-26.591,32.853"/>
+		<path d="M445.035,554.54c1.965-1.698,4.247-4.2,5.428-6.382l0.049,4.33l2.806,3.297
+			C450.998,554.917,447.632,554.531,445.035,554.54z"/>
+		<line fill="none" stroke="#000000" stroke-width="0.5215" x1="415.044" y1="720.374" x2="415.044" y2="756.353"/>
+		<path d="M415.044,761.076c-0.824-2.22-2.23-4.978-3.718-6.686l3.718,1.346l3.719-1.346
+			C417.274,756.098,415.869,758.855,415.044,761.076z"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5215" d="M446.246,1090.49c-1.041-3.595-2.904-7.318-5.882-9.923
+			c0.744-12.283,4.093-24.195,7.606-36.005"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5215" d="M410.563,1056.844c1.139,0.643,1.883,2.133,3,3.249
+			c0.372,0.744,1.117,1.861,1.861,2.604c0.744,1.488,1.49,2.605,2.234,4.094c1.49,4.094,2.979,8.19,4.095,12.657
+			c-4.095,5.956-8.562,13.401-6.328,20.844c1.117,2.605,2.233,4.84,4.095,6.702c1.861,1.49,3.721,2.604,5.583,3.723
+			c7.445,2.979,15.633-0.745,19.803-7.198"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5215" d="M421.979,1088.887c1.143,2.596,4.44,3.438,5.15,0.056
+			c2.187,2.379,4.08,1.564,4.497-1.686c0.513,2.397,3.331,5.771,4.87,2.189"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5215" d="M423.5,1080.5c1.143,2.594,4.44,3.436,5.15,0.057
+			c2.187,2.378,4.08,1.561,4.499-1.689c0.513,2.397,3.331,5.772,4.87,2.189"/>
+		<path fill="none" stroke="#000000" stroke-width="0.5215" d="M422.011,1093.9c1.143,2.594,4.44,3.436,5.15,0.056
+			c2.187,2.379,4.08,1.561,4.499-1.689c0.513,2.398,3.331,5.772,4.87,2.19"/>
+		<path fill="none" stroke="#000000" stroke-width="5.2147" d="M446.231,1090.31c-0.368-3.6-2.063-6.883-5.126-8.904"/>
+		<path fill="none" stroke="#000000" stroke-width="5.2147" d="M419.888,1081.034c-4.836,7.721-7.814,20.005,1.492,26.335
+			c0.372,0.371,0.372,0.743,0.744,1.116c6.329,4.094,13.773,2.604,19.73-1.491c1.488-1.116,1.86-3.349,2.475-4.776"/>
+		<line fill="none" stroke="#000000" stroke-width="0.5215" x1="428.404" y1="1009.832" x2="428.404" y2="1045.814"/>
+		<path d="M428.404,1050.533c-0.824-2.219-2.23-4.974-3.719-6.684l3.719,1.344l3.717-1.344
+			C430.634,1045.559,429.227,1048.313,428.404,1050.533z"/>
+		<line fill="none" stroke="#000000" stroke-width="0.5215" x1="449.794" y1="1091.114" x2="456.742" y2="1087.888"/>
+		<line fill="none" stroke="#000000" stroke-width="0.5215" x1="451.035" y1="1092.849" x2="456.494" y2="1093.099"/>
+		<line fill="none" stroke="#000000" stroke-width="0.5215" x1="450.787" y1="1096.078" x2="455.75" y2="1098.063"/>
+		<line fill="none" stroke="#000000" stroke-width="0.5215" x1="450.787" y1="1099.302" x2="455.253" y2="1103.52"/>
+		<line fill="none" stroke="#000000" stroke-width="0.5215" x1="449.546" y1="1103.025" x2="452.522" y2="1109.477"/>
+		<line fill="none" stroke="#000000" stroke-width="0.5215" x1="449.794" y1="1140.619" x2="449.794" y2="1140.868"/>
+		<line fill="none" stroke="#000000" stroke-width="0.5215" x1="447.809" y1="1106.5" x2="450.539" y2="1112.703"/>
+		<rect x="463.667" y="1044.192" fill="none" width="149.007" height="137.984"/>
+		<text transform="matrix(0.6667 0 0 0.6667 463.6665 1056.9717)" font-family="'MyriadPro-Regular'" font-size="27.0028">Necrosis with </text>
+		<text transform="matrix(0.6667 0 0 0.6667 463.6665 1078.5707)" font-family="'MyriadPro-Regular'" font-size="27.0028">perforation and </text>
+		<text transform="matrix(0.6667 0 0 0.6667 463.6665 1100.1722)" font-family="'MyriadPro-Regular'" font-size="27.0028">subsequent local</text>
+		<text transform="matrix(0.6667 0 0 0.6667 591.0493 1100.1722)" font-family="'MyriadPro-Regular'" font-size="27.0028">-</text>
+		<text transform="matrix(0.6667 0 0 0.6667 463.6665 1121.7712)" font-family="'MyriadPro-Regular'" font-size="27.0028">ized abscess/ or </text>
+		<text transform="matrix(0.6667 0 0 0.6667 463.6665 1143.374)" font-family="'MyriadPro-Regular'" font-size="27.0028">diffuse peritonitis.</text>
+		<line fill="none" stroke="#000000" stroke-width="0.3311" x1="392.884" y1="1098.063" x2="283.71" y2="1078.869"/>
+		<path d="M280.757,1078.352c1.479-0.271,3.357-0.849,4.591-1.591l-1.249,2.177l0.432,2.473
+			C283.625,1080.292,282.057,1079.111,280.757,1078.352z"/>
+		<rect x="241.132" y="1060.716" fill="none" width="40.938" height="16.753"/>
+		<text transform="matrix(0.6667 0 0 0.6667 241.1317 1070.7139)" font-family="'MyriadPro-BoldIt'" font-size="21.1218">Death</text>
+		<rect x="338.296" y="1101.809" fill="none" width="27.282" height="15.867"/>
+		<text transform="matrix(0.6667 0 0 0.6667 338.2957 1111.8051)" font-family="'MyriadPro-BoldIt'" font-size="21.1218">3%</text>
+		<line fill="none" stroke="#000000" stroke-width="0.5215" x1="392.884" y1="1109.602" x2="319.71" y2="1134.897"/>
+		<path d="M315.248,1136.442c1.83-1.505,3.975-3.734,5.103-5.701l-0.057,3.956l2.487,3.077
+			C320.681,1136.924,317.615,1136.494,315.248,1136.442z"/>
+		<rect x="235.802" y="1114.693" fill="none" width="93.865" height="40.673"/>
+		<text transform="matrix(0.6667 0 0 0.6667 235.8009 1124.6892)" font-family="'MyriadPro-BoldIt'" font-size="21.1218">PV suppurative </text>
+		<text transform="matrix(0.6667 0 0 0.6667 235.8009 1141.585)" font-family="'MyriadPro-BoldIt'" font-size="21.1218">thrombosis</text>
+		<rect x="239.55" y="1164.413" fill="none" width="373.123" height="107.763"/>
+		
+			<text transform="matrix(0.6067 0 0 0.6667 239.5497 1179.3232)" fill="#FF0000" font-family="'MyriadPro-Bold'" font-size="31.5032">Perforation </text>
+		<text transform="matrix(0.6067 0 0 0.6667 239.5497 1200.9248)" font-family="'MyriadPro-Regular'" font-size="27.0028">(Highest risk in kids and </text>
+		<a xlink:href="/NutritionElderly.php"  xlink:show="new">
+		</a>
+		
+			<text transform="matrix(0.6067 0 0 0.6667 404.689 1200.9248)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="27.0028">Elderly</text>
+		<text transform="matrix(0.6067 0 0 0.6667 451.0614 1200.9248)" font-family="'MyriadPro-Regular'" font-size="27.0028">/ DM/ immunosup</text>
+		<text transform="matrix(0.6067 0 0 0.6667 575.9933 1200.9248)" font-family="'MyriadPro-Regular'" font-size="27.0028">-</text>
+		<text transform="matrix(0.6067 0 0 0.6667 239.5497 1222.5251)" font-family="'MyriadPro-Regular'" font-size="27.0028">pressed-</text>
+		<text transform="matrix(0.6067 0 0 0.6667 239.5497 1244.1228)" font-family="'MyriadPro-Regular'" font-size="27.0028">Suspect if temp &gt; 38 degrees C / WCC&gt; 15)</text>
+		<line fill="none" stroke="#000000" stroke-width="0.5215" x1="271.88" y1="771.033" x2="268.71" y2="1044.562"/>
+		<path d="M268.654,1049.282c-0.798-2.229-2.172-5.003-3.642-6.728l3.704,1.389l3.734-1.302
+			C270.944,1044.331,269.505,1047.072,268.654,1049.282z"/>
+		<rect x="255.167" y="700.463" fill="none" width="51.139" height="20.424"/>
+		<text transform="matrix(0.6067 0 0 0.6667 255.1668 713.2438)" font-family="'MyriadPro-BoldIt'" font-size="27.0028">0.1%</text>
+		<rect x="324.257" y="363.531" fill="none" width="93.864" height="23.465"/>
+		<text transform="matrix(0.6667 0 0 0.6667 324.2554 373.529)" font-family="'MyriadPro-BoldIt'" font-size="21.1218">Young Patients</text>
+		<rect x="433.634" y="362.031" fill="none" width="93.865" height="23.465"/>
+		<text transform="matrix(0.6667 0 0 0.6667 433.6317 372.029)" font-family="'MyriadPro-BoldIt'" font-size="21.1218">Older Patients</text>
+		<rect x="20.716" y="166.05" fill="none" stroke="#000000" width="202.451" height="292.628"/>
+		<rect x="13.667" y="13.676" fill="none" stroke="#000000" width="892.911" height="1262.833"/>
+		<line fill="none" stroke="#000000" stroke-width="0.5215" x1="271.88" y1="771.033" x2="381.735" y2="633.134"/>
+		<rect x="231.236" y="270.092" fill="none" stroke="#000000" width="391.431" height="987.084"/>
+		<rect x="238.794" y="390.176" fill="none" width="126" height="37.5"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 238.7944 405.0876)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="31.5032">Pathology</text>
+		<rect x="632.207" y="466.676" fill="none" stroke="#000000" stroke-width="1.0951" width="266.871" height="790.5"/>
+	</g>
+	
+</g>
+</svg>

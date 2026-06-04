@@ -1,0 +1,160 @@
+
++ADwAIQ--- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  --+AD4-
++ADwAIQ-DOCTYPE svg PUBLIC +ACI--//W3C//DTD SVG 1.1//EN+ACI- +ACI-http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd+ACIAPg-
++ADw-svg version+AD0AIg-1.1+ACI- id+AD0AIg-Layer+AF8-1+ACI- xmlns+AD0AIg-http://www.w3.org/2000/svg+ACI- xmlns:xlink+AD0AIg-http://www.w3.org/1999/xlink+ACI- x+AD0AIg-0px+ACI- y+AD0AIg-0px+ACI-
+width+AD0AIg-1800+ACI- height+AD0AIg-1800+ACI-  viewBox+AD0AIg-0 0 800 1200+ACI- 
+	
+    onload+AD0AIg-init(evt)+ACIAPg-
+   
+  +ADw-style+AD4-
+  		.territory:hover+AHs-
+			fill:           +ACM-22aa44+ADs-
+		+AH0-
+  		.compass+AHs-
+  			fill:			+ACM-fff+ADs-
+  			stroke:			+ACM-000+ADs-
+  			stroke-width:	1.5+ADs-
+  		+AH0-
+   		.button+AHs-
+		    fill:           	+ACM-225EA8+ADs-
+			stroke:   			+ACM-0C2C84+ADs-
+			stroke-miterlimit:	6+ADs-
+			stroke-linecap:		round+ADs-
+		+AH0-
+		.button:hover+AHs-
+			stroke-width:   	2+ADs-
+		+AH0-
+		.plus-minus+AHs-
+			fill:	+ACM-fff+ADs-
+			pointer-events: none+ADs-
+		+AH0-
+  +ADw-/style+AD4-
+  
+  +ADw-script type+AD0AIg-text/ecmascript+ACIAPg-
+    +ADwAIQBb-CDATA+AFs-
+		var transMatrix +AD0- +AFs-2,0,0,2,0,0+AF0AOw-
+        
+        function init(evt)
+        +AHs-
+            if ( window.svgDocument +AD0APQ- null )
+            +AHs-
+                svgDoc +AD0- evt.target.ownerDocument+ADs-
+
+            +AH0-
+            mapMatrix +AD0- svgDoc.getElemen+ADw-a xlink:href+AD0gHA-/MiscTB.php+IB0- xlink:show+AD0gHA-new+IB0APg-TB+ADw-/a+AD4-yId(+ACI-map-matrix+ACI-)+ADs-
+            width  +AD0- evt.target.getAttributeNS(null, +ACI-width+ACI-)+ADs-
+            height +AD0- evt.target.getAttributeNS(null, +ACI-height+ACI-)+ADs-
+        +AH0-
+        
+        function pan(dx, dy)
+        +AHs-
+        	
+			transMatrix+AFs-4+AF0- +AD0- dx+ADs-
+			transMatrix+AFs-5+AF0- +AD0- dy+ADs-
+            
+			newMatrix +AD0- +ACI-matrix(+ACI-   transMatrix.join(' ')  +ACI-)+ACIAOw-
+			mapMatrix.setAttributeNS(null, +ACI-transform+ACI-, newMatrix)+ADs-
+        +AH0-
+        
+		function zoom(scale)
+		+AHs-
+			for (var i+AD0-0+ADs- i+ADw-transMatrix.length+ADs- i)
+			+AHs-
+				transMatrix+AFs-i+AF0- +ACoAPQ- scale+ADs-
+			+AH0-
+			transMatrix+AFs-4+AF0- +AD0- (1-scale)+ACo-width/2+ADs-
+			transMatrix+AFs-5+AF0- +AD0- (1-scale)+ACo-height/2+ADs-
+		        
+			newMatrix +AD0- +ACI-matrix(+ACI-   transMatrix.join(' ')  +ACI-)+ACIAOw-
+			mapMatrix.setAttributeNS(null, +ACI-transform+ACI-, newMatrix)+ADs-
+        +AH0-
+    +AF0AXQA+-
+  +ADw-/script+AD4-
+   +ADw-g id+AD0AIg-map-matrix+ACI- transform+AD0AIg-matrix(1.5 0 0 1.5 0 0)+ACIAPg-   
++ADw-linearGradient id+AD0AIg-SVGID+AF8-1+AF8AIg- gradientUnits+AD0AIg-userSpaceOnUse+ACI- x1+AD0AIg-469.6123+ACI- y1+AD0AIg--625.9946+ACI- x2+AD0AIg-664.5332+ACI- y2+AD0AIg--625.9946+ACIAPg-
+	+ADw-stop  offset+AD0AIg-0+ACI- style+AD0AIg-stop-color:+ACM-FFFFFF+ACI-/+AD4-
+	+ADw-stop  offset+AD0AIg-1+ACI- style+AD0AIg-stop-color:+ACM-000000+ACI-/+AD4-
++ADw-/linearGradient+AD4-
++ADw-rect x+AD0AIg-469.612+ACI- y+AD0AIg--653.061+ACI- opacity+AD0AIg-0.25+ACI- fill+AD0AIg-url(+ACM-SVGID+AF8-1+AF8-)+ACI- width+AD0AIg-194.921+ACI- height+AD0AIg-54.133+ACI-/+AD4-
++ADw-linearGradient id+AD0AIg-SVGID+AF8-3+AF8AIg- gradientUnits+AD0AIg-userSpaceOnUse+ACI- x1+AD0AIg-329.3276+ACI- y1+AD0AIg-226.583+ACI- x2+AD0AIg-414.1992+ACI- y2+AD0AIg-226.583+ACIAPg-
+	+ADw-stop  offset+AD0AIg-0+ACI- style+AD0AIg-stop-color:+ACM-FFFFFF+ACI-/+AD4-
+	+ADw-stop  offset+AD0AIg-1+ACI- style+AD0AIg-stop-color:+ACM-000000+ACI-/+AD4-
++ADw-/linearGradient+AD4-
++ADw-rect x+AD0AIg-329.328+ACI- y+AD0AIg-199.151+ACI- opacity+AD0AIg-0.25+ACI- fill+AD0AIg-url(+ACM-SVGID+AF8-3+AF8-)+ACI- width+AD0AIg-84.872+ACI- height+AD0AIg-54.864+ACI-/+AD4-
++ADw-linearGradient id+AD0AIg-SVGID+AF8-5+AF8AIg- gradientUnits+AD0AIg-userSpaceOnUse+ACI- x1+AD0AIg-315.2949+ACI- y1+AD0AIg-430.3535+ACI- x2+AD0AIg-442.3984+ACI- y2+AD0AIg-430.3535+ACIAPg-
+	+ADw-stop  offset+AD0AIg-0+ACI- style+AD0AIg-stop-color:+ACM-FFFFFF+ACI-/+AD4-
+	+ADw-stop  offset+AD0AIg-1+ACI- style+AD0AIg-stop-color:+ACM-000000+ACI-/+AD4-
++ADw-/linearGradient+AD4-
++ADw-rect x+AD0AIg-315.295+ACI- y+AD0AIg-414.443+ACI- opacity+AD0AIg-0.25+ACI- fill+AD0AIg-url(+ACM-SVGID+AF8-5+AF8-)+ACI- width+AD0AIg-127.104+ACI- height+AD0AIg-31.821+ACI-/+AD4-
++ADw-linearGradient id+AD0AIg-SVGID+AF8-7+AF8AIg- gradientUnits+AD0AIg-userSpaceOnUse+ACI- x1+AD0AIg-308.2031+ACI- y1+AD0AIg-388.7412+ACI- x2+AD0AIg-442.2109+ACI- y2+AD0AIg-388.7412+ACIAPg-
+	+ADw-stop  offset+AD0AIg-0+ACI- style+AD0AIg-stop-color:+ACM-FFFFFF+ACI-/+AD4-
+	+ADw-stop  offset+AD0AIg-1+ACI- style+AD0AIg-stop-color:+ACM-000000+ACI-/+AD4-
++ADw-/linearGradient+AD4-
++ADw-rect x+AD0AIg-308.203+ACI- y+AD0AIg-378.865+ACI- opacity+AD0AIg-0.25+ACI- fill+AD0AIg-url(+ACM-SVGID+AF8-7+AF8-)+ACI- width+AD0AIg-134.008+ACI- height+AD0AIg-19.752+ACI-/+AD4-
++ADw-linearGradient id+AD0AIg-SVGID+AF8-9+AF8AIg- gradientUnits+AD0AIg-userSpaceOnUse+ACI- x1+AD0AIg-313.8882+ACI- y1+AD0AIg-330.4023+ACI- x2+AD0AIg-558.3525+ACI- y2+AD0AIg-330.4023+ACIAPg-
+	+ADw-stop  offset+AD0AIg-0+ACI- style+AD0AIg-stop-color:+ACM-FFFFFF+ACI-/+AD4-
+	+ADw-stop  offset+AD0AIg-1+ACI- style+AD0AIg-stop-color:+ACM-000000+ACI-/+AD4-
++ADw-/linearGradient+AD4-
++ADw-rect x+AD0AIg-313.888+ACI- y+AD0AIg-293.278+ACI- opacity+AD0AIg-0.25+ACI- fill+AD0AIg-url(+ACM-SVGID+AF8-9+AF8-)+ACI- width+AD0AIg-244.464+ACI- height+AD0AIg-74.249+ACI-/+AD4-
++ADw-linearGradient id+AD0AIg-SVGID+AF8-11+AF8AIg- gradientUnits+AD0AIg-userSpaceOnUse+ACI- x1+AD0AIg-315.5205+ACI- y1+AD0AIg-283.8242+ACI- x2+AD0AIg-475.9238+ACI- y2+AD0AIg-283.8242+ACIAPg-
+	+ADw-stop  offset+AD0AIg-0+ACI- style+AD0AIg-stop-color:+ACM-FFFFFF+ACI-/+AD4-
+	+ADw-stop  offset+AD0AIg-1+ACI- style+AD0AIg-stop-color:+ACM-000000+ACI-/+AD4-
++ADw-/linearGradient+AD4-
++ADw-rect x+AD0AIg-315.521+ACI- y+AD0AIg-273.766+ACI- opacity+AD0AIg-0.25+ACI- fill+AD0AIg-url(+ACM-SVGID+AF8-11+AF8-)+ACI- width+AD0AIg-160.403+ACI- height+AD0AIg-20.116+ACI-/+AD4-
++ADw-linearGradient id+AD0AIg-SVGID+AF8-13+AF8AIg- gradientUnits+AD0AIg-userSpaceOnUse+ACI- x1+AD0AIg-323.2363+ACI- y1+AD0AIg-263.707+ACI- x2+AD0AIg-458.8711+ACI- y2+AD0AIg-263.707+ACIAPg-
+	+ADw-stop  offset+AD0AIg-0+ACI- style+AD0AIg-stop-color:+ACM-FFFFFF+ACI-/+AD4-
+	+ADw-stop  offset+AD0AIg-1+ACI- style+AD0AIg-stop-color:+ACM-000000+ACI-/+AD4-
++ADw-/linearGradient+AD4-
++ADw-rect x+AD0AIg-323.236+ACI- y+AD0AIg-256.575+ACI- opacity+AD0AIg-0.25+ACI- fill+AD0AIg-url(+ACM-SVGID+AF8-13+AF8-)+ACI- width+AD0AIg-135.635+ACI- height+AD0AIg-14.265+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1.1102 0 0 1 139.3975 -587.9868)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-13.1674+ACIAPgA8-a xlink:href+AD0gHA-/OesophMinutiae.php+IB0- xlink:show+AD0gHA-new+IB0APg- Minutiae+ADw-/a+AD4- of the colon+ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1.1102 0 0 1 471.8604 -645.4185)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8.7782+ACIAPgA8-a xlink:href+AD0gHA-/ColonDiversionColitis.php+IB0- xlink:show+AD0gHA-new+IB0APg- Diversion Colitis+ADw-/a+AD4APA-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-5.267+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- Inflammation in distal bypass-in mucus fistula/Hartman+ACY-apos+ADs-s pouches after fecal stream excluded+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-10.534+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- Higher incidence post +ADw-A XLINK:HREF+AD0gHA-/NUTRITIONIBD.php+IB0- XLINK:SHOW+AD0gHA-NEW+IB0APg- IBD+ADw-/A+AD4- surgery+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-15.801+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- Follicular lymphoid hyperplasia+AD0-germinal centres+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-21.068+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- Rectal bleeding/mucoid discharge 1-9 months post surgery+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-26.335+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- Treatment+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-31.602+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg--reintroduce failed stream+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-36.869+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg--Short chain fatty acid enemas+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-42.136+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg--Steroid enemas+ADw-/tspan+AD4APA-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1.1102 0 0 1 320.1665 426.4072)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8.7782+ACIAPg- Malakoplakia+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-5.267+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- Plaques anywhere in the GI tract and outside+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-10.533+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- By modal distribution+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-15.801+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- Von Hansellmann cells and Michaelis-Guttman bodies+ADw-/tspan+AD4APA-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1.1102 0 0 1 315.106 389.7324)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8.7782+ACIAPg- Colitis cystico profunda+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-5.267+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg--large mucus filled cysts in rectum.  Treatment-reassurance+ADw-/tspan+AD4APA-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1.1102 0 0 1 316.73 302.7539)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8.7782+ACIAPg- Colonic ulcers+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-10.534+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8.7782+ACIAPg- Types+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-15.801+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- +ADw-a xlink:href+AD0gHA-/ColonColonic+ADw-a xlink:href+AD0gHA-/ColonIschaemia.php+IB0- xlink:show+AD0gHA-new+IB0APg- Ischaemia+ADw-/a+AD4-.php+IB0- xlink:show+AD0gHA-new+IB0APg-Colonic +ADw-a xlink:href+AD0gHA-/ColonIschaemia.php+IB0- xlink:show+AD0gHA-new+IB0APg- Ischaemia+ADw-/a+AD4APA-/a+AD4APA-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-21.067+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- Isolated non specific colonic ulcer (coecal (67+ACU-). Female more than male.  Age about 45.  Colonoscopy.  Conservative)+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-26.335+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg-  Dieulafoy type colonic ulcer+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-31.602+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- Stercho-oral ulcer+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-36.868+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- Solitary rectal ulcer syndrome+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-42.136+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg--in young adults+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-47.402+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- ? cause-probably rectal prolapse with high faecal voiding pressure+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-52.67+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg--treatment-anti-inflammatories+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-57.937+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- +ADw-a xlink:href+AD0gHA-/ColonTyphlitis.php+IB0- xlink:show+AD0gHA-new+IB0APg- Typhlitis+ADw-/a+AD4APQ-acute necrotising colitis of caecum.  In immunosuppressed+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-63.203+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg--treatment-antipseudomonals  Amphotericin B+ADw-/tspan+AD4APA-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1.1102 0 0 1 330.5454 288.3633)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8.7782+ACIAPg- Chemical induced colonic injury+ADw-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1.1102 0 0 1 333.7935 264.5889)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8.7782+ACIAPg-Lymphoid nodular hyperplasia+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-5.267+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- Associated with HIV/Gardner+ACY-apos+ADs-s/CVID+ADw-/tspan+AD4APA-/text+AD4-
++ADw-text transform+AD0AIg-matrix(1.1102 0 0 1 332.1689 209.7251)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8.7782+ACIAPg-Endometriosis+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-5.267+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- 37+ACU- have intestinal complaint+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-10.534+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- 95+ACU- rectosigmoid+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-15.801+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- Diagnosis laparotomy+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-21.068+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- Few report temporal symptoms+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-26.335+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg- Treatment+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-31.602+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg--Danazol+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-36.869+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg--Medroxyprogesterone+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-42.136+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-4.3891+ACIAPg--Leuprolide+ADw-/tspan+AD4APA-/text+AD4-
+ 
++ADw-/g+AD4APA-circle cx+AD0AIg-50+ACI- cy+AD0AIg-50+ACI- r+AD0AIg-42+ACI- fill+AD0AIg-white+ACI- opacity+AD0AIg-0.75+ACI-/+AD4-
++ADw-path class+AD0AIg-button+ACI- onclick+AD0AIg-pan(0,50)+ACI-
+  d+AD0AIg-M50 10 l12 20 a40,70 0 0,0 -24,0z+ACI- /+AD4-
++ADw-path class+AD0AIg-button+ACI- onclick+AD0AIg-pan(50,0)+ACI-
+  d+AD0AIg-M10 50 l20 -12 a70,40 0 0,0 0,24z+ACI- /+AD4-
++ADw-path class+AD0AIg-button+ACI- onclick+AD0AIg-pan(0,-50)+ACI-
+  d+AD0AIg-M50 90 l12 -20 a40,70 0 0,1 -24,0z+ACI- /+AD4-
++ADw-path class+AD0AIg-button+ACI- onclick+AD0AIg-pan(-50,0)+ACI-
+  d+AD0AIg-M90 50 l-20 -12 a70,40 0 0,1 0,24z+ACI- /+AD4-
+  
++ADw-circle class+AD0AIg-compass+ACI- cx+AD0AIg-50+ACI- cy+AD0AIg-50+ACI- r+AD0AIg-20+ACI-/+AD4-
++ADw-circle class+AD0AIg-button+ACI-  cx+AD0AIg-50+ACI- cy+AD0AIg-41+ACI- r+AD0AIg-8+ACI-
+  onclick+AD0AIg-zoom(0.8)+ACI-/+AD4-
++ADw-circle class+AD0AIg-button+ACI-  cx+AD0AIg-50+ACI- cy+AD0AIg-59+ACI- r+AD0AIg-8+ACI-
+  onclick+AD0AIg-zoom(1.25)+ACI-/+AD4-
+
++ADw-rect class+AD0AIg-plus-minus+ACI- x+AD0AIg-46+ACI- y+AD0AIg-39.5+ACI-
+  width+AD0AIg-8+ACI- height+AD0AIg-3+ACI-/+AD4-
++ADw-rect class+AD0AIg-plus-minus+ACI- x+AD0AIg-46+ACI- y+AD0AIg-57.5+ACI-
+  width+AD0AIg-8+ACI- height+AD0AIg-3+ACI-/+AD4-
++ADw-rect class+AD0AIg-plus-minus+ACI- x+AD0AIg-48.5+ACI- y+AD0AIg-55+ACI-
+ width+AD0AIg-3+ACI- height+AD0AIg-8+ACI-/+AD4-
+ +ADw-style+AD4-
+  .compass+AHs-
+    fill:  +ACM-fff+ADs-
+    stroke:  +ACM-000+ADs-
+    stroke-width:  1.5+ADs-
+  +AH0-
+  .button+AHs-
+    fill:  +ACM-225EA8+ADs-
+    stroke:  +ACM-0C2C84+ADs-
+    stroke-miterlimit:	6+ADs-
+    stroke-linecap:  round+ADs-
+  +AH0-
+  .button:hover+AHs-
+    stroke-width:  2+ADs-
+  +AH0-
+  .plus-minus+AHs-
+    fill:  +ACM-fff+ADs-
+    pointer-events: none+ADs-
+  +AH0-
++ADw-/style+AD4APA-/svg+AD4-
+

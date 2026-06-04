@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1282.676px" height="894.387px" viewBox="0 0 1282.676 894.387"
+	 enable-background="new 0 0 1282.676 894.387" xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<a id="map-matrix" xlink:href="/PancreasIsletCellCaGastrinoma+Glucagonoma.php"  transform="matrix(1 0 0 1 0 0)" xlink:show="new">
+	<g>
+		<rect x="24.383" y="38.282" opacity="0.12" fill="#010101" enable-background="new    " width="1238.292" height="249.736"/>
+		<rect x="22.256" y="296.277" opacity="0.12" fill="#010101" enable-background="new    " width="1239.902" height="477.728"/>
+		<rect x="350.259" y="68.659" fill="none" width="184.144" height="29.614"/>
+		<text transform="matrix(1 0 0 1 350.2581 83.5679)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Suspect </text>
+		<text transform="matrix(1 0 0 1 424.5754 83.5679)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="21">Gastrinoma</text>
+		<rect x="330.008" y="357.451" fill="none" width="392.753" height="28.872"/>
+		<text transform="matrix(1 0 0 1 330.0081 372.3579)" fill="#ED2224" font-family="'MyriadPro-BoldIt'" font-size="21">Serum gastrin off PPI for 1 week</text>
+		<rect x="183.507" y="111.643" fill="none" stroke="#010101" width="501.75" height="97.5"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" x1="465.507" y1="217.542" x2="465.507" y2="267.03"/>
+				<path fill="#010101" d="M465.507,276.083c-1.581-4.26-4.278-9.544-7.134-12.82l7.134,2.58l7.133-2.58
+					C469.783,266.537,467.087,271.823,465.507,276.083z"/>
+			</g>
+		</g>
+		<rect x="315.658" y="346.094" fill="none" stroke="#010101" stroke-width="0.6338" width="311.843" height="34.952"/>
+		<g>
+			<g>
+				<path fill="none" stroke="#010101" stroke-width="1.1929" d="M397.76,306.139c0,0-273,7.116-182,222"/>
+				<path fill="#010101" d="M219.971,538.083c-3.72-3.943-9.141-8.494-13.799-10.764l9.033-0.486l6.636-6.15
+					C220.229,525.608,219.725,532.667,219.971,538.083z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="none" stroke="#010101" stroke-width="1.1929" d="M570.191,305.138c0,0,273,7.116,182,221.999"/>
+				<path fill="#010101" d="M747.978,537.083c0.246-5.414-0.258-12.475-1.871-17.4l6.635,6.15l9.035,0.484
+					C757.117,528.586,751.697,533.137,747.978,537.083z"/>
+			</g>
+		</g>
+		<rect x="604.158" y="599.842" fill="none" stroke="#010101" stroke-width="1.2079" width="312.843" height="161.451"/>
+		<rect x="199.908" y="599.842" fill="none" stroke="#010101" stroke-width="1.2079" width="309.843" height="137.451"/>
+		<line fill="none" x1="713.758" y1="707.137" x2="602.007" y2="874.387"/>
+		
+			<text transform="matrix(1 0 0 1 47.0042 352.5239)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="36" glyph-orientation-vertical="0" writing-mode="tb">Diagnosis</text>
+		
+			<text transform="matrix(1 0 0 1 38.0002 42.0435)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="36" glyph-orientation-vertical="0" writing-mode="tb">Suspect</text>
+		<rect x="413" y="398.075" fill="none" stroke="#010101" width="156.75" height="159.968"/>
+		<rect x="804.426" y="364.355" fill="none" width="455.25" height="248.657"/>
+		<text transform="matrix(1 0 0 1 804.4236 372.8735)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Other Diagnostic Tests:</text>
+		<text transform="matrix(1 0 0 1 804.4236 401.6733)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Serum chromogranin A</text>
+		<text transform="matrix(1 0 0 1 923.7966 401.6733)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> — </text>
+		<text transform="matrix(1 0 0 1 804.4236 416.0747)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Marker of any neuroendocrine tumour.</text>
+		<a xlink:href="/PancreasIsletCellCaGastrinoma+Glucagonoma.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 804.4236 430.4731)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Increased in most </text>
+			<text transform="matrix(1 0 0 1 894.9978 430.4731)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Gastrinoma</text>
+		</a>
+		<text transform="matrix(1 0 0 1 953.1736 430.4731)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">s and level correlates with tumour volume</text>
+		<text transform="matrix(1 0 0 1 804.4236 444.8735)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Indication: Confirmatory test in difficult cases (normal in secondary hypergastrinaemia). </text>
+		<text transform="matrix(1 0 0 1 804.4236 473.6743)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Calcium infusion study</text>
+		<text transform="matrix(1 0 0 1 921.5662 473.6743)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> — </text>
+		<a xlink:href="/PancreasIsletCellCaGastrinoma+Glucagonoma.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 804.4236 488.0747)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Indication: Gastric acid hypersecretion with high suspicion of </text>
+			<text transform="matrix(1 0 0 1 1110.1541 488.0747)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Gastrinoma</text>
+		</a>
+		<text transform="matrix(1 0 0 1 1168.3298 488.0747)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> despite a </text>
+		<text transform="matrix(1 0 0 1 804.4236 502.4731)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">negative secretin test.</text>
+		<text transform="matrix(1 0 0 1 804.4236 516.8735)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Method: Infuse calcium gluconate (5 mg/kg/hr for 3 hours) and determining serum gastrin </text>
+		<text transform="matrix(1 0 0 1 804.4236 531.2759)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">levels every 30 minutes. </text>
+		<a xlink:href="/PancreasIsletCellCaGastrinoma+Glucagonoma.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 804.4236 545.6743)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Infusion is associated with an increase in serum gastrin levels in patients with </text>
+			<text transform="matrix(1 0 0 1 1189.9763 545.6743)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Gastrinoma</text>
+		</a>
+		<text transform="matrix(1 0 0 1 1248.1521 545.6743)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">. </text>
+		<text transform="matrix(1 0 0 1 804.4236 560.0747)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Positive responses are usually observed between 120 and 180 minutes.</text>
+		<text transform="matrix(1 0 0 1 804.4236 574.4731)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Using a change in calcium of ≥50 % as the cutoff, the sensitivity and specificity were 78 and </text>
+		<text transform="matrix(1 0 0 1 804.4236 588.8735)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">83 %, respectively.</text>
+		<rect x="204.413" y="603.838" fill="none" width="293.344" height="133.094"/>
+		<text transform="matrix(1 0 0 1 204.4133 612.3579)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Secretin stimulation test</text>
+		<text transform="matrix(1 0 0 1 329.7883 612.3579)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> —</text>
+		<text transform="matrix(1 0 0 1 204.4133 626.7583)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="12">Indication: </text>
+		<text transform="matrix(1 0 0 1 264.2454 626.7583)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Perform if nondiagnostic fasting serum gastrin </text>
+		<text transform="matrix(1 0 0 1 204.4133 641.1567)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">concentration. </text>
+		<text transform="matrix(1 0 0 1 204.4133 655.5571)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="12">Rationale:</text>
+		<a xlink:href="/PancreasIsletCellCaGastrinoma+Glucagonoma.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 258.6057 655.5571)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> Setimulates the release of gastrin by </text>
+			<text transform="matrix(1 0 0 1 204.4133 669.9565)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Gastrinoma</text>
+		</a>
+		<text transform="matrix(1 0 0 1 262.5891 669.9565)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">,</text>
+		<text transform="matrix(1 0 0 1 204.4133 684.3579)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">inhibits gastrin release in normal G-cells</text>
+		<text transform="matrix(1 0 0 1 204.4133 713.1567)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="12">Results: </text>
+		<text transform="matrix(1 0 0 1 248.5266 713.1567)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Serum gastrin rises by &gt;200 pg/mL= +ve test </text>
+		<text transform="matrix(1 0 0 1 204.4133 727.5571)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">(peaks within 10 mins)</text>
+		<rect x="693.508" y="551.157" fill="none" width="111.254" height="16.102"/>
+		<text transform="matrix(1 0 0 1 693.5056 559.6763)" fill="#ED2224" font-family="'MyriadPro-Regular'" font-size="12">&gt; 1000 pg/mL</text>
+		<rect x="214.257" y="552.366" fill="none" width="175.506" height="16.102"/>
+		<text transform="matrix(1 0 0 1 214.2561 560.8843)" fill="#ED2224" font-family="'MyriadPro-Regular'" font-size="12">&gt; 110 to &lt;1000 pg/mL</text>
+		<rect x="427.935" y="412.853" fill="none" width="135" height="147.931"/>
+		<text transform="matrix(1 0 0 1 427.9338 421.3726)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Differential of hyperga</text>
+		<text transform="matrix(1 0 0 1 550.595 421.3726)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">-</text>
+		<text transform="matrix(1 0 0 1 427.9338 435.772)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">trinaemia:</text>
+		<text transform="matrix(1 0 0 1 427.9338 464.5728)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Renal insufficiency</text>
+		<text transform="matrix(1 0 0 1 427.9338 478.9712)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Massive small bowel </text>
+		<text transform="matrix(1 0 0 1 427.9338 493.3716)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">resection</text>
+		<text transform="matrix(1 0 0 1 427.9338 507.7739)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">G-cell hyperplasia</text>
+		<text transform="matrix(1 0 0 1 427.9338 522.1724)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Gastric outlet obstruction</text>
+		<text transform="matrix(1 0 0 1 427.9338 536.5728)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Retained gastric antrum</text>
+		<text transform="matrix(1 0 0 1 427.9338 550.9712)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Potent antisecretory</text>
+		<rect x="611.905" y="603.838" fill="none" width="266.753" height="159.486"/>
+		<text transform="matrix(1 0 0 1 611.9036 612.3579)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Serum gastrin concentration</text>
+		<text transform="matrix(1 0 0 1 759.2224 612.3579)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> — </text>
+		<text transform="matrix(1 0 0 1 611.9036 626.7583)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Gastric pH &lt;5.0 + serum gastrin value &gt; 1000 pg/mL </text>
+		<text transform="matrix(1 0 0 1 611.9036 641.1567)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">(475 pmol/L) is diagnostic of the disorder. </text>
+		<text transform="matrix(1 0 0 1 611.9036 655.5571)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Gastric pH measurement needed to exclude 2ndary </text>
+		<text transform="matrix(1 0 0 1 611.9036 669.9565)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">hypergastrinemia due to achlorhydria</text>
+		<text transform="matrix(1 0 0 1 611.9036 698.7583)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">2/3rds of ZE have [serum gastrin] &lt;10x upper limit of </text>
+		<text transform="matrix(1 0 0 1 611.9036 713.1567)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">normal. </text>
+		<text transform="matrix(1 0 0 1 611.9036 727.5571)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Higher levels are more likely with pancreatic </text>
+		<text transform="matrix(1 0 0 1 611.9036 741.9565)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">(compared with duodenal) tumors, larger tumor size, </text>
+		<text transform="matrix(1 0 0 1 611.9036 756.3579)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">and with mets.</text>
+		<rect x="456.507" y="126.643" fill="none" width="230.25" height="61.297"/>
+		<text transform="matrix(1 0 0 1 456.5061 135.1597)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Personal/ family history of hypercalcaemia/ </text>
+		<text transform="matrix(1 0 0 1 456.5061 149.561)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">pituitary tumour</text>
+		<text transform="matrix(1 0 0 1 456.5061 163.9614)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Recurrent PUD after surgery</text>
+		<text transform="matrix(1 0 0 1 456.5061 178.3599)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">PUD refractory to conventional dose PPI</text>
+		<rect x="223.007" y="119.386" fill="none" width="207" height="104.379"/>
+		<text transform="matrix(1 0 0 1 223.0051 127.9058)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Clues:</text>
+		<text transform="matrix(1 0 0 1 223.0051 142.3062)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Multiple PUD</text>
+		<text transform="matrix(1 0 0 1 223.0051 156.7056)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Post bulbar ulcer</text>
+		<text transform="matrix(1 0 0 1 223.0051 171.106)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">PUD + diarrhoea</text>
+		<text transform="matrix(1 0 0 1 223.0051 185.5044)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Unexplained refractory diarrhoea</text>
+		<text transform="matrix(1 0 0 1 223.0051 199.9058)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Large gastric folds</text>
+		<rect x="917.002" y="53.267" fill="none" width="321.611" height="98.996"/>
+		<text transform="matrix(1 0 0 1 916.9998 78.8267)" font-family="'MyriadPro-BoldIt'" font-size="36">Zollinger-Ellison </text>
+		<text transform="matrix(1 0 0 1 916.9998 122.0269)" font-family="'MyriadPro-BoldIt'" font-size="36">Syndrome Diagnosis</text>
+	</g>
+	
+</a>
+</svg>

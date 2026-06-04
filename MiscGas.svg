@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<rect x="88.607" y="213.679" fill="none" width="131.393" height="108.321"/>
+<text transform="matrix(1 0 0 1 88.6074 222.1987)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="12">Intraluminal production</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">3 of the 5principal gases, </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">CO2, H2, and CH4, are </tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">produced within the </tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="12">bowel lumen.</tspan></text>
+<rect y="155.865" fill="none" width="71.979" height="91.135"/>
+<text transform="matrix(1 0 0 1 0 165.8047)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Sources </tspan><tspan x="0" y="16.8" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">of Gas </tspan><tspan x="0" y="33.6" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Production</tspan></text>
+<rect x="371.713" y="60" fill="none" width="151.787" height="26"/>
+<text transform="matrix(1 0 0 1 371.7129 77.0396)" font-family="'MyriadPro-BoldIt'" font-size="24">Gas + Burping</text>
+<g>
+	<g>
+		<g>
+			<path d="M281.657,0.458c-1.597,21.621-0.758,43.349,0.994,64.931c2.553,31.435,7.425,62.941,6.505,94.552
+				c-0.043,1.507,0.048,3.642,0.014,4.821c1.551-53.326-11.432-106.223-7.499-159.483C281.782,3.778,281.571,1.628,281.657,0.458
+				L281.657,0.458z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path d="M301.357,7.216c1.938,25.538,5.136,50.952,7.899,76.408c1.476,13.602,2.779,27.222,3.694,40.874
+				c0.436,6.489,0.74,12.985,0.951,19.485c0.157,4.86,0.435,9.731-0.675,14.496c-0.58,2.492-1.309,4.932-1.783,7.449
+				c-0.091,0.484-0.179,4.959,0,5c1.979,0.45,6.52,1.811,7.858-0.599c0.686-1.234,0.13-3.984,0.106-5.34
+				c-0.025-1.527-1.25-2.527-2.569-3.061c-2.821-1.14-4.621,1.795-5.396,4c-0.155,0.44-0.127,4.972,0,5
+				c13.825,3.1,28.177,2.762,41.086,9.155c12.689,6.284,21.369,17.191,28.11,29.333c6.747,12.153,10.91,25.576,14.793,38.855
+				c1.895,6.48,3.716,12.98,5.688,19.438c1.035,3.389,0.945,7.601,1.374,11.125c0.531,4.358,1.036,8.719,1.522,13.083
+				c2.116,19.027,3.747,38.234,3.104,57.392c-0.272,8.124-1.005,16.224-2.107,24.275c-0.511,3.728-1.174,7.433-1.894,11.125
+				c-0.673,3.453-3.606,7.473-5.166,10.642c-6.104,12.401-12.685,24.575-20.572,35.944c-7.794,11.233-17.435,21.002-27.155,30.559
+				c-9.572,9.411-20.29,17.702-32.758,22.874c-3.027,1.256-6.176,2.183-9.349,2.981c-0.941,0.237-1.565,1.06-2.25,1.688
+				c-0.853,0.781-3.01,1.007-4.079,1.319c-7.111,2.079-14.493,3.118-21.877,3.523c-14.149,0.776-28.334-1.79-41.732-6.207
+				c-6.535-2.154-12.849-4.94-18.987-8.035c-5.901-2.976-11.438-5.008-17.034-8.614c-5.341-3.442-10.346-7.329-14.83-11.837
+				c-5.067-5.094-8.563-11.526-12.075-17.734c-6.683-11.813-12.239-24.225-18.181-36.415c-5.817-11.934-12.143-23.617-20.105-34.272
+				c-7.847-10.502-18.005-21.174-31.263-24.163c-20.366-4.591-40.797,11.817-49.927,28.469c-2.849,5.196-3.715,11.964-2.995,17.877
+				c0.667,5.467,3.272,9.715,8.608,11.559c2.346,0.81,5.019,0.86,7.453,1.281c3.062,0.53,5.456,2.218,7.744,4.214
+				c2.876,2.509,6.072,7.147,5.244,11.101c-0.932,4.451-4.51,8.464-6.739,12.351c-3.628,6.327-6.825,13.396-6.873,20.811
+				c-0.04,6.237,0.258,11.678,5.703,15.791c3.83,2.894,8.903,4.559,13.102,6.892c3.808,2.115,11.811,6.285,12.236,11.001
+				c-0.004-1.553-0.009-3.105-0.013-4.658c-0.109,7.524-4.956,12.689-9.126,18.43c-3.06,4.212-4.221,8.396-4.221,13.466
+				c0,3.177,0.221,6.194,2.29,8.79c2.716,3.406,8.438,3.303,12.326,3.367c8.497,0.14,19.918-0.79,22.694,9.361
+				c0.775,2.837-0.252,7.454-1.518,11.822c-1.947,6.723-5.098,13.121-7.549,19.669c-8.601,22.979-2.783,48.646,5.004,71.096
+				c3.467,9.995,9.331,22.562,19.736,27.022c2.234,0.958,4.649,0.887,6.977,0.425c2.774-0.551,3.012-6.523,3.329-8.909
+				c0.43-3.242,0.3-6.627,0.244-9.888c-0.123-7.18-1.774-14.146-2.852-21.211c-1.381-9.052-3.425-17.997-5.328-26.949
+				c-4.038-18.994-8.329-39.325-2.28-58.337c2.508-7.88,6.999-14.933,9.703-22.707c2.916-8.381,2.134-17.426,3.747-26.029
+				c1.374-7.327,3.506-14.465,7.146-20.998c1.839-3.301,3.978-5.68,6.883-7.976c1.591-1.257,2.374-3.123,3.869-4.465
+				c1.522-1.367,3.45-1.822,5.406-2.084c0.256-0.034-0.182-4.976,0-5c-3.084,0.413-5.683,1.61-7.323,4.357
+				c-1.528,2.559-4.446,3.907-6.271,6.267c-4.171,5.391-6.54,11.983-8.283,18.494c-1.812,6.768-2.19,13.608-2.888,20.545
+				c-0.79,7.856-3.213,14.379-6.534,21.469c-5.61,11.978-8.585,23.465-8.61,36.716c-0.023,12.097,1.321,23.899,3.601,35.784
+				c2.854,14.884,5.928,29.703,8.669,44.607c0.747,4.063,1.455,8.277,1.101,12.404c-0.222,2.587-0.633,8.077-3.329,8.909
+				c-5.306,1.636-10.313-1.763-13.904-5.278c-9.255-9.062-13.224-22.091-16.536-34.229c-1.925-7.057-3.279-14.26-4.36-21.488
+				c-0.628-4.2-1.368-8.396-0.891-12.629c0.447-3.969,1.599-7.852,2.822-11.638c4.715-14.6,13.499-28.826,10.219-44.771
+				c-3.843-18.681-35.055,0.451-37.284-19.019c0.002,1.637,0.004,3.273,0.006,4.91c0.344-7.85,6.375-12.976,10.282-19.226
+				c2.555-4.086,3.071-8.267,3.071-12.922c0-0.825,0.049-1.676-0.025-2.5c-0.271-3.01-3.475-5.014-5.753-6.801
+				c-5.229-4.104-11.476-6.855-17.391-9.797c-4.198-2.087-6.849-5.528-7.704-10.116c-0.785-4.207,3.069-10.801,4.862-14.399
+				c2.23-4.476,5.319-8.462,7.557-12.905c1.686-3.347,1.529-7.111,1.508-10.741c-0.024-4.205-1.287-7.761-3.83-11.132
+				c-4.483-5.945-10.529-5.968-17.12-7.548c-6.222-1.493-9.211-8.087-7.793-13.861c1.495-6.088,5.571-11.595,9.542-16.311
+				c7.799-9.264,18.734-15.721,30.682-17.708c13.818-2.298,25.484,4.565,34.789,14.248c18.688,19.446,28.567,45.208,40.469,68.925
+				c6.12,12.194,12.443,24.614,22.854,33.695c4.831,4.214,10.307,7.665,15.763,10.997c2.314,1.413,4.563,1.373,6.927,2.706
+				c3.507,1.978,7.125,3.751,10.781,5.435c12.925,5.948,26.826,9.701,40.991,10.989c6.749,0.614,13.546,0.43,20.277-0.287
+				c3.398-0.361,6.761-0.989,10.1-1.708c3.018-0.648,7.519-1.144,9.847-3.277c1.934-1.772,5.346-2.022,7.807-2.844
+				c3.068-1.022,6.018-2.374,8.911-3.807c6.242-3.089,11.949-7.195,17.335-11.578c10.36-8.434,20.081-18.541,28.708-28.722
+				c8.894-10.497,16.025-22.384,22.489-34.486c3.161-5.919,6.117-11.947,9.044-17.984c3.496-7.21,4.146-15.245,5.022-23.168
+				c2.809-25.402,1.396-51.335-1.126-76.688c-0.746-7.498-1.632-14.98-2.542-22.459c-0.943-7.743-2.819-14.764-4.973-22.246
+				c-3.845-13.36-7.729-26.713-13.621-39.344c-5.922-12.696-13.959-24.191-25.667-32.107c-12.215-8.258-25.854-8.596-39.89-10.996
+				c-2.238-0.383-4.459-0.856-6.675-1.354c0,1.667,0,3.333,0,5c0.756-2.152,1.917-4.191,4.441-4.194
+				c1.601-0.002,3.225,1.372,3.511,2.914c-0.004-1.553-0.008-3.106-0.012-4.659c-0.061,2.924-6.712,1.219-7.94,0.939
+				c0,1.667,0,3.333,0,5c0.879-4.661,2.646-9.164,2.694-13.951c0.046-4.555-0.023-9.113-0.115-13.667
+				c-0.303-15.087-1.404-30.148-2.788-45.17c-2.949-32.011-7.445-63.861-9.878-95.924C301.482,3.869,301.231,5.557,301.357,7.216
+				L301.357,7.216z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path d="M376.262,443.365c17.717-18.709,42.571-8.238,63.012-0.666c9.544,3.536,17.888,5.912,23.454,15.143
+				c5.063,8.396,6.217,18.901,7.58,28.41c3.959,27.608,15.058,53.513,16.553,81.59c1.201,22.567-7.657,44.679-3.712,67.331
+				c2.813,16.147,16.161,25.377,25.247,37.888c10.883,14.984,7.704,34.771,7.608,52.146c-0.004,0.751,0.026,5.588,0.043,2.523
+				c0.063-11.373,1.053-22.838,0.137-34.204c-0.95-11.804-3.804-21.02-11.486-30.174c-7.799-9.294-16.898-17.052-20.563-29.023
+				c-3.894-12.719-0.718-26.365,1.114-39.17c3.517-24.577,1.031-48.384-5.217-72.372c-3.18-12.212-7.131-24.032-9.005-36.542
+				c-1.486-9.931-2.463-20.11-6.335-29.471c-6.396-15.458-23.555-18.584-37.823-23.666c-17.329-6.172-36.642-9.49-50.606,5.258
+				C375.412,439.263,377.075,442.506,376.262,443.365L376.262,443.365z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path d="M479.565,735.108c-12.677-18.876-34.506-27.164-51.889-40.696c-9.342-7.272-16.762-16.41-20.731-27.637
+				c-4.525-12.802-4.823-26.797-7.387-40.04c-1.999-10.33-5.994-19.867-7.529-30.344c-1.441-9.831-2.344-19.739-4.53-29.448
+				c-1.804-8.01-4.737-16.612-11.49-21.785c-8.832-6.766-22.405-2.82-32.384-1.725c-7.583,0.833-15.222,0.6-21.954-3.367
+				c-1.923-1.133-3.42-2.426-5.664-2.883c-3.276-0.666-7.28,0.374-10.347,1.477c-7.857,2.823-13.696,8.267-22.168,9.792
+				c-4.803,0.865-9.715,1.098-14.584,1.243c-2.429,0.073-4.861,0.069-7.292,0.074c-2.673,0.007-1.957,1.497-2.689,3.743
+				c-3.38,10.365-16.949,8.417-25.089,6.574c-9.869-2.233-18.987-6.753-28.735-9.304c0.194,0.051-0.064,4.464,0,5
+				c1.399,11.66,11.161,21.061,16.835,30.848c6.908,11.915,9.102,27.244,4.68,40.364c-2.996,8.89-2.643,15.482,0.007,24.327
+				c4.564,15.234,0.909,30.502-6.33,44.288c-11.036,21.02-25.514,41.125-48.392,50.244c-9.704,3.867-20.899,5.136-30.201-0.331
+				c-8.021-4.714-12.59-13.792-15.534-22.256c-3.291-9.459-4.627-19.631-5.119-29.594c-0.598-12.104-2.98-23.675-6.58-35.238
+				c-7.722-24.805-19.226-48.417-20.96-74.72c-0.476-7.22,0.826-13.036,2.881-19.801c0.97-3.192,0.866-6.449,0.833-9.742
+				c-0.042-4.221-2.436-7.731-6.38-9.205c-1.938-0.724-4.076-0.892-6.048-1.543c-2.876-0.95-5.361-3.51-7.378-5.663
+				c-3.856-4.115-5.613-9.923-6.791-15.295c-1.501-6.841-0.779-12.919,0.04-19.784c0.911-7.636,0.546-14.663-3.464-21.411
+				c-4.402-7.406-11.749-12.317-14.682-20.673c-2.844-8.103,0.137-17.452,0.052-25.933c-0.105-10.527-8.468-18.46-14.811-26.004
+				c-2.936-3.492-5.422-7.175-6.814-11.55c-1.952-6.133,0.271-12.736,2.616-18.445c8.967-21.834,32.187-38.563,55.072-42.657
+				c12.583-2.251,25.11-2.057,37.411,1.585c11.583,3.431,22.019,9.962,31.729,16.987c11.456,8.288,21.899,16.543,35.891,20.144
+				c13.582,3.495,27.339,0.565,38.784-7.319c20.547-14.155,38.17-33.89,45.804-57.979c6.151-19.41,4.281-41.604-4.059-59.998
+				c-4.26-9.396-10.483-15.714-18.576-21.885c-6.759-5.152-13.19-10.431-15.528-18.957c-3.288-11.992,5.436-26.828,13.078-35.524
+				c9.048-10.296,22.442-15.435,34.984-8.211c-0.692-0.398,0.749-4.568,0-5c-21.059-12.13-40.288,9.808-46.618,28.293
+				c-2.233,6.522-2.81,14.004-2.163,20.884c0.867,9.212,5.997,15.44,13.003,21.019c7.124,5.671,14.415,10.713,19.016,18.812
+				c6.229,10.968,10.745,24.733,10.153,37.465c-1.177,25.299-16.176,47.773-34.338,64.404c-9.926,9.089-21.142,17.635-34.684,19.962
+				c-13.532,2.324-27.223-2.596-38.684-9.448c-11.222-6.71-20.754-15.743-32.295-22.067c-10.455-5.729-21.876-9.098-33.788-9.682
+				c-25.136-1.232-49.297,10.134-65.204,29.435c-11.362,13.787-18.482,36.236-6.961,52.006c4.894,6.699,11.083,12.283,14.914,19.755
+				c2.056,4.01,2.025,6.392,1.507,10.463c-0.433,3.403-0.899,6.776-0.919,10.211c-0.035,5.951,0.115,11.707,2.631,17.234
+				c2.625,5.769,7.826,9.979,11.614,14.938c2.194,2.871,3.807,6.082,5.067,9.456c1.492,3.993-0.455,9.842-0.923,14.029
+				c-0.552,4.938-0.39,10.041,0.232,14.957c1.118,8.844,3.624,17.869,10.819,23.679c5.944,4.8,15.669,3.125,16.674,12.785
+				c-0.004-1.553-0.008-3.105-0.013-4.658c-0.104,5.82-3.169,11.07-3.625,16.89c-0.311,3.962-0.279,7.95-0.256,11.922
+				c0.066,11.38,2.035,22.542,5.033,33.496c6.633,24.231,18.388,46.915,21.87,71.998c1.437,10.354,1.231,20.659,3.417,30.949
+				c1.983,9.331,5.412,18.7,11.674,26.029c15.642,18.305,42.386,5.661,57.231-6.935c14.744-12.511,25.973-30.304,32.582-48.376
+				c3.012-8.235,3.916-16.828,3.916-25.529c0-3.146-0.127-6.271-0.427-9.404c-0.553-5.772-3.018-11.295-4.263-16.94
+				c0.002,1.637,0.004,3.273,0.007,4.911c0.141-4.835,1.703-8.809,3.082-13.354c1.185-3.906,1.331-8.135,1.491-12.188
+				c0.231-5.842,0.12-11.765-0.672-17.557c-1.292-9.454-5.866-17.878-11.139-25.657c-4.819-7.11-10.954-14.438-12.012-23.255
+				c0,1.667,0,3.333,0,5c14.369,3.76,29.282,13.196,44.645,10.35c3.097-0.574,5.77-2.185,7.67-4.683
+				c1.044-1.372,1.596-3.061,2.027-4.704c0.51-1.943-0.374-1.976,2.171-1.977c2.431,0,4.861-0.025,7.292-0.074
+				c6.978-0.14,14.426-0.494,21.049-2.857c6-2.141,10.949-6.47,16.958-8.629c3.969-1.427,8.967-1.884,12.632,0.443
+				c4.76,3.022,9.361,4.777,15.056,5.154c12.175,0.805,24.58-4.682,36.596-1.126c7.935,2.348,12.086,10.552,14.523,17.789
+				c3.126,9.284,4.116,19.266,5.364,28.932c0.765,5.917,1.542,11.842,2.857,17.666c1.628,7.211,4.515,13.98,5.93,21.288
+				c3.322,17.165,3.123,35.46,13.043,50.569c16.469,25.085,49.899,31.242,66.649,56.184
+				C478.807,738.978,480.348,736.273,479.565,735.108L479.565,735.108z"/>
+		</g>
+	</g>
+</g>
+<rect x="175.993" y="327.839" fill="none" width="73.496" height="37.665"/>
+<text transform="matrix(1 0 0 1 175.9927 353.3989)" font-family="'MyriadPro-BoldIt'" font-size="36">[O2]</text>
+<rect x="87.234" y="20" fill="none" width="122.766" height="194"/>
+<text transform="matrix(1 0 0 1 87.2344 28.52)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="12">Air swallowing</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">Air swallowing is the </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">major source of stom</tspan><tspan x="105.526" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">-</tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">ach gas.</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="12">Most swallowed air </tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="12">appears to be eructated </tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="12">before it gets to the </tspan><tspan x="0" y="100.8" font-family="'MyriadPro-Regular'" font-size="12">stomach.</tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="12">If supine may pass into </tspan><tspan x="0" y="129.6" font-family="'MyriadPro-Regular'" font-size="12">the small intestine- </tspan><tspan x="0" y="144" font-family="'MyriadPro-Regular'" font-size="12">Swallowed air is the </tspan><tspan x="0" y="158.4" font-family="'MyriadPro-Regular'" font-size="12">major source of O2 and </tspan><tspan x="0" y="172.8" font-family="'MyriadPro-Regular'" font-size="12">N2 in intestinal gas.</tspan></text>
+<g>
+	<g>
+		<path d="M98.127,12.322c-13.666,3.709-26.345,8.214-33.492,21.335c-6.049,11.105-6.052,24.796-4.565,37.067
+			c2.256,18.618,11.089,37.025,9.492,56.009c-1.564,18.597-11.402,34.024-21.487,49.093c-0.271,0.405,0.125,5,0,5
+			c15.688,0.061,28.906,17.269,33.819,30.677c6.997,19.094-4.879,39.485-4.993,58.817c-0.126,21.619,11.885,59.675,40.422,52.504
+			c0.429-0.108-0.358-4.91,0-5c-14.32,3.598-25.276-5.607-32.009-17.445c-3.559-6.257-5.858-13.24-7.282-20.272
+			c-1.827-9.028-0.118-15.93,1.876-25.468c3.195-15.28,6.725-31.693,2.314-47.132c-3.956-13.849-18.659-31.621-34.149-31.681
+			c0,1.667,0,3.333,0,5c10.24-15.3,19.444-30.366,21.487-49.093c1.349-12.361-0.485-24.889-3.263-36.905
+			c-1.973-8.535-4.226-17.016-5.717-25.654c-1.762-10.206-0.963-19.697,3.375-29.155c6.458-14.08,20.247-18.918,34.17-22.698
+			C98.584,17.198,97.742,12.427,98.127,12.322L98.127,12.322z"/>
+	</g>
+</g>
+<g>
+	<g>
+		<path fill="none" stroke="#000000" stroke-width="4" d="M485.121,838.618c0,0,133.226,19.602,64.894-157.299"/>
+		<g>
+			<path d="M546.144,671.615c5.941,4.301,15.251,9.511,24.142,12.539L550.42,682.6l-17.708,3.98
+				C538.867,682.581,543.764,676.453,546.144,671.615z"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<path fill="none" stroke="#000000" stroke-width="4" d="M197.388,17.138c0,0,91.891-31.269,154.452,28.78"/>
+		<g>
+			<path d="M366.725,62.804c-9.588-4.82-22.654-9.384-32.64-9.933l15.64-8.968l7.069-18.49
+				C357.686,36.957,362.166,51.902,366.725,62.804z"/>
+		</g>
+	</g>
+</g>
+<rect x="63.121" y="592.68" fill="#FFFFFF" stroke="#000000" stroke-width="4" width="401.879" height="245.82"/>
+<rect x="75.733" y="598.834" fill="none" width="388.767" height="239.166"/>
+<text transform="matrix(1 0 0 1 75.7329 608.7734)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">[CO2]</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">-From digestion of fat and protein in the upper GI tract</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">-From bacterial fermentation of intraluminal substrates (accounts for most flatus CO2)- can be worse with </tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="8">non-digestible carbohydrates</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">-Liberated from the interaction of acid and bicarbonate.</tspan><tspan x="0" y="55.2" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">[H2]</tspan><tspan x="0" y="64.801" font-family="'MyriadPro-Regular'" font-size="8">1. Occurs in the colon especially with high carbohydrate content</tspan><tspan x="0" y="74.4" font-family="'MyriadPro-Regular'" font-size="8" letter-spacing="34">	</tspan><tspan x="36" y="74.4" font-family="'MyriadPro-Regular'" font-size="8">- With not easily digestiable carbs such as stachyose and raffinose found in legumes, or resistant starches </tspan><tspan x="0" y="84" font-family="'MyriadPro-Regular'" font-size="8">(flours made from wheat, oats, potatoes, and corn) </tspan><tspan x="0" y="93.601" font-family="'MyriadPro-Regular'" font-size="8">2. Or from small bowel bacterial fermentation</tspan><tspan x="0" y="110.4" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">[CH4]</tspan><tspan x="0" y="120" font-family="'MyriadPro-Regular'" font-size="8">Mainly from Methanobrevibacter smithii which reduces colonic gas through 4H2 + CO2&gt; CH4 + 2H20, </tspan><tspan x="0" y="129.601" font-family="'MyriadPro-Regular'" font-size="8">CH4 usually absorbed into portal circulation and expired or passed in flatus</tspan><tspan x="0" y="139.201" font-family="'MyriadPro-Regular'" font-size="8">Regulated by presence of bile acids in colon</tspan><tspan x="0" y="158.4" font-family="'MyriadPro-Regular'" font-size="8">Increased in:</tspan><tspan x="0" y="168" font-family="'MyriadPro-Regular'" font-size="8">Colo<a xlink:href="/ColonRectalCancer2.php" xlink:show="new" style="fill:orange"> Rectal Cancer</a></tspan><tspan x="0" y="177.601" font-family="'MyriadPro-Regular'" font-size="8">Extensive ulcerativ<a xlink:href="/ColonEcoli.php" xlink:show="new" style="fill:orange">E coli</a>tis</tspan><tspan x="0" y="187.201" font-family="'MyriadPro-Regular'" font-size="8">Colonic <a xlink:href="/ColonPolyp.php" xlink:show="new" style="fill:orange"> Polyp</a>s</tspan><tspan x="0" y="204" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Also: </tspan><tspan x="0" y="213.601" font-family="'MyriadPro-Regular'" font-size="8">Sulfur-containing compounds such as methanethiol, dimethylsulfide, hydrogen sulfide</tspan><tspan x="0" y="223.201" font-family="'MyriadPro-Regular'" font-size="8">Short-chain fatty acids, skatoles, indoles, volatile amines, and ammonia.</tspan></text>
+<rect x="158" y="499" fill="none" width="67" height="37"/>
+<text transform="matrix(1 0 0 1 158 524.5596)" font-family="'MyriadPro-BoldIt'" font-size="36">[N2]</text>
+<rect x="217.121" y="128.016" fill="#FFFFFF" stroke="#000000" stroke-width="4" width="372.879" height="181.484"/>
+<rect x="220.725" y="133" fill="none" width="365.396" height="178.52"/>
+<text transform="matrix(1 0 0 1 220.7246 142.9395)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Eructation </tspan><tspan x="0" y="9.6" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="8">="retrograde passage of esophageal or gastric gas out of the mouth"</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Involuntary belching due to release of swallowed air usually after a meal</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Worse with foods that relax LOS (chocolate, <a xlink:href="/NutritionFats.php" xlink:show="new" style="fill:orange"> Fats</a>, and mints)</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">GERD patients may find relief through belching</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">Chronic, repetitive belching due to habitual air swallowing (aerophagia).</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-BoldIt'" font-size="8">Diagnosis- </tspan><tspan x="38.264" y="57.6" font-family="'MyriadPro-Regular'" font-size="8">Only investigate if other pathology present</tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">Aerophagia criteria (Rome III) includes:</tspan><tspan x="0" y="76.8" font-family="'MyriadPro-Regular'" font-size="8">-Troublesome repetitive belching at least several times a week</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="8">-Air swallowing that is objectively observed or measured</tspan><tspan x="0" y="96" font-family="'MyriadPro-Regular'" font-size="8">Rome III criteria also recognized a separate disorder of &quot;unspecified excessive belching&quot;:</tspan><tspan x="0" y="105.6" font-family="'MyriadPro-Regular'" font-size="8">-Troublesome repetitive belching at least several times a week</tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="8">-No evidence that excessive air swallowing underlies the symptoms</tspan><tspan x="0" y="124.8" font-family="'MyriadPro-Regular'" font-size="8">-These criteria should be fulfilled for the last three months with symptom onset at least 6m before diagnosis</tspan><tspan x="0" y="134.4" font-family="'MyriadPro-BoldIt'" font-size="8">Treatment</tspan><tspan x="0" y="144" font-family="'MyriadPro-Regular'" font-size="8">For chronic eructation suggest ways to stop aerophagia (stop gum chewing, smoking, drinking carbonated </tspan><tspan x="0" y="153.6" font-family="'MyriadPro-Regular'" font-size="8">beverages, and gulping food and liquids)</tspan></text>
+<rect x="330.121" y="318.68" fill="#FFFFFF" stroke="#000000" stroke-width="4" width="258.879" height="242.226"/>
+<rect x="335.383" y="323.947" fill="none" width="248.617" height="250.872"/>
+<text transform="matrix(0.9921 0 0 1 335.3828 333.9668)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14.1119">Flatulence</tspan><tspan x="0" y="9.677" font-family="'MyriadPro-Regular'" font-size="8.064">Volume: 500 to 1500 mL per day (passage of flatus 10-20x/day)</tspan><tspan x="0" y="19.354" font-family="'MyriadPro-Regular'" font-size="8.064">Rarely associated with serious illness</tspan><tspan x="0" y="29.03" font-family="'MyriadPro-Regular'" font-size="8.064">Offensive odor due to sulfur-containing compounds, such as </tspan><tspan x="0" y="38.707" font-family="'MyriadPro-Regular'" font-size="8.064">methanethiol, dimethylsulfide, and hydrogen sulfide, as well as </tspan><tspan x="0" y="48.384" font-family="'MyriadPro-Regular'" font-size="8.064">short-chain fatty acids, skatoles, indoles, volatile amines, and ammonia.</tspan><tspan x="0" y="67.737" font-family="'MyriadPro-Regular'" font-size="8.064">-Alteration of intestinal motility or bacteria, perhaps due to an antibiotic or </tspan><tspan x="0" y="77.414" font-family="'MyriadPro-Regular'" font-size="8.064">other drug.</tspan><tspan x="0" y="87.091" font-family="'MyriadPro-Regular'" font-size="8.064">-Dietary factors, such as an increased intake of lactose, fructose, sorbitol, </tspan><tspan x="0" y="96.768" font-family="'MyriadPro-Regular'" font-size="8.064">undigestible starches (such as bran), and carbonated beverages.</tspan><tspan x="0" y="106.444" font-family="'MyriadPro-Regular'" font-size="8.064">-Products such as pork, upon digestion, may release trace concentrations </tspan><tspan x="0" y="116.121" font-family="'MyriadPro-Regular'" font-size="8.064">of very malodorous gases.</tspan><tspan x="0" y="125.798" font-family="'MyriadPro-BoldIt'" font-size="8.064">Diagnosis</tspan><tspan x="0" y="135.475" font-family="'MyriadPro-Regular'" font-size="8.064">Evaluate if any alarm signals</tspan><tspan x="0" y="145.151" font-family="'MyriadPro-BoldIt'" font-size="8.064">Treatment</tspan><tspan x="0" y="154.828" font-family="'MyriadPro-Regular'" font-size="8.064">Avoid contributing foods</tspan><tspan x="0" y="164.505" font-family="'MyriadPro-Regular'" font-size="8.064">Simethicone not shown to be useful</tspan><tspan x="0" y="174.182" font-family="'MyriadPro-Regular'" font-size="8.064">Activated charcoal may be useful</tspan><tspan x="0" y="183.858" font-family="'MyriadPro-Regular'" font-size="8.064">Beano™, an alpha-galactosidase preparation may be useful</tspan><tspan x="0" y="193.535" font-family="'MyriadPro-Regular'" font-size="8.064">Treat <a xlink:href="/SBBacterialOvergrowth2.php" xlink:show="new" style="fill:orange">Bacterial Overgrowth</a> if necessary</tspan><tspan x="0" y="203.212" font-family="'MyriadPro-Regular'" font-size="8.064">Bismuth subsalicylate makes it less smelly</tspan><tspan x="0" y="212.889" font-family="'MyriadPro-Regular'" font-size="8.064">External devices:</tspan><tspan x="0" y="222.565" font-family="'MyriadPro-Regular'" font-size="8.064">Carbon fibre pants are highly effective, charcoa; cushions are not</tspan></text>
+<rect y="2.868" fill="none" stroke="#1A171B" stroke-width="3" width="595.275" height="835.132"/>
+ 
+</g></svg>
+

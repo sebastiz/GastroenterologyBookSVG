@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1967.428px" height="1080.109px" viewBox="0 0 1967.428 1080.109"
+	 enable-background="new 0 0 1967.428 1080.109" xml:space="preserve">
+<script  type="text/ecmascript">
+	<![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    
+		
+		]]>
+</script>
+<a xlink:href="/NutritionVitaminK.php"  xlink:show="new">
+</a>
+<a xlink:href="/NutritionVitaminK.php"  xlink:show="new">
+</a>
+<a xlink:href="/NutritionVitaminK.php"  xlink:show="new">
+</a>
+<a xlink:href="/NutritionVitaminE.php"  xlink:show="new">
+</a>
+<a xlink:href="/NutritionVitaminK.php"  xlink:show="new">
+</a>
+<a xlink:href="/NutritionVitaminK.php"  xlink:show="new">
+</a>
+<g>
+	<path d="M1544.331,327.574c8.436,16.457,28.74,24.139,44.461,31.703c14.557,7.008,43.5,17.951,44.127,37.193
+		c0.008-3.422,0.014-6.846,0.018-10.266c-2.336,25.576-32.656,44.949-52.266,57.195c-18.072,11.287-37.418,22.482-37.654,46.17
+		c-0.139,13.885,1.869,22.643,14.813,30.121c23.133,13.361,51.205,15.219,72.523,32.287c6.152,4.924,10.666,11.51,12.188,19.271
+		c-0.797-4.066-0.271-0.488-0.693,1.32c-0.408,1.75-1.072,3.438-1.719,5.109c-1.646,4.268-4.148,8.195-6.713,11.957
+		c-11.395,16.729-28.129,29.725-42.834,43.357c-19.115,17.717-37.43,32.037-37.906,60.078c-0.09,5.18-0.365,10.445,0.998,15.471
+		c2.922,10.734,28.48,12.176,36.979,13.678c22.049,3.895,49.355,8.979,65.26,26.271c2.262,2.463,3.955,5.359,5.338,8.385
+		c0.648,1.418,1.059,2.93,1.461,4.428c1.539,5.697,0.844-1.473,0.385,1.977c-1.02,7.662-4.619,14.893-8.471,21.482
+		c-18.348,31.396-50.281,54.594-78.014,77.16c-1.752,1.428,1.656,9.105,0,10.453c17.877-14.547,35.807-29.021,52.129-45.336
+		c15.025-15.021,32.729-34.268,34.709-56.484c1.57-17.639-2.754-31.332-18.236-41.354c-14.238-9.217-31.738-12.398-47.971-16.148
+		c-13.402-3.096-43.172-2.438-44.539-20.693c0.006,3.424,0.01,6.848,0.016,10.271c0.785-13.619,4.297-24.984,13.033-35.533
+		c9.492-11.455,21.852-20.43,32.387-30.879c13.531-13.416,28.541-24.656,38.578-41.248c5.838-9.643,7.465-21.385,6.041-32.514
+		c-2.789-21.822-28.127-31.824-46.057-38.248c-16.133-5.777-46.504-10.623-52.836-29.801c-0.76-2.299-0.008-6.031-0.582,0.492
+		c0.178-2.016,0.633-4.012,1.057-5.988c1.174-5.51,4.545-10.225,8.125-14.412c8.959-10.479,22.643-17.074,34.1-24.348
+		c17.313-10.988,46.008-31.119,46.404-54.203c0.082-4.799,0.305-9.734-0.504-14.477c-1.775-10.436-16.826-18.398-25.049-23.15
+		c-20.195-11.672-51.646-18.898-63.078-41.201C1545.727,319.845,1542.899,324.785,1544.331,327.574L1544.331,327.574z"/>
+	<path d="M1657.313,318.22c8.436,16.457,28.742,24.139,44.463,31.703c14.555,7.006,43.5,17.953,44.129,37.195
+		c0.006-3.424,0.01-6.848,0.014-10.27c-2.334,25.576-32.658,44.951-52.268,57.197c-18.07,11.289-37.414,22.484-37.65,46.168
+		c-0.141,13.887,1.867,22.646,14.813,30.125c23.131,13.361,51.205,15.215,72.523,32.287c6.15,4.922,10.666,11.508,12.186,19.268
+		c-0.797-4.063-0.27-0.484-0.691,1.324c-0.41,1.75-1.072,3.436-1.721,5.109c-1.645,4.27-4.148,8.197-6.713,11.961
+		c-11.395,16.727-28.127,29.723-42.836,43.354c-19.111,17.721-37.426,32.039-37.904,60.08c-0.09,5.178-0.365,10.447,1,15.469
+		c2.92,10.734,28.479,12.178,36.977,13.682c22.051,3.895,49.355,8.975,65.26,26.268c2.264,2.461,3.953,5.361,5.338,8.385
+		c0.65,1.416,1.061,2.93,1.463,4.43c1.539,5.695,0.844-1.475,0.385,1.977c-1.02,7.66-4.619,14.893-8.473,21.482
+		c-18.346,31.396-50.281,54.596-78.012,77.162c-1.752,1.426,1.656,9.104,0,10.451c17.877-14.547,35.807-29.02,52.129-45.336
+		c15.025-15.021,32.725-34.266,34.707-56.486c1.572-17.639-2.754-31.33-18.234-41.352c-14.24-9.215-31.738-12.398-47.971-16.146
+		c-13.402-3.098-43.174-2.439-44.539-20.693c0.004,3.422,0.01,6.844,0.014,10.266c0.785-13.615,4.299-24.982,13.035-35.527
+		c9.49-11.455,21.85-20.432,32.385-30.879c13.531-13.418,28.543-24.658,38.578-41.25c5.836-9.645,7.463-21.387,6.041-32.516
+		c-2.791-21.822-28.127-31.824-46.059-38.248c-16.133-5.779-46.502-10.621-52.834-29.799c-0.762-2.299-0.01-6.035-0.582,0.492
+		c0.178-2.018,0.631-4.012,1.055-5.988c1.176-5.508,4.545-10.225,8.125-14.414c8.959-10.479,22.643-17.074,34.1-24.348
+		c17.313-10.99,46.01-31.117,46.406-54.205c0.08-4.797,0.303-9.732-0.504-14.473c-1.775-10.436-16.826-18.4-25.053-23.152
+		c-20.193-11.672-51.645-18.898-63.076-41.201C1658.71,310.492,1655.884,315.431,1657.313,318.22L1657.313,318.22z"/>
+	<path fill="none" stroke="#000000" stroke-width="1.4099" d="M1692.893,858.57c0,0,149.404-27.361,239.318-134.113"/>
+	<path fill="none" stroke="#000000" stroke-width="1.4099" d="M1697.552,887.164c0,0,235.787-68.754,249.818-131.773"/>
+	<path fill="#FFFFFF" stroke="#000000" stroke-width="0.9461" d="M1696.96,891.572c0,0,199.746,18.096,219.9,72.426"/>
+	<path fill="#FFFFFF" stroke="#000000" stroke-width="0.9461" d="M1694.624,908.646c0,0,232.025,31.145,207.33,69.623"/>
+	<path fill="#FFFFFF" d="M1786.249,841.642c0,0-84.426,37.205-107.32,30.049"/>
+	<path fill="#FFFFFF" d="M1665.964,867.642c6.807-0.357,15.58-1.854,21.545-4.479l-6.885,9.059l0.504,11.365
+		C1677.718,878.037,1671.356,871.808,1665.964,867.642z"/>
+	<path fill="none" stroke="#000000" stroke-width="0.9461" d="M1786.249,841.642c0,0-84.426,37.205-107.32,30.049"/>
+	<path d="M1666.665,867.861c6.438-0.34,14.738-1.754,20.387-4.234l-6.516,8.57l0.477,10.75
+		C1677.782,877.693,1671.764,871.802,1666.665,867.861z"/>
+	<line fill="none" x1="1766.216" y1="910.328" x2="1680.358" y2="897.451"/>
+	<path fill="#FFFFFF" d="M1666.928,895.435c6.668-1.396,15.109-4.221,20.604-7.729l-5.414,10.006l2.238,11.156
+		C1680.134,903.904,1672.893,898.728,1666.928,895.435z"/>
+	<line fill="none" stroke="#000000" stroke-width="0.9461" x1="1766.216" y1="910.328" x2="1680.358" y2="897.451"/>
+	<path d="M1667.653,895.546c6.311-1.324,14.295-3.994,19.492-7.314l-5.121,9.469l2.117,10.551
+		C1680.147,903.556,1673.296,898.66,1667.653,895.546z"/>
+	<rect x="1519.022" y="981.861" fill="#FFFFFF" stroke="#000000" stroke-width="0.4867" width="191.75" height="41.496"/>
+	<rect x="1521.7" y="989.365" fill="none" width="137.381" height="38.158"/>
+	<text transform="matrix(1 0 0 1 1521.7019 1013.7524)" font-family="'MyriadPro-BoldIt'" font-size="34.3447">Micelles</text>
+	
+		<text transform="matrix(1 0 0 1 1688.8171 990.9595)" font-family="'MyriadPro-BoldIt'" font-size="34.3447" glyph-orientation-vertical="0" writing-mode="tb">K</text>
+	<rect x="1609.557" y="844.363" fill="none" width="81.09" height="38.162"/>
+	<text transform="matrix(1 0 0 1 1609.5574 856.5571)" font-family="'MyriadPro-BoldIt'" font-size="17.1724">Pancreatic </text>
+	<text transform="matrix(1 0 0 1 1609.5574 877.1626)" font-family="'MyriadPro-BoldIt'" font-size="17.1724">enzymes</text>
+	<rect x="1637.223" y="886.339" fill="none" width="42.93" height="40.07"/>
+	<text transform="matrix(1 0 0 1 1637.2253 898.5337)" font-family="'MyriadPro-BoldIt'" font-size="17.1724">Bile </text>
+	<text transform="matrix(1 0 0 1 1637.2253 919.1392)" font-family="'MyriadPro-BoldIt'" font-size="17.1724">acids</text>
+	<rect x="1399.866" y="792.947" fill="none" width="213.113" height="82.822"/>
+	<text transform="matrix(0.9964 0 0 1 1399.8679 809.2017)" font-family="'MyriadPro-Regular'" font-size="22.8965">Absorption into </text>
+	<text transform="matrix(0.9964 0 0 1 1399.8679 836.6802)" font-family="'MyriadPro-Regular'" font-size="22.8965">enterocyte in distal </text>
+	<text transform="matrix(0.9964 0 0 1 1399.8679 864.1567)" font-family="'MyriadPro-Regular'" font-size="22.8965">small bowel</text>
+	<line fill="none" stroke="#000000" x1="1507.456" y1="963.617" x2="1463.571" y2="891.113"/>
+	<path d="M1456.54,879.494c5.334,4.236,12.898,8.926,19.109,10.91l-11.158,2.229l-7.146,8.854
+		C1458.462,895.064,1457.819,886.185,1456.54,879.494z"/>
+	<line fill="none" stroke="#000000" x1="1394.628" y1="850.228" x2="1293.028" y2="850.228"/>
+	<path d="M1279.45,850.228c6.387-2.371,14.314-6.416,19.229-10.697l-3.869,10.697l3.869,10.699
+		C1293.764,856.646,1285.837,852.597,1279.45,850.228z"/>
+	<rect x="1147.071" y="830.195" fill="none" width="151.08" height="60.838"/>
+	<text transform="matrix(1 0 0 1 1147.073 846.4517)" font-family="'MyriadPro-BoldIt'" font-size="22.8965">Packaged into </text>
+	<text transform="matrix(1 0 0 1 1147.073 873.9302)" font-family="'MyriadPro-BoldIt'" font-size="22.8965">chylomicrons</text>
+	<line fill="none" stroke="#000000" x1="1153.934" y1="838.974" x2="1073.651" y2="830.435"/>
+	<path d="M1060.149,829c6.604-1.682,14.912-4.865,20.252-8.604l-4.98,10.23l2.717,11.047
+		C1073.704,836.892,1066.249,832.031,1060.149,829z"/>
+	<rect x="822.027" y="717.615" fill="none" width="239.515" height="118.711"/>
+	<text transform="matrix(1 0 0 1 822.0276 733.8735)" font-family="'MyriadPro-BoldIt'" font-size="22.8965">Bone formation</text>
+	<text transform="matrix(1 0 0 1 822.0276 761.3501)" font-family="'MyriadPro-Regular'" font-size="22.8965">Cofactor in some bone </text>
+	<a xlink:href="/NutritionProteins.php"  xlink:show="new">
+		<text transform="matrix(1 0 0 1 822.0276 788.8267)" font-family="'MyriadPro-Regular'" font-size="22.8965">mineralization </text>
+		<text transform="matrix(1 0 0 1 963.6384 788.8267)" font-family="'MyriadPro-Regular'" font-size="22.8965">Proteins</text>
+	</a>
+	<text transform="matrix(1 0 0 1 1041.3269 788.8267)" font-family="'MyriadPro-Regular'" font-size="22.8965"> </text>
+	<text transform="matrix(1 0 0 1 822.0276 816.3013)" font-family="'MyriadPro-Regular'" font-size="22.8965">eg.osteocalcin</text>
+	<rect x="422.914" y="415.341" fill="none" width="122.114" height="40.547"/>
+	<text transform="matrix(1 0 0 1 422.9177 439.729)" fill="#E2001A" font-family="'MyriadPro-BoldIt'" font-size="34.3447">Actions</text>
+	<rect x="99.147" y="614.658" fill="none" width="151.213" height="25.279"/>
+	<text transform="matrix(1 0 0 1 99.1487 639.0464)" font-family="'MyriadPro-BoldIt'" font-size="34.3447">Vitamin K</text>
+	<line fill="none" stroke="#000000" x1="656.451" y1="636.238" x2="694.133" y2="636.238"/>
+	<path d="M707.714,636.238c-6.388,2.371-14.313,6.416-19.229,10.697l3.87-10.697l-3.87-10.699
+		C693.399,629.822,701.327,633.867,707.714,636.238z"/>
+	<rect x="703.676" y="623.611" fill="none" width="107.843" height="88.561"/>
+	<text transform="matrix(1 0 0 1 703.6755 639.8687)" font-family="'MyriadPro-Regular'" font-size="22.8965">Carboxy</text>
+	<text transform="matrix(1 0 0 1 782.4631 639.8687)" font-family="'MyriadPro-Regular'" font-size="22.8965">-</text>
+	<text transform="matrix(1 0 0 1 703.6755 667.3462)" font-family="'MyriadPro-Regular'" font-size="22.8965">glutamate</text>
+	<rect x="668.375" y="617.632" fill="none" width="14.311" height="19.557"/>
+	<text transform="matrix(1 0 0 1 668.3792 633.8911)" font-family="'MyriadPro-BoldIt'" font-size="22.8965">+</text>
+	<path fill="none" stroke="#000000" d="M822.451,608.57c0,0-16.695,32.438,1.432,51.041"/>
+	<path d="M833.358,669.335c-6.156-2.92-14.585-5.773-21.083-6.307l10.363-4.693l4.962-10.238
+		C827.963,654.605,830.599,663.107,833.358,669.335z"/>
+	<rect x="819.351" y="587.259" fill="none" width="162.659" height="19.725"/>
+	<text transform="matrix(1 0 0 1 819.3499 603.5171)" font-family="'MyriadPro-Regular'" font-size="22.8965">Factors VII, IX, X</text>
+	<rect x="814.818" y="668.64" fill="none" width="269.55" height="26.43"/>
+	<text transform="matrix(1 0 0 1 814.8186 684.897)" font-family="'MyriadPro-BoldIt'" font-size="22.8965">Acitvated </text>
+	<text transform="matrix(1 0 0 1 913.842 684.897)" font-family="'MyriadPro-Regular'" font-size="22.8965">Factors VII, IX, X</text>
+	<rect x="299.332" y="612.593" fill="none" width="76.322" height="42.332"/>
+	<text transform="matrix(1 0 0 1 299.3337 624.7866)" font-family="'MyriadPro-BoldIt'" font-size="17.1724">Vitamin K</text>
+	<text transform="matrix(1 0 0 1 371.3206 624.7866)" font-family="'MyriadPro-BoldIt'" font-size="17.1724"> </text>
+	<text transform="matrix(1 0 0 1 299.3337 645.3931)" font-family="'MyriadPro-BoldIt'" font-size="17.1724">epoxide</text>
+	<rect x="435.756" y="612.593" fill="none" width="74.412" height="37.205"/>
+	<text transform="matrix(1 0 0 1 435.7581 624.7866)" font-family="'MyriadPro-BoldIt'" font-size="17.1724">Vitamin K</text>
+	<text transform="matrix(1 0 0 1 507.7444 624.7866)" font-family="'MyriadPro-BoldIt'" font-size="17.1724"> </text>
+	<text transform="matrix(1 0 0 1 435.7581 645.3931)" font-family="'MyriadPro-BoldIt'" font-size="17.1724">quinone</text>
+	<rect x="571.228" y="612.593" fill="none" width="74.412" height="34.346"/>
+	<text transform="matrix(1 0 0 1 571.2302 624.7866)" font-family="'MyriadPro-BoldIt'" font-size="17.1724">Vitamin K</text>
+	<text transform="matrix(1 0 0 1 643.217 624.7866)" font-family="'MyriadPro-BoldIt'" font-size="17.1724"> </text>
+	<text transform="matrix(1 0 0 1 571.2302 645.3931)" font-family="'MyriadPro-BoldIt'" font-size="17.1724">quinol</text>
+	<line fill="none" stroke="#000000" x1="258.308" y1="627.857" x2="295.514" y2="627.857"/>
+	<path d="M309.096,627.857c-6.389,2.371-14.314,6.416-19.229,10.699l3.87-10.699l-3.87-10.699
+		C294.78,621.441,302.707,625.486,309.096,627.857z"/>
+	<line fill="none" stroke="#000000" x1="380.424" y1="627.857" x2="430.033" y2="627.857"/>
+	<path d="M443.613,627.857c-6.388,2.371-14.314,6.416-19.229,10.699l3.87-10.699l-3.87-10.699
+		C429.294,621.441,437.225,625.486,443.613,627.857z"/>
+	<line fill="none" stroke="#000000" x1="515.896" y1="627.857" x2="565.505" y2="627.857"/>
+	<path d="M579.083,627.857c-6.388,2.371-14.313,6.416-19.229,10.699l3.87-10.699l-3.87-10.699
+		C564.768,621.441,572.697,625.486,579.083,627.857z"/>
+	<rect x="369.932" y="575.505" fill="none" width="119.252" height="22.658"/>
+	<text transform="matrix(1 0 0 1 369.9319 591.7622)" font-family="'MyriadPro-BoldIt'" font-size="22.8965">Reductase</text>
+	<rect x="500.631" y="574.851" fill="none" width="115.438" height="25.877"/>
+	<text transform="matrix(1 0 0 1 500.6331 591.106)" font-family="'MyriadPro-BoldIt'" font-size="22.8965">Reductase</text>
+	<line fill="none" stroke="#000000" x1="399.504" y1="590.65" x2="399.504" y2="620.226"/>
+	<path d="M399.504,633.806c-2.371-6.389-6.417-14.314-10.697-19.229l10.697,3.869l10.699-3.869
+		C405.921,619.488,401.876,627.417,399.504,633.806z"/>
+	<line fill="none" stroke="#000000" x1="533.068" y1="591.605" x2="533.068" y2="621.179"/>
+	<path d="M533.068,634.759c-2.371-6.387-6.417-14.313-10.698-19.229l10.698,3.869l10.699-3.869
+		C539.483,620.443,535.435,628.373,533.068,634.759z"/>
+	<rect x="419.537" y="492.615" fill="none" width="99.221" height="23.813"/>
+	<text transform="matrix(1 0 0 1 419.5427 508.8735)" font-family="'MyriadPro-BoldIt'" font-size="22.8965">Warfarin</text>
+	<path fill="none" stroke="#000000" d="M457.699,525.777c0,0-48.656,7.635-39.116,43.887"/>
+	<path d="M422.04,582.794c-3.917-5.574-9.848-12.211-15.239-15.873l11.331,1.02l9.36-6.467
+		C424.602,567.318,422.706,576.015,422.04,582.794z"/>
+	<path fill="none" stroke="#000000" stroke-width="1.073" d="M481.552,524.822c0,0,56.016,7.635,45.032,43.887"/>
+	<path d="M522.36,582.652c-0.445-7.297-2.133-16.697-5.004-23.072l9.783,7.301l12.189-0.645
+		C533.403,569.949,526.781,576.832,522.36,582.652z"/>
+	<line fill="none" stroke="#000000" stroke-width="1.073" x1="370.265" y1="534.88" x2="393.16" y2="534.88"/>
+	<ellipse fill="none" stroke="#000000" stroke-width="1.073" cx="381.711" cy="534.164" rx="24.327" ry="15.025"/>
+	<line fill="none" stroke="#000000" stroke-width="1.073" x1="537.687" y1="534.88" x2="560.582" y2="534.88"/>
+	<ellipse fill="none" stroke="#000000" stroke-width="1.073" cx="549.135" cy="534.164" rx="24.326" ry="15.025"/>
+	<rect x="41.309" y="753.265" fill="none" width="723.892" height="264.945"/>
+	<text transform="matrix(1 0 0 1 41.3088 775.6294)" fill="#E2001A" font-family="'MyriadPro-BoldIt'" font-size="31.5">Deficiency</text>
+	<text transform="matrix(1 0 0 1 41.3088 803.1079)" font-family="'MyriadPro-Regular'" font-size="22.8965">Causes:</text>
+	<a xlink:href="/NutritionVitaminK.php"  xlink:show="new">
+		<text transform="matrix(1 0 0 1 41.3088 830.5845)" font-family="'MyriadPro-Regular'" font-size="22.8965"> 1. Antibiotics (by altering colonic flora)- can also inhibit </text>
+		<text transform="matrix(1 0 0 1 572.7502 830.5845)" font-family="'MyriadPro-Regular'" font-size="22.8965">Vitamin K</text>
+	</a>
+	<text transform="matrix(1 0 0 1 663.5569 830.5845)" font-family="'MyriadPro-Regular'" font-size="22.8965"> epoxide </text>
+	<text transform="matrix(1 0 0 1 41.3088 858.0591)" font-family="'MyriadPro-Regular'" font-size="22.8965">reductase enzyme in the liver</text>
+	<text transform="matrix(1 0 0 1 41.3088 885.5356)" font-family="'MyriadPro-Regular'" font-size="22.8965"> 2. Prolonged starvation and TPN.</text>
+	<text transform="matrix(1 0 0 1 41.3088 913.0103)" font-family="'MyriadPro-Regular'" font-size="22.8965"> 3. High doses of </text>
+	<text transform="matrix(1 0 0 1 202.428 913.0103)" font-family="'MyriadPro-Regular'" font-size="22.8965">Vitamin E</text>
+	<text transform="matrix(1 0 0 1 292.0901 913.0103)" font-family="'MyriadPro-Regular'" font-size="22.8965"> and A antagonize </text>
+	<text transform="matrix(1 0 0 1 468.9866 913.0103)" font-family="'MyriadPro-Regular'" font-size="22.8965">Vitamin K</text>
+	<text transform="matrix(1 0 0 1 559.7913 913.0103)" font-family="'MyriadPro-Regular'" font-size="22.8965">.</text>
+	<a xlink:href="/NutritionVitaminK.php"  xlink:show="new">
+		<text transform="matrix(1 0 0 1 41.3088 940.4868)" font-family="'MyriadPro-Regular'" font-size="22.8965"> 4. Newborn (immature liver, low </text>
+		<text transform="matrix(1 0 0 1 354.803 940.4868)" font-family="'MyriadPro-Regular'" font-size="22.8965">Vitamin K</text>
+	</a>
+	<text transform="matrix(1 0 0 1 445.6091 940.4868)" font-family="'MyriadPro-Regular'" font-size="22.8965"> content of breast milk, a sterile </text>
+	<text transform="matrix(1 0 0 1 41.3088 967.9595)" font-family="'MyriadPro-Regular'" font-size="22.8965">gut, and poor placental transfer of </text>
+	<text transform="matrix(1 0 0 1 370.4631 967.9595)" font-family="'MyriadPro-Regular'" font-size="22.8965">Vitamin K</text>
+	<text transform="matrix(1 0 0 1 461.2698 967.9595)" font-family="'MyriadPro-Regular'" font-size="22.8965">)- usually resolves in 1 month </text>
+	<text transform="matrix(1 0 0 1 41.3088 995.438)" font-family="'MyriadPro-Regular'" font-size="22.8965">otherwise get hemorrhagic disease of the newborn.</text>
+	<line fill="none" stroke="#000000" x1="176.738" y1="750.468" x2="176.738" y2="654.089"/>
+	<path d="M176.738,640.511c2.371,6.387,6.417,14.314,10.697,19.229l-10.697-3.869l-10.699,3.869
+		C170.323,654.828,174.368,646.898,176.738,640.511z"/>
+	<rect x="20.058" y="398.447" fill="none" stroke="#000000" stroke-width="0.8471" width="1047.48" height="613.76"/>
+	<rect x="816.849" y="527.238" fill="none" width="85.857" height="27.186"/>
+	<text transform="matrix(1 0 0 1 816.8499 543.4966)" font-family="'MyriadPro-BoldIt'" font-size="22.8965">Clotting</text>
+	<rect x="1570.014" y="602.517" fill="#FFFFFF" stroke="#000000" stroke-width="0.4823" width="184.215" height="37.242"/>
+	<rect x="1572.928" y="608.726" fill="none" width="117.82" height="31.561"/>
+	<text transform="matrix(1 0 0 1 1572.9285 633.1147)" font-family="'MyriadPro-BoldIt'" font-size="34.3447">Protein</text>
+	
+		<text transform="matrix(1 0 0 1 1730.8796 609.3521)" font-family="'MyriadPro-BoldIt'" font-size="34.3447" glyph-orientation-vertical="0" writing-mode="tb">K</text>
+	<line fill="none" stroke="#000000" x1="1685.54" y1="618.292" x2="1715.594" y2="618.292"/>
+	<line fill="none" stroke="#000000" x1="1645.938" y1="1006.085" x2="1675.987" y2="1006.085"/>
+	<rect x="1118.796" y="740.802" fill="none" stroke="#000000" stroke-width="0.4867" width="759.402" height="324.367"/>
+	<rect x="1038.54" y="92.05" fill="none" width="293.471" height="174.458"/>
+	<a xlink:href="/NutritionVitaminK.php"  xlink:show="new">
+		<text transform="matrix(0.9964 0 0 1 1038.5388 104.2446)" font-family="'MyriadPro-BoldIt'" font-size="17.1724">Dietary </text>
+		<text transform="matrix(0.9964 0 0 1 1097.1765 104.2446)" font-family="'MyriadPro-BoldIt'" font-size="17.1724">Vitamin K</text>
+	</a>
+	<text transform="matrix(0.9964 0 0 1 1168.9031 104.2446)" font-family="'MyriadPro-BoldIt'" font-size="17.1724">1</text>
+	<text transform="matrix(0.9964 0 0 1 1176.3328 104.2446)" font-family="'MyriadPro-Regular'" font-size="17.1724"> (phylloquinones) </text>
+	<text transform="matrix(0.9964 0 0 1 1038.5388 124.8511)" font-family="'MyriadPro-Regular'" font-size="17.1724">Source: Green vegetables</text>
+	<text transform="matrix(0.9964 0 0 1 1038.5388 145.4575)" font-family="'MyriadPro-Regular'" font-size="17.1724">RDA: 90 mcg/d women 120mcg/d men</text>
+	<a xlink:href="/NutritionVitaminK.php"  xlink:show="new">
+		<text transform="matrix(0.9964 0 0 1 1038.5388 166.0649)" font-family="'MyriadPro-BoldIt'" font-size="17.1724">Gut derived </text>
+		<text transform="matrix(0.9964 0 0 1 1127.7195 166.0649)" font-family="'MyriadPro-BoldIt'" font-size="17.1724">Vitamin K</text>
+	</a>
+	<text transform="matrix(0.9964 0 0 1 1199.446 166.0649)" font-family="'MyriadPro-BoldIt'" font-size="17.1724">2</text>
+	<text transform="matrix(0.9964 0 0 1 1207.4412 166.0649)" font-family="'MyriadPro-Regular'" font-size="17.1724"> - (menaquinone)</text>
+	<text transform="matrix(0.9964 0 0 1 1038.5388 186.6704)" font-family="'MyriadPro-Regular'" font-size="17.1724">Source: Gut micro-flora </text>
+	<text transform="matrix(0.9964 0 0 1 1038.5388 245.0786)" fill="#E2001A" font-family="'MyriadPro-BoldIt'" font-size="31.5">Sources</text>
+	<line fill="none" stroke="#000000" stroke-width="2" x1="1298.177" y1="214.451" x2="1374.378" y2="228.875"/>
+	<path d="M1401.061,233.927c-13.436,2.283-30.518,7.283-41.768,13.871l11.584-19.584l-3.623-22.462
+		C1375.319,215.995,1389.391,226.893,1401.061,233.927z"/>
+	<rect x="354.146" y="123.501" fill="none" width="231.001" height="52.499"/>
+	<text transform="matrix(0.9964 0 0 1 354.1467 161.8403)" font-family="'MyriadPro-BoldIt'" font-size="54">Vitamin K</text>
+	<path d="M1449.895,19.439c-12.143,27.911-38.246,51.835-40.811,83.297c-2.17,26.606,13.539,49.143,14.641,75.059
+		c0.002-1.841,0.006-3.684,0.008-5.524c-1.43,14.723-12.656,27.673-21.088,39.17c-0.281,0.383-0.023,5.621,0,5.625
+		c6.025,1.125,11.932,0.228,18,0c0-1.874,0-3.75,0-5.625c-4.199,8.919-4.877,19.069-7.502,28.501c-0.148,0.538,0.061,5.623,0,5.625
+		c11.203-0.355,21.994,1.397,33.002-1.501c0.369-0.097-0.246-5.603,0-5.625c-14.242,1.368-24.545,4.665-24.455,19.893
+		c0.096,16.455,10.76,30.749,7.203,47.606c-0.111,0.529-0.064,5.621,0,5.625c44.121,3.537,81.42-20.062,123.002-29.998
+		c0.463-0.109-0.385-5.532,0-5.625c-41.582,9.937-78.881,33.535-123.002,29.998c0,1.875,0,3.752,0,5.625
+		c2.4-11.383,1.227-23.221-1.707-34.379c-1.664-6.336-6.479-15.329-4.883-21.919c2.281-9.423,16.314-10.479,23.842-11.203
+		c0-1.874,0-3.75,0-5.625c-11.008,2.898-21.799,1.146-33.002,1.501c0,1.874,0,3.751,0,5.625c2.625-9.432,3.305-19.582,7.502-28.501
+		c0.24-0.513-0.133-5.62,0-5.625c-6.068,0.229-11.975,1.125-18,0c0,1.875,0,3.751,0,5.625c8.094-11.034,20.855-25.104,21.104-39.555
+		c0.221-12.937-3.68-25.269-7.805-37.416c-4.207-12.384-8.004-24.466-6.246-37.813c1.188-9.045,5.93-17.736,10.18-25.643
+		c9.408-17.498,22.068-33.3,30.02-51.572C1450.587,23.471,1449.216,20.999,1449.895,19.439L1449.895,19.439z"/>
+	<path d="M1500.1,178.887c15.311-4.794,20.273-21.868,28.51-33.93c8.697-12.742,25.68-12.88,34.156,0.399
+		c8.777,13.748,0.842,34.693-5.438,47.959c-8.043,17.003-23.414,28.896-42.229,30.195c-0.17,0.011,0.086,5.621,0,5.625
+		c37.225-2.574,52.715-43.047,51.391-75.609c-0.662-16.266-17.262-31.97-32.711-20.014c-14.197,10.983-14.623,33.781-33.68,39.75
+		C1499.528,173.442,1500.596,178.732,1500.1,178.887L1500.1,178.887z"/>
+	<path d="M1524.85,165.387c5.617-5.375,22.021-20.218,27.604-6.938c0.35,0.828,0.529,1.725,0.715,2.598
+		c0.18,0.948,0.289,1.91,0.334,2.875c-0.082-1.468-0.164-1.43-0.248,0.111c-0.334,3.004-1.137,5.947-2.035,8.822
+		c-2.201,7.012-5.98,13.491-10.619,19.152c-0.938,1.143,0.898,4.525,0,5.625c9.018-11.004,13.354-23.953,12.947-38.07
+		c-0.135-4.725-1.178-10.253-6.285-11.857c-7.928-2.485-17.535,7.388-22.412,12.054
+		C1523.893,160.68,1525.766,164.514,1524.85,165.387L1524.85,165.387z"/>
+	<path d="M1425.659,159.508c12.564,2.193,24.559,6.471,34.313,14.906c0-1.875,0-3.752,0-5.625
+		c-12.221,0.306-23.563,4.614-33.188,12.094c-0.934,0.727,0.881,4.941,0,5.625c9.625-7.479,20.967-11.788,33.188-12.094
+		c-0.178,0.004,0.383-5.295,0-5.625c-9.754-8.437-21.748-12.713-34.313-14.906C1425.936,153.93,1425.298,159.445,1425.659,159.508
+		L1425.659,159.508z"/>
+	<path d="M1431.565,155.29c-1.229,7.938-0.246,15.712,5.906,21.375c-0.912-0.84,0.955-4.743,0-5.625
+		c-1.66-1.528-3.057-3.166-4.213-5.107c-0.611-1.031-1.02-2.163-1.383-3.296c-0.166-0.574-0.299-1.157-0.395-1.746
+		c-0.117,1.316-0.092,1.325,0.082,0.025C1431.848,159.078,1431.284,157.112,1431.565,155.29L1431.565,155.29z"/>
+	<path d="M1446.897,25.064c27.785,31.867,55.281,69.055,59.248,112.5c-0.168-1.854,0.17-3.762,0-5.625
+		c-3.967-43.445-31.463-80.633-59.248-112.5C1447.805,20.483,1445.95,23.979,1446.897,25.064L1446.897,25.064z"/>
+	<path d="M1480.647,46.815c13.424,26.082,33.293,48.523,41.248,77.249c-0.479-1.729,0.484-3.875,0-5.625
+		c-7.955-28.728-27.824-51.167-41.248-77.249C1481.399,42.652,1479.874,45.314,1480.647,46.815L1480.647,46.815z"/>
+	<path d="M1471.647,20.564c48.592,76.885,108.615,149.584,180.748,205.499c-0.881-0.682,0.934-4.899,0-5.625
+		c-72.133-55.915-132.156-128.614-180.748-205.499C1472.481,16.257,1470.786,19.206,1471.647,20.564L1471.647,20.564z"/>
+	<path d="M1485.895,20.564c41.857,77.524,114.508,127.908,171.75,192.751c-0.912-1.03,0.949-4.55,0-5.625
+		c-57.242-64.843-129.893-115.225-171.75-192.751C1486.669,16.373,1485.1,19.094,1485.895,20.564L1485.895,20.564z"/>
+</g>
+</svg>

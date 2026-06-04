@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript">
+    <![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    ]]>
+  </script>
+   <g id="map-matrix" transform="matrix(1.5 0 0 1.5 0 0)">
+
+<text transform="matrix(1 0 0 1 131.3271 41.2559)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="36.2956">FOB Positives and <a xlink:href="/NutritionIron.php" xlink:show="new" style="fill:orange"> Iron</a> </tspan><tspan x="0" y="43.555" font-family="'MyriadPro-BoldIt'" font-size="36.2956">deficiency <a xlink:href="/MiscAnaemia.php" xlink:show="new" style="fill:orange">Anaemia</a></tspan></text>
+<rect x="127.578" y="109.176" fill="none" width="324.139" height="106.324"/>
+<text transform="matrix(1 0 0 1 127.5781 119.1162)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Evaluation Of PositiveFOB’s</tspan><tspan x="0" y="10.889" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="9.0739">Yield of evaluating the lower digestive tract —</tspan><tspan x="0" y="21.777" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">Evaluation should start with the colon.</tspan><tspan x="0" y="32.666" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">PPV for a FOB test predicting colon cancer ranged from 0.9 to 18.7 %.</tspan><tspan x="0" y="54.443" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">Y</tspan><tspan x="4.909" y="54.443" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="9.0739">ield of evaluating the upper digestive tract —</tspan><tspan x="0" y="65.332" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">Upper GI blood loss can cause positive FOB&apos;s- up to 15% have an upper GI bleeding </tspan><tspan x="0" y="76.221" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">source if negative colonoscopy for positive FOB&apos;s</tspan><tspan x="0" y="87.109" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">15% have upper and lower tract lesions</tspan></text>
+<rect x="127.578" y="227.939" fill="none" width="438.068" height="121.488"/>
+<text transform="matrix(1 0 0 1 127.5781 237.8789)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Small bowel sources of bleeding</tspan><tspan x="191.753" y="0" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="9.0739"> —</tspan><tspan x="0" y="10.889" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">Causes</tspan><tspan x="0" y="21.777" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">1. Angiodysplasias- most common </tspan><tspan x="0" y="32.666" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">2. Tumors of the small intestine (primary benign or malignant tumors or metastatic lesions)</tspan><tspan x="0" y="43.555" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">3. Various other causes, including small bowel ulcers (which can be caused by nonsteroidal antiinflammatory drugs), </tspan><tspan x="0" y="54.443" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">aortoenteric fistulas, diverticula, endometriosis, and hemobilia.</tspan><tspan x="0" y="76.22" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">Small bowel evaluation is recommended for patients with occult gastrointestinal blood loss </tspan><tspan x="346.206" y="76.22" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="9.0739">and</tspan><tspan x="361.422" y="76.22" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739"> <a xlink:href="/NutritionIron.php" xlink:show="new" style="fill:orange"> Iron</a> deficiency </tspan><tspan x="0" y="87.109" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">anemia who had negative upper and lower endoscopies.</tspan><tspan x="0" y="97.998" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">Small bowel evaluation is not recommended for patients with occult gastrointestinal blood loss who are asympto</tspan><tspan x="426.535" y="97.998" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">-</tspan><tspan x="0" y="108.886" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">matic and who do not have <a xlink:href="/NutritionIron.php" xlink:show="new" style="fill:orange"> Iron</a> deficiency anemia.</tspan></text>
+<rect x="127.578" y="650.086" fill="none" width="416.664" height="175.662"/>
+<text transform="matrix(1 0 0 1 127.5786 660.0273)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Testing for Occult Blood</tspan><tspan x="0" y="21.777" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">Guaiac based testing —</tspan><tspan x="0" y="32.666" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">Guaiac turns blue when exposed to the pseudoperoxidase activity of hemoglobin in the presence of O2.</tspan><tspan x="0" y="43.555" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">Need faecal blood loss &gt;10 mL/ day (10 mg/g stool) for test to be +ve 50 % of the time.</tspan><tspan x="0" y="54.443" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">The test is most sensitive for detecting large, distal colonic lesions.</tspan><tspan x="0" y="65.332" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">False +ve results with ingestion of red meat and dietary peroxidases (found in turnips and radishes). </tspan><tspan x="0" y="76.221" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">Vitamin C can lead to false -ve results.</tspan><tspan x="0" y="87.109" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">By contrast, oral <a xlink:href="/NutritionIron.php" xlink:show="new" style="fill:orange"> Iron</a> supplements do not result in a false positive result.</tspan><tspan x="0" y="108.887" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="9.0739">Method of obtaining or developing the stool sample</tspan><tspan x="201.671" y="108.887" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739"> —</tspan><tspan x="0" y="119.775" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">Dont use DRE to get FOB</tspan><tspan x="0" y="130.664" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="9.0739">Rehydration of stool Hemoccult cards —</tspan><tspan x="0" y="141.553" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">Increases sensitivity, but sacrifices specificity.</tspan><tspan x="0" y="152.441" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="9.0739">Immunologic and fluorometric assays —</tspan><tspan x="0" y="163.33" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9.0739">Detect as little as 0.3 mg/g of Hb</tspan></text>
+<rect x="218.461" y="388.087" fill="none" width="163.539" height="64.913"/>
+<text transform="matrix(1 0 0 1 218.4609 398.0264)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Evidence of <a xlink:href="/NutritionIron.php" xlink:show="new" style="fill:orange"> Iron</a> deficiency</tspan><tspan x="0" y="16.801" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">-Low ferritin</tspan><tspan x="0" y="33.601" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">-Microcytosis</tspan><tspan x="0" y="50.4" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">-Hypochromia</tspan></text>
+<rect x="286.565" y="471.867" fill="none" width="139.132" height="46.377"/>
+<text transform="matrix(1 0 0 1 286.5649 478.3086)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="9.0739">If not Anaemic and young (&lt;50) then </tspan><tspan x="0" y="10.889" font-family="'MyriadPro-Regular'" font-size="9.0739">give <a xlink:href="/NutritionIron.php" xlink:show="new" style="fill:orange"> Iron</a> replacement and if </tspan><tspan x="0" y="21.777" font-family="'MyriadPro-Regular'" font-size="9.0739">resolves, no further investigation </tspan><tspan x="0" y="32.666" font-family="'MyriadPro-Regular'" font-size="9.0739">needed</tspan></text>
+<rect x="203.387" y="469.348" fill="none" width="70.071" height="44.865"/>
+<text transform="matrix(1 0 0 1 203.3862 475.7891)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="9.0739">Anaemic and/or </tspan><tspan x="0" y="10.889" font-family="'MyriadPro-Regular'" font-size="9.0739">&gt;50 then check </tspan><tspan x="0" y="21.777" font-family="'MyriadPro-Regular'" font-size="9.0739"><a xlink:href="/SBCoeliac.php" xlink:show="new" style="fill:orange">Coeliac</a> serology,  </tspan><tspan x="0" y="32.666" font-family="'MyriadPro-Regular'" font-size="9.0739">if negative then...</tspan></text>
+<rect x="214.478" y="525.588" fill="none" width="70.575" height="68.561"/>
+<text transform="matrix(1 0 0 1 214.4775 532.0303)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="9.0739">If premenopausal </tspan><tspan x="0" y="10.889" font-family="'MyriadPro-Regular'" font-size="9.0739">and no FH or </tspan><tspan x="0" y="21.777" font-family="'MyriadPro-Regular'" font-size="9.0739">other symptoms</tspan><tspan x="0" y="43.555" font-family="'MyriadPro-Regular'" font-size="9.0739">Otherwise OGD </tspan><tspan x="0" y="54.443" font-family="'MyriadPro-Regular'" font-size="9.0739">and colonoscopy</tspan></text>
+
+	
+		<line fill="none" stroke="#000000" stroke-miterlimit="10" x1="282.028" y1="549.785" x2="314.707" y2="549.785"/>
+		
+			<path d="M312.912,549.785l-2.191-3.602l0.123-0.082l5.875,2.334c2.047,0.449,4.094,0.9,6.141,1.35
+				c-2.047,0.451-4.094,0.9-6.141,1.352l-5.875,2.334l-0.123-0.063L312.912,549.785z"/>
+		
+	
+		<line fill="none" stroke="#000000" stroke-miterlimit="10" x1="322.859" y1="549.785" x2="322.483" y2="525.892"/>
+		
+			<path d="M322.512,527.687l-3.568,2.247l-0.083-0.121l2.241-5.911c0.418-2.054,0.836-4.107,1.254-6.161
+				c0.482,2.039,0.965,4.079,1.447,6.119l2.426,5.837l-0.06,0.124L322.512,527.687z"/>
+		<rect x="197" y="379" fill="none" stroke="#000000" stroke-miterlimit="10" width="233" height="215.148"/>
+
+</g><path class="button" onclick="pan(0,50)"
+  d="M50 10 l12 20 a40,70 0 0,0 -24,0z" />
+<path class="button" onclick="pan(50,0)"
+  d="M10 50 l20 -12 a70,40 0 0,0 0,24z" />
+<path class="button" onclick="pan(0,-50)"
+  d="M50 90 l12 -20 a40,70 0 0,1 -24,0z" />
+<path class="button" onclick="pan(-50,0)"
+  d="M90 50 l-20 -12 a70,40 0 0,1 0,24z" />
+  
+	
+ <style>
+  .compass{
+    fill  #fff;
+    stroke  #000;
+    stroke-width  1.5;
+  }
+  .button{
+    fill  #225EA8;
+    stroke  #0C2C84;
+    stroke-miterlimit	6;
+    stroke-linecap  round;
+  }
+  .buttonhover{
+    stroke-width  2;
+  }
+  .plus-minus{
+    fill  #fff;
+    pointer-events none;
+  }
+</style></svg>
+
+
+

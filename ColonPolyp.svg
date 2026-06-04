@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="900px" height="812.75px" viewBox="0 0 900 812.75" enable-background="new 0 0 900 812.75"
+	 xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<g>
+	<rect x="158.683" y="464.838" fill="none" width="660" height="365.324"/>
+	<text transform="matrix(1 0 0 1 158.6829 477.6182)" font-family="'MyriadPro-BoldIt'" font-size="18">Computed tomographic colonography</text>
+	<text transform="matrix(1 0 0 1 158.6829 506.417)" font-family="'MyriadPro-BoldIt'" font-size="12">Patient Preparation</text>
+	<a xlink:href="/ColonPolyp.php"  xlink:show="new">
+		<text transform="matrix(1 0 0 1 158.6829 520.8174)" font-family="'MyriadPro-Regular'" font-size="12">Barium enema prep is better than endoscopy prep as drier (and puddles can obscure </text>
+		<text transform="matrix(1 0 0 1 582.7561 520.8174)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Polyp</text>
+	</a>
+	<text transform="matrix(1 0 0 1 610.7395 520.8174)" font-family="'MyriadPro-Regular'" font-size="12">s</text>
+	<text transform="matrix(1 0 0 1 158.6829 535.2178)" font-family="'MyriadPro-Regular'" font-size="12">Colonic distention is achieved using CO2 and glucagon</text>
+	<text transform="matrix(1 0 0 1 158.6829 564.0166)" font-family="'MyriadPro-BoldIt'" font-size="12">Scanning Technique And Data Acquisition</text>
+	<text transform="matrix(1 0 0 1 158.6829 578.417)" font-family="'MyriadPro-Regular'" font-size="12">5 mm slices obtained during 2 second breath-holds</text>
+	<a xlink:href="/ColonRadiation.php"  xlink:show="new">
+		<text transform="matrix(1 0 0 1 158.6829 592.8174)" font-family="'MyriadPro-Regular'" font-size="12">The </text>
+		<text transform="matrix(1 0 0 1 179.7791 592.8174)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Radiation</text>
+	</a>
+	<text transform="matrix(1 0 0 1 227.5007 592.8174)" font-family="'MyriadPro-Regular'" font-size="12"> dose is similar to or less than that of a conventional barium enema, and considerably less than a standard abdominal </text>
+	<text transform="matrix(1 0 0 1 158.6829 607.2178)" font-family="'MyriadPro-Regular'" font-size="12">or pelvic CT scan </text>
+	<text transform="matrix(1 0 0 1 158.6829 621.6172)" font-family="'MyriadPro-Regular'" font-size="12">The patient is often rolled to move gas and fluid.</text>
+	<text transform="matrix(1 0 0 1 158.6829 650.417)" font-family="'MyriadPro-Regular'" font-size="12">Image processing and reconstruction — </text>
+	<text transform="matrix(1 0 0 1 158.6829 679.2178)" font-family="'MyriadPro-Regular'" font-size="12">Three rendering techniques are currently in clinical use:</text>
+	<text transform="matrix(1 0 0 1 158.6829 708.0166)" font-family="'MyriadPro-Regular'" font-size="12"> * </text>
+	<text transform="matrix(1 0 0 1 176.385 708.0166)" font-family="'MyriadPro-BoldIt'" font-size="12">Surface rendering</text>
+	<text transform="matrix(1 0 0 1 268.7126 708.0166)" font-family="'MyriadPro-Regular'" font-size="12"> relies on selection of a specific range of CT attenuation values whereby only pixels within a preselected range </text>
+	<text transform="matrix(1 0 0 1 158.6829 722.417)" font-family="'MyriadPro-Regular'" font-size="12">are included in the 3D reconstruction. A simulated light source provides a sense of depth.</text>
+	<text transform="matrix(1 0 0 1 158.6829 736.8174)" font-family="'MyriadPro-Regular'" font-size="12"> * With </text>
+	<text transform="matrix(1 0 0 1 202.5212 736.8174)" font-family="'MyriadPro-BoldIt'" font-size="12">volume rendering</text>
+	<text transform="matrix(1 0 0 1 294.4749 736.8174)" font-family="'MyriadPro-Regular'" font-size="12">, voxels are assigned different degrees of opacity; and the entire CT data set is used, producing a final </text>
+	<text transform="matrix(1 0 0 1 158.6829 751.2178)" font-family="'MyriadPro-Regular'" font-size="12">image that more faithfully represents the true anatomic structures being imaged.</text>
+	<text transform="matrix(1 0 0 1 158.6829 765.6172)" font-family="'MyriadPro-Regular'" font-size="12"> * </text>
+	<text transform="matrix(1 0 0 1 176.385 765.6172)" font-family="'MyriadPro-BoldIt'" font-size="12">Perspective rendering</text>
+	<text transform="matrix(1 0 0 1 289.2419 765.6172)" font-family="'MyriadPro-Regular'" font-size="12">, an adjunct to volume rendering, provides a sense of motion, depth, and the ability to navigate or </text>
+	<text transform="matrix(1 0 0 1 158.6829 780.0166)" font-family="'MyriadPro-Regular'" font-size="12">fly-through the bowel lumen.</text>
+	<rect x="159.43" y="164.765" fill="none" width="681.32" height="297.073"/>
+	<text transform="matrix(1 0 0 1 159.4294 177.5459)" font-family="'MyriadPro-BoldIt'" font-size="18">Screening Tests</text>
+	<text transform="matrix(1 0 0 1 159.4294 206.3467)" font-family="'MyriadPro-Regular'" font-size="12">* Guaiac-based fecal occult blood testing (gFOBT) of stool samples identifies hemoglobin by the presence of a peroxidase reaction.</text>
+	<text transform="matrix(1 0 0 1 159.4294 220.7451)" font-family="'MyriadPro-Regular'" font-size="12">Screening with gFOBT has been shown to reduce mortality from CRC.</text>
+	<text transform="matrix(1 0 0 1 159.4294 263.9463)" font-family="'MyriadPro-Regular'" font-size="12">* Sensitive gFOBT tests (eg Hemoccult SENSA) are preferred to older reagents.</text>
+	<text transform="matrix(1 0 0 1 159.4294 278.3467)" font-family="'MyriadPro-Regular'" font-size="12">Samples should not be rehydrated prior to testing.</text>
+	<text transform="matrix(1 0 0 1 159.4294 292.7451)" font-family="'MyriadPro-Regular'" font-size="12">Restrictive diets are not necessary.</text>
+	<text transform="matrix(1 0 0 1 159.4294 307.1455)" font-family="'MyriadPro-Regular'" font-size="12">Any positive result requires follow-up with visualization of the colon.</text>
+	<text transform="matrix(1 0 0 1 159.4294 335.9463)" font-family="'MyriadPro-Regular'" font-size="12">* Immunochemical tests for fecal blood are more specific for colon-related occult blood than guaiac tests and may require fewer stool </text>
+	<text transform="matrix(1 0 0 1 159.4294 350.3467)" font-family="'MyriadPro-Regular'" font-size="12">samples.</text>
+	<text transform="matrix(1 0 0 1 159.4294 364.7451)" font-family="'MyriadPro-Regular'" font-size="12">A quantitative immunochemical stool test is most effective, but is not commercially available in the United States.</text>
+	<text transform="matrix(1 0 0 1 159.4294 407.9463)" font-family="'MyriadPro-Regular'" font-size="12">* The sensitivity of stool DNA testing depends on the DNA panel used and appears to be greater than for stool guaiac testing.</text>
+	<text transform="matrix(1 0 0 1 159.4294 422.3467)" font-family="'MyriadPro-Regular'" font-size="12">The fecal DNA test is expensive and requires shipping an entire bowel movement.</text>
+	<text transform="matrix(1 0 0 1 159.4294 436.7451)" font-family="'MyriadPro-Regular'" font-size="12">The significance of false positive tests is uncertain.</text>
+	<rect x="158.784" y="108.396" fill="none" width="249" height="57"/>
+	<text transform="matrix(1 0 0 1 158.7854 123.3037)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">Screening</text>
+	<rect x="152.784" y="157.337" fill="none" stroke="#000000" stroke-width="1.0203" width="700.966" height="291"/>
+	<rect x="240.117" y="50.248" fill="none" width="617.133" height="37.761"/>
+	<text transform="matrix(1 0 0 1 178.1184 75.8066)" font-family="'MyriadPro-BoldIt'" font-size="36">Colorectal </text>
+	<text transform="matrix(1 0 0 1 344.8669 75.8066)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="36">Polyp</text>
+	<text transform="matrix(1 0 0 1 432.5266 75.8066)" font-family="'MyriadPro-BoldIt'" font-size="36">- Population Screening</text>
+	
+</g>
+</svg>

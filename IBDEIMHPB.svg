@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="914px" height="1287.949px" viewBox="0 0 914 1287.949" enable-background="new 0 0 914 1287.949"
+	 xml:space="preserve">
+<filter  id="AI_Erode_3">
+	<feMorphology  radius="3" in="SourceGraphic" operator="erode"></feMorphology>
+</filter>
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<g>
+	<g id="map-matrix" transform="matrix(1 0 0 1 0 0)">
+		<rect x="94.405" y="24.822" fill="none" width="827.221" height="79.875"/>
+		<text transform="matrix(1 0 0 1 94.4026 50.3818)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="36">Hepatobiliary manifestations of inflammatory bowel </text>
+		<text transform="matrix(1 0 0 1 94.4026 93.5811)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="36">disease</text>
+		<a xlink:href="/LiverPSC2.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 97.6145 889.7705)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="18">Primary Sclerosing Cholangitis</text>
+		<text transform="matrix(1 0 0 1 97.6145 911.3682)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Diagnosis:</text>
+		<text transform="matrix(1 0 0 1 179.2791 911.3682)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> MRCP: Shows irregular bile ducts, with zones of both narrowing and dilatation.</text>
+		<text transform="matrix(1 0 0 1 97.6145 932.9697)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Increases the risk of both </text>
+		<a xlink:href="/BiliaryCholangiocarcinaoma.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 287.8167 932.9697)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Cholangiocarcinoma</text>
+		<text transform="matrix(1 0 0 1 443.3704 932.9697)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> and colorectal carcinoma </text>
+		<text transform="matrix(1 0 0 1 97.6145 954.5713)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Treatment:</text>
+		<text transform="matrix(1 0 0 1 184.0667 954.5713)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> Ursodeoxycholic acid (ursodiol), which improves abnormal LFT’s/prognosis and reduce CRC risk.</text>
+		<text transform="matrix(1 0 0 1 97.6145 976.1719)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Tacrolimus will help LFT’s but not histology</text>
+		<text transform="matrix(1 0 0 1 97.6145 997.7705)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">ERCP may be used to treat dominant strictures by dilatation and/or stenting</text>
+		<text transform="matrix(1 0 0 1 97.6145 1019.3682)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Liver transplant but recurs in 20%</text>
+		<g>
+			<path fill="#603A17" d="M803.912,266.684c-63.826,22.032-105.313,28.041-178.719,10.016
+				c-92.552-20.029-156.381-30.042-248.933-4.006c-47.871,14.022-95.742,28.041-143.613,40.057c19.149,26.039,0,56.082-6.384,84.122
+				c-12.771,46.067-9.574,88.126,0,134.193c6.384,42.062,22.34,84.122,25.531,126.182c0,16.024-3.193,34.049,6.381,48.07
+				c35.104-6.009,54.255-24.034,73.402-44.063c44.683-44.063,63.828-80.112,137.231-106.15
+				c38.296-12.021,70.213-22.032,92.551-42.063c25.532-18.023,31.913-40.059,51.064-60.087
+				c57.446-52.075,194.678-64.093,226.592-124.179c6.384-12.018,19.149-40.058,6.384-54.078c-15.958-20.03-54.255-22.032-63.828,0"
+				/>
+			<g>
+				<path fill="#010101" d="M803.912,262.934c-36.044,12.38-72.552,21.713-110.937,20.457c-20.962-0.686-41.735-4.38-62.128-9.085
+					c-22.328-5.154-44.818-9.729-67.413-13.567c-40.693-6.912-81.782-9.666-122.883-4.895c-47.531,5.519-93.12,21.76-138.975,34.69
+					c-22.896,6.456-45.861,12.657-68.933,18.466c-0.114,0.029-0.354,6.989,0,7.5c3.842,5.549,6.345,11.261,7.653,17.886
+					c1.479,7.512-1.113,15.869-3.104,23.076c-3.838,13.909-8.85,27.4-12.447,41.397c-5.986,23.298-7.615,47.499-6.81,71.478
+					c1.049,31.105,6.957,62.208,13.752,92.519c7.313,32.608,17.342,64.68,20.104,98.141c-0.013-2.135-0.021-4.268-0.027-6.402
+					c-0.126,14.487-2.087,29.63,1.525,43.855c0.571,2.262,1.521,4.392,2.479,6.507c1.38,3.036,1.51,4.272,4.942,3.648
+					c4.788-0.869,9.482-2.159,14.125-3.618c8.929-2.804,17.322-7.072,25.169-12.131c14.267-9.196,25.82-21.941,37.646-33.951
+					c11.44-11.62,22.255-23.835,33.474-35.67c23.37-24.658,49.452-44.347,80.793-57.831c36.166-15.559,76.919-21.171,107.901-47.265
+					c7.588-6.395,14.956-12.25,21.39-19.902c6.195-7.374,11.349-15.589,16.816-23.497c9.371-13.548,19.986-23.756,33.839-32.549
+					c26.209-16.635,56.16-27.096,85.122-37.793c28.816-10.644,58.296-20.833,84.838-36.548
+					c23.846-14.116,40.205-33.534,47.324-60.625c1.778-6.767,2.122-14.141,1.704-21.126c-0.654-10.884-6.782-18.413-15.796-24.094
+					c-16.151-10.178-44.207-10.611-53.486,8.938c-0.979,2.061,0.958,5.482,0,7.5c12.531-26.399,59.409-17.549,68.147,7.752
+					c2.53,7.336-1.097,16.29-3.604,23.202c-2.398,6.621-5.49,13.143-9.138,19.172c-6.312,10.436-15.779,18.684-25.639,25.648
+					c-24.453,17.272-53.678,27.591-81.519,37.937c-29.602,11.001-59.741,21.297-87.558,36.441
+					c-12.651,6.888-25.186,14.961-34.634,25.95c-12.342,14.354-20.883,31.401-34.368,44.857
+					c-28.52,28.457-67.035,40.2-104.455,51.945c-33.651,10.562-63.767,30.565-88.692,55.176
+					c-23.309,23.01-43.695,49.215-68.789,70.396c-12.684,10.705-27.306,18.261-43.316,22.555c-3.649,0.979-8.935,3.52-11.116,0.063
+					c-2.492-3.942-3.719-8.588-4.628-13.104c-1.789-8.896-0.492-18.273-0.438-27.294c0.097-16.032-3.277-32.102-6.652-47.703
+					c-4.873-22.533-11.237-44.713-15.901-67.297c-4.396-21.314-8.37-42.937-10.354-64.619c-2.568-28.021,1.425-54.168,7.903-81.24
+					c6.859-28.658,25.148-61.357,5.824-89.282c0,2.5,0,5,0,7.5c48.202-12.14,95.915-26.088,143.613-40.058
+					c41.526-12.163,84.896-17.289,128.094-15.093c43.584,2.217,86.863,11.309,129.277,21.096
+					c38.256,8.829,76.816,11.407,115.467,3.676c18.649-3.73,36.852-9.519,54.814-15.688
+					C804.735,270.154,803.198,263.18,803.912,262.934L803.912,262.934z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#010101" d="M452.125,568.946c-29.264-23.632-64.27-52.49-104.636-46.229c-15.038,2.332-27.921,12.027-33.752,26.085
+					c-4.021,9.699-3.646,22.285-2.092,32.547c5.133,33.864,38.237,57.709,64.396,75.652c28.812,19.766,61.404,32.969,90.101,52.866
+					c9.139,6.338,17.624,13.595,24.918,22c7.374,8.496,15.838,20.519,14.166,32.351c-3.371,23.912-23.951,43.477-39.104,60.729
+					c-1.265,1.438,1.218,6.117,0,7.5c11.952-13.609,24.479-26.947,32.997-43.085c5.874-11.124,7.236-22.725,6.566-35.047
+					c-0.902-16.604-14.373-31.082-26.149-41.529c-13.536-12.012-29.553-21.104-45.375-29.717
+					c-30.188-16.426-59.896-32.341-86.236-54.759c-22.861-19.455-51.513-55.08-26.854-83.994
+					c14.95-17.532,41.188-17.104,61.416-11.208c26.394,7.688,48.649,26.385,69.636,43.335
+					C450.938,575.488,453.38,569.961,452.125,568.946L452.125,568.946z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#010101" d="M475.125,845.446c10.261-23.904,32.354-42.396,35.898-69.056c1.001-7.521-0.243-15.043-0.018-22.562
+					c0.356-11.981,2.564-23.896,5.716-35.438c6.272-23.021,17.646-45.228,34.399-62.361c7.959-8.14,17.474-14.632,27.984-18.983
+					c6.438-2.663,13.396-4.237,20.322-4.739c9.428-0.687,18.428,0.776,27.692-1.856c0.712-0.202-0.604-7.327,0-7.5
+					c-8.243,2.345-16.451,1.813-24.925,1.782c-7.35-0.025-14.544,1.72-21.431,4.177c-10.71,3.819-20.166,10.562-28.346,18.341
+					c-17.794,16.926-29.063,40.307-35.701,63.646c-5.235,18.39-6.793,37.657-5.448,56.697c0.827,11.664-8.134,25.196-14.2,34.412
+					c-7.758,11.789-16.344,22.886-21.949,35.941C474.212,840.076,476.023,843.356,475.125,845.446L475.125,845.446z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#010101" d="M441.125,377.446c6.451,20.575,13.427,40.969,22.088,60.735c8.821,20.14,20.393,38.559,31.732,57.32
+					c11.502,19.028,19.078,38.777,22.305,60.829c4.02,27.478,0.725,55.422-2.052,82.855c-2.403,23.798-5.849,47.353-9.271,71.021
+					c-0.406,2.813,0.875,6.921-2.674,4.421c-1.85-1.302-3.612-2.712-5.376-4.124c-3.443-2.751-6.621-5.813-9.692-8.968
+					c-6.465-6.646-11.768-14.339-16.186-22.466c-9.721-17.869-12.701-37.786-13.157-57.858
+					c-0.432-18.831-1.769-36.266-10.718-53.268c1.02,1.934-1.044,5.52,0,7.5c10.122,19.226,10.229,39.008,10.891,60.228
+					c0.549,17.729,4.831,35.14,12.984,50.898c3.928,7.593,9.022,14.52,14.709,20.88c2.922,3.271,6.148,6.251,9.452,9.125
+					c1.695,1.473,3.479,2.841,5.263,4.206c1.216,0.911,2.451,1.801,3.703,2.663c0.261-1.913,0.526-3.827,0.803-5.738
+					c3.354-23.678,6.867-47.219,9.271-71.021c3.713-36.722,7.429-74.75-0.342-111.224c-4.553-21.381-15.104-39.817-26.5-58.189
+					c-11.725-18.911-21.989-38.325-30.357-58.958c-6.425-15.828-11.768-32.081-16.873-48.371
+					C441.835,372.205,440.406,375.156,441.125,377.446L441.125,377.446z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#010101" d="M450.125,374.446c10.808,6.927,17.854,19.566,24.027,30.437c3.664,6.451,6.963,13.113,10.094,19.839
+					c1.247,2.681,2.433,5.39,3.594,8.107c0.605,1.427,1.188,2.864,1.77,4.302c1.043,2.592,1.488-0.258,2.32-1.647
+					c12.523-20.871,22.16-44.847,20.198-69.536c0.194,2.478-0.198,5.013,0,7.5c0.93,11.689-6.175,26.078-10.798,36.426
+					c-2.525,5.655-5.408,11.149-8.478,16.528c-0.837,1.468-2.188,5.916-3.244,3.228c-0.979-2.498-2.045-4.962-3.114-7.423
+					c-4.78-11-10.298-21.711-16.528-31.959c-5.188-8.528-11.278-17.816-19.839-23.301
+					C451.219,367.648,448.948,373.693,450.125,374.446L450.125,374.446z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#010101" d="M528.125,367.947c-5.109,25.644-14.655,50.19-19,76c-2.988,17.746,0.46,35.08,5.976,51.999
+					c8.393,25.735,14.625,51.411,16.467,78.506c2.058,30.252-4.026,61.596-8.438,91.496c-0.323,2.18,0.837,5.526,0,7.5
+					c10.095-23.831,26.512-43.002,51.188-52.09c24.277-8.941,51.645-6.996,76.813-3.91c-0.246-0.03,0.354-7.457,0-7.5
+					c-24.94-3.056-50.949-4.546-75.186,3.346c-25.468,8.292-42.618,28.58-52.813,52.654c0,2.499,0,5,0,7.5
+					c3.74-25.351,8.502-51.469,8.929-77.119c0.336-20.063-0.73-39.935-4.128-59.745c-2.198-12.823-5.485-25.438-9.424-37.833
+					c-4.465-14.038-11.555-29.503-9.828-44.575c3.064-26.807,14.188-52.332,19.45-78.728
+					C528.606,373.033,527.65,370.339,528.125,367.947L528.125,367.947z"/>
+			</g>
+		</g>
+		<g filter="url(#AI_Erode_3)">
+			<ellipse fill="none" stroke="#010101" cx="419.621" cy="778.195" rx="75.5" ry="64.5"/>
+		</g>
+		<ellipse fill="none" stroke="#010101" cx="393.125" cy="638.195" rx="13" ry="22.5"/>
+		<ellipse fill="none" stroke="#010101" cx="419.621" cy="629.697" rx="15.5" ry="20"/>
+		<ellipse fill="none" stroke="#010101" cx="442.121" cy="665.196" rx="17" ry="18.5"/>
+		<rect x="213.346" y="724.196" fill="none" width="241.274" height="154.997"/>
+		<text transform="matrix(1 0 0 1 213.344 736.9775)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="18">Cholelithiasis</text>
+		<text transform="matrix(1 0 0 1 213.344 758.5752)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">In 20% of patients with ileitis or </text>
+		<text transform="matrix(1 0 0 1 213.344 780.1748)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">ileal resection- due to bile salt </text>
+		<text transform="matrix(1 0 0 1 213.344 801.7764)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">malabsorption- with depletion </text>
+		<text transform="matrix(1 0 0 1 213.344 823.377)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">of bile salts and the formation </text>
+		<text transform="matrix(1 0 0 1 213.344 844.9775)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">of lithogenic bile.</text>
+		<rect x="690.12" y="460.696" fill="none" width="241.002" height="150"/>
+		<text transform="matrix(1 0 0 1 690.1223 475.6064)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Granulomatous Hepatitis</text>
+		<text transform="matrix(1 0 0 1 919.4641 475.6064)" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="21"> </text>
+		<text transform="matrix(1 0 0 1 690.1223 497.2061)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Benign</text>
+		<text transform="matrix(1 0 0 1 690.1223 518.8057)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Causes: </text>
+		<text transform="matrix(1 0 0 1 752.6545 518.8057)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Crohn’s itself/ sulfasala</text>
+		<text transform="matrix(1 0 0 1 923.2756 518.8057)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 690.1223 540.4053)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">zine</text>
+		<text transform="matrix(1 0 0 1 690.1223 562.0049)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Treatment: </text>
+		<text transform="matrix(1 0 0 1 779.886 562.0049)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Steroids and other </text>
+		<text transform="matrix(1 0 0 1 690.1223 583.6055)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">immunosuppressants</text>
+		<g>
+			<ellipse fill="none" stroke="#010101" cx="610.121" cy="372.196" rx="17" ry="18.5"/>
+			<ellipse fill="none" stroke="#010101" cx="611.935" cy="371.697" rx="24.81" ry="27"/>
+		</g>
+		<rect x="636.12" y="650.696" fill="none" width="133.002" height="93"/>
+		<text transform="matrix(1 0 0 1 636.1233 665.6064)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Pancreatitis</text>
+		<text transform="matrix(1 0 0 1 744.8596 665.6064)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> </text>
+		<text transform="matrix(1 0 0 1 636.1233 687.2041)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">For a number of </text>
+		<text transform="matrix(1 0 0 1 636.1233 708.8057)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">different reasons</text>
+		<rect x="517.115" y="762.694" fill="none" width="449.511" height="107.505"/>
+		<text transform="matrix(1 0 0 1 517.1145 775.4736)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="18">Pericholangitis</text>
+		<text transform="matrix(1 0 0 1 517.1145 797.0732)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Is a subset of PSC- </text>
+		<text transform="matrix(1 0 0 1 517.1145 818.6748)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Consider in those with normal large ducts with cholestasis </text>
+		<text transform="matrix(1 0 0 1 517.1145 840.2725)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">and UC (Liver biopsy: periportal and periductular fibrosis </text>
+		<text transform="matrix(1 0 0 1 517.1145 861.874)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">with a benign mixed cellular infiltration of the portal tracts.)</text>
+		<rect x="640.717" y="84.199" fill="none" width="287.004" height="172.5"/>
+		<text transform="matrix(1 0 0 1 640.7151 99.1084)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Steatosis</text>
+		<text transform="matrix(1 0 0 1 640.7151 120.708)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Up to 50% of IBD liver biopsies</text>
+		<text transform="matrix(1 0 0 1 640.7151 142.3096)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Multifactorial cause- malnutrition and </text>
+		<text transform="matrix(1 0 0 1 640.7151 163.9092)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">corticosteroids most important.</text>
+		<text transform="matrix(1 0 0 1 640.7151 185.5088)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Usually related to disease severity; can </text>
+		<text transform="matrix(1 0 0 1 640.7151 207.1084)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">be reversed with IBD treatment</text>
+		<rect x="344.125" y="105.199" fill="none" width="287.495" height="129.998"/>
+		<text transform="matrix(1 0 0 1 344.1243 120.1084)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Hepatic amyloidosis</text>
+		<text transform="matrix(1 0 0 1 344.1243 141.708)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Secondary (reactive or AA) amyloido</text>
+		<text transform="matrix(1 0 0 1 616.4592 141.708)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 344.1243 163.3096)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">sis in 1% Crohn’s and 0.1% UC</text>
+		<text transform="matrix(1 0 0 1 344.1243 184.9092)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Risks:</text>
+		<text transform="matrix(1 0 0 1 388.5852 184.9092)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> Male with colonic involvement</text>
+		<text transform="matrix(1 0 0 1 344.1243 206.5088)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Treatment: </text>
+		<text transform="matrix(1 0 0 1 433.887 206.5088)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Treat inflammation/ </text>
+		<text transform="matrix(1 0 0 1 344.1243 228.1084)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">colchicine</text>
+		<rect x="96.875" y="108.699" fill="none" width="235.253" height="188"/>
+		<text transform="matrix(1 0 0 1 96.8743 123.6084)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Liver abscess</text>
+		<text transform="matrix(1 0 0 1 214.8313 123.6084)" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="21"> </text>
+		<text transform="matrix(1 0 0 1 219.2815 123.6084)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Cause may be </text>
+		<text transform="matrix(1 0 0 1 96.8743 145.208)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">direct extension of intraab</text>
+		<text transform="matrix(1 0 0 1 293.9143 145.208)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 96.8743 166.8076)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">dominal </text>
+		<a xlink:href="/LiverAbscesses.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 162.8616 166.8076)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Abscesses</text>
+		<text transform="matrix(1 0 0 1 238.5686 166.8076)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">/ portal </text>
+		<text transform="matrix(1 0 0 1 96.8743 188.4072)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">pyemia with secondary seed</text>
+		<text transform="matrix(1 0 0 1 309.9553 188.4072)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 96.8743 210.0088)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">ing.</text>
+		<text transform="matrix(1 0 0 1 96.8743 231.6084)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="18">Primary Boiliary </text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 226.9207 231.6084)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="18">Cirrhosis</text>
+		<text transform="matrix(1 0 0 1 295.4475 231.6084)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="18"> </text>
+		<text transform="matrix(1 0 0 1 96.8743 253.208)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="18">(PBC)</text>
+		<text transform="matrix(1 0 0 1 139.2083 253.208)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18"> </text>
+		<text transform="matrix(1 0 0 1 96.8743 274.8076)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Can occur with UC</text>
+		<rect x="97.597" y="1035.311" fill="none" width="866.287" height="217.222"/>
+		<text transform="matrix(1 0 0 1 97.5955 1050.2197)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Drug Induced Hepatotoxicity</text>
+		<text transform="matrix(1 0 0 1 97.5955 1071.8184)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Usually within 3 weeks of starting meds--</text>
+		<text transform="matrix(1 0 0 1 97.5955 1093.4209)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Sulfasalazine (hypersensitivity)- can cause both hepatocellular and cholestatic enzyme abnormalities.</text>
+		<text transform="matrix(1 0 0 1 97.5955 1115.0186)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Azathioprine - ALT rise(in 5%), cholestasis, veno-occlusive disease, and peliosis hepatis.</text>
+		<text transform="matrix(1 0 0 1 97.5955 1136.6201)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Mercaptopurine - can also cause hepatocellular and cholestatic hepatitis. </text>
+		<text transform="matrix(1 0 0 1 97.5955 1158.2197)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">A metabolite of azathioprine, 6-thioguanine (6-TG), has been evaluated- elevated liver enzymes were noted in 26% </text>
+		<text transform="matrix(1 0 0 1 97.5955 1179.8184)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">of patients on 6-TG. Nodular regenerative hyperplasia was found in 76%</text>
+		<text transform="matrix(1 0 0 1 97.5955 1201.4209)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Methotrexate - associated with macrovesicular steatosis, hepatic fibrosis, and </text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 674.8127 1201.4209)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Cirrhosis</text>
+		<text transform="matrix(1 0 0 1 739.6653 1201.4209)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> in a cumulative dose </text>
+		<text transform="matrix(1 0 0 1 97.5955 1223.0205)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">response fashion (worse with ETOH)</text>
+		<text transform="matrix(1 0 0 1 97.5955 1244.6201)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Infliximab- can cause ALT rise and cholestasis rarely.</text>
+		<g>
+			<path fill="#FFFFFF" d="M688.031,364.252c-7.068,1.536-12.911,7.377-14.756,14.447c5.533-1.844,23.669,1.536,25.206-2.152
+				c3.381-7.377-6.762-11.988-11.986-11.988"/>
+			<g>
+				<path fill="#FFFFFF" d="M687.819,363.46c-7.849,2.043-13.652,7.628-15.996,15.402c-0.251,0.826,1.283,0.733,1.665,0.627
+					c7.876-2.193,18.013,2.566,25.335-1.769c3.018-1.785,1.711-6.48,0.151-8.694c-2.481-3.525-7.835-5.167-11.931-5.348
+					c-1.178-0.052-3.063,1.672-1.099,1.759c3.915,0.173,7.718,1.838,10.349,4.758c1.377,1.528,1.533,3.456,1.155,5.373
+					c-0.465,2.356-4.539,1.899-6.146,1.917c-5.945,0.07-12.422-1.2-18.24,0.42c0.555,0.208,1.11,0.418,1.665,0.627
+					c2.004-6.641,6.692-11.713,13.515-13.491C689.996,364.587,689.572,363.004,687.819,363.46L687.819,363.46z"/>
+			</g>
+		</g>
+		<g>
+			<path fill="#FFFFFF" d="M723.379,314.149c-40.575-13.218-15.369,15.369-25.517,38.73c3.382,0.922,35.041,3.381,36.271,2.152
+				c19.058-13.832-7.992-20.902-16.29-21.516c5.532-4.611,13.523-6.762,20.594-8.913c-1.229-7.992-8.3-10.758-15.677-10.758"/>
+			<g>
+				<path fill="#FFFFFF" d="M724.204,313.141c-6.32-1.995-23.014-8.086-25.888,2.301c-1.245,4.504-0.313,9.474,0.159,14.032
+					c0.82,7.902,1.014,15.72-2.006,23.216c-0.288,0.715,0.271,1.135,0.899,1.279c7.104,1.622,14.854,1.635,22.102,2.085
+					c5.583,0.347,12.646,1.987,17.336-1.643c15.971-12.36-8.021-21.022-18.474-21.99c0.158,0.597,0.319,1.194,0.479,1.791
+					c5.908-4.479,12.905-6.464,19.901-8.576c0.604-0.183,1.342-0.69,1.17-1.425c-1.924-8.3-8.664-11.181-16.638-11.462
+					c-1.446-0.051-2.938,2.114-0.979,2.183c7.093,0.25,12.979,2.563,14.719,10.056c0.394-0.476,0.782-0.95,1.17-1.425
+					c-7.515,2.27-14.953,4.449-21.286,9.251c-0.789,0.598-0.548,1.695,0.48,1.791c4.813,0.445,9.501,1.719,13.968,3.55
+					c2.832,1.161,5.482,2.813,7.26,5.341c2.295,3.27-1.808,10.242-5.429,10.683c-10.023,1.223-21.378-0.729-31.363-1.869
+					c-0.596-0.069-1.188-0.146-1.78-0.229c-2.054-0.276-0.4,0.119-0.185-0.423c0.952-2.364,1.438-4.927,1.813-7.434
+					c0.77-5.123,0.254-10.405-0.259-15.528c-0.446-4.454-1.563-9.573,0.085-13.9c2.524-6.646,17.063-0.911,21.09,0.358
+					C723.847,315.567,725.968,313.696,724.204,313.141L724.204,313.141z"/>
+			</g>
+		</g>
+		<g>
+			<path fill="#FFFFFF" d="M710.468,363.637c-2.152,2.766-3.382,7.685-4.307,11.065c10.762,4.304,13.222-6.762,3.385-10.143"/>
+			<g>
+				<path fill="#FFFFFF" d="M709.136,363.664c-2.404,3.285-3.362,7.385-4.41,11.25c-0.06,0.218,0.08,0.358,0.271,0.432
+					c3.527,1.335,9.413,1.96,11.603-2.052c2.339-4.289-2.301-8.063-5.881-9.378c-0.775-0.283-3.414,0.893-2.339,1.287
+					c3.014,1.104,8.539,5.605,4.835,9.106c-0.771,0.728-1.823,0.69-2.812,0.591c-0.644-0.064-1.269-0.239-1.887-0.418
+					c-1.063-0.311-0.688-0.813-0.448-1.694c0.86-3.16,1.775-6.501,3.733-9.178C712.5,362.656,709.619,362.998,709.136,363.664
+					L709.136,363.664z"/>
+			</g>
+		</g>
+		<g>
+			<path fill="#FFFFFF" d="M727.682,362.715c-3.996,15.984,18.75,10.143,0.308,0.308"/>
+			<g>
+				<path fill="#FFFFFF" d="M726.22,362.848c-0.866,3.528-0.798,8.364,3.009,10.167c2.459,1.164,6.727,0.753,7.479-2.396
+					c0.324-1.353-0.491-2.755-1.315-3.753c-1.649-2.001-4.021-3.427-6.272-4.636c-0.644-0.345-1.482-0.206-2.067,0.205
+					c-0.434,0.305-0.826,1.038-0.188,1.382c2.253,1.21,4.648,2.61,6.194,4.707c0.436,0.589,0.648,0.958,0.771,1.744
+					c0.014,0.066,0.018,0.132,0.021,0.2c-0.022-0.274-0.007-0.06-0.009,0c-0.003,0.122-0.021,0.243-0.04,0.361
+					c-0.014,0.059-0.027,0.114-0.041,0.171c-0.059,0.208,0.092-0.238,0.014-0.039c-0.047,0.123-0.111,0.238-0.182,0.349
+					c-0.117,0.188,0.182-0.237,0.047-0.063c-0.035,0.045-0.073,0.085-0.111,0.127c-0.264,0.291,0.202-0.142-0.039,0.047
+					c-0.104,0.083-0.489,0.306-0.021,0.039c-0.123,0.069-0.252,0.126-0.386,0.178c0.541-0.216,0.104-0.041-0.041-0.004
+					c-0.44,0.115,0.313-0.036-0.049,0.012c-0.134,0.018-0.268,0.027-0.396,0.031c-0.271,0.011,0.369,0.004,0.098-0.001
+					c-0.093-0.003-0.185-0.009-0.277-0.018c-0.104-0.009-0.596-0.096-0.154-0.011c-0.146-0.028-0.282-0.064-0.42-0.106
+					c-0.146-0.042-0.282-0.094-0.419-0.148c-0.247-0.099,0.24,0.116,0,0c-0.096-0.043-0.185-0.093-0.271-0.143
+					c-0.137-0.076-0.269-0.162-0.396-0.25c-0.064-0.045-0.438-0.343-0.237-0.171c-0.278-0.243-0.523-0.522-0.741-0.817
+					c-0.595-0.803-0.897-1.782-1.045-2.904c-0.198-1.505,0.063-3.069,0.42-4.53C729.466,361.273,726.511,361.664,726.22,362.848
+					L726.22,362.848z"/>
+			</g>
+		</g>
+		<rect x="93.125" y="865.699" fill="none" stroke="#000000" width="866.219" height="402"/>
+	</g>
+	
+</g>
+</svg>

@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<g>
+	<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="207.9023" y1="317.0215" x2="697.5762" y2="317.0215">
+		<stop  offset="0" style="stop-color:#FFFFFF"/>
+		<stop  offset="1" style="stop-color:#000000"/>
+	</linearGradient>
+	<path opacity="0.46" fill="url(#SVGID_1_)" stroke="#000000" d="M207.902,298.27c2.978-48.223,48.828-61.238,70.996-20.453
+		c3.984-80.749,131.258-114.717,136.802-27.934c20.957-58.334,108.58-85.064,123.496-7.328
+		c57.934-65.213,93.822,44.059,158.381,45.848c-56.283,27.418-30.881,90.5-111.018,52.434
+		c-32.49,59.52-96.131,118.887-132.689,35.049c-30.088,46.42-106.232,104.145-130.229,23.363
+		c-46.689,32.234-73.078-34.805-103.067-60.729"/>
+	<g opacity="0.78">
+		<path fill="none" stroke="#000000" d="M256.966,309.727c19.545-2.574,40.666-6.612,55.755-20.561"/>
+		<path fill="none" stroke="#000000" d="M260.683,329.604c52.416-14.244,117.557-8.68,171.559,0.71
+			c25.072-9.585,50.861-22.925,77.35-24.122c15.672-0.707,31.182,7.732,48.451,4.906"/>
+		<path fill="none" stroke="#000000" d="M323.873,296.02c-5.131,4.996-10.895,10.311-16.355,15.078"/>
+		<path fill="none" stroke="#000000" d="M307.517,309.727c68.975-1.554,136.26-19.25,203.709-17.166
+			c14.137,0.438,28.17,0.473,42.355,1.403"/>
+	</g>
+</g>
+<path fill="#FFFFFF" d="M792.493,328.66c0,19.92-14.42,36.068-32.203,36.068H639.529c-17.787,0-32.203-16.148-32.203-36.068v-18.03
+	c0-19.919,14.416-36.068,32.203-36.068H760.29c17.783,0,32.203,16.149,32.203,36.068V328.66z"/>
+<rect x="139.237" y="117.278" fill="none" width="380.222" height="44.068"/>
+<text transform="matrix(1 0 0 1 139.2373 134.3184)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="24">Solid <a xlink:href="/PancreasCystsPseudopapillaryNeoplasm.php" xlink:show="new"> Pseudopapillary Neoplasm</a></tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">Papillary cystic tumor of the pancreas, also referred to as papillary cystic neoplasm or solid and pseudopapillary </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">neoplasm</tspan></text>
+<path fill="none" stroke="#000000" d="M582.211,294.879c4.328-22.406-21.594-4.154-5.286,6.885
+	c-16.646,23.894,17.343,31.439,8.823,9.199c0.406,0.635-0.518,2.055,0.09,2.63c25.605,19.517,30.709-24.66,7.482-15.097
+	c11.516-6.252,12.011-18.217-0.103-24.217c-5.476,6.005-9.257,13.324-10.565,20.6"/>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" x1="576.723" y1="283.495" x2="571.057" y2="266.05"/>
+		<path d="M569.191,260.31c1.88,2.376,4.678,5.171,7.163,6.66l-5.054-0.167l-3.99,3.104
+			C568.445,267.243,569.067,263.336,569.191,260.31z"/>
+	</g>
+</g>
+<rect x="541.834" y="245.822" fill="none" width="93.471" height="24.207"/>
+<text transform="matrix(1 0 0 1 541.834 251.502)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Locally invasive</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">Mets in 15% metastasize</tspan></text>
+<g>
+	<path fill="none" stroke="#000000" d="M566.111,164.511c0.432-12.627,2.641-3.301,5.08-0.847c3.412,3.433,3.555-3.29,5.998-7.007
+		c1.408,2.1,2.354,5.209,3.588,7.735"/>
+	
+		<ellipse fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-miterlimit="3.8637" cx="573.631" cy="148.821" rx="18.492" ry="30.645"/>
+	<ellipse fill="none" stroke="#000000" cx="568.777" cy="138.384" rx="2" ry="6"/>
+	<ellipse fill="none" stroke="#000000" cx="578.777" cy="137.384" rx="2" ry="6"/>
+	<g>
+		
+			<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5216" stroke-miterlimit="3.8637" d="
+			M570.752,116.224c-3.322-1.678-4.473-6.079-7.922-6.079c-14.82,0-15.203,29.975-19.803,53.241
+			c-1.916,10.062-6.004,13.416-8.941,22.639"/>
+		
+			<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5216" stroke-miterlimit="3.8637" d="
+			M531.355,182.909c3.471-8.348,7.471-15.348,10.471-23.348c5-14,6-29,11-43c4-12,16-5,22.245,0.5c-6.668-0.281-0.534-0.144,0,0
+			c-5.245-1.5-9.245-0.5-14.245-0.5c-15,4-15,21-18,33c-2,11-2,22-6.469,33.386"/>
+		
+			<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5216" stroke-miterlimit="3.8637" d="
+			M571.889,117.9c4.472-6.917,8.688-8.595,14.82-8.595c16.991,0,15.586,35.215,25.168,58.272"/>
+		
+			<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5216" stroke-miterlimit="3.8637" d="
+			M617.23,174.705c-8.688,0-16.353-4.821-19.291-18.236c-4.344-19.284-4.344-44.647-16.864-44.647c-3.065,0-5.226,0.629-7.142,4.402
+			c0.383-3.563,2.044-6.079,4.215-6.079c22.357,0,19.931,55.967,42.287,63.722"/>
+		
+			<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5216" stroke-miterlimit="3.8637" d="
+			M574.049,120.415c2.044-1.257,3.322-2.305,5.621-2.305c6.133,0,7.027,11.318,9.198,20.751
+			c4.089,17.397,8.943,25.363,14.948,41.084c2.811,7.337,3.193,17.607,8.559,17.607c4.344,0,6.771-3.354,10.732-6.079"/>
+		
+			<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5216" stroke-miterlimit="3.8637" d="
+			M577.742,114.356c0.766,0,1.149-0.629,1.916-0.629c9.454,0,14.437,12.577,18.27,26.83c5.621,20.962,9.837,32.91,20.824,47.373"/>
+		
+			<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5216" stroke-miterlimit="3.8637" d="
+			M577.23,117.9c0.895-0.419,1.533-1.677,2.555-1.677c3.961,0,5.238,5.869,7.539,11.109c4.854,10.899,7.665,17.816,11.242,29.975
+			c7.026,23.896,14.691,37.73,29.895,47.372"/>
+		
+			<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5216" stroke-miterlimit="3.8637" d="
+			M574.049,112.68c13.67,2.725,17.502,21.8,25.04,40.245c7.282,17.817,13.669,25.363,24.019,38.569"/>
+		
+			<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5216" stroke-miterlimit="3.8637" d="
+			M569.729,116.224c-5.902-4.662-13.902-5.662-16.902,2.338c-6,22-8,44-17.116,64.184"/>
+		
+			<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5216" stroke-miterlimit="3.8637" d="
+			M573.422,116.224c-11.832,2.231-18.773,13.099-23.257,23.354c-6.185,14.146-9.73,29.614-13.261,44.595"/>
+		
+			<path fill-rule="evenodd" clip-rule="evenodd" fill="none" stroke="#000000" stroke-width="0.5216" stroke-miterlimit="3.8637" d="
+			M567.569,118.739c-8.743,0.822-12.743,8.822-15.743,15.822c-4,12-11,23-16,34c-2,4-3,9-3.652,14.349"/>
+	</g>
+</g>
+<rect x="529.002" y="192.162" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="122.667" height="35.334"/>
+<text transform="matrix(1 0 0 1 529.002 197.8418)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Young women</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">Least common of cystic neoplasms</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Head, body or tail </tspan></text>
+<circle cx="491.826" cy="358.062" r="5.5"/>
+<ellipse opacity="0.5" cx="518.326" cy="354.312" rx="16" ry="12.75"/>
+<ellipse fill="none" stroke="#000000" cx="558.576" cy="343.812" rx="23.25" ry="19.25"/>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" stroke-width="0.5695" x1="489.826" y1="345.562" x2="564.826" y2="313.562"/>
+		<path d="M567.986,312.213c-1.252,1.187-2.695,2.916-3.414,4.4l-0.162-2.875l-1.963-2.105
+			C564.017,312.142,566.264,312.296,567.986,312.213z"/>
+	</g>
+</g>
+<path fill="#FFFFFF" d="M665.993,402.962c0,13.77-10.72,24.934-23.943,24.934h-89.782c-13.223,0-23.941-11.164-23.941-24.934
+	v-12.467c0-13.77,10.719-24.934,23.941-24.934h89.782c13.224,0,23.943,11.164,23.943,24.934V402.962z"/>
+<rect x="534.326" y="370.062" fill="none" width="133.646" height="48.967"/>
+<text transform="matrix(1 0 0 1 534.3262 375.7412)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">They begin as solid neoplasms that </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">become cystic as they grow large and </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">the cells become so far removed their </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">blood supply that they undergo </tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">apoptosis or necrosis.</tspan></text>
+<g>
+	<polygon fill="none" stroke="#000000" points="578.326,310.062 575.594,310.794 573.594,308.794 574.326,306.062 577.058,305.329 
+		579.058,307.329 	"/>
+	<ellipse stroke="#000000" cx="576.576" cy="308.499" rx="0.875" ry="0.813"/>
+</g>
+<g>
+	<polygon fill="none" stroke="#000000" points="583.701,305.624 580.969,306.356 578.969,304.356 579.701,301.624 582.433,300.892 
+		584.433,302.892 	"/>
+	<ellipse stroke="#000000" cx="581.951" cy="304.062" rx="0.875" ry="0.813"/>
+</g>
+<g>
+	<polygon fill="none" stroke="#000000" points="589.576,302.187 586.844,302.919 584.844,300.919 585.576,298.187 588.308,297.454 
+		590.308,299.454 	"/>
+	<ellipse stroke="#000000" cx="587.826" cy="300.624" rx="0.875" ry="0.813"/>
+</g>
+<g>
+	<polygon fill="none" stroke="#000000" points="581.076,299.562 578.344,300.294 576.344,298.294 577.076,295.562 579.808,294.829 
+		581.808,296.829 	"/>
+	<ellipse stroke="#000000" cx="579.326" cy="297.999" rx="0.875" ry="0.813"/>
+</g>
+<g>
+	<polygon fill="none" stroke="#000000" points="577.576,293.874 574.844,294.606 572.844,292.606 573.576,289.874 576.308,289.142 
+		578.308,291.142 	"/>
+	<ellipse stroke="#000000" cx="575.826" cy="292.312" rx="0.875" ry="0.813"/>
+</g>
+<g>
+	<polygon fill="none" stroke="#000000" points="596.576,293.187 593.844,293.919 591.844,291.919 592.576,289.187 595.308,288.454 
+		597.308,290.454 	"/>
+	<ellipse stroke="#000000" cx="594.826" cy="291.624" rx="0.875" ry="0.813"/>
+</g>
+<g>
+	<polygon fill="none" stroke="#000000" points="597.076,283.624 594.344,284.356 592.344,282.356 593.076,279.624 595.808,278.892 
+		597.808,280.892 	"/>
+	<ellipse stroke="#000000" cx="595.326" cy="282.062" rx="0.875" ry="0.813"/>
+</g>
+<g>
+	<polygon fill="none" stroke="#000000" points="591.951,287.312 589.219,288.044 587.219,286.044 587.951,283.312 590.683,282.579 
+		592.683,284.579 	"/>
+	<ellipse stroke="#000000" cx="590.201" cy="285.749" rx="0.875" ry="0.813"/>
+</g>
+<g>
+	<polygon fill="none" stroke="#000000" points="590.451,294.437 587.719,295.169 585.719,293.169 586.451,290.437 589.183,289.704 
+		591.183,291.704 	"/>
+	<ellipse stroke="#000000" cx="588.701" cy="292.874" rx="0.875" ry="0.813"/>
+</g>
+<g>
+	<polygon fill="none" stroke="#000000" points="579.201,317.124 576.469,317.856 574.469,315.856 575.201,313.124 577.933,312.392 
+		579.933,314.392 	"/>
+	<ellipse stroke="#000000" cx="577.451" cy="315.562" rx="0.875" ry="0.813"/>
+</g>
+<g>
+	<polygon fill="none" stroke="#000000" points="584.451,312.124 581.719,312.856 579.719,310.856 580.451,308.124 583.183,307.392 
+		585.183,309.392 	"/>
+	<ellipse stroke="#000000" cx="582.701" cy="310.562" rx="0.875" ry="0.813"/>
+</g>
+<g>
+	<polygon fill="none" stroke="#000000" points="591.201,309.499 588.469,310.231 586.469,308.231 587.201,305.499 589.933,304.767 
+		591.933,306.767 	"/>
+	<ellipse stroke="#000000" cx="589.451" cy="307.937" rx="0.875" ry="0.813"/>
+</g>
+<g>
+	<polygon fill="none" stroke="#000000" points="596.576,315.312 593.844,316.044 591.844,314.044 592.576,311.312 595.308,310.579 
+		597.308,312.579 	"/>
+	<ellipse stroke="#000000" cx="594.826" cy="313.749" rx="0.875" ry="0.813"/>
+</g>
+<g>
+	<polygon fill="none" stroke="#000000" points="598.201,305.999 595.469,306.731 593.469,304.731 594.201,301.999 596.933,301.267 
+		598.933,303.267 	"/>
+	<ellipse stroke="#000000" cx="596.451" cy="304.437" rx="0.875" ry="0.813"/>
+</g>
+<g>
+	<polygon fill="none" stroke="#000000" points="603.826,304.062 601.094,304.794 599.094,302.794 599.826,300.062 602.558,299.329 
+		604.558,301.329 	"/>
+	<ellipse stroke="#000000" cx="602.076" cy="302.499" rx="0.875" ry="0.813"/>
+</g>
+<g>
+	<polygon fill="none" stroke="#000000" points="605.576,309.624 602.844,310.356 600.844,308.356 601.576,305.624 604.308,304.892 
+		606.308,306.892 	"/>
+	<ellipse stroke="#000000" cx="603.826" cy="308.062" rx="0.875" ry="0.813"/>
+</g>
+<g>
+	<polygon fill="none" stroke="#000000" points="602.826,315.249 600.094,315.981 598.094,313.981 598.826,311.249 601.558,310.517 
+		603.558,312.517 	"/>
+	<ellipse stroke="#000000" cx="601.076" cy="313.687" rx="0.875" ry="0.813"/>
+</g>
+<g>
+	<polygon fill="none" stroke="#000000" points="584.701,321.374 581.969,322.106 579.969,320.106 580.701,317.374 583.433,316.642 
+		585.433,318.642 	"/>
+	<ellipse stroke="#000000" cx="582.951" cy="319.812" rx="0.875" ry="0.813"/>
+</g>
+<rect x="614.326" y="278.562" fill="none" width="171.979" height="73.801"/>
+<text transform="matrix(1 0 0 1 614.3262 284.2412)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Tumour is composed primarily of polygonal cells </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">with a moderate amount of cytoplasm.</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Multiple capillary-size vessels traverse the tumor, </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">and when they become cystic, these vessels are </tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">surrounded by single or multiple layers of surviving </tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">tumor cells, giving the lining an irregular &quot;pseudo</tspan><tspan x="164.235" y="48" font-family="'MyriadPro-Regular'" font-size="8">-</tspan><tspan x="0" y="57.601" font-family="'MyriadPro-Regular'" font-size="8">papillary&quot; appearance where tumor cells have </tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">survived.</tspan></text>
+<path fill="none" stroke="#ED1C24" d="M578.826,323.812c-0.205-2.124,0.287-3.815,0.885-5.828c0.681-2.29,0.636-4.509,0.305-6.855
+	c-0.324-2.303-0.932-4.562-1.239-6.862c-0.286-2.144,0.261-3.362,2.256-4.248c0.19-1.444,0.819-4.078-0.616-5.112
+	c-1.51-1.088-4.328,0.178-5.84,0.656"/>
+<path fill="none" stroke="#ED1C24" d="M579.576,307.812c1.84-1.407,4.156-3.555,6.62-3.619c2.051-0.054,3.443,1.681,4.827,2.94
+	c1.569,1.429,3.393,2.693,5.605,2.656c0.831-0.014,3.598-0.492,3.4-1.84c-0.211-1.45-4.061-0.924-4.953-0.888"/>
+<path fill="none" stroke="#ED1C24" d="M579.576,307.562c1.289-1.557,3.603-2.044,4.643-3.729c1.136-1.843,0.656-4.36,1.355-6.383
+	c1.535-1.12,3.514-2.006,4.805-3.408c1.601-1.74,0.623-3.835-0.266-5.686c1.931-0.458,3.02-2.991,4.92-3.087
+	c0.867-1.748,2.92-1.787,4.543-2.457"/>
+
+ </g>
+</svg>
+

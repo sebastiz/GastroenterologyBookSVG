@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<rect x="68.816" y="669.694" opacity="0.5" fill="#DF6800" stroke="#000000" width="103.495" height="31.498"/>
+<rect x="422.859" y="277.239" opacity="0.5" fill="#DF6800" stroke="#000000" width="169.491" height="27"/>
+<rect x="63.748" y="11.882" opacity="0.5" fill="#DF6800" stroke="#000000" width="320.066" height="86.995"/>
+<g>
+	<g>
+		<g>
+			<polygon fill="#202020" points="392.856,652.654 416.259,640.427 402.331,642.557 430.169,594.834 430.027,594.911 
+				433.946,594.744 430.027,594.577 429.943,594.573 429.888,594.653 398.091,639.835 394.226,626.284 			"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<g>
+			<polygon fill="#202020" points="490.125,652.652 488.754,626.284 484.891,639.834 453.094,594.652 453.037,594.571 
+				452.952,594.575 449.033,594.742 452.952,594.909 452.813,594.833 480.649,642.556 466.721,640.427 			"/>
+		</g>
+	</g>
+</g>
+<g opacity="0.25">
+	
+		<image overflow="visible" opacity="0.75" width="209" height="139" xlink:href="data:image/png;base64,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
+Mv9bAAAAAElFTkSuQmCC" transform="matrix(1 0 0 1 212.7246 138.04)">
+	</image>
+	<g>
+		<linearGradient id="SVGID_6_" gradientUnits="userSpaceOnUse" x1="221.3691" y1="200.5283" x2="398.3613" y2="200.5283">
+			<stop  offset="0" style="stop-color:#FFFFFF"/>
+			<stop  offset="1" style="stop-color:#000000"/>
+		</linearGradient>
+		<rect x="221.369" y="147.281" fill="url(#SVGID_6_)" width="176.992" height="106.494"/>
+		<rect x="221.369" y="147.281" fill="none" stroke="#000000" width="176.992" height="106.494"/>
+	</g>
+</g>
+<rect x="83.28" y="460.883" opacity="0.5" fill="#DF6800" stroke="#000000" width="89.995" height="29.998"/>
+<rect x="362.907" y="508.284" opacity="0.5" fill="#DF6800" stroke="#000000" width="167.993" height="76.832"/>
+<rect x="478.511" y="665.46" opacity="0.5" fill="#DF6800" stroke="#000000" width="73.498" height="55.498"/>
+<text transform="matrix(1 0 0 1 66.1807 32.1304)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="24">Gallstones Overview</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12"> Gallstones</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12"> Silent (85%)</tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12"> Complication in 1 to 2% per year</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="12"> Once symptomatic 60% recurrence per year</tspan></text>
+<rect x="369.352" y="515.208" fill="none" width="162" height="75"/>
+<text transform="matrix(1 0 0 1 369.3516 527.9883)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="18">Choleenteric Fistula</tspan><tspan x="0" y="8.399" font-family="'MyriadPro-Regular'" font-size="7">Sixty percent are cholecystoduodenal fistulas, but </tspan><tspan x="0" y="16.8" font-family="'MyriadPro-Regular'" font-size="7">cholecystocolonic and cholecystogastric fistulas can </tspan><tspan x="0" y="25.199" font-family="'MyriadPro-Regular'" font-size="7">also result in <a xlink:href="/BiliaryGallstoneIleus.php" xlink:show="new" style="fill:orange">Gallstone Ileus</a>.</tspan><tspan x="0" y="42" font-family="'MyriadPro-Regular'" font-size="7"> (most commonly secondary to gallstones)-2% of </tspan><tspan x="0" y="50.399" font-family="'MyriadPro-Regular'" font-size="7">cholecystitis</tspan></text>
+<rect x="491.257" y="666.21" fill="none" width="55" height="36"/>
+<text transform="matrix(1 0 0 1 491.2568 678.9893)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="18">Stone </tspan><tspan x="0" y="21.6" font-family="'MyriadPro-Regular'" font-size="18">Passes</tspan></text>
+<text transform="matrix(0.9514 0 0 1 344.2588 675.3584)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="18.9199">Gallstone</tspan><tspan x="0" y="22.704" font-family="'MyriadPro-Regular'" font-size="18.9199">Ileus</tspan></text>
+<rect x="425.313" y="283.138" fill="none" width="169.001" height="17"/>
+<text transform="matrix(1 0 0 1 425.3135 295.9185)" font-family="'MyriadPro-Regular'" font-size="18">Chronic Cholecystitis</text>
+<text transform="matrix(1 0 0 1 226.813 160.4541)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Other causes of gallbladder </tspan><tspan x="0" y="16.8" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">wall thickening</tspan><tspan x="0" y="40.8" font-family="'MyriadPro-Regular'" font-size="8"> CCF</tspan><tspan x="0" y="50.4" font-family="'MyriadPro-Regular'" font-size="8"> Hypoalbuminaemia</tspan><tspan x="0" y="60" font-family="'MyriadPro-Regular'" font-size="8"> PV thrombosis</tspan><tspan x="0" y="69.6" font-family="'MyriadPro-Regular'" font-size="8"> Hepatitis</tspan><tspan x="0" y="79.2" font-family="'MyriadPro-Regular'" font-size="8"> PSC</tspan><tspan x="0" y="88.8" font-family="'MyriadPro-Regular'" font-size="8"> Leukaemic infiltration</tspan></text>
+<rect x="89.246" y="128.877" opacity="0.5" fill="#DF6800" stroke="#000000" width="98.994" height="25.498"/>
+<rect x="80.379" y="273.239" opacity="0.5" fill="#DF6800" stroke="#000000" width="158.992" height="31.5"/>
+<rect x="67.779" y="560.378" opacity="0.5" fill="#DF6800" stroke="#000000" width="118.995" height="31.498"/>
+<rect x="333.316" y="656.276" opacity="0.5" fill="#DF6800" stroke="#000000" width="91.495" height="47.998"/>
+<rect x="88.104" y="134.645" fill="none" width="144" height="30"/>
+<text transform="matrix(1 0 0 1 88.1045 147.4248)" font-family="'MyriadPro-Regular'" font-size="18"> Cystic duct</text>
+<rect x="370.855" y="779.207" fill="#FBB03B" stroke="#000000" width="221.495" height="53"/>
+<rect x="383.856" y="786.207" fill="none" width="208.494" height="42"/>
+<text transform="matrix(1 0 0 1 383.8564 798.9873)" font-family="'MyriadPro-Regular'" font-size="18">Multiple obstucting stones</text>
+<rect x="213.855" y="780.207" fill="#FBB03B" stroke="#000000" width="130" height="52"/>
+<rect x="217.855" y="786.207" fill="none" width="135" height="42"/>
+<text transform="matrix(1 0 0 1 217.8555 798.9873)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="18">Recurrence of </tspan><tspan x="0" y="21.6" font-family="'MyriadPro-Regular'" font-size="18"><a xlink:href="/BiliaryGallstoneIleus.php" xlink:show="new" style="fill:orange">Gallstone Ileus</a></tspan></text>
+<rect x="399.448" y="737.696" fill="none" width="34.498" height="22.499"/>
+<text transform="matrix(1 0 0 1 399.4473 750.4766)" font-family="'MyriadPro-Regular'" font-size="18">10%</text>
+<g>
+	<g>
+		<g>
+			<polygon fill="#202020" points="392.856,652.654 416.259,640.427 402.331,642.557 430.169,594.834 430.027,594.911 
+				433.946,594.744 430.027,594.577 429.943,594.573 429.888,594.653 398.091,639.835 394.226,626.284 			"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<g>
+			<polygon fill="#202020" points="490.125,652.652 488.754,626.284 484.891,639.834 453.094,594.652 453.037,594.571 
+				452.952,594.575 449.033,594.742 452.952,594.909 452.813,594.833 480.649,642.556 466.721,640.427 			"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<g>
+			<g>
+				<path fill="#202020" d="M352.219,540.586c-16.889-0.98-33.801-1.724-50.699-2.507l21.711,6.088
+					c-40.973,9.763-81.886,19.716-122.798,29.688c41.274-8.333,82.558-16.647,123.865-24.764l-17.182,14.564
+					C322.13,555.918,337.116,548.148,352.219,540.586z"/>
+			</g>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<g>
+			<polygon fill="#202020" points="129.935,550.55 143.024,533.734 132.454,540.565 129.935,497.217 127.415,540.565 
+				116.843,533.734 			"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<g>
+			<polygon fill="#202020" points="398.861,290.738 351.344,277.648 370.647,288.219 248.147,290.738 370.647,293.258 
+				351.344,303.83 			"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<g>
+			<polygon fill="#202020" points="129.935,455.216 143.024,409.395 132.454,428.009 129.935,309.883 127.415,428.009 
+				116.843,409.395 			"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<g>
+			<polygon fill="#202020" points="129.935,260.216 143.024,227.111 132.454,240.56 129.935,155.216 127.415,240.56 
+				116.843,227.111 			"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<g>
+			<polygon fill="#202020" points="129.186,658.358 142.275,640.027 131.705,647.474 129.186,600.216 126.666,647.474 
+				116.094,640.027 			"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<g>
+			<polygon fill="#202020" points="308.306,778.022 332.186,760.743 317.836,765.317 345.605,707.424 345.477,707.501 
+				349.396,707.356 345.477,707.212 345.395,707.208 345.35,707.288 313.376,762.972 309.014,748.555 			"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<g>
+			<polygon fill="#202020" points="405.574,778.022 404.864,748.555 400.504,762.971 368.531,707.287 368.484,707.206 
+				368.401,707.21 364.482,707.354 368.401,707.499 368.273,707.423 396.044,765.316 381.692,760.743 			"/>
+		</g>
+	</g>
+</g>
+<rect x="83.24" y="280.989" fill="none" width="158" height="26"/>
+<text transform="matrix(1 0 0 1 83.2402 293.7695)" font-family="'MyriadPro-Regular'" font-size="18"><a xlink:href="/BiliaryAcuteCholecystitis 2.php" xlink:show="new" style="fill:orange">Acute cholecystitis</a></text>
+<g>
+	<rect x="9.576" y="374.341" opacity="0.5" fill="#DF6800" stroke="#000000" width="253.995" height="29.998"/>
+	<rect x="14.934" y="382.157" fill="none" width="230" height="32"/>
+	<text transform="matrix(1 0 0 1 14.9336 394.9365)" font-family="'MyriadPro-Regular'" font-size="18">Emphysematous cholecystitis</text>
+</g>
+<rect x="79.277" y="677.882" fill="none" width="120" height="29"/>
+<text transform="matrix(1 0 0 1 79.2769 690.6621)" font-family="'MyriadPro-Regular'" font-size="18"> Peritonitis</text>
+<rect x="86.564" y="466.882" fill="none" width="109" height="27"/>
+<text transform="matrix(1 0 0 1 86.564 479.6621)" font-family="'MyriadPro-Regular'" font-size="18"> Gangrene</text>
+<rect x="76.064" y="568.856" fill="none" width="86" height="19"/>
+<text transform="matrix(1 0 0 1 76.064 581.6367)" font-family="'MyriadPro-Regular'" font-size="18">Perforation</text>
+ </g>
+</svg>
+

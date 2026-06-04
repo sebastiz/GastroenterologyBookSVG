@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xlink:show="new"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="1782.678px"
+	 height="2529.115px" viewBox="0 0 1782.678 2529.115" enable-background="new 0 0 1782.678 2529.115" xml:space="preserve">
+<script  type="text/ecmascript">
+	<![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    
+		
+		
+		
+		]]>
+</script>
+<g transform="matrix(0.403 0 0 -0.3439 525.166 278.4624)">
+</g>
+<g>
+	<path opacity="0.25" fill="#ED2224" stroke="#010101" enable-background="new    " d="M1762.177,2391.56
+		c0,64.789-21.217,117.306-47.381,117.306H67.888c-26.172,0-47.388-52.517-47.388-117.306v-821.236
+		c0-64.79,21.218-117.307,47.388-117.307h1646.908c26.164,0,47.381,52.517,47.381,117.307V2391.56z"/>
+	<path opacity="0.25" fill="#ED2224" stroke="#010101" enable-background="new    " d="M1375.846,1068.677
+		c0,19.789-16.043,35.836-35.836,35.836H58.717c-19.791,0-35.836-16.045-35.836-35.836V772.989
+		c0-19.793,16.045-35.837,35.836-35.837H1340.01c19.793,0,35.838,16.044,35.838,35.837v295.688L1375.846,1068.677L1375.846,1068.677
+		z"/>
+	<path opacity="0.2" fill="#010101" stroke="#010101" enable-background="new    " d="M1741.553,661.767
+		c0,19.496-11.584,35.302-25.867,35.302H46.993c-14.288,0-25.869-15.805-25.869-35.302V141.007
+		c0-19.497,11.581-35.302,25.869-35.302h1668.689c14.285,0,25.869,15.804,25.869,35.302L1741.553,661.767L1741.553,661.767z"/>
+	<ellipse fill="none" stroke="#010101" cx="1580.747" cy="1040.491" rx="127.947" ry="69.406"/>
+	<rect x="58.763" y="1156.117" fill="none" width="1278.171" height="250.855"/>
+	<text transform="matrix(1 0 0 1 58.7659 1185.8018)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="41.8093">Pathogenesis</text>
+	<text transform="matrix(1 0 0 1 58.7659 1228.8037)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">Due to </text>
+	<text transform="matrix(1 0 0 1 166.9548 1228.8037)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="35.8365">Ascites</text>
+	<text transform="matrix(1 0 0 1 271.0945 1228.8037)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365"> passing from the peritoneal to the pleural cavity through small</text>
+	<text transform="matrix(1 0 0 1 58.7659 1271.8076)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">diaphragmatic defects (&lt;1cm) in tendinous part .</text>
+	<text transform="matrix(1 0 0 1 58.7659 1314.8096)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">The negative intrathoracic pressure generated during inspiration favors the passage</text>
+	<text transform="matrix(1 0 0 1 58.7659 1357.8154)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">of fluid from the intra-abdominal to the pleural space.</text>
+	<text transform="matrix(1 0 0 1 58.7659 1400.8203)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">Thus, many patients have only mild or no clinically detectable </text>
+	<text transform="matrix(1 0 0 1 981.1482 1400.8203)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="35.8365">Ascites</text>
+	<text transform="matrix(1 0 0 1 1085.2878 1400.8203)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">.</text>
+	<path fill="none" stroke="#010101" d="M1539.77,1048.016c-61.508-20.999-5-70.085-36.797-110.386"/>
+	<path fill="#010101" d="M1491.811,923.48c7.725,4.711,18.463,9.644,26.957,11.241l-14.328,4.765l-7.967,12.826
+		C1496.901,943.676,1494.594,932.089,1491.811,923.48z"/>
+	<rect x="45.199" y="752.927" fill="none" width="1421.516" height="310.584"/>
+	<text transform="matrix(1 0 0 1 45.198 782.6035)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="41.8093">Clinical Manifestations</text>
+	<text transform="matrix(1 0 0 1 45.198 825.6104)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">As pleural effusion</text>
+	<text transform="matrix(1 0 0 1 45.198 868.6123)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">13% - &quot;spontaneous bacterial empyema&quot; (SBEM) (polymorphonuclear cell count &gt;500</text>
+	<text transform="matrix(1 0 0 1 45.198 911.6162)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">cells/mm3 or positive culture with exclusion of a parapneumonic effusion)</text>
+	<text transform="matrix(1 0 0 1 45.198 954.6182)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">Mortality of SBEM is as high as 20 %, even with anti-microbial therapy.</text>
+	<text transform="matrix(1 0 0 1 45.198 997.625)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">50% associated with SBP</text>
+	<text transform="matrix(1 0 0 1 45.198 1040.6299)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">The etiologic agents same as SBP</text>
+	<path fill="none" stroke="#010101" d="M1427.718,897.489c15.619,9.831,33.234,7.969,50.172-1.671"/>
+	<path fill="#010101" d="M1493.555,886.901c-5.814,6.931-12.305,16.799-15.16,24.968l-2.561-14.883l-11.484-9.8
+		C1472.825,888.899,1484.628,888.367,1493.555,886.901z"/>
+	<rect x="43.47" y="142.13" fill="none" width="1654.294" height="551.95"/>
+	<text transform="matrix(1 0 0 1 43.4705 171.8115)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="41.8093">Diagnosis</text>
+	<text transform="matrix(1 0 0 1 43.4705 214.8174)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">Right side in 85 % of patients</text>
+	<text transform="matrix(1 0 0 1 43.4705 257.8193)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">Left side in 13 %</text>
+	<text transform="matrix(1 0 0 1 43.4705 300.8232)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">Bilateral in 2 %.</text>
+	<text transform="matrix(1 0 0 1 43.4705 343.8252)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">Up to 20 % of patients will have evidence of infection or a cause of pleural effusion other than hepatic hydr</text>
+	<text transform="matrix(1 0 0 1 1648.9158 343.8252)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">-</text>
+	<text transform="matrix(1 0 0 1 43.4705 386.8311)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">thorax.</text>
+	<text transform="matrix(1 0 0 1 43.4705 429.835)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">Transudates (The SAAG &gt;1.1 g/dL as in PHTN)</text>
+	<text transform="matrix(1 0 0 1 43.4705 515.8438)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">In uncomplicated hepatic hydrothorax, the cell count is low (&lt;500 cells)</text>
+	<text transform="matrix(1 0 0 1 43.4705 558.8457)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">In cases where the diagnosis is uncertain, an intraperitoneal injection of 99mTc-sulphur colloid or 99mTc-</text>
+	<text transform="matrix(1 0 0 1 43.4705 601.8506)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">human serum albumin can be helpful.</text>
+	<text transform="matrix(1 0 0 1 43.4705 644.8545)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">The optimal time to do an isotope study is shortly after therapeutic thoracentesis, when the fluid is reaccum</text>
+	<text transform="matrix(1 0 0 1 1663.7224 644.8545)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">-</text>
+	<text transform="matrix(1 0 0 1 43.4705 687.8564)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">lating in the pleural cavity.</text>
+	<path opacity="0.25" fill="#ED2224" stroke="#010101" enable-background="new    " d="M1762.177,1399.844
+		c0,17.286-21.207,31.3-47.363,31.3H68.495c-26.159,0-47.371-14.013-47.371-31.3v-219.139c0-17.287,21.212-31.301,47.371-31.301
+		h1646.318c26.156,0,47.363,14.012,47.363,31.301V1399.844L1762.177,1399.844z"/>
+	<rect x="53.057" y="1464.762" fill="none" width="1545.01" height="518.993"/>
+	<text transform="matrix(1 0 0 1 53.0603 1494.4453)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="41.8093">Management</text>
+	<text transform="matrix(1 0 0 1 53.0603 1537.4473)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">-Need to assess for </text>
+	<text transform="matrix(1 0 0 1 338.8523 1537.4473)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="35.8365">Liver Transplantation</text>
+	<text transform="matrix(1 0 0 1 650.5896 1537.4473)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365"> and relieve symptoms</text>
+	<text transform="matrix(1 0 0 1 53.0603 1580.4492)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">-Treat largely as per </text>
+	<text transform="matrix(1 0 0 1 349.1726 1580.4492)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="35.8365">Ascites</text>
+	<text transform="matrix(1 0 0 1 53.0603 1623.4531)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">-Chest tubes should not be placed as can result in massive protein and electrolyte depletion, infection,</text>
+	<text transform="matrix(1 0 0 1 53.0603 1666.46)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">renal failure, and bleeding.</text>
+	<text transform="matrix(1 0 0 1 53.0603 1709.4658)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">-Furthermore, once it has been inserted, it is impossible to remove the tube because of the continuous</text>
+	<text transform="matrix(1 0 0 1 53.0603 1752.4678)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">reaccumulation of fluid.</text>
+	<text transform="matrix(1 0 0 1 53.0603 1795.4697)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="35.8365">Sodium restriction and diuretics —</text>
+	<text transform="matrix(1 0 0 1 53.0603 1838.4736)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="35.8365">Refractory hydrothorax —</text>
+	<text transform="matrix(1 0 0 1 53.0603 1881.4795)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">Options for patients who are considered to be truly refractory include repeated thoracentesis, tran</text>
+	<text transform="matrix(1 0 0 1 1512.6199 1881.4795)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">-</text>
+	<text transform="matrix(1 0 0 1 53.0603 1924.4834)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">sjugular intrahepatic portosystemic shunt placement, pleurodesis, and surgical repair of defects in the</text>
+	<text transform="matrix(1 0 0 1 53.0603 1967.4854)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">diaphragm.</text>
+	<rect x="1086.634" y="2014.542" fill="none" width="645.063" height="223.979"/>
+	<text transform="matrix(1 0 0 1 1086.6394 2039.9785)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="35.8365">Thoracoscopic repair —</text>
+	<text transform="matrix(1 0 0 1 1086.6394 2082.9844)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">A diaphragmatic repair involving a pleural</text>
+	<text transform="matrix(1 0 0 1 1086.6394 2125.9883)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">flap and surgical mesh reinforcement has</text>
+	<text transform="matrix(1 0 0 1 1086.6394 2168.9902)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">been described but experience is limited.</text>
+	<text transform="matrix(1 0 0 1 1086.6394 2211.9961)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="35.8365">Liver Transplantation</text>
+	<text transform="matrix(1 0 0 1 1418.7664 2211.9961)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="35.8365"> —</text>
+	<rect x="44.389" y="2023.501" fill="none" width="970.573" height="185.154"/>
+	<text transform="matrix(1 0 0 1 44.3914 2048.9414)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="35.8365">Pleurodesis —</text>
+	<text transform="matrix(1 0 0 1 265.0027 2048.9414)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">Very difficult to treat with chemical pleurodesis as</text>
+	<text transform="matrix(1 0 0 1 44.3914 2091.9434)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">cant keep pleaural surfaces opposed for long enough</text>
+	<rect x="44.389" y="2107.119" fill="none" width="1027.313" height="397.123"/>
+	<text transform="matrix(1 0 0 1 44.3894 2132.5615)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="35.8365">Thoracentesis —</text>
+	<text transform="matrix(1 0 0 1 44.3894 2175.5645)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">Therapeutic thoracentesis is the most effective way of reducing large</text>
+	<text transform="matrix(1 0 0 1 44.3894 2218.5664)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">effusions (&gt;1.5 liters).</text>
+	<text transform="matrix(1 0 0 1 44.3894 2261.5723)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">After thoracentesis, diuretics should be started to prevent reaccumu</text>
+	<text transform="matrix(1 0 0 1 1058.4744 2261.5723)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">-</text>
+	<text transform="matrix(1 0 0 1 44.3894 2304.5762)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">lation of fluid.</text>
+	<text transform="matrix(1 0 0 1 44.3894 2347.582)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="35.8365">Transjugular intrahepatic portosystemic shunt (TIPS) —</text>
+	<text transform="matrix(1 0 0 1 44.3894 2390.584)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">Response rates in the range of 70 to 80 %.</text>
+	<text transform="matrix(1 0 0 1 44.3894 2433.5869)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">Considerin Child-Pugh score &lt; 10 and &lt; 60yrs with no hepatic</text>
+	<text transform="matrix(1 0 0 1 44.3894 2476.5918)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="35.8365">encephalopathy.</text>
+	<rect x="475.471" y="29.353" fill="none" width="682.979" height="64.23"/>
+	<text transform="matrix(1 0 0 1 475.4695 80.2412)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="71.6731">Hepatic hydrothorax</text>
+</g>
+</svg>

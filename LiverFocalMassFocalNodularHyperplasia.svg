@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1365.988px" height="1935.485px" viewBox="0 0 1365.988 1935.485"
+	 enable-background="new 0 0 1365.988 1935.485" xml:space="preserve">
+<script  type="text/ecmascript">
+	<![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    
+		
+		
+		
+		
+		]]>
+</script>
+<g>
+	<g id="map-matrix" transform="matrix(1.5 0 0 1.5 0 0)">
+		<path fill="none" stroke="#010101" stroke-width="2" d="M305.286,1118.937c0,15.19-8.775,27.5-19.59,27.5
+			c-10.824,0-19.596-12.311-19.596-27.5c0-15.189,8.775-27.499,19.596-27.499C296.514,1091.437,305.286,1103.75,305.286,1118.937z"
+			/>
+		<path fill="none" stroke="#010101" stroke-width="2" d="M274.82,1143.437c5.066,5.496,4.571,11.509,0.999,20"/>
+		<path fill="none" stroke="#ED2224" stroke-width="2" d="M286.329,1127.539c-3.031-10.983-7.101-19.888-13.411-29.146"/>
+		<path fill="none" stroke="#ED2224" stroke-width="2" d="M303.306,1122.311c0.969-0.044-6.083-12.569-7.245-13.583
+			c-1.661,6.483-5.918,11.029-8.06,17.669c0.023-7.678-1.137-14.952-1.512-22.1c-6.762,2.393-7.377-0.747-9.701-6.648"/>
+		<line fill="none" stroke="#010101" x1="284.372" y1="1122.686" x2="275.271" y2="1055.492"/>
+		<line fill="none" stroke="#010101" x1="285.82" y1="1123.186" x2="216.325" y2="1088.492"/>
+		<path fill="none" stroke="#ED2224" stroke-width="2" d="M300.411,1136.122c0.744,0.72-9.009,2.957-10.263,2.711
+			c0.888-4.952-0.903-10.642-0.337-16.034c-2.576,4.482-5.945,7.879-8.655,11.771c-4.482-6.233-6.027-4.844-9.842-3.073"/>
+		<ellipse fill="#010101" stroke="#010101" stroke-width="2" cx="289.297" cy="1124.433" rx="4.679" ry="5.74"/>
+		
+			<ellipse transform="matrix(-0.9683 -0.2498 0.2498 -0.9683 150.1723 2134.6719)" fill="#ED2224" cx="210.55" cy="1057.806" rx="9.739" ry="8.386"/>
+		
+			<ellipse transform="matrix(-0.9683 -0.2499 0.2499 -0.9683 180.0016 2115.9351)" fill="#0C72BA" cx="224.301" cy="1046.543" rx="9.354" ry="8.773"/>
+		
+			<ellipse transform="matrix(-0.9683 -0.2498 0.2498 -0.9683 210.1071 2097.1016)" fill="#F6EB16" cx="238.125" cy="1035.218" rx="9.221" ry="8.895"/>
+		<rect x="265.319" y="934.493" fill="none" width="217.997" height="165.642"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 265.3176 947.2712)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Normal bile ducts are absent</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 265.3176 968.8714)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Bile ductules present </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 265.3176 990.473)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">(derived from hepatocyte </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 265.3176 1012.072)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">metaplasia)</text>
+		<rect x="20.319" y="1061.493" fill="none" width="206.007" height="114.996"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 20.3189 1074.2725)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">The minimal microscopic </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 20.3189 1095.8715)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">criteria to diagnose FNH: </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 20.3189 1117.4742)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Nodular architecture</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 20.3189 1139.0719)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Abnormal vessels</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 20.3189 1160.6735)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Bile ductule proliferation</text>
+		<rect x="20.319" y="935.493" fill="none" width="191.01" height="107.996"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 20.3189 948.2725)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Nodules contain abnor</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 191.5871 948.2725)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 20.3189 969.8721)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">mally large portal tracts </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 20.3189 991.4743)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">including large feeding </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 20.3189 1013.072)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">arteries, portal veins, and </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 20.3189 1034.6735)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">bile ducts.</text>
+		<rect x="324.325" y="1026.492" fill="#FFFFFF" width="165.001" height="109.999"/>
+		<rect x="333.318" y="1029.493" fill="none" width="156.009" height="106.997"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 333.3176 1042.2711)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Central stellate scar </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 333.3176 1063.8727)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">with inappropriately </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 333.3176 1085.473)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">large, branched </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 333.3176 1107.0707)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">artery radiating to </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 333.3176 1128.6722)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">the periphery.</text>
+		<rect x="295.325" y="1148.989" fill="#FFFFFF" width="178.999" height="116.001"/>
+		<rect x="299.316" y="1155.996" fill="none" width="173.008" height="120.996"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 299.3176 1168.7738)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Usually solitary (95 %), </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 299.3176 1190.374)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">and &lt;5 cm in diameter.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 299.3176 1211.9756)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Sharp margin,no </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 299.3176 1233.5732)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">capsule and may be </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 299.3176 1255.1748)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">pedunculated.</text>
+		<rect x="136.644" y="17.909" fill="none" width="754.176" height="79.748"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 136.6431 43.4697)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="54.0108">Focal nodular hyperplasia</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 136.6431 65.0693)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">(=solitary hyperplastic nodule, hepatic hamartoma, focal </text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 562.7863 65.0693)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="27.0056">Cirrhosis</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 627.6392 65.0693)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">, hamartomatous cholangio</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 832.1001 65.0693)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 136.6431 86.6689)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">hepatoma, and hepatic pseudotumor.)</text>
+		<rect x="529.325" y="903.488" fill="none" width="368" height="287"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 529.3254 918.3975)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5064">Management</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 529.3254 939.9977)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Lesions usully stable- can enlarge with OCP and </text>
+		<a xlink:href="/NutritionPregnancy.php"  xlink:show="new">
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 529.3254 961.5993)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="27.0056">Pregnancy</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 529.3254 983.1982)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">There is no evidence for malignant transforma</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 874.6118 983.1982)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 529.3254 1004.7998)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">tion of FNH.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 529.3254 1026.3975)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">If suspected, follow up at 3 and 6m and if stable, </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 529.3254 1047.9977)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">no further follow-up needed</text>
+		<a xlink:href="/LiverImaging.php"  xlink:show="new">
+			
+				<text transform="matrix(0.6667 0 0 0.6667 529.3254 1069.5992)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">OCP’s can usually continue but get follow-up </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 529.3254 1091.1982)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="27.0056">Imaging</text>
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 591.7121 1091.1982)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056"> in 6-12m</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 529.3254 1112.7998)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">No risk to </text>
+		<a xlink:href="/NutritionPregnancy.php"  xlink:show="new">
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 603.9699 1112.7998)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="27.0056">Pregnancy</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 683.4569 1112.7998)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056"> tho’ need close observation </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 529.3254 1134.3975)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Resection may be prudent for large (&gt;8 cm) FNH.</text>
+		<rect x="13.82" y="594.935" fill="none" width="674.999" height="261.721"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 13.8189 609.8434)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5064">Symptoms</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 109.4517 609.8434)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056"> — Usually asymptomatic.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 13.8189 635.0446)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5064">Laboratory tests</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 162.3097 635.0446)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="27.0056"> — </text>
+		<a xlink:href="/LiverImaging.php"  xlink:show="new">
+			
+				<text transform="matrix(0.6667 0 0 0.6667 186.9328 635.0446)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Mild transaminitis; Normal AFP</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 13.8189 660.2451)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="31.5064"> Imaging</text>
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 93.3436 660.2451)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5064"> tests </text>
+		<text transform="matrix(0.6667 0 0 0.6667 13.8189 681.8434)" fill="#010101" font-family="'MyriadPro-It'" font-size="27.0056">Ultrasound — </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 119.061 681.8434)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Variably hyper, hypo, or isoechoic. Central scar seen in 20 % only</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 13.8189 703.4431)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Only doppler US can distinguish in FNH (art flow) from HA(venous flow)</text>
+		<text transform="matrix(0.6667 0 0 0.6667 13.8189 725.0446)" fill="#010101" font-family="'MyriadPro-It'" font-size="27.0056">CT scan — </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 93.5011 725.0446)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">No contrast: Isodense; Art phase: Hyperdense; venous phase: hypodense </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 13.8189 746.6442)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Central scar may also be present in the fibrolamellar variant of HCC.</text>
+		<text transform="matrix(0.6667 0 0 0.6667 13.8189 768.2451)" fill="#010101" font-family="'MyriadPro-It'" font-size="27.0056">Technetium sulfur colloid scanning — </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 288.5637 768.2451)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Kupffer cells take this up; HA (no Kupffer cells) don’t.</text>
+		<text transform="matrix(0.6667 0 0 0.6667 13.8189 789.8434)" fill="#010101" font-family="'MyriadPro-It'" font-size="27.0056">MRI — </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 66.0181 789.8434)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">T1: Isointense T2: Isointense to slightly hyperintense mass- scar is hyperintense</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 13.8189 811.4431)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Gadolinium iv gives arterial enhancement therefore early hyperintensity Se:70%/Sp: 98%.</text>
+		<a xlink:href="/MiscBleedAngiography.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(0.6667 0 0 0.6667 13.8189 833.0446)" fill="#FFA500" font-family="'MyriadPro-It'" font-size="27.0056">Angiography</text>
+		<text transform="matrix(0.6667 0 0 0.6667 107.9569 833.0446)" fill="#010101" font-family="'MyriadPro-It'" font-size="27.0056"> —</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 129.4321 833.0446)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Spoked wheel appearance though rarely used</text>
+		<rect x="14.812" y="89.663" fill="none" width="881.883" height="481.117"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 104.5719)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5064">Pathology:</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 126.1728)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Assoc with </text>
+		<a xlink:href="/MISCRHEUMHHT.php"  xlink:show="new">
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 98.9601 126.1728)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="27.0056">HHT</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 131.3788 126.1728)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056"> and and hepatic hemangiomas.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 147.7744)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Multiple FNHassoc with hemihypertrophy and vascular malformations (Klippel-Trénaunay-Weber syndrome)</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 169.3714)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Use of OCPs not required for the development of FNH but FNH may be responsive to estrogens.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 190.9736)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Those on OCPs have larger, more vascular tumors, have more symptoms, and more hemorrhage or rupture. </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 212.5719)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">FNH is a hyperplastic (regenerative) response to hyperperfusion by anomalous acentral arteries.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 234.1728)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Sinusoids and Kupffer cells are present, (as opposed to hepatocellular adenoma (HA))</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 255.7744)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Lymphocyte infiltration, canalicular bile plugs, </text>
+		<a xlink:href="/NutritionCopper.php"  xlink:show="new">
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 362.7824 255.7744)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="27.0056">Copper</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 418.2928 255.7744)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056"> deposition, and feathery degeneration of hepatocytes may </text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+			
+				<text transform="matrix(0.6667 0 0 0.6667 14.8123 277.3714)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">suggest cholestasis and/or an inactive </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 302.8618 277.3714)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="27.0056">Cirrhosis</text>
+		</a>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 367.7147 277.3714)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 298.9736)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Irregular intimal fibrosis or hypertrophy of the media may be seen in large arteries and veins, at times even occluding </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 320.5719)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">the lumen.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 342.1728)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">When present, portal veins are dilated and/or stenotic.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 363.7744)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Non-classical variants: Always contain bile ductular proliferation and lack characteristic central scar.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 388.9736)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5064">Types:</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 410.5719)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">1. </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 31.5884 410.5719)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="27.0056">Telangiectatic type</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 179.3814 410.5719)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">, often presents with multiple FNH.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 432.1729)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Non-nodular architecture ; single, quite regular plates of hepatocytes separated by sinusoids fed directly by anoma</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 871.1665 432.1729)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 453.7744)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">lous arteries.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 475.3714)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">Risk of bleeding similar to hepatic adenoma.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 496.9736)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">2. </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 31.5884 496.9736)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="27.0056">A mixed hyperplastic and adenomatous form</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 379.0155 496.9736)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056"> may be difficult to distinguish from HA due to its subtle vascular and </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 518.5719)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">bile ductular findings.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8123 540.1729)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056">3. </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 31.5884 540.1729)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="27.0056">FNH with cytologic atypia</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 229.6711 540.1729)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0056"> resembling dysplasia of large cell type.</text>
+		<rect x="19.819" y="910.156" fill="none" width="99" height="19"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 19.8189 925.0654)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5064">Pathology</text>
+		<path onclick="pan(0,50)" d="M83.319,24.656l18,30c-11.717-6.449-24.283-6.449-36,0L83.319,24.656z"/>
+		<path onclick="pan(50,0)" d="M23.32,84.656l30-18c-6.449,11.717-6.449,24.283,0,36L23.32,84.656z"/>
+		<path onclick="pan(0,-50)" d="M83.319,144.656l18-30c-11.717,6.449-24.283,6.449-36,0L83.319,144.656z"/>
+		<path onclick="pan(-50,0)" d="M143.319,84.656l-30-18c6.448,11.717,6.448,24.283,0,36L143.319,84.656z"/>
+	</g>
+	
+</g>
+</svg>

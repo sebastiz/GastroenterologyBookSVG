@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1285.336px" height="856.949px" viewBox="0 0 1285.336 856.949"
+	 enable-background="new 0 0 1285.336 856.949" xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<g>
+	<g id="map-matrix" transform="matrix(1 0 0 1 0 0)">
+		<rect x="133.184" y="313.826" fill="none" width="957.02" height="154.223"/>
+		<text transform="matrix(1 0 0 1 133.1829 328.7358)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Technique</text>
+		<text transform="matrix(1 0 0 1 133.1829 350.3374)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">All images are T2 weighted scans; then volume rendered to depict intra- and extrahepatic bile ducts.</text>
+		<text transform="matrix(1 0 0 1 133.1829 371.937)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Limitations: Image artifacts and patient compliance.</text>
+		<text transform="matrix(1 0 0 1 133.1829 393.5376)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Lower resolution than ERCP- can miss small stones (&lt;4 mm) in CBD and pancreatic duct, small ampullary lesions, PSC, and </text>
+		<text transform="matrix(1 0 0 1 133.1829 415.1372)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">strictures of the ducts.</text>
+		<text transform="matrix(1 0 0 1 133.1829 436.7358)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">In addition, certain anatomic characteristics or disorders can mimic bile duct obstruction or </text>
+		<a xlink:href="/BiliaryCBDStones.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 817.1018 436.7358)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">CBD Stones</text>
+		<text transform="matrix(1 0 0 1 903.7883 436.7358)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">.</text>
+		<text transform="matrix(1 0 0 1 133.1829 458.3354)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Obstructing stones easier to identify than nonobstructing (especially if smaller than the thickness of the acquired image slices).</text>
+		<rect x="829.948" y="69.009" fill="none" width="235.375" height="180.604"/>
+		<text transform="matrix(1 0 0 1 829.9456 83.9194)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Bile duct obstruction</text>
+		<text transform="matrix(1 0 0 1 829.9456 105.519)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">MRCP identifies larger intra </text>
+		<text transform="matrix(1 0 0 1 829.9456 127.1206)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">and extrahepatic ducts in 95% </text>
+		<text transform="matrix(1 0 0 1 829.9456 148.7202)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">with normal caliber ducts.</text>
+		<text transform="matrix(1 0 0 1 829.9456 170.3198)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">MRCP Se 95% and sp 97% for </text>
+		<text transform="matrix(1 0 0 1 829.9456 191.9194)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">dx of biliary obstruction.</text>
+		<text transform="matrix(1 0 0 1 829.9456 213.519)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Se lower for stones (92 %) and </text>
+		<text transform="matrix(1 0 0 1 829.9456 235.1206)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">malignancy (88 %).</text>
+		<rect x="695.25" y="523.289" fill="none" width="198.207" height="50.006"/>
+		<a xlink:href="/BiliaryCholangiocarcinaoma.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 695.2493 538.1987)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="21">Cholangiocarcinoma</text>
+		<text transform="matrix(1 0 0 1 695.2493 559.7983)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Role of MRCP undefined</text>
+		<rect x="343.968" y="518.832" fill="none" width="270.489" height="219.465"/>
+		<text transform="matrix(1 0 0 1 343.9666 533.7397)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Malignant hilar and perihilar </text>
+		<text transform="matrix(1 0 0 1 343.9666 558.9409)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">obstruction</text>
+		<text transform="matrix(1 0 0 1 343.9666 580.5425)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Can delineate anatomical extent of </text>
+		<text transform="matrix(1 0 0 1 343.9666 602.1431)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">perihilar obstruction and aetiology.</text>
+		<rect x="21.862" y="522.863" fill="none" width="287.499" height="214.559"/>
+		<text transform="matrix(1 0 0 1 21.8606 537.7749)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Patients with known or sus</text>
+		<text transform="matrix(1 0 0 1 262.6809 537.7749)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">-</text>
+		<text transform="matrix(1 0 0 1 21.8606 562.9722)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">pected PSC</text>
+		<text transform="matrix(1 0 0 1 21.8606 584.5737)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">MRCP + routine MR useful to see </text>
+		<text transform="matrix(1 0 0 1 21.8606 606.1743)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">segmental extent of ductal involve</text>
+		<text transform="matrix(1 0 0 1 281.3264 606.1743)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 21.8606 627.7749)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">ment to help plan for surgery, search </text>
+		<text transform="matrix(1 0 0 1 21.8606 649.3726)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">for intrahepatic metastases, and </text>
+		<text transform="matrix(1 0 0 1 21.8606 670.9722)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">identify aberrant ductal anatomy.</text>
+		<text transform="matrix(1 0 0 1 21.8606 692.5737)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">MRCP&lt; ERCP for subtle peripheral </text>
+		<text transform="matrix(1 0 0 1 21.8606 714.1743)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">duct changes or wall abnormalities as </text>
+		<text transform="matrix(1 0 0 1 21.8606 735.7749)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">ducts not distended</text>
+		<rect x="44.035" y="69.009" fill="none" width="418.315" height="226.687"/>
+		<text transform="matrix(1 0 0 1 44.0374 83.9194)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Common duct stones</text>
+		<text transform="matrix(1 0 0 1 44.0374 105.519)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">MRCP=ERCP for sensitivity and specificity of CBD </text>
+		<text transform="matrix(1 0 0 1 44.0374 127.1206)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">stones (sensitivity drops with dilated duct)</text>
+		<text transform="matrix(1 0 0 1 44.0374 148.7202)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">In the presence of a dilated CBD, MRCP has a 90 to 95 % </text>
+		<a xlink:href="/BiliaryCBDStones.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 44.0374 170.3198)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">concordance with ERCP in diagnosing </text>
+			<text transform="matrix(1 0 0 1 330.7542 170.3198)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">CBD Stones</text>
+		</a>
+		<text transform="matrix(1 0 0 1 417.4407 170.3198)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">&gt; 4 </text>
+		<text transform="matrix(1 0 0 1 44.0374 191.9194)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">mm in diameter.</text>
+		<text transform="matrix(1 0 0 1 44.0374 213.519)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Stones&gt; 4 mm can’t be differentiated from filling </text>
+		<text transform="matrix(1 0 0 1 44.0374 235.1206)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">defects such as blood clots, tumor, sludge, or parasites.</text>
+		<text transform="matrix(1 0 0 1 44.0374 256.7202)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Other mimickers of choledocholithiasis include flow </text>
+		<text transform="matrix(1 0 0 1 44.0374 278.3198)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">artifacts, biliary air, and a pseudostone at the ampulla.</text>
+		<rect x="487.246" y="69.009" fill="none" width="274.192" height="122.75"/>
+		<a xlink:href="/BiliaryAcuteCholecystitis 2.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 487.2473 83.9194)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="21">Acute cholecystitis</text>
+		<text transform="matrix(1 0 0 1 487.2473 105.519)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">MRCP &gt; USS for cystic duct stones </text>
+		<text transform="matrix(1 0 0 1 487.2473 127.1206)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">(sensitivity 100 vs 14 %) but USS&gt; </text>
+		<text transform="matrix(1 0 0 1 487.2473 148.7202)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">MRCP for gallbladder wall thicken</text>
+		<text transform="matrix(1 0 0 1 743.2209 148.7202)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 487.2473 170.3198)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">ing (sensitivity 69 vs 96 %).</text>
+		<rect x="927.266" y="531.339" fill="none" width="336.188" height="293.832"/>
+		<a xlink:href="/PancPancreaticCancer.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 927.2649 546.2476)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Pancreatitis and </text>
+			<text transform="matrix(1 0 0 1 1078.9641 546.2476)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="21">Pancreatic Cancer</text>
+		</a>
+		<a xlink:href="/PancreasCysts.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 927.2649 567.8472)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Acute pancreatitis: Can detect HPB stones/ </text>
+			<text transform="matrix(1 0 0 1 927.2649 589.4487)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Pancreatic Cysts</text>
+		</a>
+		<text transform="matrix(1 0 0 1 1047.1438 589.4487)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">/pancreas divisum.</text>
+		<text transform="matrix(1 0 0 1 927.2649 611.0464)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">MRCP= ERCP for </text>
+		<a xlink:href="/PancPancreaticCancer.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 1053.0647 611.0464)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Pancreatic Cancer</text>
+		<text transform="matrix(1 0 0 1 1186.1194 611.0464)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> vs </text>
+		<a xlink:href="/PancChronicPanUNFINISHED.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 927.2649 632.6479)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Chronic Pancreatitis</text>
+		<text transform="matrix(1 0 0 1 1075.9973 632.6479)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">.</text>
+		<text transform="matrix(1 0 0 1 927.2649 654.2476)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Se for pancreatic ca = 84 , sp= 97 %</text>
+		<text transform="matrix(1 0 0 1 927.2649 675.8472)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Secretin-enhancement can assess pancreatic </text>
+		<text transform="matrix(1 0 0 1 927.2649 697.4487)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">exocrine function and in the early diagnosis </text>
+		<text transform="matrix(1 0 0 1 927.2649 719.0464)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">of </text>
+		<a xlink:href="/PancChronicPanUNFINISHED.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 946.218 719.0464)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Chronic Pancreatitis</text>
+		<text transform="matrix(1 0 0 1 1094.9504 719.0464)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">; not used for </text>
+		<a xlink:href="/LiverImaging.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 1196.7747 719.0464)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Imaging</text>
+		<text transform="matrix(1 0 0 1 1259.1624 719.0464)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> </text>
+		<text transform="matrix(1 0 0 1 927.2649 740.6479)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">bile ducts.</text>
+		<path fill="none" stroke="#010101" d="M1097.043,468.662c0,3.084-6.199,5.586-13.846,5.586H132.776
+			c-7.644,0-13.842-2.502-13.842-5.586v-162.01c0-3.085,6.196-5.586,13.842-5.586h950.426c7.646,0,13.846,2.5,13.846,5.586v162.01
+			H1097.043L1097.043,468.662z"/>
+		<rect x="47.48" y="12.793" fill="none" width="319.476" height="102"/>
+		<text transform="matrix(1 0 0 1 47.4788 38.355)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="36">MRCP- Clinical Uses</text>
+	</g>
+	
+</g>
+</svg>

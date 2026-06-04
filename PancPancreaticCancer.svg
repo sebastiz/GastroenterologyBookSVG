@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<g id="Layer_1">
+	<rect x="6.731" y="409.609" fill="none" width="346.497" height="103.345"/>
+	<text transform="matrix(1 0 0 1 6.7305 419.5479)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">5. Rare neoplasms</tspan><tspan x="0" y="16.801" font-family="'MyriadPro-BoldIt'" font-size="8">Other rare types</tspan><tspan x="0" y="26.4" font-family="'MyriadPro-Regular'" font-size="8">Mixed exocrine and endocrine neoplasms </tspan><tspan x="0" y="36" font-family="'MyriadPro-Regular'" font-size="8">eg, mixed ductal-endocrine carcinoma, mixed acinar-endocrine carcinoma, and mixed acinar-</tspan><tspan x="0" y="45.601" font-family="'MyriadPro-Regular'" font-size="8">endocrine-ductal carcinoma </tspan><tspan x="0" y="55.2" font-family="'MyriadPro-Regular'" font-size="8">Probably from pluripotent cells but different from pancreaticoblastomas as no primitve component</tspan><tspan x="0" y="64.801" font-family="'MyriadPro-Regular'" font-size="8">Ductal <a xlink:href="/SBAdenocarcinoma.php" xlink:show="new"> Adenocarcinoma</a>s and acinar cell carcinomas also commonly contain a minor population of cells </tspan><tspan x="0" y="74.4" font-family="'MyriadPro-Regular'" font-size="8">with neuroendocrine differentiation that is detected by immunostains.</tspan></text>
+	<rect x="254.231" y="359.745" fill="none" width="233.104" height="57.257"/>
+	<text transform="matrix(1.0847 0 0 1 254.231 376.7852)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="24">Other Neoplasms</tspan><tspan x="0" y="16.8" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">1. Cystic Neoplasms</tspan><tspan x="0" y="33.6" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">2. Sarcomas</tspan></text>
+	<line fill="none" x1="918" y1="255" x2="918" y2="296.123"/>
+	<g>
+		<polygon fill="none" stroke="#000000" points="806.635,560.215 797.572,561.911 791.572,554.911 794.635,546.215 803.697,544.519 
+			809.697,551.519 		"/>
+		<ellipse stroke="#000000" cx="802.135" cy="554.215" rx="2.5" ry="2"/>
+	</g>
+	<g>
+		<polygon fill="none" stroke="#000000" points="822.133,565.549 813.07,567.244 807.07,560.244 810.133,551.549 819.195,549.852 
+			825.195,556.852 		"/>
+		<ellipse stroke="#000000" cx="817.633" cy="559.549" rx="2.5" ry="2"/>
+	</g>
+	<line fill="none" x1="806.143" y1="534.785" x2="806.143" y2="575.908"/>
+	<g>
+		<polygon fill="none" stroke="#000000" points="809.635,576.382 800.572,578.078 794.572,571.078 797.635,562.382 806.697,560.686 
+			812.697,567.686 		"/>
+		<ellipse stroke="#000000" cx="805.135" cy="570.382" rx="2.5" ry="2"/>
+	</g>
+	<line fill="none" x1="800.143" y1="543.619" x2="800.143" y2="584.74"/>
+	<g>
+		<polygon fill="none" stroke="#000000" points="825.135,581.715 816.072,583.411 810.072,576.411 813.135,567.715 822.197,566.019 
+			828.197,573.019 		"/>
+		<ellipse stroke="#000000" cx="820.635" cy="575.715" rx="2.5" ry="2"/>
+	</g>
+	<path fill="none" stroke="#000000" stroke-width="0.9583" d="M792.818,557.074c-1.777,1.32-7.914,2.391-13.705,2.391
+		c-5.789,0-11.725-1-13.256-2.232c-1.529-1.234,4.605-2.305,13.705-2.393C788.664,554.753,794.598,555.753,792.818,557.074z"/>
+	<ellipse stroke="#000000" stroke-width="0.9853" cx="779.135" cy="557.382" rx="4.666" ry="0.917"/>
+	<g>
+		<path fill="none" stroke="#000000" stroke-width="0.9853" d="M812.039,579.073c-1.879,1.321-8.365,2.392-14.488,2.392
+			c-6.121,0-12.395-1-14.012-2.233s4.867-2.304,14.486-2.392C807.646,576.752,813.92,577.752,812.039,579.073z"/>
+		<ellipse stroke="#000000" stroke-width="0.9853" cx="796.802" cy="579.381" rx="4.667" ry="0.918"/>
+	</g>
+	<g>
+		<path fill="none" stroke="#000000" stroke-width="0.9853" d="M836.039,547.906c-1.879,1.321-8.365,2.393-14.488,2.393
+			c-6.121,0-12.395-1-14.012-2.234c-1.617-1.232,4.867-2.304,14.486-2.391C831.646,545.586,837.92,546.586,836.039,547.906z"/>
+		<ellipse stroke="#000000" stroke-width="0.9853" cx="820.802" cy="548.215" rx="4.667" ry="0.917"/>
+	</g>
+	<g>
+		<path fill="none" stroke="#000000" stroke-width="0.9853" d="M795.539,562.406c-1.879,1.321-8.365,2.393-14.488,2.393
+			c-6.121,0-12.395-1-14.012-2.234c-1.617-1.232,4.867-2.304,14.486-2.391C791.146,560.086,797.42,561.086,795.539,562.406z"/>
+		<ellipse stroke="#000000" stroke-width="0.9853" cx="780.302" cy="562.715" rx="4.667" ry="0.917"/>
+	</g>
+	<ellipse fill="none" stroke="#000000" stroke-width="0.2411" cx="770.256" cy="532.416" rx="4.25" ry="4.129"/>
+	<ellipse stroke="#000000" stroke-width="0.2411" cx="770.134" cy="532.715" rx="1.335" ry="1.197"/>
+	<g>
+		<g>
+			<line fill="none" stroke="#000000" stroke-width="0.2411" x1="777.635" y1="534.715" x2="789.635" y2="546.215"/>
+			<path d="M790.686,547.222c-0.67-0.29-1.584-0.565-2.281-0.599l1.092-0.541l0.494-1.113
+				C790.053,545.664,790.367,546.564,790.686,547.222z"/>
+		</g>
+	</g>
+	<rect x="794.635" y="521.215" fill="none" width="30" height="15"/>
+	<text transform="matrix(1 0 0 1 794.6348 524.0547)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="4">Acinar, ductal or </tspan><tspan x="0" y="4.8" font-family="'MyriadPro-Regular'" font-size="4">endocrine marker </tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="4">positive</tspan></text>
+	<line fill="none" stroke="#000000" x1="800.143" y1="543.619" x2="805.135" y2="535.715"/>
+	<path fill="none" stroke="#000000" stroke-width="0.3797" d="M791.074,567.018c-1.244,0.07-3.5,0.16-3.982,1.401
+		c-0.549,1.411,1.947,2.281,3.043,2.796c1.219,0.572,3.254,1.484,2.23,2.891c-0.926,1.272-3.189,1.548-4.766,1.762
+		c-0.082-0.875-0.242-1.678-0.244-2.566"/>
+	<path fill="none" stroke="#000000" stroke-width="0.3797" d="M814.219,321.716c-1.244,0.07-3.5,0.16-3.982,1.401
+		c-0.549,1.412,1.947,2.281,3.043,2.797c1.219,0.572,3.254,1.483,2.23,2.891c-0.926,1.271-3.189,1.547-4.766,1.762
+		c-0.082-0.875-0.242-1.678-0.244-2.566"/>
+	<ellipse cx="302.051" cy="566.857" rx="7.5" ry="7.75"/>
+	<ellipse fill="none" stroke="#000000" cx="326.301" cy="567.357" rx="7.75" ry="7.25"/>
+	<linearGradient id="SVGID_32_" gradientUnits="userSpaceOnUse" x1="286.2817" y1="570.2061" x2="346.606" y2="570.2061">
+		<stop  offset="0" style="stop-color:#FFFFFF"/>
+		<stop  offset="1" style="stop-color:#000000"/>
+	</linearGradient>
+	<path opacity="0.46" fill="url(#SVGID_32_)" stroke="#000000" stroke-width="0.1555" d="M286.282,566.525
+		c0.367-9.467,6.016-12.021,8.746-4.016c0.49-15.852,16.17-22.52,16.854-5.482c2.582-11.452,13.375-16.7,15.213-1.439
+		c7.137-12.802,11.559,8.648,19.512,9c-6.934,5.383-3.803,17.766-13.678,10.293c-4.002,11.684-11.842,23.338-16.344,6.881
+		c-3.707,9.111-13.088,20.443-16.045,4.586c-5.75,6.328-9.002-6.832-12.695-11.922"/>
+	<g>
+		<g>
+			<path fill="none" stroke="#000000" stroke-width="0.1555" d="M302.717,567.957c6.686-3.905,13.735-8.225,24.225-10.375
+				c9.623-1.972,20.231-1.451,30.443-0.856"/>
+			<path d="M358.322,556.78c-0.451,0.138-1.014,0.385-1.37,0.661l0.31-0.723l-0.224-0.754
+				C357.36,556.28,357.891,556.591,358.322,556.78z"/>
+		</g>
+	</g>
+	<path fill="none" stroke="#000000" stroke-width="0.1555" d="M328.897,569.607c4.292-4.005,8.924-7.812,18.33-9.973
+		c0.099-0.178,0.199-0.355,0.298-0.532c2.5-0.311,3.983-1.501,6.632-1.78c0.099-0.178,0.199-0.355,0.295-0.533
+		c1.15,0.025,0.812-0.204,1.392-0.394"/>
+	<rect x="357.385" y="557.274" fill="none" width="56.832" height="21.848"/>
+	<text transform="matrix(1 0 0 1 357.3857 562.9551)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="8">Lipase </tspan><tspan x="0" y="9.6" font-family="'MyriadPro-BoldIt'" font-size="8">hypersecretion</tspan></text>
+	<ellipse cx="325.218" cy="563.607" rx="1.167" ry="1.334"/>
+	<ellipse cx="323.218" cy="566.941" rx="1.167" ry="1"/>
+	<ellipse cx="329.884" cy="569.273" rx="0.833" ry="1"/>
+	<ellipse cx="330.551" cy="565.441" rx="0.5" ry="1.166"/>
+	<g>
+		<ellipse cx="238.892" cy="553.152" rx="1.167" ry="1.334"/>
+		<ellipse cx="236.892" cy="556.486" rx="1.167" ry="1"/>
+		<ellipse cx="243.558" cy="558.818" rx="0.833" ry="1"/>
+		<ellipse cx="244.225" cy="554.986" rx="0.5" ry="1.166"/>
+	</g>
+	<ellipse stroke="#000000" stroke-width="0.1555" cx="281.309" cy="525.486" rx="5.75" ry="5.5"/>
+	<ellipse fill="none" stroke="#000000" stroke-width="0.75" cx="295.059" cy="525.486" rx="5.75" ry="5.5"/>
+	<path opacity="0.12" d="M383.959,224.257c0,10.709-5.531,19.39-12.352,19.39H27.811c-6.822,0-12.352-8.681-12.352-19.39V72.371
+		c0-10.708,5.53-19.39,12.352-19.39h343.796c6.821,0,12.352,8.682,12.352,19.39V224.257z"/>
+	<linearGradient id="SVGID_49_" gradientUnits="userSpaceOnUse" x1="473.499" y1="189.1543" x2="630.4844" y2="189.1543">
+		<stop  offset="0" style="stop-color:#FFFFFF"/>
+		<stop  offset="1" style="stop-color:#000000"/>
+	</linearGradient>
+	<path opacity="0.46" fill="url(#SVGID_49_)" stroke="#000000" stroke-width="3.7577" d="M473.499,179.574
+		c0.954-24.635,15.653-31.283,22.761-10.448c1.277-41.251,42.08-58.604,43.857-14.271c6.719-29.8,34.81-43.456,39.592-3.743
+		c18.572-33.314,30.078,22.508,50.775,23.422c-18.044,14.007-9.9,46.232-35.592,26.786c-10.416,30.405-30.818,60.734-42.539,17.905
+		c-9.646,23.713-34.057,53.203-41.75,11.935c-14.969,16.468-23.428-17.78-33.043-31.023"/>
+	<rect x="22.624" y="108.983" fill="none" width="198.836" height="45.331"/>
+	<text transform="matrix(1 0 0 1 22.624 114.6631)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="8">Ductal <a xlink:href="/SBAdenocarcinoma.php" xlink:show="new"> Adenocarcinoma</a> </tspan><tspan x="84.111" y="0" fill="#FF0000" font-family="'MyriadPro-Regular'" font-size="8">(90%)</tspan><tspan x="103.199" y="0" font-family="'MyriadPro-Regular'" font-size="8"> </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">Comprised of mucous and signet cells, and may display a </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">pattern consisting of glands, duct-like structures with </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">papillary changes, or a cribriform pattern.</tspan></text>
+	<path fill="none" stroke="#000000" d="M526.895,175.32c-0.485,0.3-1.091,0.41-1.734,0.358c-0.104-1.069-0.038-4.452,1.729-4.638
+		c1.688-0.177,1.872,2.764,2.044,3.682c1.242-1.856,4.311-0.979,4.116,1.343c-0.792,0.009-1.537,0.298-2.049,0.806
+		c2.357,0.843,2.542,3.467-0.537,3.073c-0.049-0.23-0.158-0.493-0.199-0.687c-0.492,1.016-0.18,3.912-2.264,3.241
+		c-1.121-0.361-0.817-2.672-0.476-3.629c-0.456,0.855-1.874,1.506-2.624,0.721c-0.995-1.041,0.695-3.324,1.109-4.27"/>
+	<path fill="none" stroke="#000000" d="M524.022,173.381c-0.318-0.603-1.121-0.792-1.99-0.776"/>
+	<path fill="none" stroke="#000000" d="M524.022,175.32c-0.958,0-1.916,0-2.873,0"/>
+	<path fill="none" stroke="#000000" d="M523.801,177.259c-0.607,0.754-1.048,1.916-2.21,1.939"/>
+	<path fill="none" stroke="#000000" d="M525.348,183.852c0.093-0.708,0.367-1.495,1.104-1.939"/>
+	<path fill="none" stroke="#000000" d="M524.464,181.525c-0.918,0.187-1.39,0.75-1.547,1.551"/>
+	<path fill="none" stroke="#000000" d="M529.989,183.076c0.477,0.373,0.719,0.943,0.662,1.551"/>
+	<path fill="none" stroke="#000000" d="M531.757,181.525c0.598-0.199,1.176,0.241,1.768,0.775"/>
+	<path fill="none" stroke="#000000" d="M533.304,178.229c0.951,0.267,1.697,1.041,2.873,0.969"/>
+	<path fill="none" stroke="#000000" d="M535.071,175.126c-0.17,0.059-0.437-0.015-0.629,0.029c-0.131,0.665-0.452,0.938-0.697,1.522
+		"/>
+	<path fill="none" stroke="#000000" d="M533.304,172.993c0.678,0.188,1.43,0.254,2.21,0.194"/>
+	<path fill="none" stroke="#000000" d="M530.431,172.411c0-0.905,0-1.81,0-2.715"/>
+	<path fill="none" stroke="#000000" d="M528.442,169.696c-0.293,0.019-0.582,0.013-0.863-0.04c0.334-0.614,0.009-0.917-0.021-1.512"
+		/>
+	<path fill="none" stroke="#000000" d="M525.79,170.666c-0.014-0.257,0.016-0.495-0.033-0.746c-0.006,0.004-0.51-0.016-0.594-0.001
+		c-0.535,0.934-1.484,0.533-1.805-0.417"/>
+	<rect x="24.232" y="156.743" fill="none" width="210.268" height="33.757"/>
+	<text transform="matrix(1 0 0 1 24.2324 162.4219)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="8">Pathology:</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">Dense stromal fibrosis due to TGF-b signalling alteration</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Therefore also called&quot;scirrhous&quot; or &quot;desmoplastic&quot; carcinomas.</tspan></text>
+	<rect x="27.135" y="187.161" fill="none" width="189.365" height="50.339"/>
+	<text transform="matrix(1 0 0 1 27.1348 192.8408)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="8">Epidemiology:</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">Incidence and number of PanIN rise with age,</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Low grade PanIN (PanIN-1) 50% prevalence &gt;50 yrs old</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">PanIN progress to invasive cancer.</tspan></text>
+	<g opacity="0.78">
+		<path fill="none" stroke="#000000" stroke-width="2.8672" d="M499.809,188.877c6.266-0.766,13.037-1.967,17.874-6.115"/>
+		<path fill="none" stroke="#000000" stroke-width="2.8672" d="M501,194.788c16.804-4.236,37.688-2.581,55,0.212
+			c8.038-2.852,16.307-6.818,24.797-7.175c5.025-0.21,9.998,2.3,15.533,1.46"/>
+		<path fill="none" stroke="#000000" stroke-width="2.8672" d="M521.258,184.8c-1.645,1.486-3.493,3.066-5.244,4.485"/>
+		<path fill="none" stroke="#000000" stroke-width="2.8672" d="M516.014,188.877c22.113-0.462,43.684-5.726,65.309-5.105
+			c4.531,0.13,9.03,0.141,13.578,0.417"/>
+	</g>
+	<rect x="347.338" y="268.709" fill="none" width="95.395" height="9.098"/>
+	<text transform="matrix(1.0847 0 0 1 347.3369 274.4497)" font-family="'MyriadPro-Regular'" font-size="8.0872">Normal ductal epithelium</text>
+	<rect x="457.371" y="268.752" fill="none" width="93.203" height="21.908"/>
+	<text transform="matrix(1.0847 0 0 1 457.3701 274.4937)" font-family="'MyriadPro-Regular'" font-size="8.0872">Papillary lesion no atypia </text>
+	<text transform="matrix(1.0847 0 0 1 457.3701 285.1138)" font-family="'MyriadPro-Regular'" font-size="8.0872">(</text>
+	<text transform="matrix(1 0 0 1 459.8613 285.1138)" font-family="'MyriadPro-Regular'" font-size="8.8498"> PanIN-1)</text>
+	<rect x="554.386" y="271.452" fill="none" width="99.782" height="21.908"/>
+	<text transform="matrix(1.0847 0 0 1 554.3848 277.1924)" font-family="'MyriadPro-Regular'" font-size="8.0872">Papillary lesion with atypia</text>
+	<text transform="matrix(1 0 0 1 554.3848 287.8125)" font-family="'MyriadPro-Regular'" font-size="8.8498"> PanIN-2</text>
+	<rect x="664.205" y="269.983" fill="none" width="96.919" height="31.564"/>
+	<text transform="matrix(1.0847 0 0 1 664.2041 275.7246)" font-family="'MyriadPro-Regular'" font-size="8.0872">Invasive ductal  adenocar</text>
+	<text transform="matrix(1.0847 0 0 1 756.5254 275.7246)" font-family="'MyriadPro-Regular'" font-size="8.0872">-</text>
+	<text transform="matrix(1.0847 0 0 1 664.2041 285.4292)" font-family="'MyriadPro-Regular'" font-size="8.0872">cinoma</text>
+	<text transform="matrix(1 0 0 1 664.2041 296.0488)" font-family="'MyriadPro-Regular'" font-size="8.8498"> PanIN-3</text>
+	<rect x="508.162" y="247.917" fill="none" width="69.078" height="9.097"/>
+	<text transform="matrix(1.0847 0 0 1 508.1602 253.6577)" font-family="'MyriadPro-Regular'" font-size="8.0872">KRas/ SMAD4/p16</text>
+	<g>
+		<g>
+			<line fill="none" stroke="#000000" stroke-width="0.5" x1="349.606" y1="295.053" x2="735.739" y2="292.76"/>
+			<path d="M738.757,292.742c-1.417,0.535-3.174,1.445-4.26,2.402l0.846-2.383l-0.873-2.371
+				C735.566,291.336,737.333,292.225,738.757,292.742z"/>
+		</g>
+	</g>
+	<rect x="433.78" y="138.292" fill="none" width="206" height="104"/>
+	<text transform="matrix(1 0 0 1 433.7803 143.9717)" font-family="'MyriadPro-BoldIt'" font-size="8">65% in head</text>
+	<rect x="623.071" y="145.473" fill="none" width="197.232" height="106.324"/>
+	<text transform="matrix(1 0 0 1 623.0713 151.1533)" font-family="'MyriadPro-BoldIt'" font-size="8">10 to 15 % in tail </text>
+	<rect x="504.507" y="113.354" fill="none" width="247.286" height="92.938"/>
+	<text transform="matrix(1 0 0 1 504.5068 119.0342)" font-family="'MyriadPro-BoldIt'" font-size="8">5 to 10 % in body</text>
+	<g>
+		<g>
+			<line fill="none" stroke="#000000" x1="491.071" y1="127.446" x2="469.003" y2="101.495"/>
+			<path d="M465.093,96.897c2.643,1.481,6.295,3,9.16,3.431l-4.736,1.771l-2.509,4.39
+				C467.043,103.592,466.131,99.743,465.093,96.897z"/>
+		</g>
+	</g>
+	<path fill="none" stroke="#000000" d="M467.348,46.698c0.049,0.674-0.094,1.356-0.007,2.027c0.084,0.659,0.41,1.244,0.473,1.907
+		c0.115,1.223,0.179,2.993-0.64,3.968c-0.693,0.823-8.057,5.933-7.675,3.108c0.161,1.036,0.707,1.921,0.864,2.97
+		c0.181,1.211,0.434,2.458,0.054,3.669c-0.792,2.514-3.282,4.494-5.185,6.117c-1.43,1.218-3.441,2.75-5.471,2.378
+		c1.541-0.05,3.187,3.626,3.729,4.768c0.755,1.594,0.951,2.868,0.975,4.58c0.031,1.957-0.531,2.913-1.862,4.398
+		c-1.021,1.141-2.289,2.113-3.744,2.637c-0.164,1.24,0.6,2.138,0.649,3.338c0.037,0.949,0.178,2.305,0.019,3.232
+		c-0.229,1.339-1.649,1.845-2.818,2.082c-0.813,0.167-2.617-0.118-3.088,0.631c2.706,0.915,3.565,5.547,2.108,7.782
+		c-1.366,2.091-4.686,3.446-6.924,4.231c-2.001,0.703-7.234,1.261-7.192-2.159"/>
+	<path fill="none" stroke="#000000" d="M455.799,46.044c-1.415-0.282-2.34-1.17-3.919-1.138c-1.959,0.039-3.943,1.346-5.134,2.817
+		c-2.113,2.613-2.251,5.781-2.298,8.97c-0.78,0.025-1.915-0.224-2.547,0.211c-0.773,0.533-1.319,2.009-1.8,2.788
+		c-0.688,1.119-1.373,2.241-1.778,3.501c-0.325,1.017-0.524,2.21-0.37,3.284c0.199,1.402,1.348,2.733,1.209,4.171
+		c-3.113-1.223-6.122,1.614-6.216,4.631c-0.061,1.9-0.293,4.083,0.023,5.952c0.206,1.207,1.654,3.252,1.234,4.436
+		c-1.712,0.048-2.509,0.733-3.652,1.977c-1.584,1.722-1.67,3.691-2.214,5.895c-0.314,1.269-0.385,3.351-1.363,4.359
+		c-0.738,0.758-2.46,0.391-2.987,1.53"/>
+	<g>
+		<g>
+			<path fill="#0000FF" d="M451.677,113.785c-0.043-5.473,1.583-9.003,4.559-13.446c2.562-3.826,4.172-7.533,4.593-12.147
+				c0.631-6.917-0.875-13.612,3.687-19.6c0.816-1.072-0.789-3.964,0-5c-5.993,7.869-1.963,17.934-5.329,26.666
+				c-2.26,5.861-6.926,9.499-7.494,16.097c-0.312,3.62-0.079,7.339-0.05,10.966C451.656,119.211,451.682,114.384,451.677,113.785
+				L451.677,113.785z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path fill="#FF0000" d="M456.913,114.67c-0.002-0.494-0.003-0.988-0.004-1.482c-0.008,1.055-0.017,2.11-0.024,3.165
+				c0.889-10.653,10.071-17.795,10.182-28.827c0.032-3.217-0.064-6.404-0.365-9.61c-0.716-7.633,3.421-13.977,6.094-20.873
+				c0.566-1.461-0.557-3.564,0-5c-2.378,6.136-6.41,12.363-6.521,19.129c-0.065,3.954,0.036,7.801,0.428,11.744
+				c0.744,7.47-3.637,13.089-7.067,19.358c-2.447,4.473-2.781,8.807-2.77,13.726C456.873,119.517,456.917,116.203,456.913,114.67
+				L456.913,114.67z"/>
+		</g>
+	</g>
+	<g>
+		<path fill="none" stroke="#FF0000" d="M427.691,52.582c-0.38,0.354-1.102,0.364-1.598,0.677c-0.882,0.558-1.685,1.223-2.562,1.778
+			c-1.017,0.643-1.649,0.967-2.176,2.095c-0.314,0.672-1.054,1.854-0.82,2.608c2.221,0.292,4.327,0.468,6.614,0.468
+			c0.977,0,1.951-0.006,2.926-0.001c0.703,0.002,1.305-0.334,1.973-0.217"/>
+		<path d="M411.788,47.593v3.989c1.886-0.016,3.793-0.194,5.663,0.038v-4C415.562,47.604,413.671,47.56,411.788,47.593z"/>
+		<path d="M417.45,56.636v-4.031c-1.867-0.272-3.774-0.108-5.663-0.079v4.341C413.673,56.788,415.56,56.632,417.45,56.636z"/>
+		<path d="M417.45,61.942v-4.326c-1.891-0.003-3.777,0.152-5.663,0.233v4.182C413.657,62.185,415.564,62.029,417.45,61.942z"/>
+		<path d="M417.45,66.879v-3.957c-1.886,0.082-3.791,0.232-5.663,0.093v3.827C413.673,66.798,415.562,66.844,417.45,66.879z"/>
+		<path d="M417.394,71.012c0.038-0.182,0.056-0.371,0.056-0.563v-2.588c-1.888-0.035-3.777-0.082-5.663-0.04v2.628
+			c0,0.18,0.016,0.356,0.049,0.528C413.688,70.869,415.576,70.957,417.394,71.012z"/>
+		<path fill="none" stroke="#000000" stroke-width="0.4694" d="M420.29,60.982c0.016,0.595-0.049,1.188,0.044,1.778
+			c0.131,0.853,0.312,1.675,0.384,2.542c0.126,1.551,0.239,2.985-0.572,4.32c-0.297,0.491-0.45,0.862-0.963,1.097
+			c-0.56,0.255-0.998,0.508-1.471,0.929c-0.804,0.711-1.467,1.338-1.357,2.529"/>
+		<path fill="none" stroke="#000000" stroke-width="0.4694" d="M421.274,61.301c-0.007,1.465,0.691,2.404,1.488,3.521
+			c0.984,1.377,2.097,3.135,2.108,4.95c0.007,1.399-1.105,1.887-2.19,2.201c-1.146,0.332-2.319-0.045-3.439,0.253
+			c-1.207,0.322-1.586,1.809-1.999,2.907"/>
+		<path fill="none" stroke="#000000" stroke-width="0.4694" d="M407.313,75.561c0.185-1.256,1.609-2.425,2.694-2.716
+			c1.242-0.333,1.917,0.743,2.139,1.961c0.288,0.035,0.279-0.23,0.384-0.436c0.197-0.389,0.337-0.567,0.705-0.787
+			c0.661-0.395,1.024-0.551,1.769-0.568c0.785-0.02,0.722,0.373,1.066,1.072c0.192,0.389,0.403,0.712,0.86,0.606
+			c0.044-0.703,0.857-0.646,1.305-0.766c0.59-0.162,0.813,0.049,1.152,0.58c0.195,0.307,0.366,0.886,0.708,1.02
+			c0.272-0.362,0.155-0.742,0.628-0.823c0.15-0.025,0.302,0.043,0.452,0.025c0.302-0.039,0.556-0.234,0.848-0.307
+			c1.05-0.258,1.898,1.346,2.299,2.204"/>
+		<path fill="none" stroke="#000000" stroke-width="0.4694" d="M407.313,78.328c0.352,0.125,0.59,0.506,0.933,0.688
+			c0.415,0.221,0.794,0.276,1.249,0.27c0.408-0.006,0.951,0.022,1.272-0.304c0.379-0.387,0.354-1.103,0.674-1.529
+			c0.146,0.107,0.146,0.254,0.265,0.393c0.206,0.243,0.555,0.409,0.799,0.6c0.473,0.369,0.834,0.499,1.411,0.354
+			c0.492-0.123,1.225-0.234,1.616-0.581c0.258-0.226,0.539-0.545,0.748-0.787c0.126-0.146,0.194-0.474,0.419-0.519
+			c0.262-0.053,0.651,0.375,0.843,0.535c0.492,0.408,0.923,0.702,1.481,0.976c0.862,0.423,0.747-0.961,1.443-0.933
+			c0.138,0.555,0.473,1.154,1.017,1.27c0.413,0.086,0.941-0.015,1.363-0.007"/>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" stroke-width="0.0699" d="M409.552,67.53c0.061-0.077,0.019-0.172-0.117-0.23
+					c-0.08-0.035-0.19-0.051-0.297-0.063c-0.126-0.015-0.276-0.038-0.408-0.039c-0.202-0.003-0.434,0.026-0.633,0.041
+					s-0.457,0.049-0.625,0.097c-0.223,0.062-0.358,0.183-0.48,0.28c-0.098,0.08-0.248,0.143-0.342,0.222
+					c-0.101,0.087-0.225,0.175-0.354,0.254c-0.152,0.157-0.304,0.313-0.379,0.469c-0.302,0.594-0.379,1.157,0.228,1.72
+					c0.454,0.344,1.136,0.594,2.12,0.657c0.607,0.03,1.211-0.125,1.289-0.376c0.15-0.499-0.227-0.969-1.062-1.343
+					C407.809,68.593,409.098,68.093,409.552,67.53z"/>
+			</g>
+			<g>
+				
+					<radialGradient id="SVGID_99_" cx="6513.1035" cy="6383.335" r="4.2024" gradientTransform="matrix(0.2348 -0.0145 -0.006 0.1236 -1082.3199 -627.8217)" gradientUnits="userSpaceOnUse">
+					<stop  offset="0" style="stop-color:#FFFFFF"/>
+					<stop  offset="1" style="stop-color:#000000"/>
+				</radialGradient>
+				<path fill="url(#SVGID_99_)" d="M407.976,66.544c-0.246,0.097-0.443,0.198-0.555,0.331c0.834,0.07,1.687-0.356,2.338,0.12
+					c0.741-0.515-2.127-0.938-2.24-0.225"/>
+			</g>
+		</g>
+	</g>
+	<line fill="none" x1="431.178" y1="108.797" x2="466.693" y2="36.676"/>
+	<text transform="matrix(0.4418 -0.8971 0.8971 0.4418 439.0156 92.8784)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="7.8441">D</tspan><tspan x="5.33" y="0" font-family="'MyriadPro-BoldIt'" font-size="7.8441" rotate="0.001">u</tspan><tspan x="9.741" y="0" font-family="'MyriadPro-BoldIt'" font-size="7.8441" rotate="0.001">o</tspan><tspan x="14.123" y="0.001" font-family="'MyriadPro-BoldIt'" font-size="7.8441" rotate="0.001">d</tspan><tspan x="18.514" y="0" font-family="'MyriadPro-BoldIt'" font-size="7.8441" rotate="0.001">e</tspan><tspan x="22.45" y="0.001" font-family="'MyriadPro-BoldIt'" font-size="7.8441">n</tspan><tspan x="26.853" y="0.001" font-family="'MyriadPro-BoldIt'" font-size="7.8441" rotate="0.002">u</tspan><tspan x="31.243" y="0.001" font-family="'MyriadPro-BoldIt'" font-size="7.8441" rotate="0">m</tspan></text>
+	<rect x="350.462" y="303.149" fill="none" width="443.995" height="40.185"/>
+	<text transform="matrix(1 0 0 1 350.4619 308.8291)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="8">Pancreatic Intraepithelial Neoplasia</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">= Small (generally &lt;5 mm) intraductal noninvasive lesion that is formed by metaplasia and proliferation of ductal epithelium.</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">The epithelium is columnar and contains increased cytoplasmic mucin.</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Majority appear to arise in smaller intralobular ducts but can appear anywhere</tspan></text>
+	<rect x="240.127" y="107.147" fill="none" width="141.373" height="138.353"/>
+	<text transform="matrix(1 0 0 1 240.127 112.8271)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="8">Colloid carcinomas</tspan><tspan x="65.776" y="0" font-family="'MyriadPro-Regular'" font-size="8"> (2 % of ductal </tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">carcinomas)- Composed of pools of </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">mucous with clusters of malignant duct </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">cells. </tspan><tspan x="0" y="38.4" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="8">Adenosquamous cancer</tspan><tspan x="82.39" y="38.4" fill="#FF0000" font-family="'MyriadPro-Regular'" font-size="8">s</tspan><tspan x="85.558" y="38.4" font-family="'MyriadPro-Regular'" font-size="8"> display areas of </tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">squamous differentiation; on occasion, </tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="8">the squamous component predominates. </tspan><tspan x="0" y="67.2" fill="#FF0000" font-family="'MyriadPro-Regular'" font-size="8">Less common variants include </tspan><tspan x="102.07" y="67.2" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="8">pleomor</tspan><tspan x="131.246" y="67.2" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="8">-</tspan><tspan x="0" y="76.8" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="8">phic carcinomas, sarcomatoid carcino</tspan><tspan x="130.009" y="76.8" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="8">-</tspan><tspan x="0" y="86.4" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="8">mas, and giant cell carcinomas</tspan><tspan x="0" y="96" fill="#FF0000" font-family="'MyriadPro-Regular'" font-size="8">Very rare</tspan><tspan x="29.647" y="96" font-family="'MyriadPro-Regular'" font-size="8">: Medullary and signet ring </tspan><tspan x="0" y="105.6" font-family="'MyriadPro-Regular'" font-size="8">carcinomas, hepatoid carcinoma, and </tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="8">benign neoplasms including teratoma </tspan><tspan x="0" y="124.8" font-family="'MyriadPro-Regular'" font-size="8">and lymphoepithelial cyst.</tspan></text>
+	<rect x="96.127" y="58.813" fill="none" width="253.666" height="14.667"/>
+	<text transform="matrix(1 0 0 1 96.127 68.7534)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">a) Ductal- 90% are all <a xlink:href="/PancPancreaticCancer.php" xlink:show="new"> Pancreatic Cancer</a>s</text>
+	<rect x="176.352" y="79.563" fill="none" width="22.297" height="8.875"/>
+	<text transform="matrix(1 0 0 1 176.3516 85.2427)" font-family="'MyriadPro-BoldIt'" font-size="8">Types</text>
+	<g>
+		<g>
+			<line fill="none" stroke="#000000" stroke-width="0.5" x1="181.297" y1="89.815" x2="108" y2="105.67"/>
+			<path d="M105.051,106.308c1.276-0.815,2.808-2.066,3.674-3.228l-0.337,2.506l1.343,2.142
+				C108.462,107.029,106.55,106.522,105.051,106.308z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<line fill="none" stroke="#000000" stroke-width="0.5" x1="193.797" y1="89.315" x2="236.797" y2="105.815"/>
+			<path d="M239.614,106.896c-1.515-0.017-3.481,0.191-4.842,0.688l1.655-1.911l0.049-2.528
+				C237.154,104.426,238.477,105.896,239.614,106.896z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<line fill="none" stroke="#000000" stroke-width="0.5" x1="191.297" y1="89.315" x2="238.297" y2="123.815"/>
+			<path d="M240.729,125.601c-1.456-0.416-3.409-0.733-4.852-0.612l2.1-1.408l0.714-2.425
+				C239.008,122.569,239.896,124.336,240.729,125.601z"/>
+		</g>
+	</g>
+	<line fill="none" stroke="#000000" stroke-width="0.5" x1="187.797" y1="91.315" x2="235.797" y2="134.815"/>
+	<g>
+		<g>
+			<line fill="none" stroke="#000000" stroke-width="0.5" x1="235.797" y1="134.815" x2="238.297" y2="146.315"/>
+			<path d="M238.938,149.264c-0.816-1.276-2.068-2.806-3.23-3.671l2.506,0.335l2.141-1.346
+				C239.655,145.852,239.15,147.765,238.938,149.264z"/>
+		</g>
+	</g>
+	<rect x="7.559" y="511.486" fill="none" width="409" height="173"/>
+	<text transform="matrix(1 0 0 1 7.5586 517.165)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="8">Acinar cell carcinoma</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">-Rare malignant neoplasms that are usually solid, but are sometimes cystic.</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">-Usually male adults- can occur anywhere in pancreas</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">-Can cause lipase hypersecretion causing subcut fat necrosis (&quot;pancreatic panniculitis&quot;), and polyarthralgia- poor prognosis</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">-Histologically, look like acinar cells, and contain zymogen granules</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">-Overall prognosis better than for ductal <a xlink:href="/SBAdenocarcinoma.php" xlink:show="new"> Adenocarcinoma</a>.</tspan></text>
+	<rect x="431.333" y="459" fill="none" width="327.466" height="126.666"/>
+	<text transform="matrix(1 0 0 1 431.333 464.6797)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="8">Pancreatoblastoma</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">Solid malignant neoplasms of presumed stem cell origin.</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">They appear to arise from primitive cells that have the potential to differentiate along several lines.</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Mainly occur in infants and children</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">M=F and arise anywhere in pancreas</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">30% secrete aFP</tspan><tspan x="0" y="57.601" font-family="'MyriadPro-BoldIt'" font-size="8">Histology:</tspan><tspan x="35.144" y="57.601" font-family="'MyriadPro-Regular'" font-size="8"> Composed of primitive small polygonal or spindle-shaped cells that is mixed with </tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">acinar, ductal or islet cells.</tspan><tspan x="0" y="76.8" font-family="'MyriadPro-Regular'" font-size="8">Immunostaining can reveals acinar, ductal or endocrine markers among polygonal cells.</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="8">Characteristic &quot;squamoid&quot; bodies are found among the primitive cells and provide a useful </tspan><tspan x="0" y="96" font-family="'MyriadPro-Regular'" font-size="8">diagnostic feature.</tspan><tspan x="0" y="105.601" font-family="'MyriadPro-Regular'" font-size="8">Less aggressive than ductal <a xlink:href="/SBAdenocarcinoma.php" xlink:show="new"> Adenocarcinoma</a> and have a higher cure rate after surgical resection.</tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="8">The prognosis is better in children than in adults.</tspan></text>
+	<rect x="497.793" y="8.427" fill="none" width="316.707" height="87.073"/>
+	<text transform="matrix(1 0 0 1 497.793 14.1074)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="8">Local extension </tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">Duodenum</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Portal vein</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Superior mesenteric vessels.</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">Perineural invasion</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">Wide resection margin difficult due to proximity of aorta, superior mesenteric artery, and portal </tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="8">vein so retroperitoneal tissue behind head of the pancreas is most common site of recurrence.</tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">Occasionally there is local extension to the spleen, adrenal glands, vertebral column, transverse </tspan><tspan x="0" y="76.8" font-family="'MyriadPro-Regular'" font-size="8">colon, and/or stomach.</tspan></text>
+	<line fill="none" stroke="#000000" stroke-width="4" x1="3" y1="347" x2="841.89" y2="347"/>
+	<rect x="421.334" y="380.334" fill="none" width="174" height="33.999"/>
+	<text transform="matrix(1.0847 0 0 1 421.3345 390.2734)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">3. Lymphomas</text>
+	<text transform="matrix(1 0 0 1 421.3345 407.0742)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">4. Endocrine neoplasms</text>
+</g>
+<g id="Layer_2">
+	<rect x="28" y="16" fill="none" width="317" height="23"/>
+	<text transform="matrix(1 0 0 1 28 33.04)" font-family="'MyriadPro-BoldIt'" font-size="24"><a xlink:href="/PancPancreaticCancer.php" xlink:show="new"> Pancreatic Cancer</a> Pathology</text>
+	<rect x="0" y="2.118" fill="none" stroke="#1A171B" stroke-width="3" width="841.889" height="595.275"/>
+</g>
+ </g>
+</svg>
+

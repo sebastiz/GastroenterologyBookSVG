@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+	<path fill="#9F7A5A" stroke="#000000" stroke-width="1.4003" d="M0.453-8.523c0,2.585,0.047,5.205-0.058,7.767
+		c-4.963-0.429-5.99,2.116-5.692,7.728c0.607,0.209,0.982,0.29,1.655,0.125c0.021-0.689,0.13-1.434,0.168-2.117
+		c0.62,2.572,2.562,3.195,4.754,2.678C1.135,6.732,1.564,5.391,1.395,4.461c1.3-0.068,2.647-0.126,3.947-0.169
+		c0.049-1.969-0.65-3.5-1.6-4.878C6.423,0.389,4.965-3.342,1.863-3C1.785-4.367,1.628-6.017,1.796-7.402"/>
+
+<rect x="129.333" y="50.384" fill="none" width="372.973" height="35.546"/>
+<text transform="matrix(1 0 0 1 129.333 67.4248)" font-family="'MyriadPro-BoldIt'" font-size="24">Familial Adenomatous <a xlink:href="/ColonPolyp.php" xlink:show="new" style="fill:orange"> Polyp</a>osis</text>
+<rect x="211.673" y="85.93" fill="none" width="302.992" height="56.47"/>
+<text transform="matrix(1 0 0 1 211.6738 94.4502)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="12">AD mutations in APC. </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">FAP occurs in approximately 1/10,000 to 1/30,000 live births</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">M=F</tspan></text>
+
+	<path fill="none" stroke="#000000" d="M64.635,160.327c-3.434,4.937-6.568,10.764-6.145,16.925
+		c0.482,7.049,7.156,13.605,11.355,18.813c3.521,4.366,5.924,10.061,7.354,15.799c1.425,5.711-1.715,9.961-4.4,15.041
+		c-3.539,6.697-7.166,12.85-8.229,20.624c-1.105,8.077,4.886,12.164,9.565,17.798"/>
+	<path fill="none" stroke="#000000" d="M75.372,159.827c3.434,4.937,6.569,10.764,6.146,16.925
+		c-0.484,7.049-7.158,13.605-11.355,18.813c-3.521,4.366-5.925,10.061-7.355,15.799c-1.424,5.711,1.716,9.961,4.4,15.041
+		c3.54,6.697,7.167,12.85,8.23,20.624c1.105,8.077-4.885,12.164-9.566,17.798"/>
+
+<rect  x="44.395" y="83.626" fill="none" width="147.963" height="69.84"/>
+<text id ="changeToRed" transform="matrix(1 0 0 1 44.3945 92.1465)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="12">Frame shifts or premature </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">stop codons, resulting in a </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">truncated APC gene product</tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">Usually affects codons 169 to </tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="12">1393</tspan></text>
+
+	<set attributeName="fill" from="black" to="red" 
+              begin="changeToRed.mouseover" end="changeToRed.mouseout"/>
+		
+			
+				<path d="M229.63,164.358c-7.784,10.204-11.079,22.045-11.114,34.726c-0.014,5.004-0.071,9.897,1.429,14.732
+					c1.802,5.813,6.482,10.208,10.508,14.529c4.284,4.599,7.847,9.689,9.931,15.651c2.128,6.089,2.312,12.81,3.32,19.134
+					c1.115,6.994,3.378,22.851,12.912,22.809c0.084,0,0.057-9.317,0-9.316c-8.309,0.037-10.826-12.293-12.139-18.544
+					c-2.121-10.105-1.854-20.559-6.975-29.811c-5.079-9.176-14.779-14.81-17.975-25.113c-0.265-0.958-0.47-1.929-0.617-2.913
+					c-0.863-4.763-0.513,3.301,0.06-1.397c0.382-3.131,1.233-6.193,2.19-9.19c1.84-5.768,4.808-11.182,8.47-15.982
+					C231.153,171.678,228.16,166.286,229.63,164.358L229.63,164.358z"/>
+			
+		
+		
+			
+				<path d="M245.132,155.626c-7.782,10.204-11.077,22.044-11.112,34.725c-0.014,5.004-0.071,9.896,1.429,14.732
+					c1.802,5.813,6.482,10.208,10.508,14.53c4.283,4.599,7.846,9.689,9.929,15.651c2.128,6.089,2.313,12.811,3.32,19.135
+					c1.115,6.995,3.381,22.852,12.915,22.81c0.084,0,0.057-9.317,0-9.316c-8.311,0.036-10.826-12.292-12.141-18.544
+					c-2.123-10.105-1.854-20.559-6.975-29.81c-5.079-9.177-14.778-14.811-17.974-25.114c-0.265-0.958-0.47-1.93-0.617-2.913
+					c-0.863-4.763-0.513,3.302,0.06-1.396c0.382-3.131,1.233-6.193,2.189-9.189c1.84-5.768,4.808-11.181,8.469-15.982
+					C246.655,162.947,243.662,157.555,245.132,155.626L245.132,155.626z"/>
+			
+		
+		
+			
+				<path d="M254.32,285.94c2.756,2.689,2.39,6.688,2.54-1.811c-0.023,1.329-0.025,2.657-0.028,3.986
+					c-0.007,2.25-0.341,4.9,0.134,7.125c1.679,7.865,9.905,13.002,17.585,13.182c7.35,0.171,13.274-5.218,15.675-11.781
+					c1.893-5.175,1.199-11.967,0.856-17.356c-0.005,3.05-0.009,6.101-0.013,9.15c11.22,6.961,20.798,0,25.738-10.703
+					c4.273-9.262,4.732-21.699,2.971-31.67c0,3.105,0,6.211,0,9.316c9.727-5.944,13.863-16.027,13.975-27.107
+					c0.109-11.091-0.533-21.414-7.084-30.856c0,3.105,0,6.211,0,9.316c8.477-1.126,15.221-5.258,22.342-9.7
+					c1.902-1.186,3.836-2.309,5.793-3.398c-0.117,0.065,2.34,4.027,2.539,4.339c2.264,3.542,5.07,6.716,8.107,9.607
+					c5.229,4.975,11.982,8.641,19.348,8.155c3.357-0.221,5.893-1.62,8.047-4.093c2.91-3.338,6.068-4.213,10.387-4.082
+					c4.158,0.127,7.537-0.301,10.779-3.125c2.361-2.058,3.467-5.41,5.676-7.685c1.18-1.213,3.746-4.249,5.605-2.873
+					c2.742,2.031,4.904,5.572,7.447,7.955c4.693,4.398,10.037,8.997,16.453,10.48c7.248,1.675,11.654-4.8,14.135-10.571
+					c1.061-2.468-1.373-7.129,0-9.316c-3.914,6.235-3.004,17.149-1.613,24.115c2.518,12.619,13.922,11.814,24.006,14.516
+					c0-3.105,0-6.211,0-9.316c-5.93,6.915-11.383,15.183-11.477,24.59c-0.039,3.917-0.359,8.034,0.422,11.897
+					c1.127,5.563,6.182,8.866,11.055,10.873c-1.033-0.425,1.152-8.842,0-9.316c-3.545-1.46-6.627-3.3-8.998-6.36
+					c-0.822-1.062-1.34-2.318-1.793-3.568c-0.197-0.625-0.352-1.261-0.457-1.908c1.055,5.217-0.291,5.302,0.361,2.203
+					c1.508-7.157,6.221-13.652,10.887-19.094c0.471-0.549,0.123-9.284,0-9.316c-6.697-1.794-14.029-1.453-19.719-5.935
+					c-2.52-1.983-3.545-5.623-4.287-8.581c-0.199-0.88-0.354-1.768-0.465-2.663c-0.139,3.073-0.049,3.55,0.27,1.433
+					c0.295-1.547,0.98-2.933,1.809-4.252c0-3.105,0-6.211,0-9.316c-2.49,5.793-6.217,11.253-13.184,10.72
+					c-6.283-0.481-12.041-5.795-16.475-9.774c-2.645-2.375-5.129-4.871-7.354-7.646c-1.602-1.999-2.451-1.807-4.398-0.248
+					c-2.834,2.27-4.574,4.857-6.477,7.877c-2.377,3.773-6.52,4.933-10.727,4.938c-4.021,0.004-7.033-0.21-10.35,2.439
+					c-2.59,2.071-3.607,4.131-6.977,5.199c-7.527,2.387-15.301-2.059-20.871-6.715c-2.896-2.423-5.371-5.339-7.635-8.346
+					c-1.061-1.407-1.994-2.903-2.902-4.41c-0.412-0.704-0.803-1.418-1.176-2.143c-0.021-0.043-4.104,2.365-4.41,2.549
+					c-7.686,4.607-14.629,9.34-23.725,10.549c0.025-0.004-0.467,8.645,0,9.316c2.318,3.343,4.029,6.907,5.283,10.775
+					c0.633,1.952,1.023,3.974,1.352,5.996c0.17,1.164,0.289,2.334,0.352,3.51c-0.664-9.765,0.068-4.803-0.314-1.82
+					c-1.129,8.74-6.08,16.297-13.563,20.87c-0.74,0.452-0.197,8.201,0,9.316c0.137,0.696,0.246,1.396,0.328,2.101
+					c1.02,7.426,0.711-9.197,0-1.462c-0.215,2.338-0.73,4.64-1.332,6.905c-1.168,4.398-3.195,8.558-5.906,12.203
+					c-5.557,7.47-14.007,8.827-21.798,3.994c0.753,0.467-0.091,7.921-0.013,9.15c-0.402-6.317-0.223-3.06-0.831-0.945
+					c-0.353,1.228-0.958,2.363-1.559,3.481c-1.358,2.53-3.557,4.476-5.935,6.007c-4.926,3.171-10.931,2.643-16.074,0.43
+					c-2.602-1.12-4.754-3.015-6.606-5.11c-0.96-1.086-1.631-2.382-2.287-3.659c-2.098-4.082-0.849,5.747-0.82,0.851
+					c0.027-4.525,0.87-9.292-2.624-12.7C255.835,278.102,252.732,284.392,254.32,285.94L254.32,285.94z"/>
+			
+		
+		
+			
+				<path d="M270.972,267.893c-0.232-1.7-0.438-3.399-0.612-5.106c-0.115-1.201-0.201-2.403-0.256-3.608
+					c-0.111,4.826-0.064,5.463,0.14,1.911c0.254-2.96,1-5.831,2.168-8.556c2.792-6.519,9.166-9.637,15.786-10.877
+					c0.333-0.062,0.096-8.393,0-9.316c-0.341-3.303-0.799-6.591-1.23-9.882c-0.243-1.857-0.465-3.717-0.672-5.58
+					c-0.103-0.952-0.196-1.905-0.28-2.858c-0.019-0.205-0.018-7.607-0.272-2.144c0.19-4.073,1.067-8.096,3.008-11.694
+					c2.001-3.709,5.594-4.931,9.322-6.226c5.689-1.974,8.693-5.803,10.162-11.37c1.861-7.068,4.6-13.374,8.416-19.62
+					c3.441-5.631,7.869-11.299,13.922-14.237c6.695-3.25,12.791,1.172,16.459,6.615c2.35,3.484,4.08,7.386,6.139,11.042
+					c0.824,1.463,1.76,2.84,2.781,4.169c-0.367-0.477,6.373-4.547,7.045-4.898c8.432-4.405,17.631-0.911,25.109,3.651
+					c-1.328-0.81,1.432-8.443,0-9.316c-9.053-5.522-18.377-7.856-27.912-2.068c-0.98,0.64-1.92,1.333-2.822,2.08
+					c-2.027,1.584-1.545,1.159-2.836-0.709c-1.283-1.855-2.309-3.904-3.365-5.891c-2.115-3.978-4.131-8.035-7.258-11.333
+					c-13.172-13.893-27.859,11.39-32.34,21.096c-2.525,5.473-2.494,13.215-7.033,17.5c-2.852,2.691-6.375,3.87-9.954,5.208
+					c-4.2,1.57-6.321,5.19-7.633,9.252c-2.19,6.789-1.454,14.823-1.311,21.846c0.17,8.287,1.707,16.457,2.556,24.683
+					c0-3.105,0-6.211,0-9.316c-10.688,2.002-16.703,8.724-17.954,19.432c-0.969,8.292-0.399,17.195,0.729,25.436
+					C270.556,274.172,271.39,270.949,270.972,267.893L270.972,267.893z"/>
+			
+		
+		
+			
+				<path d="M386.957,168.687c1.506-10.07,10.656-18.034,20.59-19.299c4.102-0.522,9.229,0.975,12.713,3.081
+					c3.367,2.035,3.553,8.801,5.605,11.947c3.918,6.005,17.414-3.687,21.635-5.427c9.83-4.055,20.063,2.515,21.096,13.066
+					c-0.012-0.455-0.021-0.91-0.033-1.364c0.004,0.471,0.008,0.941,0.012,1.412c0.012-2.651,0.021-5.301,0.033-7.952
+					c-0.039,0.485-0.078,0.971-0.115,1.456c-0.076,0.944,0.211,9.278,0,9.316c17.611-3.208,35.508,10.898,36.914,28.794
+					c-0.014-1.14-0.029-2.28-0.045-3.42c-0.012-3.874-0.689,0.873-0.805,1.394c-0.32,1.447-0.76,2.874-1.166,4.298
+					c-1.014,3.559-1.863,7.063-2.168,10.76c-0.084,1.034-0.602,9.083,0,9.316c3.873,1.498,7.613,3.32,9.826,6.985
+					c0.281,0.523,0.506,1.07,0.674,1.639c1.383,3.932,0.844-8.282,0.064-4.029c-0.365,1.997-1.266,3.9-2.141,5.713
+					c-3.447,7.148-8.938,13.24-11.297,20.917c-0.277,0.904-0.512,9.087,0,9.316c3.844,1.723,6.746,4.527,7.248,8.854
+					c-0.012-0.455-0.023-0.909-0.033-1.364c0.002,0.281,0.006,0.562,0.01,0.843c0.01-2.651,0.021-5.302,0.033-7.953
+					c-0.52,5.442-5.145,7.451-10.127,7.143c0.121,0.007-0.262,9.3,0,9.316c7.494,0.465,10.152-3.833,10.172-10.562
+					c0.018-6.933-0.09-12.36-7.303-15.593c0,3.105,0,6.211,0,9.316c3.025-9.843,11.73-17.314,13.605-27.545
+					c0.688-3.752,0.287-8.028,0.104-11.818c-0.275-5.759-6.17-8.691-10.836-10.495c0,3.105,0,6.211,0,9.316
+					c0.604-7.321,4.088-14.133,4.213-21.488c0.105-6.238,0.273-11.971-1.84-17.919c-5.064-14.251-20.127-23.78-35.104-21.051
+					c0,3.105,0,6.211,0,9.316c0.775-9.775,0.932-20.104-8.92-25.275c-10.002-5.25-19.428,5.456-28.908,7.223
+					c-4.803,0.896-6.182-4.313-7.33-7.843c-1.994-6.126-5.529-7.53-11.617-8.789c-11.268-2.331-23.17,8.509-24.76,19.132
+					C386.502,162.417,387.41,165.661,386.957,168.687L386.957,168.687z"/>
+			
+		
+	
+	
+
+<rect x="45.68" y="286.199" fill="none" width="296.023" height="169.003"/>
+<text transform="matrix(1 0 0 1 45.6797 296.1392)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Extra-colonic malignancies</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">Duodenal ampullary carcinoma </tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">Follicular or papillary thyroid cancer </tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="12">Childhood hepatoblastoma </tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="12">Gastric carcinoma </tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="12">CNS tumors (mostly medulloblastomas) </tspan><tspan x="0" y="100.8" font-family="'MyriadPro-Regular'" font-size="12">Gallbladder, bile duct, and the small bowel (esp distal </tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="12">ileum) adenoams- can occur post-colectomy</tspan><tspan x="0" y="129.6" font-family="'MyriadPro-Regular'" font-size="12">Congenital hypertrophy of the retinal pigment epithelium </tspan><tspan x="0" y="144" font-family="'MyriadPro-Regular'" font-size="12">CHRPE Se 40 %, sp 97 % for FAP</tspan></text>
+
+	
+		<line fill="none" stroke="#000000" x1="137.724" y1="217.888" x2="204.391" y2="213.221"/>
+		<path d="M210.412,212.8c-2.759,1.249-6.149,3.289-8.194,5.34l1.384-4.863l-2.048-4.623
+			C203.865,210.399,207.504,211.947,210.412,212.8z"/>
+	
+
+
+	
+		<line fill="none" stroke="#000000" x1="137.724" y1="225.221" x2="176.392" y2="272.551"/>
+		<path d="M180.21,277.225c-2.613-1.533-6.234-3.124-9.09-3.61l4.771-1.677l2.594-4.34
+			C178.393,270.493,179.229,274.359,180.21,277.225z"/>
+	
+
+<rect x="96.998" y="186.609" fill="none" width="95.392" height="28.833"/>
+<text transform="matrix(1 0 0 1 96.998 195.1289)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="12"><a xlink:href="/ColonPolyp.php" xlink:show="new" style="fill:orange"> Polyp</a>s develop at </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-BoldIt'" font-size="12">av. age of 16</tspan></text>
+<rect x="335.391" y="250.888" fill="none" width="154.666" height="61"/>
+<text transform="matrix(1 0 0 1 335.3916 259.4077)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="12">Diagnosis</tspan><tspan x="51.323" y="0" font-family="'MyriadPro-Regular'" font-size="12"> :&gt;100 colonic </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">adenomas</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">Attenuated FAP have fewer </tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12"><a xlink:href="/ColonPolyp.php" xlink:show="new" style="fill:orange"> Polyp</a>s. </tspan></text>
+<rect x="57.946" y="521.912" fill="none" width="257.213" height="103.168"/>
+<text transform="matrix(1 0 0 1 57.9463 531.8516)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Turcot&apos;s syndrome</tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="12">= Assoc of brain tumors (primarily  and ) and FAP( </tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">with medulloblastomas) or HNPCC(gliomas). </tspan><tspan x="0" y="57.601" font-family="'MyriadPro-Regular'" font-size="12">Medulloblastoma in FAP appears to be highest </tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="12">with APC segment 2 mutations.</tspan></text>
+<rect x="57.946" y="631.701" fill="none" width="219.883" height="75.875"/>
+<text transform="matrix(1 0 0 1 57.9463 641.6406)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Attenuated FAP</tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="12">&lt;100 colorectal adenomas +delayed CRC </tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">onset (by 12 years) compared to classic FAP</tspan><tspan x="216.622" y="43.2" font-family="'MyriadPro-Regular'" font-size="6">. </tspan></text>
+<rect x="59.946" y="713.523" fill="none" width="523.334" height="136.846"/>
+<text transform="matrix(1 0 0 1 59.9463 723.4629)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">MYH associated <a xlink:href="/ColonPolyp.php" xlink:show="new" style="fill:orange"> Polyp</a>osis</tspan><tspan x="0" y="21.601" font-family="'MyriadPro-Regular'" font-size="12">7.5% of those with multiple adenomas and no APC mutations have this</tspan><tspan x="0" y="36" font-family="'MyriadPro-Regular'" font-size="12">Autosomal recessive</tspan><tspan x="0" y="50.4" font-family="'MyriadPro-Regular'" font-size="12">Biallelic mutation of base excision repair gene mutY homolog (MYH, or MUTYH), sometimes with APC </tspan><tspan x="0" y="64.801" font-family="'MyriadPro-Regular'" font-size="12">mutation.</tspan><tspan x="0" y="79.2" font-family="'MyriadPro-Regular'" font-size="12">Have phenotype from 10 adenomas to FAP phenotype- known as MUTYH-associated <a xlink:href="/ColonPolyp.php" xlink:show="new" style="fill:orange"> Polyp</a>osis (MAP).</tspan><tspan x="0" y="93.601" font-family="'MyriadPro-Regular'" font-size="12">Homozygotes CRC risk is 100% by age 60/ heterozygotes only have slightly increased risk.</tspan></text>
+<rect x="40.267" y="45.33" fill="none" stroke="#000000" width="485.812" height="402.759"/>
+<rect x="57.946" y="485.646" fill="none" width="212.595" height="23.882"/>
+<text transform="matrix(1 0 0 1 57.9458 502.6855)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Gardner&apos;s syndrome</tspan><tspan x="121.6" y="0" font-family="'MyriadPro-BoldIt'" font-size="24"> </tspan></text>
+<line fill="none" stroke="#000000" x1="40.267" y1="448.089" x2="40.267" y2="833.569"/>
+<line fill="none" stroke="#000000" x1="40.104" y1="493.087" x2="53.603" y2="493.087"/>
+<line fill="none" stroke="#000000" x1="40.104" y1="530.585" x2="56.603" y2="530.585"/>
+<line fill="none" stroke="#000000" x1="40.104" y1="638.579" x2="57.946" y2="638.579"/>
+<line fill="none" stroke="#000000" x1="40.104" y1="719.575" x2="58.103" y2="719.575"/>
+<rect x="74.666" y="465.663" fill="none" width="79.333" height="13.333"/>
+<text transform="matrix(1 0 0 1 74.6655 475.6025)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">FAP Variants</text>
+ </g>
+</svg>
+

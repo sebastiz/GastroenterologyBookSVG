@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript">
+    <![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    ]]>
+  </script>
+  <g id="map-matrix" transform="matrix(2 0 0 2 0 0)">   
+<rect x="348.975" y="314.12" fill="none" width="109.334" height="35.333"/>
+<text transform="matrix(1 0 0 1 348.9746 318.3799)"><tspan x="0" y="0" font-family="'MyriadPro-It'" font-size="6">Natalizumab</tspan><tspan x="31.457" y="0" font-family="'MyriadPro-Regular'" font-size="6"> is a humanised monoclonal </tspan><tspan x="0" y="7.2" font-family="'MyriadPro-Regular'" font-size="6">antibody against a4 integrin that inhibits </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="6">leucocyte adhesion and migration into </tspan><tspan x="0" y="21.6" font-family="'MyriadPro-Regular'" font-size="6">inflamed tissue (ENACT-1)</tspan></text>
+<rect x="319.543" y="251.356" fill="none" width="214.922" height="27.737"/>
+<text transform="matrix(1 0 0 1 319.543 264.1362)" font-family="'MyriadPro-BoldIt'" font-size="18">Crohn’s Other Treatment </text>
+<rect x="343.131" y="422.659" fill="none" width="176.547" height="103.758"/>
+<text transform="matrix(1 0 0 1 343.1289 426.9189)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="6">Another selective anti-adhesion molecule agent, </tspan><tspan x="122.127" y="0" font-family="'MyriadPro-It'" font-size="6">alicaforsen</tspan><tspan x="148.575" y="0" font-family="'MyriadPro-Regular'" font-size="6"> (antisense </tspan><tspan x="0" y="7.2" font-family="'MyriadPro-Regular'" font-size="6">oligonucleotide to human ICAM1), does not work for active CD at the </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="6">doses given</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="6">Preliminary results on monoclonal antibodies against interferon </tspan><tspan x="0" y="36" font-family="'MyriadPro-Regular'" font-size="6">gamma (</tspan><tspan x="22.12" y="36" font-family="'MyriadPro-It'" font-size="6">Fontolizumab</tspan><tspan x="55.78" y="36" font-family="'MyriadPro-Regular'" font-size="6">),59 IL12 p40 (ABT-874),60 and IL661 have been </tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="6">presented (for a review, see Travis52)</tspan><tspan x="0" y="57.601" font-family="'MyriadPro-Regular'" font-size="6">Treatment by parenteral administration of</tspan><tspan x="105.04" y="57.601" font-family="'MyriadPro-It'" font-size="6"> IL10 and IL11</tspan><tspan x="137.71" y="57.601" font-family="'MyriadPro-Regular'" font-size="6"> is ineffective, </tspan><tspan x="0" y="64.8" font-family="'MyriadPro-Regular'" font-size="6">although mucosal delivery systems are being developed</tspan><tspan x="0" y="79.2" font-family="'MyriadPro-Regular'" font-size="6">The efficacy and safety of other novel approaches, such as </tspan><tspan x="145.5" y="79.2" font-family="'MyriadPro-It'" font-size="6">stem cell </tspan><tspan x="0" y="86.4" font-family="'MyriadPro-It'" font-size="6">transplantation</tspan><tspan x="37.818" y="86.4" font-family="'MyriadPro-Regular'" font-size="6">, have yet to be established</tspan></text>
+<rect x="338.31" y="271.214" fill="none" width="169.333" height="22"/>
+<text transform="matrix(1 0 0 1 338.3096 275.4736)"><tspan x="0" y="0" font-family="'MyriadPro-It'" font-size="6">Etanercept,</tspan><tspan x="27.21" y="0" font-family="'MyriadPro-Regular'" font-size="6"> a human soluble tumour necrosis factor receptor: Fc </tspan><tspan x="0" y="7.2" font-family="'MyriadPro-Regular'" font-size="6">fusion protein, was ineffective for active CD at doses approved for </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="6">rheumatoid arthritis</tspan></text>
+
+	
+		<line fill="none" stroke="#000000" x1="441.642" y1="341.12" x2="454.309" y2="385.12"/>
+		<path d="M455.979,390.92c-1.799-2.438-4.501-5.326-6.934-6.897l5.045,0.336l4.094-2.967
+			C456.958,384.016,456.205,387.899,455.979,390.92z"/>
+	
+
+<rect x="459.557" y="397.161" fill="none" width="68.832" height="17.917"/>
+<text transform="matrix(1 0 0 1 459.5566 401.4209)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="6">Remission and response </tspan><tspan x="0" y="7.2" font-family="'MyriadPro-Regular'" font-size="6">rates similar to placebo</tspan></text>
+<rect x="492.309" y="311.786" fill="none" width="58" height="20.666"/>
+<text transform="matrix(1 0 0 1 492.3086 316.0459)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="6">More effective as </tspan><tspan x="0" y="7.2" font-family="'MyriadPro-Regular'" font-size="6">maintenance tho’ trials </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="6">suspended due to PML</tspan></text>
+
+	
+		<line fill="none" stroke="#000000" x1="454.309" y1="328.452" x2="484.975" y2="319.12"/>
+		<path d="M490.748,317.363c-2.409,1.835-5.256,4.581-6.791,7.037l0.26-5.05l-3.029-4.049
+			C483.831,316.487,487.725,317.183,490.748,317.363z"/>
+	
+
+<rect x="314.02" y="531.77" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="256" height="63.999"/>
+<text transform="matrix(1 0 0 1 314.0195 543.2295)"><tspan x="0" y="0" font-family="'MyriadPro-It'" font-size="6">IFX and TB</tspan><tspan x="0" y="7.2" font-family="'MyriadPro-Regular'" font-size="6">Because IFX is associated with a fourfold or fivefold increase in risk of tuberculosis, all patients should </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="6">have a chest radiograph</tspan><tspan x="0" y="21.6" font-family="'MyriadPro-Regular'" font-size="6"> There is no fail safe process for excluding tuberculosis and the risk depends on the population </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="6">prevalence in the patient group, which depends on ethnicity and geographical location</tspan><tspan x="0" y="36" font-family="'MyriadPro-Regular'" font-size="6">Many advise tuberculin testing on the basis that those with a positive test can have chemoprophylaxis </tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="6">if positive</tspan><tspan x="0" y="50.4" font-family="'MyriadPro-Regular'" font-size="6">Negative tests in those taking immunomodulators are unreliable</tspan></text>
+<rect x="313.343" y="242.94" fill="none" stroke="#000000" width="247.333" height="281.333"/>
+<rect x="27.581" y="248.317" fill="none" width="224.962" height="88.31"/>
+<text transform="matrix(1 0 0 1 27.5815 252.5771)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="6">Other immunomodulators </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-It'" font-size="6"> Efficacy and selection</tspan><tspan x="52.271" y="14.4" font-family="'MyriadPro-Regular'" font-size="6"> </tspan><tspan x="0" y="21.601" font-family="'MyriadPro-Regular'" font-size="6">Ciclosporin has shown some improved response but not remission</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="6">Tacrolimus gives some improvement but no remission/ fistula closure</tspan><tspan x="0" y="50.4" font-family="'MyriadPro-BoldIt'" font-size="6">Nutritional therapy</tspan><tspan x="50.051" y="50.4" font-family="'MyriadPro-Regular'" font-size="6"> </tspan><tspan x="0" y="64.8" font-family="'MyriadPro-Regular'" font-size="6">Steroids better than elemental/ polymeric </tspan><tspan x="0" y="79.2" font-family="'MyriadPro-Regular'" font-size="6">It is not recommended for corticosteroid refractory, or corticosteroid dependent disease</tspan></text>
+ 
+<circle cx="50" cy="50" r="42" fill="white" opacity="0.75"/>
+<path class="button" onclick="pan(0,50)"
+  d="M50 10 l12 20 a40,70 0 0,0 -24,0z" />
+<path class="button" onclick="pan(50,0)"
+  d="M10 50 l20 -12 a70,40 0 0,0 0,24z" />
+<path class="button" onclick="pan(0,-50)"
+  d="M50 90 l12 -20 a40,70 0 0,1 -24,0z" />
+<path class="button" onclick="pan(-50,0)"
+  d="M90 50 l-20 -12 a70,40 0 0,1 0,24z" />
+  
+<circle class="compass" cx="50" cy="50" r="20"/>
+<circle class="button"  cx="50" cy="41" r="8"
+  onclick="zoom(0.8)"/>
+<circle class="button"  cx="50" cy="59" r="8"
+  onclick="zoom(1.25)"/>
+
+<rect class="plus-minus" x="46" y="39.5"
+  width="8" height="3"/>
+<rect class="plus-minus" x="46" y="57.5"
+  width="8" height="3"/>
+<rect class="plus-minus" x="48.5" y="55"
+ width="3" height="8"/>
+ <style>
+  .compass{
+    fill:  #fff;
+    stroke:  #000;
+    stroke-width:  1.5;
+  }
+  .button{
+    fill:  #225EA8;
+    stroke:  #0C2C84;
+    stroke-miterlimit:	6;
+    stroke-linecap:  round;
+  }
+  .button:hover{
+    stroke-width:  2;
+  }
+  .plus-minus{
+    fill:  #fff;
+    pointer-events: none;
+  }
+</style></svg>
+

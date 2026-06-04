@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<g>
+	<g>
+		<path fill="#010101" d="M32.88,65.912c10.779,4.012,15.252-6.104,22.431-12.162c3.631-3.064,6.913-5.767,9.309-9.951
+			c2.295-4.009,3.296-8.513,6.128-12.237c6.238-8.204,18.437-4.616,26.76-2.993c10.897,2.125,22.167-0.596,33.144-0.703
+			c0.011,0,0.004-1.002,0-1.002c-10.462,0.102-21.057,2.481-31.484,0.992c-9.404-1.343-19.217-5.257-27.401,1.641
+			c-3.139,2.646-4.353,7.15-5.908,10.777c-2.007,4.679-5.161,8.132-9.082,11.306c-3.988,3.228-7.209,7.022-10.784,10.682
+			c-3.916,4.007-7.963,4.565-13.112,2.648C32.982,64.948,32.764,65.868,32.88,65.912L32.88,65.912z"/>
+	</g>
+</g>
+<g>
+	<g>
+		<path fill="#010101" d="M25.924,69.063c4.003,3.736,6.954,8.406,10.953,12.121c3.979,3.697,9.631,5.028,14.823,5.911
+			c11.655,1.981,18.295-5.399,19.284-16.325c0.428-4.723-0.061-9.427,1.566-13.97c1.921-5.365,7.29-8.754,12.546-10.071
+			c5.945-1.488,12.656-1.327,18.749-1.861c7.153-0.626,14.17-0.727,21.317,0.061c-0.029-0.003,0.044-0.997,0-1.002
+			c-13.093-1.442-27.08-0.325-40.065,1.8c-5.131,0.84-9.326,4.423-11.923,8.754c-2.436,4.062-1.896,9.406-2.103,13.937
+			C70.531,80.24,64.026,87.621,51.7,86.094c-4.854-0.602-9.664-2.194-13.678-4.989c-4.803-3.345-7.829-9.058-12.098-13.043
+			C26.086,68.213,25.753,68.904,25.924,69.063L25.924,69.063z"/>
+	</g>
+</g>
+<rect x="183.698" y="30.591" fill="none" width="279.444" height="56.314"/>
+<text transform="matrix(1 0 0 1 183.6982 47.6309)"><tspan x="0" y="0" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="24"><a xlink:href="/ColonRadiation.php" xlink:show="new" style="fill:orange"> Radiation</a> Colitis</tspan><tspan x="0" y="16.292" fill="#010101" font-family="'MyriadPro-Regular'" font-size="6.7881">Large intestine less radiosensitive than  small intestine.</tspan><tspan x="0" y="24.437" fill="#010101" font-family="'MyriadPro-Regular'" font-size="6.7881">Looks like an IBD-like pancolitis.</tspan><tspan x="0" y="32.583" fill="#010101" font-family="'MyriadPro-Regular'" font-size="6.7881">Prior pelvic ir<a xlink:href="/ColonRadiation.php" xlink:show="new" style="fill:orange"> Radiation</a> is also associated with an increased risk of <a xlink:href="/ColonRectalCancer2.php" xlink:show="new" style="fill:orange"> Rectal Cancer</a> in subsequent years.</tspan></text>
+<rect x="4" y="6" fill="none" stroke="#010101" stroke-width="0.1519" width="583" height="99"/>
+<rect x="259.441" y="225.17" fill="none" width="207.175" height="76.064"/>
+<text transform="matrix(1 0 0 1 259.4414 230.8506)"><tspan x="0" y="0" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="8">Diagnosis</tspan><tspan x="0" y="9.6" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Mucosal features:</tspan><tspan x="0" y="19.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">-Pallor with friability</tspan><tspan x="0" y="28.8" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">-Telangiectasias, which can be multiple, large, and serpigi</tspan><tspan x="190.77" y="28.8" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">-</tspan><tspan x="0" y="38.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">nous</tspan><tspan x="0" y="48" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">-Changes can be patchy or continuous</tspan><tspan x="0" y="57.6" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">-Only role of biopsies is to rule out other conditions (eg IBD)</tspan><tspan x="0" y="67.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">-Biopsies over the prostate can cause fisulisation so take from </tspan></text>
+<rect x="6.277" y="436.633" fill="none" width="604.574" height="398.839"/>
+<text transform="matrix(1 0 0 1 6.2773 446.5723)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Treatment</tspan><tspan x="0" y="19.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Treatment may not be needed in mild bleeding (stops spontaneously within 6months in 35%)</tspan><tspan x="0" y="38.4" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="8">Bleeding</tspan><tspan x="0" y="48" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">1. Trial of sucralfate enema therapy.</tspan><tspan x="0" y="57.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">2. APC</tspan><tspan x="0" y="67.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">3. Formalin application is an acceptable alternative, which may also reduce the need for recurrent procedures that are   required with the endoscopic methods.</tspan><tspan x="0" y="76.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">    Formaldehyde- induces coagulative tissue necrosis on contact. Can irritate anoderm</tspan><tspan x="0" y="86.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8" letter-spacing="18">			</tspan><tspan x="61.093" y="86.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">  Use 4 % formalin-soaked gauze to the affected areas in the rectum via a rigid sigmoidoscope for as long as was required to achieve hemostasis.</tspan><tspan x="0" y="96" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8" letter-spacing="18">			</tspan><tspan x="61.093" y="96" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">  Effective in 73-93% </tspan><tspan x="0" y="105.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8" letter-spacing="18">	</tspan><tspan x="20.364" y="105.601" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="8">Endoscopic therapy</tspan><tspan x="0" y="124.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8" letter-spacing="18">	</tspan><tspan x="20.364" y="124.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">-Argon plasma coagulation- Improvement in bleeding and anemia after av 2.9 sessions of APC (make sure have full bowel prep or colonic gas can cause explosion)</tspan><tspan x="0" y="134.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8" letter-spacing="18">	</tspan><tspan x="20.364" y="134.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">-Lasers- also effective- The argon and Nd:YAG laser have been used to coagulate bleeding ectatic vessels throughout the gastrointestinal tract.</tspan><tspan x="0" y="144" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8" letter-spacing="18">	</tspan><tspan x="20.364" y="144" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">-Bipolar and heater probe- also effective</tspan><tspan x="0" y="153.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8" letter-spacing="18">	</tspan><tspan x="20.364" y="153.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">-Surgery- only for people with intractable symptoms</tspan><tspan x="0" y="172.801" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="8">Tenesmus and rectal pain</tspan><tspan x="0" y="182.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Sucralfate- reported improvement in 92% by 16 weeks- no proven role in prevention</tspan><tspan x="0" y="192" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Short-chain fatty acid enemas- not useful</tspan><tspan x="0" y="201.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Pentosan polysulfate (heparin-like compound)- not useful</tspan><tspan x="0" y="211.201" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Metronidazole may have a role but only 1 study</tspan><tspan x="0" y="220.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Antioxidants- <a xlink:href="/NutritionVitaminE.php" xlink:show="new" style="fill:orange"> Vitamin E</a> (400 IU tds) and vitamin C (500 mg tds) associated with improvement in diarrhea and urgency-further trials awaited</tspan><tspan x="0" y="240" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="8">Obstructive symptoms</tspan><tspan x="0" y="259.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8" letter-spacing="18">	</tspan><tspan x="20.364" y="259.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">1. Stool softeners for mild obstructive symptoms</tspan><tspan x="0" y="268.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8" letter-spacing="18">	</tspan><tspan x="20.364" y="268.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">2. Dilation- if strictured</tspan><tspan x="0" y="278.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Diarrhoea and urgency</tspan><tspan x="0" y="297.601" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="8">Other Treatments:</tspan><tspan x="0" y="316.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8" letter-spacing="18">	</tspan><tspan x="20.364" y="316.801" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Sulfasalazine and aminosalicylates- anecdotal evidence otherwise disappointing</tspan><tspan x="0" y="326.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8" letter-spacing="18">	</tspan><tspan x="20.364" y="326.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Hormonal therapy. Benefit shown in one case series but side effects remain an issue</tspan><tspan x="0" y="336.001" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8" letter-spacing="18">	</tspan><tspan x="20.364" y="336.001" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Hyperbaric oxygen- expensive and high drop out rate but significant improvement (89 vs 63% controls)</tspan><tspan x="0" y="345.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8" letter-spacing="18">	</tspan><tspan x="20.364" y="345.601" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8"><a xlink:href="/NutritionVitaminA.php" xlink:show="new" style="fill:orange"> Vitamin A</a> (oral retinol palmitate)- potential role</tspan><tspan x="0" y="364.801" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="8">Prevention:</tspan><tspan x="0" y="374.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">              Amifistone</tspan><tspan x="0" y="384.001" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8" letter-spacing="18">	</tspan><tspan x="20.364" y="384.001" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Sulphasalazine</tspan></text>
+<g>
+	<g>
+		<g>
+			<path fill="#010101" d="M239.309,120.536c0.393,3.062,1.084,5.9,2.23,8.768c1.632,4.083,4.289,6.854,3.615,11.575
+				c-1.013,7.095-7.789,7.847-13.506,8.474c-5.32,0.583-11.773-0.052-15.57,4.326c-3.508,4.044-4.548,10.021-6.833,14.751
+				c-0.1,0.207,0.098,0.554,0,0.756c2.688-5.563,3.832-13.199,9.216-16.921c2.838-1.962,7.442-1.514,10.71-1.798
+				c3.766-0.327,7.961-0.565,11.422-2.153c3.74-1.716,4.808-6.373,4.786-10.075c-0.012-2.104-0.874-3.878-1.867-5.672
+				c-2.243-4.051-3.614-8.195-4.202-12.785C239.34,120.027,239.277,120.287,239.309,120.536L239.309,120.536z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path fill="#010101" d="M205.164,166.465c1.287-3.328,3.024-6.428,4.496-9.673c1.236-2.728,1.863-5.595,3.534-8.12
+				c1.541-2.326,4.482-3.686,6.814-5.021c3.271-1.874,7.364-0.848,10.148-3.354c0.964-0.868,0.902-2.364,0.882-3.55
+				c-0.026-1.528-0.729-2.946-1.399-4.276c-1.603-3.177-1.519-6.522-1.963-9.971c0.032,0.247-0.032,0.507,0,0.756
+				c0.591,4.588,1.182,7.781,2.913,12.066c2.626,6.502-7.134,5.912-10.581,7.574c-3.713,1.791-6.677,4.097-8.366,7.881
+				c-2.191,4.908-4.541,9.923-6.478,14.933C205.079,165.93,205.248,166.248,205.164,166.465L205.164,166.465z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path fill="#010101" d="M238.855,150.45c1.923,1.556,3.998,2.494,6.429,2.944c2.904,0.538,5.546-0.949,8.377,0.229
+				c-0.084-0.035,0.094-0.716,0-0.756c-2.537-1.055-4.867-0.052-7.494-0.132c-2.695-0.082-5.262-1.381-7.313-3.041
+				C238.975,149.792,238.729,150.348,238.855,150.45L238.855,150.45z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path fill="#010101" d="M241.574,149.393c4.455-0.072,10.829-1.804,14.051,2.267c-0.12-0.152,0.125-0.598,0-0.756
+				c-3.222-4.07-9.596-2.338-14.051-2.267C241.564,148.637,241.573,149.393,241.574,149.393L241.574,149.393z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path fill="#010101" d="M239.006,152.868c4.233,0.789,7.762,3.134,11.587,4.978c4.684,2.257,9.146,1.176,14.098,0.915
+				c0.019-0.001-0.008-0.755,0-0.756c-5.092,0.27-9.247,1.135-14.098-0.914c-3.952-1.669-7.287-4.177-11.587-4.978
+				C239.046,152.12,238.955,152.858,239.006,152.868L239.006,152.868z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path fill="#010101" d="M245.957,145.767c4.266,2.239,6.698,6.657,10.368,9.686c1.21,0.999,6.683,5.57,7.459,2.25
+				c0.056-0.24-0.056-0.518,0-0.756c-0.781,3.337-6.237-1.277-7.459-2.25c-3.74-2.978-6.076-7.433-10.368-9.686
+				C246.056,145.063,245.849,145.709,245.957,145.767L245.957,145.767z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path fill="#010101" d="M246.862,150.752c2.156,1.744,4.792,3.71,7.706,3.475c2.923-0.237,4.812-3.216,7.855-3.475
+				c0.027-0.002-0.016-0.754,0-0.756c-3.05,0.259-4.962,2.777-7.855,3.475c-2.66,0.642-5.813-1.943-7.706-3.475
+				C246.982,150.094,246.736,150.65,246.862,150.752L246.862,150.752z"/>
+		</g>
+	</g>
+	<g>
+		<path fill="#ED2224" d="M251.809,151.156c2.135,2.712,5.879,8.626,9.604,9.367c2.623,0.398,4.503-1.158,3.382-3.834
+			c-1.773-4.322-8.645-4.973-12.299-4.9"/>
+		<g>
+			<path fill="#010101" d="M251.809,151.534c2.298,2.973,4.364,6.245,7.485,8.438c2.075,1.458,5.813,1.457,5.832-1.749
+				c0.035-5.98-8.218-6.86-12.629-6.813c-0.008,0-0.003,0.756,0,0.756c4.464-0.048,11.81,0.694,12.626,6.244
+				c0-0.247-0.001-0.495-0.001-0.742c-0.236,4.016-4.94,2.3-6.869,0.771c-2.608-2.069-4.431-5.056-6.444-7.661
+				C251.928,150.933,251.685,151.374,251.809,151.534L251.809,151.534z"/>
+		</g>
+	</g>
+	<g>
+		<path fill="#ED2224" d="M247.74,152.685c1.285,3.204,3.214,9.932,6.58,11.691c2.404,1.119,4.648,0.156,4.324-2.728
+			c-0.485-4.647-6.896-7.205-10.424-8.163"/>
+		<g>
+			<path fill="#010101" d="M247.74,153.063c1.297,3.304,2.318,6.757,4.394,9.683c1.533,2.162,6.388,4.115,6.542-0.102
+				c0.205-5.623-5.851-8.244-10.455-9.536c0.06,0.017-0.071,0.736,0,0.756c4.278,1.2,10.205,3.604,10.453,8.78
+				c0-0.248,0-0.495,0.001-0.742c-0.406,4.207-4.853,2.24-6.541,0.088c-2.181-2.78-3.123-6.446-4.394-9.684
+				C247.825,152.523,247.654,152.842,247.74,153.063L247.74,153.063z"/>
+		</g>
+	</g>
+	<g>
+		<path fill="#ED2224" d="M243.814,152.186c0.055,3.452-0.549,10.425,1.967,13.271c1.846,1.905,4.285,1.807,5.014-1.002
+			c1.208-4.513-3.866-9.194-6.817-11.349"/>
+		<g>
+			<path fill="#010101" d="M243.811,152.376c0.026,3.513-0.826,17.108,5.621,14.479c1.7-0.693,1.59-3.248,1.512-4.798
+				c-0.196-3.861-4.123-7.205-6.966-9.329c0.117,0.087-0.125,0.663,0,0.756c2.26,1.688,4.285,3.623,5.79,6.024
+				c1.381,2.204,1.888,7.103-1.848,6.82c-5.347-0.405-4.079-11.219-4.102-14.333C243.814,151.532,243.811,152.263,243.811,152.376
+				L243.811,152.376z"/>
+		</g>
+	</g>
+</g>
+<rect x="305.838" y="152.428" fill="none" stroke="#010101" stroke-width="0.347" width="108.957" height="39.632"/>
+<rect x="308.825" y="154.944" fill="none" width="112.175" height="40.056"/>
+<text transform="matrix(1 0 0 1 308.8252 160.624)"><tspan x="0" y="0" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Symptoms:</tspan><tspan x="0" y="9.6" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Diarrhea</tspan><tspan x="0" y="19.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Rectal urgency or tenesmus </tspan><tspan x="0" y="28.8" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Bleeding (rare)</tspan></text>
+<rect x="73.906" y="124.375" fill="none" width="121.594" height="23.125"/>
+<text transform="matrix(1 0 0 1 73.9063 130.0547)"><tspan x="0" y="0" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Acute <a xlink:href="/ColonRadiation.php" xlink:show="new" style="fill:orange"> Radiation</a> injury occurs during </tspan><tspan x="0" y="9.6" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">and within six weeks of therapy.</tspan></text>
+<g>
+	<g>
+		<line fill="none" stroke="#010101" stroke-width="0.5657" x1="44.5" y1="149.167" x2="191.72" y2="149.167"/>
+		<path fill="#010101" d="M195.134,149.167c-1.606,0.596-3.6,1.613-4.835,2.69l0.973-2.69l-0.973-2.69
+			C191.534,147.553,193.527,148.571,195.134,149.167z"/>
+	</g>
+</g>
+<rect x="442.555" y="117.417" fill="none" width="141.88" height="57.28"/>
+<text transform="matrix(1 0 0 1 442.5547 123.0967)"><tspan x="0" y="0" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Acute <a xlink:href="/ColonRadiation.php" xlink:show="new" style="fill:orange"> Radiation</a> injury is caused by direct </tspan><tspan x="0" y="9.6" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">mucosal damage from <a xlink:href="/ColonRadiation.php" xlink:show="new" style="fill:orange"> Radiation</a> exposure </tspan><tspan x="0" y="19.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">and usually resolves after <a xlink:href="/ColonRadiation.php" xlink:show="new" style="fill:orange"> Radiation</a> is </tspan><tspan x="0" y="28.8" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">discontinued  , although some patients </tspan><tspan x="0" y="38.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">report persistent symptoms for at least </tspan><tspan x="0" y="48" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">one year.</tspan></text>
+<g>
+	<g>
+		<line fill="none" stroke="#010101" stroke-width="0.5657" x1="272.721" y1="146.338" x2="429" y2="146.338"/>
+		<path fill="#010101" d="M432.414,146.338c-1.606,0.596-3.6,1.613-4.835,2.69l0.973-2.69l-0.973-2.69
+			C428.814,144.725,430.808,145.742,432.414,146.338z"/>
+	</g>
+</g>
+<rect x="440.988" y="114.754" fill="none" stroke="#010101" stroke-width="0.4919" width="143.446" height="72.376"/>
+<rect x="444.363" y="179.452" fill="none" width="137.291" height="7.678"/>
+<text transform="matrix(1 0 0 1 444.3633 185.1318)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Butyrate enemas may accelerate healing.</text>
+<g>
+	<g>
+		<g>
+			<path fill="#010101" d="M233.33,310.458c-2.625,11.593-5.667,23.072-6.534,34.969c-0.31,4.246,0.279,10.324,0.037,13.637
+				c0.854-11.717,3.913-23.049,6.497-34.464C234.35,320.095,232.32,314.916,233.33,310.458L233.33,310.458z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path fill="#010101" d="M234.994,252.106c0.88,6.992,1.517,13.993,1.793,21.036c0.027-2.646-0.001-2.667-0.084-0.063
+				c-0.107,2.499-0.333,4.99-0.578,7.478c-0.381,3.871-1.023,7.709-1.765,11.525c-0.887,4.56,0.879,9.622,0,14.142
+				c4.306-22.139,3.439-45.975,0.635-68.259C235.576,242.589,234.409,247.455,234.994,252.106L234.994,252.106z"/>
+		</g>
+	</g>
+	<path fill="none" stroke="#ED2224" stroke-width="0.5657" d="M233.301,253.272c0.004,3.08-0.629,7,2.168,8.579
+		c1.926,5.494-0.934,9.881-2.152,15.127c-1.371,5.898,1.392,10.205,1.115,15.891"/>
+	<path fill="none" stroke="#ED2224" stroke-width="0.5657" d="M233.112,276.465c0.25,1.467-0.413,1.78-1.502,2.305
+		c-1.644,0.791-2.417,0.93-3.001,2.772c-0.588,1.854-0.177,10.03-3.605,9.442"/>
+	<path fill="none" stroke="#ED2224" stroke-width="0.5657" d="M230.473,279.482c0.476,1.891,0.694,3.725,0.555,5.734
+		c-0.152,2.156-1.014,4.14-0.932,6.332"/>
+	<path fill="none" stroke="#ED2224" stroke-width="0.5657" d="M236.129,266.849c-0.571,2.434-2.245,4.137-4.563,4.755
+		c-1.553,0.414-1.379,0.394-2.086,1.849c-0.467,0.96-0.93,2.22-1.648,3.013"/>
+	<path fill="none" stroke="#ED2224" stroke-width="0.5657" d="M230.096,272.506c-0.152,0.875,0.449,1.02,0.582,1.687
+		c0.124,0.623-0.018,1.442-0.017,2.084"/>
+	<g>
+		<g>
+			<path fill="#010101" d="M237.496,311.679c-2.753,11.781-5.571,23.439-5.77,35.596c-0.053,3.224-0.044,6.45-0.025,9.674
+				c0.002,0.375,0.054,5.15,0.097,2.537c0.188-11.453,3.107-22.579,5.699-33.666C238.546,321.33,236.458,316.123,237.496,311.679
+				L237.496,311.679z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path fill="#010101" d="M240.086,249.277c1.9,15.148,1.703,29.033-1.5,44.038c-0.966,4.528,0.957,9.657,0,14.142
+				c4.996-23.404,4.467-48.665,1.5-72.321C240.666,239.76,239.502,244.625,240.086,249.277L240.086,249.277z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<g>
+				<path fill="#010101" d="M237.721,283.578c1.365,0.741,2.702,1.532,4.045,2.313c-0.113-0.066,0.122-0.741,0-0.813
+					c-1.343-0.78-2.68-1.571-4.045-2.313C237.83,282.825,237.603,283.514,237.721,283.578L237.721,283.578z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#010101" d="M237.947,281.858c1.563,0.419,3.051,1.046,4.49,1.782c-0.105-0.054,0.115-0.754,0-0.813
+					c-1.439-0.736-2.927-1.362-4.49-1.782C238.009,281.063,237.874,281.838,237.947,281.858L237.947,281.858z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#010101" d="M238.335,279.723c1.445,0.331,2.727,1.227,3.851,2.159c-0.129-0.107,0.137-0.699,0-0.813
+					c-1.124-0.933-2.405-1.829-3.851-2.159C238.388,278.922,238.271,279.708,238.335,279.723L238.335,279.723z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#010101" d="M237.199,276.928c3.432,1.555,6.114,4.137,8.471,7.027c-0.13-0.16,0.135-0.647,0-0.813
+					c-2.356-2.89-5.039-5.472-8.471-7.027C237.296,276.159,237.092,276.879,237.199,276.928L237.199,276.928z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#010101" d="M241.889,288.635c-1.29-3.386-1.193-11.826-0.105-15.548c0.073-0.251-0.072-0.564,0-0.813
+					c-1.004,3.438-0.724,7.632-0.784,11.155c-0.036,2.105,0.121,4,0.89,6.018C241.799,289.213,241.979,288.873,241.889,288.635
+					L241.889,288.635z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#010101" d="M240.089,286.807c-1.071-3.833-0.212-7.735-0.564-11.637c0.024,0.268-0.024,0.543,0,0.813
+					c0.364,4.025-0.542,7.68,0.564,11.637C240.019,287.37,240.16,287.06,240.089,286.807L240.089,286.807z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path fill="#010101" d="M238.468,286.069c-1.21-2.739-1.859-7.971-0.58-10.7c0.105-0.224-0.103-0.593,0-0.813
+					c-0.595,1.27-0.587,2.588-0.564,3.955c0.047,2.751,0.016,5.816,1.144,8.371C238.369,286.658,238.569,286.298,238.468,286.069
+					L238.468,286.069z"/>
+			</g>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path fill="#010101" d="M236.848,303.183c0.492,1.342,1.877,2.504,2.814,3.532c1.689,1.852,3.388,3.698,4.86,5.73
+				c0.59,0.814,1.102,1.679,1.502,2.602c0.139,0.321,0.225,0.657,0.302,0.998c-0.555-2.432,0.379-2.242-0.395-1.183
+				c-1.5,2.054-6.161,1.109-8.145,0.854c0.106,0.014-0.152,3.054,0,3.073c2.146,0.275,7.519,1.331,8.524-1.578
+				c0.45-1.301,0.24-3.582-0.16-4.895c-0.792-2.601-3.078-4.881-4.838-6.857c-1.389-1.559-3.729-3.336-4.466-5.349
+				C237.176,301.005,236.514,302.273,236.848,303.183L236.848,303.183z"/>
+		</g>
+	</g>
+</g>
+<rect x="163.156" y="207.508" fill="none" width="183.844" height="10.412"/>
+<text transform="matrix(1 0 0 1 163.1563 213.1885)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">9 to 14m following <a xlink:href="/ColonRadiation.php" xlink:show="new" style="fill:orange"> Radiation</a> exposure, up to 30yrs </text>
+<g>
+	<g>
+		<line fill="none" stroke="#010101" stroke-width="0.5657" x1="232.169" y1="204.058" x2="232.169" y2="233.474"/>
+		<path fill="#010101" d="M232.169,236.888c-0.596-1.606-1.613-3.6-2.689-4.835l2.689,0.973l2.689-0.973
+			C233.782,233.288,232.765,235.281,232.169,236.888z"/>
+	</g>
+</g>
+<rect x="105" y="255" fill="none" width="118.118" height="45.395"/>
+<text transform="matrix(1 0 0 1 105 260.6797)"><tspan x="0" y="0" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Late <a xlink:href="/ColonRadiation.php" xlink:show="new" style="fill:orange"> Radiation</a> injury is due to </tspan><tspan x="0" y="9.6" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">progressive epithelial atrophy and </tspan><tspan x="0" y="19.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">fibrosis associated with obliterative </tspan><tspan x="0" y="28.8" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">endarteritis and chronic mucosal </tspan><tspan x="0" y="38.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">ischemia.</tspan></text>
+<rect x="251.968" y="315.113" fill="none" width="226.962" height="108.877"/>
+<text transform="matrix(1 0 0 1 251.9678 320.793)"><tspan x="0" y="0" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Symptoms:</tspan><tspan x="0" y="9.6" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">-Diarrhoea, </tspan><tspan x="0" y="19.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">-Obstructed defaecation (in patients who have developed strictures)</tspan><tspan x="0" y="28.8" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">-Bleeding</tspan><tspan x="0" y="38.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">-Rectal pain </tspan><tspan x="0" y="48" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">-Urgency</tspan><tspan x="0" y="57.6" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">-<a xlink:href="/ColonFaecalIncontinence.php" xlink:show="new" style="fill:orange"> Faecal Incontinence</a>.</tspan><tspan x="0" y="67.2" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="8">Late Complications:</tspan><tspan x="0" y="76.8" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Also increases colo<a xlink:href="/ColonRectalCancer2.php" xlink:show="new" style="fill:orange"> Rectal Cancer</a> risk 10 years after <a xlink:href="/ColonRadiation.php" xlink:show="new" style="fill:orange"> Radiation</a></tspan><tspan x="0" y="96" fill="#010101" font-family="'MyriadPro-Regular'" font-size="8">Further risk of urethrosigmoid fistulas </tspan></text>
+<g>
+	<g>
+		<g>
+			<path fill="#010101" d="M214.419,351.716c0.393,3.062,1.084,5.9,2.23,8.768c1.632,4.083,4.288,6.855,3.614,11.575
+				c-1.013,7.094-7.79,7.847-13.506,8.474c-5.32,0.584-11.772-0.054-15.57,4.326c-3.507,4.043-4.547,10.021-6.833,14.75
+				c-0.1,0.207,0.098,0.554,0,0.756c2.689-5.563,3.832-13.199,9.216-16.921c2.837-1.962,7.442-1.514,10.71-1.797
+				c3.765-0.327,7.961-0.566,11.421-2.154c3.74-1.716,4.809-6.373,4.787-10.075c-0.012-2.104-0.874-3.878-1.867-5.673
+				c-2.241-4.052-3.613-8.194-4.202-12.784C214.451,351.207,214.387,351.467,214.419,351.716L214.419,351.716z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path fill="#010101" d="M180.273,397.646c1.287-3.328,3.025-6.429,4.496-9.674c1.236-2.728,1.863-5.595,3.536-8.12
+				c1.541-2.326,4.481-3.686,6.813-5.021c3.271-1.873,7.363-0.849,10.148-3.354c0.965-0.868,0.903-2.364,0.882-3.55
+				c-0.026-1.529-0.728-2.946-1.399-4.277c-1.603-3.177-1.519-6.521-1.964-9.971c0.032,0.247-0.032,0.507,0,0.756
+				c0.592,4.588,1.183,7.78,2.914,12.066c2.626,6.501-7.136,5.912-10.581,7.574c-3.713,1.791-6.677,4.097-8.367,7.88
+				c-2.191,4.908-4.54,9.924-6.478,14.934C180.188,397.111,180.357,397.428,180.273,397.646L180.273,397.646z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path fill="#010101" d="M213.966,381.63c1.923,1.556,3.998,2.494,6.429,2.944c2.903,0.538,5.547-0.949,8.377,0.229
+				c-0.084-0.035,0.094-0.716,0-0.756c-2.537-1.055-4.867-0.052-7.494-0.132c-2.694-0.082-5.262-1.381-7.312-3.041
+				C214.085,380.971,213.839,381.527,213.966,381.63L213.966,381.63z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path fill="#010101" d="M216.686,380.572c4.455-0.072,10.827-1.803,14.051,2.267c-0.12-0.152,0.125-0.598,0-0.756
+				c-3.224-4.069-9.596-2.338-14.051-2.267C216.676,379.817,216.684,380.572,216.686,380.572L216.686,380.572z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path fill="#010101" d="M214.117,384.048c4.232,0.788,7.76,3.134,11.585,4.977c4.683,2.257,9.148,1.177,14.099,0.916
+				c0.019-0.001-0.007-0.755,0-0.756c-5.092,0.269-9.248,1.135-14.099-0.915c-3.951-1.669-7.285-4.176-11.585-4.978
+				C214.157,383.3,214.066,384.038,214.117,384.048L214.117,384.048z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path fill="#010101" d="M221.066,376.946c4.266,2.239,6.699,6.657,10.369,9.686c1.21,0.999,6.684,5.569,7.459,2.25
+				c0.056-0.24-0.056-0.518,0-0.756c-0.78,3.338-6.237-1.276-7.459-2.25c-3.741-2.977-6.076-7.433-10.369-9.686
+				C221.166,376.243,220.958,376.889,221.066,376.946L221.066,376.946z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path fill="#010101" d="M221.973,381.933c2.156,1.744,4.791,3.71,7.705,3.475c2.923-0.237,4.812-3.216,7.856-3.475
+				c0.027-0.002-0.016-0.754,0-0.756c-3.051,0.259-4.963,2.777-7.856,3.475c-2.659,0.642-5.813-1.943-7.705-3.475
+				C222.092,381.274,221.846,381.83,221.973,381.933L221.973,381.933z"/>
+		</g>
+	</g>
+	<g>
+		<path fill="#ED2224" d="M226.919,382.336c2.135,2.713,5.879,8.627,9.604,9.367c2.623,0.398,4.504-1.157,3.382-3.834
+			c-1.773-4.322-8.646-4.973-12.3-4.9"/>
+		<g>
+			<path fill="#010101" d="M226.919,382.714c2.298,2.973,4.364,6.245,7.485,8.438c2.075,1.458,5.814,1.457,5.833-1.749
+				c0.035-5.981-8.22-6.86-12.631-6.813c-0.008,0-0.003,0.756,0,0.756c4.465-0.048,11.811,0.693,12.627,6.244
+				c0-0.248,0-0.495-0.001-0.742c-0.235,4.016-4.94,2.3-6.869,0.771c-2.608-2.069-4.431-5.056-6.444-7.661
+				C227.039,382.113,226.795,382.553,226.919,382.714L226.919,382.714z"/>
+		</g>
+	</g>
+	<g>
+		<path fill="#ED2224" d="M222.851,383.865c1.284,3.203,3.214,9.932,6.58,11.691c2.405,1.119,4.647,0.155,4.323-2.729
+			c-0.484-4.646-6.896-7.205-10.422-8.162"/>
+		<g>
+			<path fill="#010101" d="M222.851,384.243c1.296,3.304,2.318,6.757,4.394,9.683c1.534,2.162,6.388,4.115,6.541-0.103
+				c0.205-5.622-5.849-8.244-10.453-9.536c0.06,0.017-0.071,0.736,0,0.756c4.279,1.2,10.202,3.604,10.451,8.78
+				c0-0.248,0-0.495,0.001-0.742c-0.405,4.208-4.852,2.241-6.54,0.089c-2.181-2.78-3.123-6.445-4.394-9.684
+				C222.936,383.704,222.764,384.023,222.851,384.243L222.851,384.243z"/>
+		</g>
+	</g>
+	<g>
+		<path fill="#ED2224" d="M218.924,383.366c0.056,3.451-0.547,10.425,1.968,13.271c1.846,1.905,4.284,1.807,5.013-1.002
+			c1.209-4.513-3.865-9.193-6.816-11.349"/>
+		<g>
+			<path fill="#010101" d="M218.92,383.557c0.026,3.513-0.824,17.108,5.622,14.479c1.7-0.693,1.59-3.248,1.512-4.797
+				c-0.196-3.861-4.123-7.205-6.966-9.33c0.117,0.088-0.125,0.663,0,0.756c2.26,1.688,4.285,3.623,5.789,6.025
+				c1.381,2.204,1.887,7.102-1.848,6.82c-5.345-0.405-4.079-11.219-4.102-14.333C218.924,382.713,218.92,383.443,218.92,383.557
+				L218.92,383.557z"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<g>
+			<path fill="#010101" d="M213.488,362.29c-0.858,0.816-1.875,2.032-1.853,3.292c0.02,1.173,1.082,1.79-0.375,2.436
+				c-0.688,0.305-1.27,0.401-1.879,0.874c-0.75,0.582-1.304,1.436-1.809,2.223c-0.038,0.059,0.037,0.188,0,0.245
+				c0.854-1.333,1.746-2.46,3.283-2.955c0.612-0.197,1.329-0.416,1.333-1.17c0.001-0.242-0.029-0.282-0.117-0.587
+				c-0.281-0.973-0.463-1.325,0.01-2.307c0.331-0.687,0.861-1.285,1.408-1.805C213.53,362.495,213.449,362.328,213.488,362.29
+				L213.488,362.29z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<path fill="#010101" d="M215.416,363.461c-0.426,0.799-0.803,1.627-1.295,2.387c-0.457,0.707-1.354,1.075-1.864,1.776
+				c-1.082,1.489-0.712,3.616-1.813,5.18c-0.039,0.056,0.038,0.191,0,0.245c1.111-1.581,0.955-3.501,1.813-5.18
+				c0.334-0.655,1.059-1.05,1.609-1.499c0.74-0.603,1.112-1.843,1.55-2.665C215.45,363.642,215.382,363.524,215.416,363.461
+				L215.416,363.461z"/>
+		</g>
+	</g>
+</g>
+<line fill="none" stroke="#010101" stroke-width="0.5657" x1="207.846" y1="383.943" x2="206.714" y2="392.43"/>
+<line fill="none" stroke="#010101" stroke-width="0.5657" x1="206.714" y1="392.43" x2="212.371" y2="387.338"/>
+<line fill="none" stroke="#010101" stroke-width="0.5657" x1="212.371" y1="387.338" x2="213.502" y2="393.561"/>
+<line fill="none" stroke="#010101" stroke-width="0.5657" x1="213.502" y1="393.561" x2="217.461" y2="390.166"/>
+<g>
+	<line fill="none" stroke="#010101" stroke-width="0.5657" x1="232.885" y1="377.281" x2="237.434" y2="370.03"/>
+	<line fill="none" stroke="#010101" stroke-width="0.5657" x1="237.434" y1="370.03" x2="230.175" y2="372.316"/>
+	<line fill="none" stroke="#010101" stroke-width="0.5657" x1="230.175" y1="372.316" x2="231.727" y2="366.185"/>
+	<line fill="none" stroke="#010101" stroke-width="0.5657" x1="231.727" y1="366.185" x2="226.716" y2="367.631"/>
+</g>
+<rect x="250.121" y="314.208" fill="none" stroke="#010101" stroke-width="0.8763" width="227.879" height="105.792"/>
+<rect x="102.298" y="254.348" fill="none" stroke="#010101" stroke-width="0.3914" width="120.116" height="46.047"/>
+<rect x="4.826" y="112.8" fill="none" stroke="#010101" stroke-width="0.5132" width="583.109" height="85.905"/>
+<rect x="3.826" y="200.664" fill="none" stroke="#010101" stroke-width="0.6193" width="477.174" height="229.336"/>
+<rect x="12.877" y="151.27" fill="none" width="178.843" height="52.788"/>
+<text transform="matrix(1 0 0 1 12.877 168.3096)"><tspan x="0" y="0" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="24">Acute <a xlink:href="/ColonRadiation.php" xlink:show="new" style="fill:orange"> Radiation</a> </tspan><tspan x="0" y="28.8" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="24">Proctitis</tspan></text>
+<rect x="11.377" y="318.037" fill="none" width="191.049" height="46.385"/>
+<text transform="matrix(1 0 0 1 11.377 335.0771)"><tspan x="0" y="0" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="24">Chronic <a xlink:href="/ColonRadiation.php" xlink:show="new" style="fill:orange"> Radiation</a> </tspan><tspan x="0" y="28.8" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="24">Proctitis</tspan></text>
+<rect x="258.04" y="220.987" fill="none" stroke="#010101" stroke-width="0.7486" width="208.46" height="79.013"/>
+<rect x="2.587" y="429.633" fill="none" stroke="#010101" stroke-width="0.1611" width="583.413" height="404.367"/>
+
+ 
+</g></svg>
+

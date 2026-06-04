@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<rect x="340.445" y="86.638" fill="none" width="190.5" height="83.5"/>
+<text transform="matrix(1 0 0 1 340.4448 95.1577)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="12">Relevant physical findings</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">Fever: CMV/ MAC</tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">Hepatosplenomegaly: MAC</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="12">Rectal tenderness: Proctitis/ CMV</tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="12">Presence of retinitis: CMV</tspan></text>
+<rect x="342.445" y="179.138" fill="none" width="141" height="12"/>
+<text transform="matrix(1 0 0 1 342.4448 187.6577)" font-family="'MyriadPro-BoldIt'" font-size="12">Acute or chronic  diarrhoea</text>
+<rect x="289.945" y="204.638" fill="none" width="259" height="97"/>
+<text transform="matrix(1 0 0 1 289.9448 213.1577)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="12">MC&amp;S</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">Ova and cysts</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">C diff </tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">If CD4 &lt;200uL- AFB smears (cryptosporidium/ </tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="12">cyclospora/ microsporidium)</tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="12">If CD4 &lt;100uL- Trichome stain (Microsporidium)</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="12">Blood culture if fever or MAC suspected</tspan></text>
+<rect x="333.445" y="388.138" fill="none" width="175" height="55.5"/>
+<text transform="matrix(1 0 0 1 333.4448 396.6572)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="12">Consider</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">Upper GI endoscopy +Bx</tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="12">Flexi sig or colonoscopy</tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">Reassess drug treamtents as cause</tspan></text>
+<rect x="285.445" y="200.138" fill="none" stroke="#000000" width="253.5" height="101.5"/>
+<rect x="332.445" y="385.138" fill="none" stroke="#000000" width="175" height="58.5"/>
+<rect x="361.945" y="335.638" fill="none" width="48" height="13"/>
+<text transform="matrix(1 0 0 1 361.9448 344.1572)" font-family="'MyriadPro-BoldIt'" font-size="12">Negative</text>
+<rect x="214.445" y="36.638" fill="none" width="432" height="21"/>
+<text transform="matrix(1 0 0 1 214.4448 53.6777)" font-family="'MyriadPro-BoldIt'" font-size="24">Assessment of Diarrhoea in AIDS Patients</text>
+<g>
+	<line x1="413.945" y1="311.638" x2="413.945" y2="373.638"/>
+	<g>
+		<g>
+			<polygon fill="#202020" points="413.946,373.638 427.035,354.09 416.465,362.031 413.946,311.638 411.426,362.031 
+				400.854,354.09 			"/>
+		</g>
+	</g>
+</g>
+ 
+</g></svg>
+

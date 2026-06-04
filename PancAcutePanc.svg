@@ -1,0 +1,226 @@
+
++ADwAIQ--- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  --+AD4-
++ADwAIQ-DOCTYPE svg PUBLIC +ACI--//W3C//DTD SVG 1.1//EN+ACI- +ACI-http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd+ACIAPg-
++ADw-svg version+AD0AIg-1.1+ACI- id+AD0AIg-Layer+AF8-1+ACI- xmlns+AD0AIg-http://www.w3.org/2000/svg+ACI- xmlns:xlink+AD0AIg-http://www.w3.org/1999/xlink+ACI- x+AD0AIg-0px+ACI- y+AD0AIg-0px+ACI-
+width+AD0AIg-1800+ACI- height+AD0AIg-1800+ACI-  viewBox+AD0AIg-0 0 800 1200+ACI- 
+	
+    onload+AD0AIg-init(evt)+ACIAPg-
+   
+  +ADw-style+AD4-
+  		.territory:hover+AHs-
+			fill:           +ACM-22aa44+ADs-
+		+AH0-
+  		.compass+AHs-
+  			fill:			+ACM-fff+ADs-
+  			stroke:			+ACM-000+ADs-
+  			stroke-width:	1.5+ADs-
+  		+AH0-
+   		.button+AHs-
+		    fill:           	+ACM-225EA8+ADs-
+			stroke:   			+ACM-0C2C84+ADs-
+			stroke-miterlimit:	6+ADs-
+			stroke-linecap:		round+ADs-
+		+AH0-
+		.button:hover+AHs-
+			stroke-width:   	2+ADs-
+		+AH0-
+		.plus-minus+AHs-
+			fill:	+ACM-fff+ADs-
+			pointer-events: none+ADs-
+		+AH0-
+  +ADw-/style+AD4-
+  
+  +ADw-script type+AD0AIg-text/ecmascript+ACIAPg-
+    +ADwAIQBb-CDATA+AFs-
+		var transMatrix +AD0- +AFs-2,0,0,2,0,0+AF0AOw-
+        
+        function init(evt)
+        +AHs-
+            if ( window.svgDocument +AD0APQ- null )
+            +AHs-
+                svgDoc +AD0- evt.target.ownerDocument+ADs-
+
+            +AH0-
+            mapMatrix +AD0- svgDoc.getElemen+ADw-a xlink:href+AD0gHA-/MiscTB.php+IB0- xlink:show+AD0gHA-new+IB0APg-TB+ADw-/a+AD4-yId(+ACI-map-matrix+ACI-)+ADs-
+            width  +AD0- evt.target.getAttributeNS(null, +ACI-width+ACI-)+ADs-
+            height +AD0- evt.target.getAttributeNS(null, +ACI-height+ACI-)+ADs-
+        +AH0-
+        
+        function pan(dx, dy)
+        +AHs-
+        	
+			transMatrix+AFs-4+AF0- +AD0- dx+ADs-
+			transMatrix+AFs-5+AF0- +AD0- dy+ADs-
+            
+			newMatrix +AD0- +ACI-matrix(+ACI-   transMatrix.join(' ')  +ACI-)+ACIAOw-
+			mapMatrix.setAttributeNS(null, +ACI-transform+ACI-, newMatrix)+ADs-
+        +AH0-
+        
+		function zoom(scale)
+		+AHs-
+			for (var i+AD0-0+ADs- i+ADw-transMatrix.length+ADs- i)
+			+AHs-
+				transMatrix+AFs-i+AF0- +ACoAPQ- scale+ADs-
+			+AH0-
+			transMatrix+AFs-4+AF0- +AD0- (1-scale)+ACo-width/2+ADs-
+			transMatrix+AFs-5+AF0- +AD0- (1-scale)+ACo-height/2+ADs-
+		        
+			newMatrix +AD0- +ACI-matrix(+ACI-   transMatrix.join(' ')  +ACI-)+ACIAOw-
+			mapMatrix.setAttributeNS(null, +ACI-transform+ACI-, newMatrix)+ADs-
+        +AH0-
+    +AF0AXQA+-
+  +ADw-/script+AD4-
+   +ADw-g id+AD0AIg-map-matrix+ACI- transform+AD0AIg-matrix(1.5 0 0 1.5 0 0)+ACIAPg-   
++ADw-path opacity+AD0AIg-0.11+ACI- stroke+AD0AIgAj-000000+ACI- d+AD0AIg-M58.597,531.463c0,7.571,6.319,13.707,14.118,13.707h431.687
+	c7.794,0,14.115-6.136,14.115-13.707V80.27c0-7.571-6.321-13.708-14.115-13.708H72.715c-7.799,0-14.118,6.136-14.118,13.708V531.463
+	z+ACI-/+AD4-
++ADw-path opacity+AD0AIg-0.11+ACI- stroke+AD0AIgAj-000000+ACI- d+AD0-+ACI-M64.264,422.436c0,5.009,3.288,9.067,7.343,9.067h224.568c4.055,0,7.343-4.059,7.343-9.067
+	V123.963c0-5.009-3.288-9.068-7.343-9.068H71.607c-4.056,0-7.343,4.059-7.343,9.068V422.436z+ACI-/+AD4-
++ADw-linearGradient id+AD0AIg-SVGID+AF8-3+AF8AIg- gradientUnits+AD0AIg-userSpaceOnUse+ACI- x1+AD0AIg-160.9517+ACI- y1+AD0AIg-168.5029+ACI- x2+AD0AIg-257.6392+ACI- y2+AD0AIg-168.5029+ACIAPg-
+	+ADw-stop  offset+AD0AIg-0+ACI- style+AD0AIg-stop-color:+ACM-FFFFFF+ACI-/+AD4-
+	+ADw-stop  offset+AD0AIg-1+ACI- style+AD0AIg-stop-color:+ACM-000000+ACI-/+AD4-
++ADw-/linearGradient+AD4-
++ADw-rect x+AD0AIg-160.952+ACI- y+AD0AIg-146.768+ACI- opacity+AD0AIg-0.26+ACI- fill+AD0AIg-url(+ACM-SVGID+AF8-3+AF8-)+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-0.5+ACI- width+AD0AIg-96.688+ACI- height+AD0AIg-43.471+ACI-/+AD4-
++ADw-linearGradient id+AD0AIg-SVGID+AF8-5+AF8AIg- gradientUnits+AD0AIg-userSpaceOnUse+ACI- x1+AD0AIg-354.0928+ACI- y1+AD0AIg-191.3301+ACI- x2+AD0AIg-444.0791+ACI- y2+AD0AIg-191.3301+ACIAPg-
+	+ADw-stop  offset+AD0AIg-0+ACI- style+AD0AIg-stop-color:+ACM-FFFFFF+ACI-/+AD4-
+	+ADw-stop  offset+AD0AIg-1+ACI- style+AD0AIg-stop-color:+ACM-000000+ACI-/+AD4-
++ADw-/linearGradient+AD4-
++ADw-rect x+AD0AIg-354.093+ACI- y+AD0AIg-167.823+ACI- opacity+AD0AIg-0.26+ACI- fill+AD0AIg-url(+ACM-SVGID+AF8-5+AF8-)+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-0.5+ACI- width+AD0AIg-89.986+ACI- height+AD0AIg-47.013+ACI-/+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-2+ACI- d+AD0AIg-M282.529,206.002c-9.58,17.481-14.205,37.082-13.402,57.185+ACI-/+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-2+ACI- d+AD0AIg-M269.126,295.173c1.708,4.891,0.708,9.891,1.708,14.891
+	c2,28,1,56,11.742,82.138+ACI-/+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-2+ACI- d+AD0AIg-M322.736,206.971c-0.13,45.069,12.955,88.915,13.818,133.908
+	c0.347,18.063-1.255,36.166-4.854,53.871+ACI-/+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-2+ACI- d+AD0AIg-M322.736,206.002c-1.353-9.996-3.596-18.669-2.75-29.267
+	c0.12-1.933-3.197,2.209-3.088,2.374c4.415-45.348-43.225-50.516-43.797-4.27c13.033,8.24,6.442,17.713,7.514,33.101+ACI-/+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-2+ACI- d+AD0AIg-M289.23,265.125c-21.057-4.205-40.207,2.262-54.566,18.417+ACI-/+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-2+ACI- d+AD0AIg-M290.187,280.634c-13.893,18.148-33.721,24.465-55.523,17.445+ACI-/+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-2+ACI- d+AD0AIg-M234.664,298.079c-20.717-4.857-33.146-21.584-34.463-44.584+ACI-/+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-2+ACI- d+AD0AIg-M234.664,282.571c-0.827-14.817-9.635-25.602-23.932-30.045+ACI-/+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-2+ACI- d+AD0AIg-M298.803,286.448c-1.413-30.233,5.085-86.2-26.31-102.807
+	c-6.713-3.552-17.897-5.082-25.385-4.777+ACI-/+AD4-
++ADw-rect x+AD0AIg-164.781+ACI- y+AD0AIg-149.788+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-83.285+ACI- height+AD0AIg-36.83+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(0.9877 0 0 1 164.7817 158.0454)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-11.6308+ACIAPg-Feeding+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-18.609+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-7.7538+ACIAPg-NG fine in 80+ACUAPA-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-27.914+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-7.7538+ACIAPg-Parenteral if ileus +ACY-gt+ADs-5 days+ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-526.158+ACI- y+AD0AIg-232.716+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-295+ACI- height+AD0AIg-76+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 526.1582 247.9961)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Severe necrotizing pancreatitis is associated with a high rate of complications (local and +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.6+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-systemic) and mortality (17 +ACU-). +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.199+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-SIRS accounts for nearly one-half of the mortality from severe acute pancreatitis.+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-28.8+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Local complications from pancreatic necrosis, such as +ADw-a xlink:href+AD0gHA-/PancreasPseudocysts.php+IB0- xlink:show+AD0gHA-new+IB0APg- Pseudocysts+ADw-/a+AD4- and +ADw-a xlink:href+AD0gHA-/LiverAbscesses.php+IB0- xlink:show+AD0gHA-new+IB0APg- Abscesses+ADw-/a+AD4-, can +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-38.399+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-occur from 24 hours to up to six weeks following the onset of acute pancreatitis and +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-48+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-account for many of the deaths that occur two weeks after the onset of acute pancreati+ADw-/tspan+AD4APA-tspan x+AD0AIg-288.694+ACI- y+AD0AIg-48+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg--+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-57.6+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-tis.+ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-154.818+ACI- y+AD0AIg-317.934+ACI- width+AD0AIg-27.762+ACI- height+AD0AIg-44.585+ACI-/+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-2+ACI- x1+AD0AIg-168.22+ACI- y1+AD0AIg-362.519+ACI- x2+AD0AIg-168.22+ACI- y2+AD0AIg-423.579+ACI-/+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-2+ACI- x1+AD0AIg-157.69+ACI- y1+AD0AIg-425.519+ACI- x2+AD0AIg-182.58+ACI- y2+AD0AIg-425.519+ACI-/+AD4-
++ADw-rect x+AD0AIg-165.598+ACI- y+AD0AIg-295.268+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-33.5+ACI- height+AD0AIg-12+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 165.5981 303.7871)+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-12+ACIAPg-Fluids+ADw-/text+AD4-
++ADw-g+AD4-
+	+ADw-g+AD4-
+		+ADw-path d+AD0AIg-M182.598,348.434c12.967,13.358,33.041,28.006,50.744,13.942c15.87-12.607,20.381-37.569,22.256-56.442
+			c0.164-1.653-0.163-3.354,0-5c-1.906,19.189-6.466,42.264-21.498,55.801c-17.245,15.528-38.655-0.066-51.502-13.301
+			C183.413,344.272,181.748,347.557,182.598,348.434L182.598,348.434z+ACI-/+AD4-
+	+ADw-/g+AD4-
++ADw-/g+AD4-
++ADw-g+AD4-
+	+ADw-g+AD4-
+		+ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-miterlimit+AD0AIg-10+ACI- x1+AD0AIg-254.807+ACI- y1+AD0AIg-267.985+ACI- x2+AD0AIg-260.059+ACI- y2+AD0AIg-271.89+ACI-/+AD4-
+		+ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-miterlimit+AD0AIg-10+ACI- x1+AD0AIg-257.599+ACI- y1+AD0AIg-265.835+ACI- x2+AD0AIg-260.03+ACI- y2+AD0AIg-271.913+ACI-/+AD4-
+	+ADw-/g+AD4-
+	+ADw-g+AD4-
+		+ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-miterlimit+AD0AIg-10+ACI- d+AD0AIg-M241.598,253.934l9.889,12.847c0.942,1.226,2.477,1.627,3.426,0.896
+			l2.362-1.819c0.948-0.73,0.954-2.315,0.011-3.541l-9.889-12.848c-0.942-1.225-2.477-1.626-3.426-0.896l-1.052,0.81l-1.311,1.009
+			C240.661,251.123,240.655,252.708,241.598,253.934z+ACI-/+AD4-
+		+ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-miterlimit+AD0AIg-10+ACI- d+AD0AIg-M244.782,241.437l-10.017,7.709
+			c-0.655,0.504-0.933,1.243-0.62,1.649c0.313,0.407,1.099,0.328,1.754-0.177l4.48-3.449l1.766,2.292
+			c0.138,0.18,0.484,0.145,0.774-0.078s0.413-0.55,0.274-0.729l-1.765-2.292l4.486-3.453c0.655-0.504,0.933-1.242,0.62-1.649
+			C246.222,240.853,245.438,240.932,244.782,241.437z+ACI-/+AD4-
+	+ADw-/g+AD4-
++ADw-/g+AD4-
++ADw-g+AD4-
+	+ADw-rect x+AD0AIg-200.098+ACI- y+AD0AIg-224.934+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-55+ACI- height+AD0AIg-13.5+ACI-/+AD4-
+	+ADw-text transform+AD0AIg-matrix(1 0 0 1 200.0981 233.4536)+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-12+ACIAPg-Pain relief+ADw-/text+AD4-
++ADw-/g+AD4-
++ADw-rect x+AD0AIg-352.451+ACI- y+AD0AIg-235.101+ACI- width+AD0AIg-23.629+ACI- height+AD0AIg-30.779+ACI-/+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-2+ACI- x1+AD0AIg-363.858+ACI- y1+AD0AIg-265.88+ACI- x2+AD0AIg-363.858+ACI- y2+AD0AIg-308.034+ACI-/+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-2+ACI- x1+AD0AIg-354.895+ACI- y1+AD0AIg-309.373+ACI- x2+AD0AIg-376.08+ACI- y2+AD0AIg-309.373+ACI-/+AD4-
++ADw-path fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- stroke-width+AD0AIg-2+ACI- d+AD0AIg-M375.265,243.238c-3.333-1.496-4.911-2.539-5.257-8.77
+	c-0.111,0.32-4.272,0.334-4.609,0.19c-0.09,0.762-0.69,2.669-1.175,2.984c-0.724,7.705-0.677,18.127-0.249,25.877
+	c-1.457-0.156-4.077-10.15-6.943-5.615c-6.338,10.025-4.573,32.48-14.229,44.691c-6.407-11.113-13.018-26.039-16.278-40.941+ACI-/+AD4-
++ADw-rect x+AD0AIg-354.127+ACI- y+AD0AIg-170.756+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-90.943+ACI- height+AD0AIg-38.77+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(0.9877 0 0 1 354.1279 179.0146)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-11.6308+ACIAPg-Antibiotics+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-18.609+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-7.7538+ACIAPg-Prophylactic if +ACY-gt+ADs-30+ACUAPA-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-27.914+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-7.7538+ACIAPg- necrosis for 7-14 days only+ADw-/tspan+AD4APA-/text+AD4-
++ADw-g+AD4-
+	+ADw-rect x+AD0AIg-79.929+ACI- y+AD0AIg-118.43+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-177.71+ACI- height+AD0AIg-28.337+ACI-/+AD4-
+	+ADw-text transform+AD0AIg-matrix(1 0 0 1 79.9292 128.3701)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg-Management of mild acute +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-16.8+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg-pancreatitis+ADw-/tspan+AD4APA-/text+AD4-
++ADw-/g+AD4-
++ADw-g+AD4-
+	+ADw-rect x+AD0AIg-78.265+ACI- y+AD0AIg-370.768+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-87.333+ACI- height+AD0AIg-54.666+ACI-/+AD4-
+	+ADw-text transform+AD0AIg-matrix(1 0 0 1 78.2646 379.2871)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-12+ACIAPg-Monitor +ADw-a xlink:href+AD0gHA-/LiverBloods2.php+IB0- xlink:show+AD0gHA-new+IB0APg- Bloods+ADw-/a+AD4-/ +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-14.4+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-12+ACIAPg-haemodynamics+ADw-/tspan+AD4APA-/text+AD4-
++ADw-/g+AD4-
++ADw-rect x+AD0AIg-77.598+ACI- y+AD0AIg-70.435+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-456.735+ACI- height+AD0AIg-26.232+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 77.5981 80.375)+ACI- fill+AD0AIgAj-FF0000+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-14+ACIAPg-Management of severe acute pancreatitis+ADw-/text+AD4-
++ADw-rect x+AD0AIg-354.264+ACI- y+AD0AIg-98.434+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-126+ACI- height+AD0AIg-13+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 354.2642 106.9536)+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-12+ACIAPg-Consider ITU admission+ADw-/text+AD4-
++ADw-g+AD4-
+	+ADw-rect x+AD0AIg-343.265+ACI- y+AD0AIg-321.934+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-113+ACI- height+AD0AIg-63+ACI-/+AD4-
+	+ADw-text transform+AD0AIg-matrix(0.9877 0 0 1 343.2651 330.1914)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-11.6308+ACIAPg-Identify pancreatic +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-13.957+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-11.6308+ACIAPg-necrosis with CT after +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-27.914+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-11.6308+ACIAPg-5-10 days of disease+ADw-/tspan+AD4APA-/text+AD4-
++ADw-/g+AD4-
++ADw-rect x+AD0AIg-364.098+ACI- y+AD0AIg-378.934+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-77.5+ACI- height+AD0AIg-47+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 364.0977 384.6133)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Necrosis +ACY-gt+ADs-30+ACU- then +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-perform needle +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-aspirate of suspicious +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-28.8+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-areas+ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-292.598+ACI- y+AD0AIg-428.934+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-62.5+ACI- height+AD0AIg-39+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 292.5977 434.6133)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-If sterile then treat +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-symptomatically +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-and repeat CT if +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-28.8+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-not improving+ADw-/tspan+AD4APA-/text+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- x1+AD0AIg-367.598+ACI- y1+AD0AIg-416.934+ACI- x2+AD0AIg-355.098+ACI- y2+AD0AIg-428.934+ACI-/+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- x1+AD0AIg-402.276+ACI- y1+AD0AIg-407.777+ACI- x2+AD0AIg-412.098+ACI- y2+AD0AIg-415.934+ACI-/+AD4-
++ADw-rect x+AD0AIg-404.598+ACI- y+AD0AIg-418.934+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-81+ACI- height+AD0AIg-27+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 404.5977 424.6133)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0-+ACI-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-If infected consider +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-appropriate sensitive +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-antibiotics and...+ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-360.098+ACI- y+AD0AIg-462.934+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-50+ACI- height+AD0AIg-83.5+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 360.0977 468.6133)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Extrapancre+ADw-/tspan+AD4APA-tspan x+AD0AIg-39.815+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg--+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-atic complica+ADw-/tspan+AD4APA-tspan x+AD0AIg-44.055+ACI- y+AD0AIg-9.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg--+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0-+ACI-19.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-tions then for +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-28.8+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-laparotomy , +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-38.4+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-correct +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-48+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-complications, +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-57.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-debride and +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-67.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-drain+ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-414.598+ACI- y+AD0AIg-463.434+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-48+ACI- height+AD0AIg-74.5+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 414.5977 469.1133)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Diffuse +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-retroperito+ADw-/tspan+AD4APA-tspan x+AD0AIg-36.366+ACI- y+AD0AIg-9.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg--+ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-neal +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-28.8+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-involvement +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-38.4+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-then consider +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-48+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-laparotomy+ADw-/tspan+AD4APA-/text+AD4-
++ADw-rect x+AD0AIg-463.098+ACI- y+AD0AIg-462.934+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-52.5+ACI- height+AD0AIg-73.5+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 463.0977 468.6133)+ACIAPgA8-tspan x+AD0AIg-0+ACI- y+AD0AIg-0+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Localised +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-9.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-necrosis and +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-19.2+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-infection- +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-28.8+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-consider +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-38.4+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-percutaneous +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-48+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-catheter  +ADw-/tspan+AD4APA-tspan x+AD0AIg-0+ACI- y+AD0AIg-57.601+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-debridement+ADw-/tspan+AD4APA-/text+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- x1+AD0AIg-418.098+ACI- y1+AD0AIg-444.434+ACI- x2+AD0AIg-391.098+ACI- y2+AD0AIg-459.934+ACI-/+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- x1+AD0AIg-427.098+ACI- y1+AD0AIg-443.934+ACI- x2+AD0AIg-427.098+ACI- y2+AD0AIg-459.934+ACI-/+AD4-
++ADw-line fill+AD0AIg-none+ACI- stroke+AD0AIgAj-000000+ACI- x1+AD0AIg-433.098+ACI- y1+AD0AIg-444.434+ACI- x2+AD0AIg-462.598+ACI- y2+AD0AIg-463.434+ACI-/+AD4-
++ADw-rect x+AD0AIg-344.098+ACI- y+AD0AIg-360.934+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-96.5+ACI- height+AD0AIg-38.5+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 344.0977 366.6133)+ACI- font-family+AD0AIg-'MyriadPro-Regular'+ACI- font-size+AD0AIg-8+ACIAPg-Develops in 20+ACU- Apache+ACY-gt+ADs-8+ADw-/text+AD4-
++ADw-rect x+AD0AIg-205.599+ACI- y+AD0AIg-16.102+ACI- fill+AD0AIg-none+ACI- width+AD0AIg-456.735+ACI- height+AD0AIg-26.232+ACI-/+AD4-
++ADw-text transform+AD0AIg-matrix(1 0 0 1 205.5991 33.1406)+ACI- font-family+AD0AIg-'MyriadPro-BoldIt'+ACI- font-size+AD0AIg-24+ACIAPg-Management of acute pancreatitis+ADw-/text+AD4-
++ADw-rect x+AD0AIg-0+ACI- y+AD0AIg-5.048+ACI- fill+AD0AIg-none+ACI- stroke+AD0AIgAj-1A171B+ACI- stroke-width+AD0AIg-3+ACI- width+AD0AIg-841.889+ACI- height+AD0AIg-595.275+ACI-/+AD4-
+ +ADw-/g+AD4APA-circle cx+AD0AIg-50+ACI- cy+AD0AIg-50+ACI- r+AD0AIg-42+ACI- fill+AD0AIg-white+ACI- opacity+AD0AIg-0.75+ACI-/+AD4-
++ADw-path class+AD0AIg-button+ACI- onclick+AD0AIg-pan(0,50)+ACI-
+  d+AD0AIg-M50 10 l12 20 a40,70 0 0,0 -24,0z+ACI- /+AD4-
++ADw-path class+AD0AIg-button+ACI- onclick+AD0AIg-pan(50,0)+ACI-
+  d+AD0AIg-M10 50 l20 -12 a70,40 0 0,0 0,24z+ACI- /+AD4-
++ADw-path class+AD0AIg-button+ACI- onclick+AD0AIg-pan(0,-50)+ACI-
+  d+AD0AIg-M50 90 l12 -20 a40,70 0 0,1 -24,0z+ACI- /+AD4-
++ADw-path class+AD0AIg-button+ACI- onclick+AD0AIg-pan(-50,0)+ACI-
+  d+AD0AIg-M90 50 l-20 -12 a70,40 0 0,1 0,24z+ACI- /+AD4-
+  
++ADw-circle class+AD0AIg-compass+ACI- cx+AD0AIg-50+ACI- cy+AD0AIg-50+ACI- r+AD0AIg-20+ACI-/+AD4-
++ADw-circle class+AD0AIg-button+ACI-  cx+AD0AIg-50+ACI- cy+AD0AIg-41+ACI- r+AD0AIg-8+ACI-
+  onclick+AD0AIg-zoom(0.8)+ACI-/+AD4-
++ADw-circle class+AD0AIg-button+ACI-  cx+AD0AIg-50+ACI- cy+AD0AIg-59+ACI- r+AD0AIg-8+ACI-
+  onclick+AD0AIg-zoom(1.25)+ACI-/+AD4-
+
++ADw-rect class+AD0AIg-plus-minus+ACI- x+AD0AIg-46+ACI- y+AD0AIg-39.5+ACI-
+  width+AD0AIg-8+ACI- height+AD0AIg-3+ACI-/+AD4-
++ADw-rect class+AD0AIg-plus-minus+ACI- x+AD0AIg-46+ACI- y+AD0AIg-57.5+ACI-
+  width+AD0AIg-8+ACI- height+AD0AIg-3+ACI-/+AD4-
++ADw-rect class+AD0AIg-plus-minus+ACI- x+AD0AIg-48.5+ACI- y+AD0AIg-55+ACI-
+ width+AD0AIg-3+ACI- height+AD0AIg-8+ACI-/+AD4-
+ +ADw-style+AD4-
+  .compass+AHs-
+    fill:  +ACM-fff+ADs-
+    stroke:  +ACM-000+ADs-
+    stroke-width:  1.5+ADs-
+  +AH0-
+  .button+AHs-
+    fill:  +ACM-225EA8+ADs-
+    stroke:  +ACM-0C2C84+ADs-
+    stroke-miterlimit:	6+ADs-
+    stroke-linecap:  round+ADs-
+  +AH0-
+  .button:hover+AHs-
+    stroke-width:  2+ADs-
+  +AH0-
+  .plus-minus+AHs-
+    fill:  +ACM-fff+ADs-
+    pointer-events: none+ADs-
+  +AH0-
++ADw-/style+AD4-
++ADw-/svg+AD4-
+

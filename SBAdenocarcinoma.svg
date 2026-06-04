@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<path opacity="0.25" d="M752.14,337.353c0,4.479-6.834,8.111-15.264,8.111h-66.14c-8.43,0-15.264-3.632-15.264-8.111v-32.443
+	c0-4.48,6.834-8.111,15.264-8.111h66.14c8.43,0,15.264,3.631,15.264,8.111V337.353z"/>
+<path opacity="0.25" d="M751.806,395.688c0,5.216-6.646,9.444-14.842,9.444h-64.316c-8.196,0-14.842-4.229-14.842-9.444v-37.778
+	c0-5.216,6.646-9.444,14.842-9.444h64.316c8.196,0,14.842,4.229,14.842,9.444V395.688z"/>
+<path fill="none" stroke="#000000" d="M574.03,515.217c0,6.627-5.374,12-12,12H403.04c-6.627,0-12-5.373-12-12v-13.498
+	c0-6.627,5.373-12,12-12H562.03c6.626,0,12,5.373,12,12V515.217z"/>
+<rect x="254.362" y="35.748" fill="none" width="244.251" height="11.556"/>
+<text transform="matrix(0.9081 0 0 1 254.3623 41.4277)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="8"><a xlink:href="/SBAdenocarcinoma.php" xlink:show="new" style="fill:orange">Adenocarcinoma</a>s</tspan><tspan x="62.262" y="0" font-family="'MyriadPro-Regular'" font-size="8"> — <a xlink:href="/SBAdenocarcinoma.php" xlink:show="new" style="fill:orange">Adenocarcinoma</a>s  from 25 to 50% of small bowel cancers</tspan></text>
+<rect x="403.456" y="498.62" fill="none" width="162" height="32.334"/>
+<text transform="matrix(0.9081 0 0 1 403.4561 508.5605)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Diagnosis:</tspan><tspan x="63.517" y="0" fill="#FF0000" font-family="'MyriadPro-It'" font-size="14"> </tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">On <a xlink:href="/MiscBleedAngiography.php" xlink:show="new" style="fill:orange">Angiography</a> hypervascular with encased vessels</tspan></text>
+<g>
+	<path fill="none" stroke="#000000" d="M508.52,54.131c-5.498,15.18-0.018,37.043,0.334,52.703
+		c120.877,8.435,117.184,119.899,17.635,149.441c-41.646,12.359-93.412-13.569-123.678,18.218
+		c-52.521,55.162,34.512,42.872,61.909,61.017c67.945,45.002,66.867,60.563,37.153,142.182"/>
+	<path fill="none" stroke="#000000" d="M477.497,60.549c-0.024,20.582,8.976,41.582,15.976,61.582c6,19,10,40,1,59
+		c-23,33-63,42-96,65c-11,8-21,16-30,27c-1,2-3,5-5,7c-10,12-14,29-2.141,41.359"/>
+</g>
+<rect x="211.141" y="214.464" fill="none" width="124.667" height="38.334"/>
+<text transform="matrix(1 0 0 1 211.1406 220.1445)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Highest incidence in duodeneum </tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">(65% periampullary), then progres</tspan><tspan x="113.741" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">-</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">sively less through small bowel</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">NB Crohns is opposite -70% in ileum</tspan></text>
+<path fill="#FFFFFF" stroke="#000000" d="M511.984,266.861c0,3.471-4.693,6.285-10.482,6.285H377.467
+	c-5.789,0-10.482-2.814-10.482-6.285v-31.43c0-3.471,4.693-6.285,10.482-6.285h124.035c5.789,0,10.482,2.814,10.482,6.285V266.861z"
+	/>
+<rect x="371.985" y="231.146" fill="none" width="142" height="40"/>
+<text transform="matrix(0.9081 0 0 1 371.9849 241.0854)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Risk factors</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">HNPCC/Peutz-Jeghers/FAP</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Crohn&apos;s/<a xlink:href="/SBCoeliac.php" xlink:show="new" style="fill:orange">Coeliac</a> sprue/Urological ileal conduit</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Increased age more than 50</tspan></text>
+<rect x="504.473" y="136.131" fill="none" width="88" height="88.333"/>
+<text transform="matrix(0.9081 0 0 1 504.4727 146.0708)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Presentation</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-It'" font-size="8">Abdominal pain (66 percent), </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-It'" font-size="8">Obstruction (40 percent)</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-It'" font-size="8">Bleeding (24 percent) [30] . </tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="8">75% were stage III or IV at </tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">presentation.</tspan></text>
+<rect x="344.473" y="361.526" fill="none" width="45" height="43.563"/>
+<text transform="matrix(1 0 0 1 344.4722 367.2061)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Adenoma to </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">Carcinoma </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Sequence</tspan></text>
+<g>
+	<path fill="none" stroke="#000000" d="M362.282,322.373c2.786-1.434,0.928-6.313,3.805-7.061c5.743-1.488,2.981,4.129,1.113,5.545
+		c-1.303,0.988-3.248,0.802-4.533,2.096"/>
+	<path fill="none" stroke="#000000" d="M369.672,330.152c4.377-3.157,3.031-16.311,10.717-10.02
+		c1.315,1.076,1.937,2.594,3.531,3.662c-1.856,7.053-9.445,3.248-13.21,7.646"/>
+	<path fill="none" stroke="#000000" d="M379.127,340.332c3.195-3.368,7.544-19.771,12.862-16.384
+		c0.621,0.396,4.442,5.79,4.813,6.586c2.727,5.844-0.933,6.602-6.494,8.217c-3.421,0.994-7.675,0.769-9.813,3.686"/>
+	<path fill="none" stroke="#000000" d="M392.5,353.268c2.006-2.007-0.616-11.948,5.402-7.216c-0.974-2.67,1.288-8.059,2.516-2.437
+		c2.038-1.088,0.758-5.355,2.178-5.909c3.396-1.326,3.166,4.294,0.93,5.494c2.051,1.044,4.168,0.698,5.843-0.155
+		c-0.526-0.692-0.794-1.604-1.301-2.316c0.005-0.002,0.275-0.325,0.295-0.287c10.442,1.132,0.617,5.419,3.518,7.96
+		c-0.946,3.795-5.905-0.439-4.104,5.701c0.229,0.435,0.784,0.743,1.045,1.17c-1.832,1.236-3.202-0.658-4.411-0.28
+		c-2.638,0.825-2.077,1.565-4.769,1.739c-2.061,0.134-3.527-3.361-5.637,0.007"/>
+	<line fill="none" stroke="#000000" x1="361.737" y1="321.938" x2="419.262" y2="384.342"/>
+	<path fill="none" stroke="#000000" d="M392.727,353.06c-0.405,0.37-0.81,0.741-1.215,1.111"/>
+	<path fill="#FFFFFF" stroke="#000000" d="M401.285,371.705c1.654-3.491,4.968,0.095,6.778-1.395
+		c3.508-2.885-1.834-8.061,7.313-7.918c-0.287-0.238-0.721-0.362-1.149-0.616c-0.671-4.72,4.81-8.962,3.66-10.503
+		c-0.051,0.01,0.346-0.864,0.409-0.725c-1.629,6.333,3.438,2.184,7.083,3.87c2.45,1.135,2.875,2.761,0.253,4.075
+		c0.701-0.013,2.19,0.571,3.25,0.437c0.852,1.764,0.635,3.154-0.432,4.508c-8.591-8.132-10.568,6.196-1.723,3.442
+		c0.049,1.893-1.096,3.488-2.594,4.591c1.023-0.105,2.337,0.325,3.175,0.298c-0.155,0.678-0.173,1.275-0.526,1.947
+		c3.092-3.947,4.861-8.457,8.793-11.74c-0.717,2.245-1.973,3.694-2.494,5.617c-0.714,2.643,0.36,3.747,0.654,7.574
+		c0.962,12.607-10.996-5.34-14.263,0.963c0.729-0.675,0.813-1.458,1.203-2.276c-0.99-1.438-1.102-1.406-2.063-3.657
+		c-0.681-0.184-1.664-0.412-2.321-0.468c0.249,1.478-0.374,1.184,1.047,2.931c-0.254,0.192-1.025,0.685-1.093,1.011
+		c-0.093-0.155,0.518-0.286,0.534-0.316c-0.334,0.967-0.302,3.191-0.574,4.285c1.048-0.72,2.982-0.35,4.084-0.849
+		c1.906,3.72-2.299,3.299-5.127,2.346c-1.542-1.635-2.155-1.598-4.052-0.398c-0.031,0.005,0.263-0.083,0.2-0.03
+		c-1.445,0.261-2.291,0.96-3.34,1.98"/>
+	<g>
+		<g>
+			<line fill="none" stroke="#000000" x1="369.328" y1="339.833" x2="393.034" y2="365.736"/>
+			<path d="M397.108,370.188c-2.694-1.384-6.399-2.77-9.277-3.095l4.668-1.941l2.347-4.479
+				C394.916,363.569,395.968,367.383,397.108,370.188z"/>
+		</g>
+	</g>
+	<g>
+		<g>
+			<line fill="none" stroke="#000000" x1="406.825" y1="375.962" x2="392.782" y2="387.913"/>
+			<path d="M388.186,391.824c1.479-2.643,2.997-6.295,3.427-9.16l1.772,4.735l4.391,2.507
+				C394.879,389.872,391.031,390.786,388.186,391.824z"/>
+		</g>
+	</g>
+</g>
+<rect x="379.473" y="395.757" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="32" height="18.75"/>
+<text transform="matrix(1 0 0 1 379.4731 402.1465)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="9">Invade </tspan><tspan x="0" y="10.8" font-family="'MyriadPro-Regular'" font-size="9">Locally</tspan></text>
+<rect x="636.809" y="164.131" fill-rule="evenodd" clip-rule="evenodd" fill="none" width="133.332" height="50.667"/>
+<text transform="matrix(1 0 0 1 636.8086 169.8115)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">For duodenal <a xlink:href="/SBAdenocarcinoma.php" xlink:show="new" style="fill:orange">Adenocarcinoma</a>s:</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">1st/2nd part: Whipple’s</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">3rd/4th part: Segmental resection</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Distal Ileum: Right hemicolectomy</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">Jejunum: Wide local excision</tspan></text>
+<text transform="matrix(1 0 0 1 657.6582 311.7061)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">5 year survival</tspan><tspan x="0" y="7.2" font-family="'MyriadPro-Regular'" font-size="6">Stage I — 100 percent </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="6">Stage II — 52 percent </tspan><tspan x="0" y="21.6" font-family="'MyriadPro-Regular'" font-size="6">Stage III — 45 percent </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="6">Stage IV — 0 percent</tspan></text>
+<path fill="none" stroke="#000000" d="M418.473,383.631c41.37,11.938,39.558,60.902,36,97"/>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" x1="469.473" y1="301.131" x2="641.473" y2="325.131"/>
+		<path d="M647.451,325.965c-2.958,0.651-6.697,1.945-9.123,3.528l2.36-4.472l-1.046-4.947
+			C641.543,322.262,644.783,324.529,647.451,325.965z"/>
+	</g>
+</g>
+<rect x="663.806" y="354.465" fill="none" width="61.833" height="58.5"/>
+<text transform="matrix(1 0 0 1 663.8066 360.1445)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Jejunal/ Ileal</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">5 year prognosis</tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="8">Stage 1- 70%</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">Overal l 25%</tspan></text>
+<rect x="768.974" y="308.967" fill="none" width="59.582" height="87.035"/>
+<text transform="matrix(1 0 0 1 768.9736 314.6465)"><tspan x="0" y="0" font-family="'MyriadPro-Bold'" font-size="8">Chemotherapy</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">No particular </tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="8">protocol</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">Often prescribed </tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">colorectal type </tspan><tspan x="0" y="57.601" font-family="'MyriadPro-Regular'" font-size="8">chemotherapy as </tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="8">adjuvant or </tspan><tspan x="0" y="76.8" font-family="'MyriadPro-Regular'" font-size="8">neoadjuvant</tspan></text>
+<path fill="none" stroke="#000000" stroke-width="0.5" d="M752.189,285.988c13.771,3.472-0.436,50.351,14.145,61.67
+	c-8.256,16.339,0.454,50.018-10.13,58.488"/>
+<rect x="160.888" y="11.576" fill="none" width="469.151" height="18.831"/>
+<text transform="matrix(1 0 0 1 160.8882 28.6152)" font-family="'MyriadPro-BoldIt'" font-size="24">Small Bowel <a xlink:href="/SBAdenocarcinoma.php" xlink:show="new" style="fill:orange">Adenocarcinoma</a> and Adenomas</text>
+<rect x="81.938" y="288.972" fill="none" width="225.731" height="205.695"/>
+<text transform="matrix(1 0 0 1 81.9375 298.9111)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Adenomas</tspan><tspan x="0" y="9.601" font-family="'MyriadPro-It'" font-size="8">1. Villous adenomas</tspan><tspan x="63.783" y="9.601" font-family="'MyriadPro-Regular'" font-size="8"> - </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Largest potential for malignancy. 30% are malignant </tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="8">Superfically may look normal with malignancy deeper</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">May also have colonic adenomas</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8">PC:leeding or obstruction of either the small bowel or biliary tract.</tspan><tspan x="0" y="67.2" font-family="'MyriadPro-It'" font-size="8">2. Tubular adenomas</tspan><tspan x="67.567" y="67.2" font-family="'MyriadPro-Regular'" font-size="8"> </tspan><tspan x="0" y="76.801" font-family="'MyriadPro-Regular'" font-size="8">Most common in the duodenum</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="8">May present with bleeding or obstruction.</tspan><tspan x="0" y="105.601" font-family="'MyriadPro-It'" font-size="8">3. Brunner&apos;s gland adenoma</tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="8">Rare </tspan><tspan x="0" y="124.801" font-family="'MyriadPro-Regular'" font-size="8">Caused by hyperplasia of the exocrine glands within the proximal </tspan><tspan x="0" y="134.4" font-family="'MyriadPro-Regular'" font-size="8">duodenal mucosa.</tspan><tspan x="0" y="160.801" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Treatment:</tspan><tspan x="67.241" y="160.801" fill="#FF0000" font-family="'MyriadPro-Regular'" font-size="14"> </tspan><tspan x="0" y="170.4" font-family="'MyriadPro-Regular'" font-size="8">Endoscopic <a xlink:href="/ColonPolyp.php" xlink:show="new" style="fill:orange"> Polyp</a>ectomy, simple local resection, or submucosal </tspan><tspan x="0" y="180" font-family="'MyriadPro-Regular'" font-size="8">resection if no malignancy found</tspan><tspan x="0" y="189.601" font-family="'MyriadPro-Regular'" font-size="8"><a xlink:href="/SBWhipples.php" xlink:show="new" style="fill:orange">Whipples</a> if periampullary villous adenoma</tspan></text>
+<rect x="79.777" y="285.97" fill="none" stroke="#000000" width="231.333" height="214"/>
+<line fill="none" stroke="#000000" stroke-width="0.7583" x1="361.333" y1="321.49" x2="312.61" y2="289.97"/>
+<line fill="none" stroke="#000000" stroke-width="0.7583" x1="361.333" y1="321.49" x2="312.61" y2="431.97"/>
+<rect x="400.14" y="281.381" fill="none" width="71" height="38.885"/>
+<text transform="matrix(1 0 0 1 400.1401 287.0605)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Duodenal </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Regular'" font-size="8">(prognostic factors/ </tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">prognosis as per </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">colo<a xlink:href="/ColonRectalCancer2.php" xlink:show="new" style="fill:orange"> Rectal Cancer</a></tspan></text>
+<rect x="580.973" y="332.631" fill="none" width="47.5" height="19.206"/>
+<text transform="matrix(1 0 0 1 580.9727 338.3105)"><tspan x="0" y="0" font-family="'MyriadPro-Bold'" font-size="8">35% distant </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Bold'" font-size="8">mets</tspan></text>
+<rect x="532.473" y="325.131" fill="none" width="43" height="18.717"/>
+<text transform="matrix(1 0 0 1 532.4727 330.8105)"><tspan x="0" y="0" font-family="'MyriadPro-Bold'" font-size="8">35% mets </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Bold'" font-size="8">to LN</tspan></text>
+<rect x="482.473" y="318.131" fill="none" width="43" height="18.717"/>
+<text transform="matrix(1 0 0 1 482.4727 323.8105)"><tspan x="0" y="0" font-family="'MyriadPro-Bold'" font-size="8">70% </tspan><tspan x="0" y="9.601" font-family="'MyriadPro-Bold'" font-size="8">resectable</tspan></text>
+<rect x="631.669" y="159.334" fill="none" stroke="#000000" width="124.666" height="54"/>
+<rect x="207.668" y="210.667" fill="none" stroke="#000000" width="128.139" height="42.131"/>
+<line fill="none" stroke="#000000" x1="358.335" y1="288.001" x2="335.807" y2="210.667"/>
+<line fill="none" stroke="#000000" x1="358.335" y1="288.001" x2="297.668" y2="253.334"/>
+<rect fill="none" stroke="#1A171B" stroke-width="3" width="841.89" height="595.275"/>
+ </g>
+</svg>
+

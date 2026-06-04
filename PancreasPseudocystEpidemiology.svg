@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<rect x="76.807" y="70.538" opacity="0.12" width="418" height="311"/>
+<rect x="90.807" y="78.538" fill="none" width="378" height="305"/>
+<text transform="matrix(1 0 0 1 90.8066 91.3184)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="18">Definition</tspan><tspan x="0" y="7.199" font-family="'MyriadPro-Regular'" font-size="6">A maturing collection of pancreatic juice &gt;4 weeks old</tspan><tspan x="0" y="14.399" font-family="'MyriadPro-Regular'" font-size="6">Encased by reactive granulation tissue (therefore not a true cyst)</tspan><tspan x="0" y="21.6" font-family="'MyriadPro-Regular'" font-size="6">Occurring in or around the pancreas </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="6">As a consequence of inflammatory pancreatitis or ductal leakage.</tspan><tspan x="0" y="36" font-family="'MyriadPro-Regular'" font-size="6">Can be single or multiple</tspan><tspan x="0" y="43.199" font-family="'MyriadPro-Regular'" font-size="6">Small or large.</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="6">Most <a xlink:href="/PancreasPseudocysts.php" xlink:show="new"> Pseudocysts</a> communicate with the pancreatic ductal system and contain high concentrations of digestive enzymes.</tspan><tspan x="0" y="64.8" font-family="'MyriadPro-Regular'" font-size="6">The walls of <a xlink:href="/PancreasPseudocysts.php" xlink:show="new"> Pseudocysts</a> are formed by </tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="6">-Stomach</tspan><tspan x="0" y="79.199" font-family="'MyriadPro-Regular'" font-size="6">-Transverse mesocolon</tspan><tspan x="0" y="86.399" font-family="'MyriadPro-Regular'" font-size="6">-Gastrocolic omentum</tspan><tspan x="0" y="93.6" font-family="'MyriadPro-Regular'" font-size="6">-Pancreas</tspan><tspan x="0" y="115.199" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="18">Aetiology</tspan><tspan x="0" y="122.399" font-family="'MyriadPro-Regular'" font-size="6">-Acute pancreatitis (10%). (from liquefied necrosis organizing into a pseudocyst)</tspan><tspan x="0" y="129.6" font-family="'MyriadPro-Regular'" font-size="6">-Parenchymal necrosis causing complete ductal destruction</tspan><tspan x="0" y="136.8" font-family="'MyriadPro-Regular'" font-size="6">-<a xlink:href="/PancChronicPanUNFINISHED.php" xlink:show="new"> Chronic Pancreatitis</a> <a xlink:href="/PancreasPseudocysts.php" xlink:show="new"> Pseudocysts</a> are due to an acute attack or progressive ductal destruction from strictures/ stones</tspan><tspan x="0" y="144" font-family="'MyriadPro-Regular'" font-size="6">-Blunt or penetrating trauma causing ductal disruption</tspan><tspan x="0" y="165.6" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="18">linical Manifestations</tspan><tspan x="0" y="180" font-family="'MyriadPro-Regular'" font-size="6">Abdominal pain</tspan><tspan x="0" y="187.199" font-family="'MyriadPro-Regular'" font-size="6">Problems related to complications</tspan><tspan x="0" y="194.399" font-family="'MyriadPro-Regular'" font-size="6">Sepsis (if secondarily infected)</tspan><tspan x="0" y="216" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="18">Complications</tspan><tspan x="0" y="223.199" font-family="'MyriadPro-Regular'" font-size="6">Duodenal obstruction</tspan><tspan x="0" y="230.399" font-family="'MyriadPro-Regular'" font-size="6">Biliary obstruction</tspan><tspan x="0" y="237.6" font-family="'MyriadPro-Regular'" font-size="6">Vascular occlusion/ digestion (causing pseudoaneurysm (in 10%)/ bleeding into pseudocyst/ GI bleeding or haemosuccus pancreaticus(=bleeding into </tspan><tspan x="0" y="244.8" font-family="'MyriadPro-Regular'" font-size="6">pancreatic duct))</tspan><tspan x="0" y="252" font-family="'MyriadPro-Regular'" font-size="6">Fistula formation into adjacent viscera, the pleural space, or pericardium.</tspan><tspan x="0" y="273.6" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="18">Diagnosis</tspan><tspan x="0" y="280.8" font-family="'MyriadPro-Regular'" font-size="6">Usually radiological</tspan><tspan x="0" y="288" font-family="'MyriadPro-Regular'" font-size="6">If EUS and FNA, amylase will be high if communicates with pancreatic duct (&gt;1000 IU/L)</tspan></text>
+<g>
+	<g>
+		<path fill="none" stroke="#000000" stroke-width="0.4423" d="M223.005,192.614c1.167-2.149,3.005-0.907,4.366,0.353
+			c0.042,0.159,0.078,0.319,0.107,0.481c1.588,0.037,3.076-0.632,4.641-0.619c1.463,0.013,2.261,1.235,3.586,1.353
+			c1.655,0.148,3.279-1.46,4.98-1.576c2-0.137,3.738,1.012,5.359,2.033c1.699-1.037,3.867-2.53,5.924-1.64
+			c1.327,0.575,2.13,2.195,3.734,2.002c1.947-0.234,3.236-2.408,5.089-2.956c2.313-0.683,3.435,1.465,4.376,3.221"/>
+		<path fill="none" stroke="#000000" stroke-width="0.4423" d="M222.563,201.767c1.168,2.149,3.006,0.907,4.365-0.353
+			c0.043-0.159,0.079-0.319,0.107-0.482c1.588-0.037,3.076,0.633,4.642,0.619c1.463-0.013,2.261-1.235,3.587-1.353
+			c1.654-0.148,3.279,1.459,4.98,1.576c2,0.137,3.737-1.012,5.358-2.033c1.7,1.037,3.867,2.53,5.924,1.64
+			c1.327-0.575,2.13-2.196,3.735-2.002c1.946,0.234,3.235,2.408,5.088,2.956c2.313,0.683,3.434-1.465,4.375-3.221"/>
+	</g>
+	<g>
+		<g id="XMLID_2_">
+			<g>
+				<path fill="#FFF200" d="M263.84,175.512v0.296c-4.272,2.879-8.602,5.436-13.706,6.506c-5.462,1.146-11.141,0.906-16.691,0.778
+					c-3.153-0.075-6.307-0.142-9.456-0.204c0.128-0.084,0.204-0.208,0.323-0.323c0.182-0.164,0.402-0.305,0.606-0.438
+					c0.172-0.11,0.34-0.226,0.5-0.349c0.128-0.102,0.486-0.305,0.495-0.469c0.469-0.496,0.518-1.035,0.535-1.672
+					c2.671-0.327,5.258-0.801,7.744-1.893c2.937-1.287,5.559-3.171,8.412-4.63C250.183,169.231,256.764,171.797,263.84,175.512z"/>
+			</g>
+			<g>
+				<path fill="none" stroke="#FFF200" stroke-width="0.4423" d="M263.84,175.512c-7.076-3.715-13.657-6.28-21.238-2.397
+					c-2.853,1.459-5.475,3.343-8.412,4.63c-2.486,1.092-5.073,1.566-7.744,1.893c-0.018,0-0.031,0.004-0.049,0.004"/>
+				<path fill="none" stroke="#FFF200" stroke-width="0.4423" d="M263.84,175.808c-4.272,2.879-8.602,5.436-13.706,6.506
+					c-5.462,1.146-11.141,0.906-16.691,0.778c-3.153-0.075-6.307-0.142-9.456-0.204c-0.08,0-0.164-0.004-0.243-0.004"/>
+				<path fill="none" stroke="#FFF200" stroke-width="0.4423" d="M226.451,179.475c0,0.057-0.004,0.11-0.004,0.164
+					c-0.018,0.637-0.066,1.176-0.535,1.672c-0.009,0.164-0.367,0.367-0.495,0.469c-0.16,0.124-0.328,0.239-0.5,0.349
+					c-0.204,0.133-0.424,0.274-0.606,0.438c-0.119,0.115-0.194,0.239-0.323,0.323c-0.04,0.031-0.084,0.053-0.133,0.071"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path d="M226.247,181.424c10.275,0.785,19.424-4.681,29.594-4.715c0.487-0.002,0.657-0.624,0.077-0.622
+					c-10.093,0.034-19.192,5.498-29.375,4.719C226.129,180.774,225.668,181.38,226.247,181.424L226.247,181.424z"/>
+			</g>
+		</g>
+	</g>
+	<g>
+		<path fill="#FFFFFF" stroke="#000000" stroke-width="0.4423" d="M215.376,178.425c6.253,2.481,14.055,5.811,20.116,1.104
+			c3.281-2.549,5.277-6.509,6.849-10.259c2.155-5.144,3.643-10.553,5.173-15.906"/>
+		<path fill="#FFFFFF" stroke="#000000" stroke-width="0.4423" d="M216.85,176.066c2.021,1.039,5.36,3.273,7.76,2.291
+			c2.195-0.899,2.511-4.281,3.059-6.247c0.814-2.929,2-5.628,4.421-7.58c2.333-1.881,5.245-2.815,7.697-4.507
+			c2.825-1.95,4.327-4.764,5.664-7.839"/>
+	</g>
+	<line fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.4423" x1="228.645" y1="177.838" x2="226.875" y2="180.194"/>
+	<line fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0.4926" x1="256.949" y1="153.953" x2="258.855" y2="155.199"/>
+	<g opacity="0.25">
+		<g>
+			<path d="M230.617,178.516c0.713,1.443,2.493,1.962,4.63,2.481c3.205,0.52,6.054-0.519,8.19-2.337
+				c3.562,0.52,7.834,2.337,10.684-0.491c1.816,1.486,5.672,2.117,7.359,0.173c0.475,6.031,1.188,12.003-0.236,17.976
+				c0,0.26-0.356,0.52-0.713,0.52c-3.561-0.779-7.122-1.559-10.684-0.26c-4.273-0.779-9.615-2.597-12.82,0.461
+				c-1.059-2.992,2.399-2.048,0,0c-1.059-2.992-3.953-0.668-6.43-0.369c-1.549,0.188-2.807-0.424-4.177-0.816
+				c-1.698-0.486-2.965,0.048-4.112,1.012c-0.891-2.399,0.149-5.02-0.066-7.472c-0.248-2.813-1.04-5.581-1.195-8.401"/>
+			<g>
+				<path d="M230.344,178.63c2.023,2.581,6.469,3.372,9.514,2.194c2.205-0.853,3.651-1.996,6.17-1.466
+					c1.847,0.389,3.884,0.802,5.761,0.299c1.636-0.438,2.244-1.078,4.056-0.322c1.094,0.456,2.654,0.534,3.795,0.228
+					c2.043-0.547,1.637-0.033,1.841,2.47c0.172,2.104,1.717,15.178-2.55,14.267c-2.482-0.53-4.76-0.646-7.262-0.368
+					c-3.101,0.343-5.492-0.641-8.518-0.727c-2.556-0.073-5.017,1.591-7.194,0.259c-0.5-0.306-1.685,0.041-2.161,0.139
+					c-2.408,0.493-2.689,1.326-5.847,0.521c-1.04-0.265-1.925-0.742-3.053-0.598c-3.381,0.431-2.703-1.039-2.355-4.68
+					c0.31-3.248-0.893-6.702-1.199-9.931c-0.019-0.192-0.609-0.064-0.588,0.157c0.268,2.822,0.854,5.589,1.195,8.401
+					c0.322,2.647-0.524,4.84,0.066,7.472c0.039,0.17,0.392,0.063,0.476,0.007c2.817-1.876,5.169-0.195,7.993-0.116
+					c1.967,0.055,4.601-2.602,6.25,0.282c0.11,0.192,0.458,0.052,0.567-0.073c1.97-2.256-1.158-2.916-0.567,0.073
+					c0.04,0.202,0.446,0.031,0.529-0.032c3.362-2.555,7.539-1.358,11.094-0.608c-0.167-0.035,1.11,0.36,1.53,0.246
+					c5.959-1.626,6.095,0.191,10.53,0.28c0.249,0.005,0.497-0.115,0.72-0.208c1.294-0.542,1.077-4.797,1.169-5.89
+					c0.355-4.191-0.192-8.469-0.532-12.641c-0.017-0.202-0.459-0.025-0.529,0.032c-2.674,1.318-4.971,1.229-6.89-0.267
+					c-0.132-0.086-0.361,0.013-0.469,0.094c-5.028,3.797-6.254-0.152-10.408,0.376c-4.83,0.616-9.401,3.969-12.588-0.098
+					C230.767,178.244,230.201,178.447,230.344,178.63L230.344,178.63z"/>
+			</g>
+		</g>
+		<g>
+			<path d="M230.143,178.516c-3.323,3.981-4.985,1.039-9.496,2.597"/>
+			<g>
+				<path d="M229.903,178.451c-1.489,1.691-2.849,2.176-5.037,2.019c-1.476-0.106-2.85,0.03-4.265,0.473
+					c-0.35,0.109-0.264,0.45,0.091,0.339c1.982-0.621,3.794-0.303,5.801-0.385c1.631-0.066,2.866-1.155,3.889-2.317
+					C230.62,178.31,230.051,178.283,229.903,178.451L229.903,178.451z"/>
+			</g>
+		</g>
+	</g>
+</g>
+<rect x="90" y="18" fill="none" width="402" height="31"/>
+<text transform="matrix(1 0 0 1 90 35.04)" font-family="'MyriadPro-BoldIt'" font-size="24">Pancreatic <a xlink:href="/PancreasPseudocysts.php" xlink:show="new"> Pseudocysts</a> Epidemiology</text>
+
+<linearGradient id="SVGID_20_" gradientUnits="userSpaceOnUse" x1="55.8555" y1="548.7832" x2="485.623" y2="548.7832">
+	<stop  offset="0" style="stop-color:#FFFFFF"/>
+	<stop  offset="1" style="stop-color:#000000"/>
+</linearGradient>
+<path opacity="0.46" fill="url(#SVGID_20_)" stroke="#000000" d="M55.855,532.326c2.613-42.323,42.854-53.746,62.311-17.951
+	c3.496-70.87,115.199-100.683,120.064-24.516c18.393-51.198,95.297-74.658,108.388-6.432
+	c50.846-57.235,82.345,38.668,139.005,40.238c-49.397,24.063-27.103,79.429-97.436,46.02
+	c-28.516,52.237-84.371,104.342-116.457,30.761c-26.407,40.741-93.236,91.403-114.297,20.505
+	c-40.978,28.291-64.138-30.547-90.459-53.299"/>
+<g>
+	<g opacity="0.78">
+		<path fill="none" stroke="#000000" d="M120.931,543.729c17.153-2.26,35.691-5.804,48.933-18.046"/>
+		<path fill="none" stroke="#000000" d="M124.192,561.174c46.004-12.502,103.176-7.618,150.571,0.623
+			c22.005-8.412,44.639-20.12,67.887-21.171c13.754-0.621,27.366,6.786,42.523,4.306"/>
+		<path fill="none" stroke="#000000" d="M179.651,531.698c-4.503,4.385-9.562,9.049-14.354,13.233"/>
+		<path fill="none" stroke="#000000" d="M322.883,528.695c19.37-0.611,39.039-0.069,58.376,1.198"/>
+		<path fill="none" stroke="#000000" d="M165.297,543.729c44.893-1.012,89.067-9.89,133.729-13.621
+			c2.649-0.221,5.302-0.424,7.954-0.605"/>
+	</g>
+	<g>
+		<g>
+			<path d="M307.157,529.648c-6.696-3.991-10.692-8.81-10.798-16.846c-0.115-8.782,7.354-24.211,18.258-20.056
+				c5.949,2.268,9.706,9.015,11.875,14.607c2.999,7.734,1.967,15.767-3.783,21.869c-0.372,0.395,1.438,0.143,1.74-0.178
+				c6.721-7.132,6.766-15.855,3.02-24.541c-2.759-6.397-8.838-14.101-16.639-13.31c-7.694,0.78-12.741,7.882-15.125,14.622
+				c-3.72,10.517,0.562,19.069,9.628,24.472C305.795,530.565,307.359,529.769,307.157,529.648L307.157,529.648z"/>
+		</g>
+	</g>
+	<ellipse fill="none" stroke="#000000" cx="193.026" cy="580.239" rx="20.552" ry="18.443"/>
+</g>
+<rect x="244.564" y="478.455" fill="none" width="111" height="14"/>
+<text transform="matrix(1 0 0 1 244.5645 486.9746)" font-family="'MyriadPro-Regular'" font-size="12">Non-communicating</text>
+<rect x="157.578" y="606.455" fill="none" width="84" height="15"/>
+<text transform="matrix(1 0 0 1 157.5781 614.9746)" font-family="'MyriadPro-Regular'" font-size="12">Communicating</text>
+<rect x="40" y="411" fill="none" width="116" height="29"/>
+<text transform="matrix(1 0 0 1 40 419.52)" font-family="'MyriadPro-Regular'" font-size="12">Types of pseudocyst:</text>
+ </g>
+</svg>
+

@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1047.713px" height="1211.35px" viewBox="0 0 1047.713 1211.35"
+	 enable-background="new 0 0 1047.713 1211.35" xml:space="preserve">
+<script><![CDATA[
+
+var	xmlns="http://www.w3.org/2000/svg"
+
+	xlink="http://www.w3.org/1999/xlink" 
+
+	Root=document.documentElement
+
+standardize(Root)
+
+
+
+function standardize(R){
+
+	var Attr={
+
+		"onmouseup":"add(evt)",
+
+		"onmousedown":"grab(evt)",
+
+		"onmousemove":null,
+
+		"onmouseover":"hilight(evt)",
+
+		"onmouseout":"hilight(evt)"
+
+	}
+
+	assignAttr(R,Attr)
+
+}
+
+function hilight(evt){
+
+	var T=evt.target
+
+	if (T.nodeName=="rect") return
+
+	if (evt.type=="mouseover") T.setAttributeNS(null,"stroke-opacity",1)
+
+	else T.setAttributeNS(null,"stroke-opacity",.5)
+
+}
+
+function add(evt){
+
+	if (evt.target.nodeName!="rect") return
+
+	var C=document.createElementNS(xmlns,"circle") 
+
+	var stroke=Color()
+
+	var rad=10+Math.random()*50
+
+	var Attr={
+
+		r:rad,
+
+		cx:evt.clientX,
+
+		cy:evt.clientY,
+
+		"fill": Color(),
+
+		"fill-opacity":.75,
+
+		"stroke": stroke,
+
+		"stroke-opacity":.5,
+
+		"id":stroke,
+
+		"stroke-width":10+Math.random()*(55-rad)
+
+	}
+
+	assignAttr(C,Attr)
+
+	Root.appendChild(C)
+
+}
+
+function grab(evt){
+
+	var O=evt.target
+
+	if (evt.target.nodeName=="rect") return
+
+	var Attr={
+
+		"onmousemove":"slide(evt,'"+O.id+"')",
+
+		"onmouseup":"standardize(Root)"
+
+	}
+
+	assignAttr(Root,Attr)
+
+}
+
+function slide(evt,id){
+
+	var o=document.getElementById(id)
+
+	var c=""; if (o.nodeName=="circle") c="c"
+
+	o.setAttributeNS(null, c+"x", evt.clientX)
+
+	o.setAttributeNS(null, c+"y", evt.clientY)
+
+}
+
+function assignAttr(O,A){
+
+	for (i in A) O.setAttributeNS(null,i, A[i])
+
+}
+
+function Color(){
+
+	return "rgb("+parseInt(Math.random()*255)+","+parseInt(Math.random()*255)+","+parseInt(Math.random()*255)+")"
+
+}
+
+]]>
+
+</script>
+<g>
+	<g id="map-matrix" transform="matrix(1 0 0 1 0 0)">
+		<rect x="160.193" y="537.507" fill="none" width="611.224" height="256.508"/>
+		<text transform="matrix(1 0 0 1 160.1917 552.415)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">URSO</text>
+		<text transform="matrix(1 0 0 1 160.1917 574.0156)" font-family="'MyriadPro-BoldIt'" font-size="18">Indications:</text>
+		<text transform="matrix(1 0 0 1 160.1917 595.123)" font-family="'MyriadPro-Regular'" font-size="17.589">Small stone size (&lt;1 cm)</text>
+		<text transform="matrix(1 0 0 1 160.1917 616.2295)" font-family="'MyriadPro-Regular'" font-size="17.589">Mild symptoms</text>
+		<text transform="matrix(1 0 0 1 160.1917 637.3359)" font-family="'MyriadPro-Regular'" font-size="17.589">Good gallbladder function (ie, normal filling and emptying)</text>
+		<text transform="matrix(1 0 0 1 160.1917 658.4453)" font-family="'MyriadPro-Regular'" font-size="17.589">Minimal calcification and low density on CT </text>
+		<a xlink:href="/LiverImaging.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 480.8167 658.4453)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="17.589">Imaging</text>
+		<text transform="matrix(1 0 0 1 160.1917 679.5508)" font-family="'MyriadPro-Regular'" font-size="17.589">Medication: Chenodeoxycholic acid or ursodeoxycholic acid (URSO)</text>
+		<text transform="matrix(1 0 0 1 160.1917 700.6572)" font-family="'MyriadPro-Regular'" font-size="17.589">50 % patients on 10 mg/kg daily of URSO cleared gallstones after 18m.</text>
+		<rect x="159.874" y="712.601" fill="none" width="561.828" height="87.607"/>
+		<text transform="matrix(1 0 0 1 159.8782 725.0879)" font-family="'MyriadPro-BoldIt'" font-size="17.589">Problems:</text>
+		<text transform="matrix(1 0 0 1 159.8782 746.1953)" font-family="'MyriadPro-Regular'" font-size="17.589">Incomplete dissolution as calcium on stone surface.</text>
+		<text transform="matrix(1 0 0 1 159.8782 767.3018)" font-family="'MyriadPro-Regular'" font-size="17.589">Stone recurrence common esp. if multiple.</text>
+		<text transform="matrix(1 0 0 1 159.8782 788.4082)" font-family="'MyriadPro-Regular'" font-size="17.589">Not good to reduce symptoms in long term</text>
+		<rect x="160.193" y="827.641" fill="none" width="794.239" height="406.086"/>
+		<text transform="matrix(1 0 0 1 160.1917 842.5479)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Other Means Of Gallstone Dissolution.</text>
+		<text transform="matrix(1 0 0 1 160.1917 863.6123)" font-family="'MyriadPro-BoldIt'" font-size="17.5532">Statins</text>
+		<text transform="matrix(1 0 0 1 160.1917 884.6768)" font-family="'MyriadPro-Regular'" font-size="17.5532">Don’t reduce stone size or number as prob proportionate reduction in bile acid and phospholipid secretion.</text>
+		<text transform="matrix(1 0 0 1 160.1917 905.7402)" font-family="'MyriadPro-BoldIt'" font-size="17.5532">Monoterpenes</text>
+		<text transform="matrix(1 0 0 1 160.1917 926.8047)" font-family="'MyriadPro-Regular'" font-size="17.5532">Rowachol (= po mix of cyclic monoterpenes)-dissolves radiolucent and some radio-opaque gallstones.</text>
+		<text transform="matrix(1 0 0 1 160.1917 947.8672)" font-family="'MyriadPro-Regular'" font-size="17.5532">Also enhances the efficacy of UDCA or lithotripsy when combined.</text>
+		<text transform="matrix(1 0 0 1 160.1917 968.9316)" font-family="'MyriadPro-BoldIt'" font-size="17.5532">Contact dissolution</text>
+		<text transform="matrix(1 0 0 1 160.1917 989.9961)" font-family="'MyriadPro-Regular'" font-size="17.5532">Puncture gallbladder transhepatically, then inject Methyl tert-butyl ether (MTB&gt;E-a cholesterol solvent).</text>
+		<text transform="matrix(1 0 0 1 160.1917 1011.0605)" font-family="'MyriadPro-Regular'" font-size="17.5532">The indications and patient selection similar to URSO but can treat patients with more severe symptoms</text>
+		<text transform="matrix(1 0 0 1 160.1917 1032.1221)" font-family="'MyriadPro-Regular'" font-size="17.5532">65 % achieve complete stone dissolution- clearance is helped with URSO</text>
+		<text transform="matrix(1 0 0 1 160.1917 1053.1865)" font-family="'MyriadPro-BoldIt'" font-size="17.5532">Complications of contact dissolution therapies</text>
+		<text transform="matrix(1 0 0 1 160.1917 1074.25)" font-family="'MyriadPro-Regular'" font-size="17.5532">Bleeding</text>
+		<text transform="matrix(1 0 0 1 160.1917 1095.3145)" font-family="'MyriadPro-Regular'" font-size="17.5532">Bile leaks.</text>
+		<text transform="matrix(1 0 0 1 160.1917 1116.377)" font-family="'MyriadPro-Regular'" font-size="17.5532">Oedematous gallbladder</text>
+		<text transform="matrix(1 0 0 1 160.1917 1137.4414)" font-family="'MyriadPro-Regular'" font-size="17.5532">Duodenal absorption, leads to drowsiness, confusion, and anesthesia and duodenal wall edema.</text>
+		<text transform="matrix(1 0 0 1 160.1917 1158.5059)" font-family="'MyriadPro-Regular'" font-size="17.5532">Recurrence- 70 % at four years.</text>
+		<line fill="none" x1="375.868" y1="39.316" x2="390.868" y2="40.317"/>
+		<rect x="488.223" y="57.254" fill="none" width="16.813" height="23.121"/>
+		<text transform="matrix(1 0 0 1 488.2209 70.6855)" font-family="'MyriadPro-BoldIt'" font-size="18.9186">3</text>
+		<g>
+			<path fill="none" stroke="#000000" stroke-width="0.0902" d="M334.831,98.87c-0.151,1.374-0.563,2.674-0.574,4.065
+				c-0.02,1.971,0.063,3.936,0.003,5.898c-0.06,1.902,0.396,3.812,0.813,5.643c0.536,2.382-0.099,4.62-0.964,6.807
+				c-0.609,1.529-1.136,2.82-1.124,4.468c0.009,1.577-0.05,2.833-0.541,4.34c-1.001,3.043-2.036,6.114-2.686,9.258
+				c-0.613,2.977-0.997,5.862-0.888,8.915"/>
+			<path fill="none" stroke="#000000" stroke-width="0.0902" d="M331.667,148.646c-0.007-2.108,0.475-4.187,1.349-6.075
+				c1.022-2.207,1.617-4.65,2.138-7.032c0.246-1.134,0.579-2.259,0.761-3.396c0.154-0.975,0.442-1.944,0.588-2.912
+				c0.139-0.885,0.163-1.708,0.363-2.598c0.252-1.113,0.941-2.303,0.988-3.437c2.349,3.132,1.155,7.446,2.004,11.142
+				c0.406,1.782,0.6,3.6,1.133,5.345c0.327,1.063,0.546,1.845,0.541,2.957c-0.003,1.683,0.188,3.322,0.19,5.044"/>
+			<path fill="none" stroke="#000000" stroke-width="0.0902" d="M344.517,147.298c-1.004-4.313-1.486-8.646-2.225-12.984
+				c-0.479-2.836,0.114-6.085-0.967-8.794c-2.267-5.691-2.484-11.76-2.411-17.833c0.041-2.946-0.462-5.85-0.355-8.814"/>
+			<path fill="none" stroke="#000000" stroke-width="0.0902" d="M338.559,98.87c0.04,0.536,0.49,0.964,0.754,1.43
+				c0.404,0.712,0.785,1.47,1.112,2.218c0.631,1.471,0.958,3.139,1.282,4.661c0.29,1.331,0.835,2.818,1.502,4.048
+				c0.759,1.393,1.041,3.319,2.233,4.428"/>
+			<path fill="none" stroke="#000000" stroke-width="0.0902" d="M346.938,114.497c-0.669-0.196-1.438-1.813-1.764-2.456
+				c-0.467-0.91-0.636-2.133-0.822-3.132c-0.357-1.852-0.528-3.843-0.942-5.692c-0.828-3.707-2.817-6.488-5.407-8.976"/>
+			<path fill="none" stroke="#000000" stroke-width="0.0902" d="M334.648,98.777c-0.035,0.53-0.49,0.961-0.754,1.426
+				c-0.403,0.712-0.785,1.469-1.111,2.22c-0.632,1.465-0.957,3.138-1.287,4.657c-0.29,1.328-0.834,2.822-1.503,4.048
+				c-0.755,1.389-1.041,3.32-2.229,4.427"/>
+			<path fill="none" stroke="#000000" stroke-width="0.0902" d="M326.269,114.4c0.669-0.195,1.438-1.813,1.765-2.454
+				c0.462-0.911,0.631-2.134,0.821-3.13c0.357-1.856,0.527-3.845,0.942-5.695c0.824-3.707,2.816-6.489,5.403-8.979"/>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="590.994" y1="46.45" x2="615.255" y2="46.45"/>
+				<path d="M624.307,46.45c-4.261,1.58-9.544,4.277-12.82,7.131l2.58-7.131l-2.58-7.135
+					C614.763,42.171,620.046,44.869,624.307,46.45z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.25" x1="399.927" y1="90.898" x2="414.642" y2="88.798"/>
+				<path d="M416.883,88.479c-0.999,0.542-2.212,1.396-2.925,2.22l0.391-1.857l-0.895-1.673
+					C414.368,87.757,415.773,88.238,416.883,88.479z"/>
+				<path d="M397.687,91.219c0.999-0.542,2.211-1.395,2.921-2.219l-0.387,1.856l0.891,1.674
+					C400.199,91.939,398.796,91.458,397.687,91.219z"/>
+			</g>
+		</g>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.3623" cx="511.333" cy="64.227" rx="3.684" ry="3.546"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4188" x1="307.182" y1="12.323" x2="311.91" y2="6.017"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4188" x1="303.24" y1="12.323" x2="300.082" y2="6.017"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4188" x1="300.871" y1="16.265" x2="296.145" y2="13.111"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4188" x1="299.299" y1="23.358" x2="294.569" y2="28.09"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4188" x1="303.24" y1="24.148" x2="302.452" y2="29.666"/>
+		<rect x="160.193" y="168.056" fill="none" width="456.82" height="154.023"/>
+		<text transform="matrix(1 0 0 1 160.1921 182.9648)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Exclusion criteria include:</text>
+		<text transform="matrix(1 0 0 1 160.1921 204.5645)" font-family="'MyriadPro-Regular'" font-size="18">Coagulation/platelet abnormalities</text>
+		<text transform="matrix(1 0 0 1 160.1921 226.166)" font-family="'MyriadPro-Regular'" font-size="18">Cystic or vascular liver abnormalities</text>
+		<text transform="matrix(1 0 0 1 160.1921 247.7637)" font-family="'MyriadPro-Regular'" font-size="18">Acute gallstone-related complications</text>
+		<a xlink:href="/NutritionPregnancy.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 160.1921 269.3652)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18"> Pregnancy</text>
+		<text transform="matrix(1 0 0 1 160.1921 312.5635)" font-family="'MyriadPro-Regular'" font-size="18">&lt;20 % of patients with gallstones are suitable for lithotripsy.</text>
+		<rect x="160.193" y="370.703" fill="none" width="418.471" height="129.236"/>
+		<text transform="matrix(1 0 0 1 160.1921 385.6113)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Complications</text>
+		<text transform="matrix(1 0 0 1 160.1921 407.2109)" font-family="'MyriadPro-Regular'" font-size="18">35 % develop biliary colic w/in 3 days due to to </text>
+		<text transform="matrix(1 0 0 1 160.1921 428.8125)" font-family="'MyriadPro-Regular'" font-size="18">passage of the stone fragments (co -prescribe URSO).</text>
+		<text transform="matrix(1 0 0 1 160.1921 450.4102)" font-family="'MyriadPro-Regular'" font-size="18">True biliary obstruction and pancreatitis occur in &lt; 5 %.</text>
+		<text transform="matrix(1 0 0 1 160.1921 472.0117)" font-family="'MyriadPro-Regular'" font-size="18">Abdominal wall petechiae common esp if thin</text>
+		<text transform="matrix(1 0 0 1 160.1921 493.6113)" font-family="'MyriadPro-Regular'" font-size="18">Microscopic hematuria in 2 %</text>
+		<rect x="597.81" y="368.961" fill="none" width="343.652" height="152.347"/>
+		<text transform="matrix(1 0 0 1 597.8088 383.8691)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Results</text>
+		<text transform="matrix(1 0 0 1 597.8088 405.4688)" font-family="'MyriadPro-Regular'" font-size="18">95% clearance rates for single gallstones. </text>
+		<text transform="matrix(1 0 0 1 597.8088 427.0703)" font-family="'MyriadPro-Regular'" font-size="18">67 % rate for 2/3 stones.</text>
+		<text transform="matrix(1 0 0 1 597.8088 448.668)" font-family="'MyriadPro-Regular'" font-size="18">Can treat some calcified stones.</text>
+		<text transform="matrix(1 0 0 1 597.8088 470.2695)" font-family="'MyriadPro-Regular'" font-size="18">As with bile salt therapy, CT density and the </text>
+		<text transform="matrix(1 0 0 1 597.8088 491.8691)" font-family="'MyriadPro-Regular'" font-size="18">pattern of calcification are predictive of the </text>
+		<text transform="matrix(1 0 0 1 597.8088 513.4688)" font-family="'MyriadPro-Regular'" font-size="18">speed and likelihood of stone clearance.</text>
+		<path fill="none" stroke="#000000" stroke-width="0.7449" d="M743.976,688.272c-6.456-1.493-12.102,2.987-17.944-4.013
+			c-2.067-2.475-4.002-6.479-6.505-3.663c-2.464,2.775-4.215,11.294-4.719,16.116c-1.629,15.557,8.633,22.579,14.842,13.854
+			c2.623-3.683,4.321-8.916,7.604-10.935c3.608-2.213,7.885-1.066,11.602-0.609"/>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.3623" cx="724.758" cy="704.029" rx="3.421" ry="3.297"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="743.976" y1="692.67" x2="766.534" y2="692.67"/>
+				<path d="M775.583,692.67c-4.261,1.581-9.545,4.274-12.817,7.133l2.58-7.133l-2.58-7.132
+					C766.036,688.393,771.326,691.089,775.583,692.67z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.25" x1="718.9" y1="721.315" x2="732.579" y2="719.364"/>
+				<path d="M734.824,719.045c-0.999,0.541-2.213,1.396-2.922,2.218l0.387-1.854l-0.89-1.675
+					C732.31,718.323,733.714,718.805,734.824,719.045z"/>
+				<path d="M716.66,721.635c0.998-0.541,2.211-1.396,2.921-2.218l-0.387,1.854l0.889,1.674
+					C719.171,722.356,717.769,721.875,716.66,721.635z"/>
+			</g>
+		</g>
+		<line fill="none" stroke="#000000" stroke-width="0.3623" x1="710.848" y1="670.253" x2="715.244" y2="677.58"/>
+		<line fill="none" stroke="#000000" stroke-width="0.3623" x1="703.521" y1="679.046" x2="712.314" y2="683.443"/>
+		<line fill="none" stroke="#000000" stroke-width="0.3623" x1="704.247" y1="691.506" x2="710.848" y2="689.308"/>
+		<line fill="none" stroke="#000000" stroke-width="0.3623" x1="705.718" y1="703.23" x2="710.848" y2="701.765"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4188" x1="709.244" y1="715.6" x2="711.718" y2="712.117"/>
+		<line fill="none" stroke="#000000" stroke-width="0.2795" x1="716.708" y1="723.66" x2="718.177" y2="717.248"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.25" x1="347.053" y1="615.668" x2="360.735" y2="613.715"/>
+				<path d="M362.976,613.396c-0.999,0.54-2.213,1.396-2.922,2.218l0.387-1.854l-0.891-1.674
+					C360.459,612.674,361.865,613.155,362.976,613.396z"/>
+				<path d="M344.814,615.987c0.997-0.54,2.211-1.396,2.92-2.219l-0.387,1.855l0.892,1.674
+					C347.326,616.709,345.918,616.229,344.814,615.987z"/>
+			</g>
+		</g>
+		<g>
+			<line fill="none" stroke="#000000" stroke-width="0.298" x1="338.25" y1="636.07" x2="344.851" y2="639.377"/>
+			<line fill="none" stroke="#000000" stroke-width="0.298" x1="327.262" y1="640.038" x2="340.452" y2="642.021"/>
+			<line fill="none" stroke="#000000" stroke-width="0.298" x1="328.362" y1="645.657" x2="338.25" y2="644.667"/>
+			<line fill="none" stroke="#000000" stroke-width="0.298" x1="330.561" y1="650.949" x2="338.25" y2="650.285"/>
+			<line fill="none" stroke="#000000" stroke-width="0.3445" x1="335.85" y1="656.527" x2="339.562" y2="654.956"/>
+			<line fill="none" stroke="#000000" stroke-width="0.2299" x1="347.05" y1="660.162" x2="349.245" y2="657.271"/>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="620.077" y1="631.844" x2="642.637" y2="631.844"/>
+				<path d="M651.69,631.844c-4.26,1.581-9.545,4.278-12.82,7.133l2.58-7.133l-2.58-7.133
+					C642.145,627.567,647.43,630.264,651.69,631.844z"/>
+			</g>
+		</g>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.3623" cx="566.179" cy="689.372" rx="3.42" ry="3.298"/>
+		
+			<text transform="matrix(1 0 0 1 1008.4602 309.5898)" font-family="'MyriadPro-BoldIt'" font-size="36" glyph-orientation-vertical="0" writing-mode="tb">Gallstone</text>
+		<text transform="matrix(1 0 0 1 1002.0139 633.5898)" font-family="'MyriadPro-BoldIt'" font-size="36"> </text>
+		
+			<text transform="matrix(1 0 0 1 1008.4602 666.708)" font-family="'MyriadPro-BoldIt'" font-size="36" glyph-orientation-vertical="0" writing-mode="tb">Lithotrypsy</text>
+		<path fill="none" stroke="#000000" stroke-width="0.7449" d="M774.768,131.89c-4.371-1.009-8.188,2.023-12.146-2.716
+			c-1.396-1.674-2.709-4.385-4.398-2.478c-1.669,1.876-2.854,7.642-3.193,10.904c-1.104,10.528,5.84,15.28,10.043,9.376
+			c1.775-2.493,2.922-6.035,5.146-7.4c2.44-1.499,5.337-0.724,7.851-0.413"/>
+		<rect x="757.132" y="129.575" fill="none" width="10.582" height="14.547"/>
+		<text transform="matrix(1 0 0 1 757.1311 138.0254)" font-family="'MyriadPro-BoldIt'" font-size="11.9034">3</text>
+		<ellipse fill="none" stroke="#000000" stroke-width="0.3623" cx="761.761" cy="142.553" rx="2.313" ry="2.232"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="774.768" y1="134.866" x2="790.031" y2="134.866"/>
+				<path d="M799.078,134.866c-4.26,1.581-9.544,4.277-12.816,7.132l2.58-7.132l-2.58-7.134
+					C789.535,130.587,794.823,133.286,799.078,134.866z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.25" x1="762.925" y1="160.694" x2="772.186" y2="159.372"/>
+				<path d="M774.426,159.053c-0.998,0.542-2.211,1.396-2.921,2.218l0.387-1.856l-0.895-1.674
+					C771.91,158.33,773.318,158.811,774.426,159.053z"/>
+				<path d="M760.686,161.014c0.997-0.542,2.211-1.395,2.92-2.218l-0.387,1.857l0.892,1.674
+					C763.198,161.734,761.79,161.253,760.686,161.014z"/>
+			</g>
+		</g>
+		<line fill="none" stroke="#000000" stroke-width="0.3623" x1="752.349" y1="83.695" x2="755.323" y2="88.654"/>
+		<line fill="none" stroke="#000000" stroke-width="0.3623" x1="747.388" y1="125.645" x2="753.34" y2="128.621"/>
+		<line fill="none" stroke="#000000" stroke-width="0.3623" x1="747.883" y1="134.078" x2="752.349" y2="132.588"/>
+		<line fill="none" stroke="#000000" stroke-width="0.3623" x1="748.872" y1="142.013" x2="752.349" y2="141.02"/>
+		<line fill="none" stroke="#000000" stroke-width="0.4188" x1="751.263" y1="150.383" x2="752.937" y2="148.026"/>
+		<line fill="none" stroke="#000000" stroke-width="0.2795" x1="756.315" y1="155.838" x2="757.308" y2="151.499"/>
+		<rect x="869.66" y="42.308" fill="none" width="163.298" height="173.895"/>
+		<text transform="matrix(1 0 0 1 869.6633 55.0859)" font-family="'MyriadPro-BoldIt'" font-size="18">Stone recurrence</text>
+		<text transform="matrix(1 0 0 1 869.6633 76.6875)" font-family="'MyriadPro-Regular'" font-size="18">9 % at one year. </text>
+		<text transform="matrix(1 0 0 1 869.6633 98.2871)" font-family="'MyriadPro-Regular'" font-size="18">Especially in the </text>
+		<text transform="matrix(1 0 0 1 869.6633 119.8877)" font-family="'MyriadPro-Regular'" font-size="18">obese</text>
+		<text transform="matrix(1 0 0 1 869.6633 141.4863)" font-family="'MyriadPro-BoldIt'" font-size="18">Symptom relief</text>
+		<text transform="matrix(1 0 0 1 869.6633 163.0859)" font-family="'MyriadPro-Regular'" font-size="18">80 % get symptom </text>
+		<text transform="matrix(1 0 0 1 869.6633 184.6875)" font-family="'MyriadPro-Regular'" font-size="18">relief following </text>
+		<text transform="matrix(1 0 0 1 869.6633 206.2871)" font-family="'MyriadPro-Regular'" font-size="18">clearance.</text>
+		<rect x="150.944" y="533.308" fill="none" stroke="#000000" width="806.192" height="266.902"/>
+		<rect x="150.944" y="819.816" fill="none" stroke="#000000" width="806.192" height="344.488"/>
+		<rect x="150.944" y="165.056" fill="none" stroke="#000000" width="494.142" height="168.9"/>
+		<rect x="160.193" y="-11.979" fill="none" width="460.354" height="163.185"/>
+		<text transform="matrix(1 0 0 1 160.1917 2.9297)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Inclusion criteria for lithotripsy include:</text>
+		<text transform="matrix(1 0 0 1 160.1917 25.6338)" font-family="'MyriadPro-Regular'" font-size="18.9186">Mild symptoms</text>
+		<text transform="matrix(1 0 0 1 160.1917 48.3359)" font-family="'MyriadPro-Regular'" font-size="18.9186">Normal gallbladder function with a patent cystic duct</text>
+		<text transform="matrix(1 0 0 1 160.1917 71.0371)" font-family="'MyriadPro-Regular'" font-size="18.9186">Solitary radiolucent stones (less than 3)</text>
+		<text transform="matrix(1 0 0 1 160.1917 93.7402)" font-family="'MyriadPro-Regular'" font-size="18.9186">Stone diameter &lt;20 mm</text>
+		<text transform="matrix(1 0 0 1 160.1917 116.4434)" font-family="'MyriadPro-Regular'" font-size="18.9186">Preferably low BMI</text>
+		<rect x="150.944" y="-17.193" fill="none" stroke="#000000" width="494.142" height="174.766"/>
+		<rect x="150.944" y="365.029" fill="none" stroke="#000000" width="426.191" height="156.278"/>
+		<rect x="590.994" y="365.029" fill="none" stroke="#000000" width="371.468" height="156.278"/>
+		<g>
+			<g>
+				<path d="M783.39,249.768c2.979,1.681,1.699,7.622,5.754,8.224c0.437-5.997-2.718-10.119-4.938-17.269
+					c-0.626-2.018-2.774-3.915-3.281-5.757c-3.847-13.883,2.448-34.025-6.579-46.04c0.134-0.563,0.347-1.047,0.593-1.499
+					c-2.126-0.521-4.606-1.571-6.12-0.733c-0.454,0.25-0.896,0.511-1.343,0.771c0.518,0.691,0.931,1.425,1.111,2.281
+					c-7.48,11.234-4.706,28.622-6.575,44.399c-3.386,7.58-7.063,14.865-9.045,23.847c4.517-0.421,4.245-5.625,5.758-9.045
+					c3.811,7.167,1.183,13.762-1.106,20.442c0.94,0.012,1.891,0.03,2.827,0.057c1.563-4.326,3.354-8.503,3.212-13.102
+					c-0.107-3.645-2.531-7.84-2.467-11.513c0.08-4.48,3.146-7.776,4.112-12.33c2.886-13.593-1.981-31.077,5.757-42.756
+					c9.299,11.097,4.09,27.605,6.579,41.936c0.653,3.778,3.778,7.626,4.104,11.508c0.523,6.258-2.396,12.807-1.646,19.734
+					c0.26,2.352,0.709,4.716,1.262,7.09c1.451,0.053,2.905,0.111,4.358,0.167C783.36,263.911,780.236,257.433,783.39,249.768z"/>
+				<path d="M810.192,271.103c-0.962,0.141-1.928,0.268-2.892,0.369c-1.564,14.794-6.161,29.742-6.646,39.963
+					c-0.427,8.937,6.718,16.75,10.688,24.663c-1.063,2.772-5.096,2.583-6.573,4.936c-0.613,2.529,2.257,1.581,1.641,4.109
+					c-1.679-0.239-1.606-2.223-3.286-2.464c-0.917,0.805-2.82,4.743-0.822,5.752c-2.69,0.751-4.893-6.051-7.398-8.222
+					c0.709-9.202-0.38-16.612-4.11-21.376c-0.964-8.619,1.857-15.864,0.821-23.021c-0.556-3.867-3.604-7.649-4.109-11.512
+					c-0.357-2.751,0.479-5.648,0-8.219c-0.266-1.416-0.688-2.829-1.182-4.245c-1.525-0.059-3.048-0.125-4.563-0.189
+					c2.166,8.542,5.533,17.199,6.571,25.81c0.775,6.519,0.046,15.192-0.827,21.376c-0.385,2.751-2.104,5.705-1.644,8.223
+					c0.945,5.149,8.976,8.415,6.576,14.797c2.934,3.372,4.479,8.128,9.045,9.867v0.825h4.104c21.738-6.831,0.088-24.109-1.642-37
+					C802.208,302.642,808.66,287.025,810.192,271.103z M789.144,323.766c1.744,1.548,2.824,3.753,3.288,6.579
+					C789.384,330.223,787.031,326.485,789.144,323.766z"/>
+				<path d="M757.095,270.954c-0.732,2.229-1.37,4.476-1.661,6.768c-0.841,6.655-0.031,12.07-4.111,16.444
+					c-0.921,11.33,4.05,25.325-3.286,31.244v13.979c-2.553,2.931-3.594,7.37-7.396,9.042c1.629-1.554,0.396-3.884,0-5.752
+					c-2.729,0.287-3.569,2.461-4.937,4.11c-1.425-0.688,2.188-3.231,2.463-4.936c-0.463-2.313-6.104-3.696-6.57-3.287
+					c1.094-6.042,6.176-15.195,10.685-20.556c-0.186-15.953-4.831-30.24-6.483-44.826c-0.88,0.131-1.759,0.248-2.646,0.352
+					c2.169,14.771,7.133,28.896,5.845,40.367c-1.188,10.607-12.756,19.313-11.51,28.775c0.636,4.843,4.896,7.69,9.862,9.867h2.469
+					c5.706-1.42,6.627-7.627,10.688-10.69c-0.323-7.448,4.681-9.57,6.579-14.797c-2.786-4.946-1.629-9.129-1.646-14.802
+					c-0.009-3.88-1.819-8.248-1.646-11.509c0.229-4.054,3.157-8.31,4.112-13.157c0.799-4.036,0.053-8.554,0.825-12.333
+					c0.294-1.458,0.716-2.875,1.187-4.268C758.97,270.973,758.032,270.957,757.095,270.954z M750.496,330.346
+					c0.813-1.932,1.44-4.041,1.646-6.579C755.257,324.655,755.146,330.854,750.496,330.346z"/>
+				<path d="M720.903,177.419c0.942,9.008,5.854,17.243,11.511,22.194c1.646,11.366,6.494,24.918,4.935,39.468
+					c-0.44,4.109-3.306,7.617-4.11,11.513c-1.474,7.146-1.234,14.385-0.286,21.489c0.897-0.111,1.786-0.234,2.688-0.37
+					c-0.526-5.318-0.625-10.68,0.069-16.188c0.938-7.382,4.736-13.909,4.937-20.559c0.126-4.365-3.936-8.225,0.817-11.508
+					c-0.603-8.988-6.312-12.876-5.754-23.021c2.829,2.027,7.407,0.113,8.223-2.467c-0.646-7.58-6.271-10.171-6.579-18.088
+					c3.646,1.563,4.933,5.487,11.511,4.11c-0.132-0.954,0.186-1.462,0.827-1.644c-3.845-6.846-6.396-14.984-12.338-19.73
+					c2.255-7.351,1.505-15.003,3.291-22.2c0.456-1.837,2.229-3.684,2.468-5.754c0.31-2.716-0.979-5.656-0.826-9.043
+					c0.242-5.235,2.89-9.578,2.476-13.981c-0.271-2.792-2.641-4.8-3.295-7.397c-1.646-6.543-0.14-12.394,0.819-18.911
+					c8.278,2.112,22.725,3.085,28.781-1.645c7.154,5.04,19.908,2.929,29.599,1.645c1.195,5.188,2.051,9.134,1.645,13.979
+					c-0.562,6.695-4.81,11.428-4.107,18.087c0.306,2.904,2.205,5.451,2.469,8.226c0.198,2.091-0.858,4.898-0.817,7.397
+					c0.159,10.605,6.582,21.435,4.932,29.602c-0.854,4.213-8.938,13.097-10.688,18.087c-0.602,2.243,1.635,1.656,1.644,3.288
+					c5.771,1.115,5.984-3.334,9.862-4.11c-0.113,8.104-5.436,11.007-5.746,18.91c0.521,2.763,3.936,2.636,7.395,2.466
+					c-0.721,8.319-3.97,14.118-5.754,21.379c-0.104,2.842,1.608,3.872,2.468,5.754c-3.987,11.124,1.948,16.599,3.286,25.49
+					c0.776,5.127,0.722,10.549,0.229,16.015c0.959-0.103,1.911-0.226,2.87-0.364c0.1-1.378,0.18-2.763,0.188-4.144
+					c0.108-10.647-3.939-17.88-4.938-25.488c-1.156-8.938,0.57-19.664,2.473-27.13c1.065-4.199,0.979-8.892,1.646-10.688
+					c2.021-5.46,8.086-9.306,9.862-13.977c1.973-5.169,0.907-11.631,1.645-18.911c1.562-15.414,9.617-32.92,9.047-45.222
+					c-0.175-3.821-3.468-10.215-4.111-14.8c-0.594-4.229,0.291-8.92,0-13.979c-0.344-5.968-2.655-12.215-3.285-18.09
+					c-0.409-3.801,0.574-7.269,0-10.688c-2.238-13.31-9.341-19.469-22.197-19.731c-3.224-8.771-14.604-8.422-15.622-18.085
+					c-0.941-8.917,10.372-17.521,9.044-28.779c-0.364-3.087-1.57-3.601-3.289-6.578c-1.317-2.284-2.188-5.286-3.288-6.578
+					c-2.589-3.037-7.293-4.843-10.688-8.218v-0.827h-5.754c-8.223,3.29-16.063,6.96-21.378,13.157
+					c0.616,5.643-2.938,8.61-2.468,13.151c1.08,10.479,12.104,19.359,10.688,27.956c-1.298,7.902-11.401,8.149-15.623,14.8
+					c-9.791-0.476-17.64,6.129-20.556,13.155c-0.021,0.064-0.045,0.129-0.069,0.192c1.029-0.563,2.5-0.309,3.114,0.744
+					c1.829-5.171,5.097-9.245,10.112-10.803c9.21-2.859,20.729,2.861,30.421-2.467c-3.606-3.872-11.497,0.715-18.088-0.822
+					c2.419-6.346,13.302-4.238,12.331-13.976c6.354,7.734,17.846,3.807,22.199-3.289c2.188,1.372-0.456,7.579,1.646,9.042
+					c1.204,1.179,2.605,0.63,2.467-1.644c2.666,3.501,10.81,5.445,9.864,9.866c-6.118-0.139-12.531-0.9-18.084,0
+					c4.808,6.95,20.504,0.66,30.419,3.29c10.381,2.751,14.041,17.544,10.688,31.244c6.874,6.137,3.359,14.391,4.109,24.666
+					c0.682,9.336,5.182,15.951,3.285,27.13c-0.759,4.483-3.14,9.711-4.108,14.799c-1.166,6.126-0.523,12.385-1.644,16.444
+					c-0.566,2.063-2.268,2.866-2.47,4.936c-0.575,5.838,2.518,12.712-0.82,18.085c-0.7-2.59-4.553-2.022-5.758-4.11
+					c-4.854,1.715-4.479,8.675-7.4,12.333c-1.403-4.696,9.861-14.208,2.47-19.732c-4.529,0.126-5.056,4.266-8.221,5.758
+					c-2.108-1.635,2.085-3.894,3.287-4.936c-0.06-4.167,2.907-5.313,3.291-9.043c13.301-5.073,6.547-28.05,6.573-42.753
+					c-0.246-3.36,1.141,0.139,3.291-0.821c-4.64-11.931-12.251-27.125-10.691-43.576c0.443-4.644,4.138-8.34,2.471-13.156
+					c-4.406,1.346-3.405,8.099-4.935,12.332c-6.146,6.051-20.583,5.4-28.777,1.646c-7.533,2.503-21.379,4.057-29.599,0.82
+					c-3.017-4.11-2.419-11.833-6.579-14.797c-0.75,2.052-0.527,3.828,0.01,5.544c2.836,4.57,3.475,11.055,3.627,15.954
+					c0.166,5.22,0.21,11.877-1.354,17.652c0.054,0.113,0.121,0.222,0.176,0.333c0.003-0.006,0.011-0.013,0.015-0.021
+					c4.9,4.922,0.426,12.084,0,18.09c-0.254,3.618,1.162,7.203,0.819,10.688c-0.223,2.257-1.948,3.57-2.469,5.757
+					c-1.41,5.945-1.449,12.513-2.465,18.088c-3.251-6.336-0.969-15.226-0.135-23.91c-0.054-0.118-0.099-0.241-0.13-0.378
+					c-1.5-6.577-1.6-13.293-1.584-20.005c-0.281-0.06-0.56-0.172-0.808-0.346c-0.771,1.371-1.521,2.721-2.181,4.07
+					c-0.019,0.819-0.034,1.644-0.063,2.469c0.214,0.24,0.393,0.536,0.479,0.906c0.188,0.744,0.263,1.497,0.294,2.257
+					c0.126-0.266,0.146-0.665,0.006-1.238c3.262,9.728-3.779,26.112,0.824,36.999c1.878,4.448,4.795,5.825,8.22,9.046
+					c1.354,4.4,2.779,8.732,6.577,10.688c-3.54,2.417-5.027-4.26-9.045-4.11c-4.917,0.889-2.952,7.305-1.645,10.688
+					c-1.107-0.809-1.646-2.193-2.469-3.29c-3.229,0.06-4.532,2.039-6.579,3.29c-4.271-5.289-1.03-11.747-1.642-18.092
+					c-0.328-3.411-1.786-5.923-2.466-11.509c-1.348-11.037-7.432-24.95-6.579-34.533c0.174-2,0.969-4.428,1.871-7.09
+					c-0.333-0.08-0.668-0.158-1.001-0.235c-0.373-0.026-0.729-0.129-1.036-0.296c-1.161,3.438-2.396,6.354-2.298,7.622v7.4
+					c2.243,8.875,4.938,20.583,6.574,31.243C721.039,167.252,720.328,171.94,720.903,177.419z M766.944,34.354
+					c-7.396-4.601-8.978-15.012-11.312-24.673c-1.704,0.245-3.528-0.567-4.098-2.6c-0.391-1.399-0.499-2.453-0.549-3.914
+					c0-0.046,0.009-0.087,0.009-0.133c-0.938-1.493-0.879-3.542,0.165-4.737c0.579-11.996,16.446-19.281,27.29-16.564
+					c0.095,0.515,0.183,1.036,0.258,1.559c2.188,0.849,3.937,2.406,5.323,4.373c0.271-0.125,0.585-0.198,1.001-0.174
+					c1.82,7.332,10.573,13.079,3.291,20.556c-0.104-0.034-0.184-0.087-0.282-0.123c-1.005,1.254-2.711,1.947-4.191,1.284
+					c0.396,0.434,0.795,0.864,1.187,1.304C783.458,22.913,779.887,33.316,766.944,34.354z M808.872,160.149
+					c-2.574-5.027-1.908-11.142-3.293-17.268c-0.521-2.367-2.229-4.792-2.461-7.398c-0.258-2.918,0.954-5.944,0.82-9.044
+					c-0.279-6.491-5.031-13.795-0.82-19.733C810.225,116.174,809.61,145.057,808.872,160.149z M740.635,196.325
+					c-2.406-2.251-4.497-4.821-4.936-9.043C737.691,189.949,739.202,193.098,740.635,196.325z"/>
+				<path d="M723.214,84.228c-6.264,7.228-3.859,17.563-5.221,30.187c-0.075,0.709-0.164,1.403-0.262,2.088
+					c-0.813-0.246-1.655-0.33-2.492-0.354c0.438-4.622,0.199-9.692,0.719-15.06c0.718-7.333,3.109-14.917,4.06-22.125
+					c0.616-4.66,0.021-8.98,0.751-13.165c0.41-2.369,0.909-4.522,1.477-6.512c0.81,0.351,1.618,0.689,2.422,1.041
+					C722.825,67.262,722.285,75.862,723.214,84.228z"/>
+			</g>
+			<path d="M740.923,87.805c-0.121,0.979-0.229,1.971-0.307,3.007c-0.146,1.997-0.108,3.869-0.002,5.673
+				c-1.122,1.17-2.161,2.466-2.469,4.536c-1.78,3.696-3.345,9.278-4.702,15.72c-1.642-0.052-3.296,0.827-4.854,2.137
+				c-0.028-0.02-0.061-0.033-0.091-0.062c3.29-9.096,7.697-19.794,10.658-31.687C739.74,87.41,740.323,87.64,740.923,87.805z"/>
+		</g>
+	</g>
+	
+</g>
+</svg>

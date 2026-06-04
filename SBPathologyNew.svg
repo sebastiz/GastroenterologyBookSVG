@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<rect x="224.894" y="100.036" opacity="0.3" fill="#FFFF00" stroke="#000000" stroke-width="0.5" width="265.299" height="686.642"/>
+<text transform="matrix(1 0 0 1 239.7676 186.7524)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="15.6554"> Hypolactasia (AR)</tspan><tspan x="0" y="9.393" font-family="'MyriadPro-BoldIt'" font-size="7.8277"> Primary-decrease in LPH (lactase phlorizin hydrolase)</tspan><tspan x="0" y="18.787" font-family="'MyriadPro-BoldIt'" font-size="7.8277"> Secondary: acute gastroenteritis etc.-results</tspan><tspan x="0" y="37.573" font-family="'MyriadPro-BoldIt'" font-size="15.6554"> a <a xlink:href="/ColonRadiation.php" xlink:show="new"> Radiation</a></tspan><tspan x="0" y="56.359" font-family="'MyriadPro-BoldIt'" font-size="15.6554"> </tspan><tspan x="2.88" y="56.359" font-family="'MyriadPro-BoldIt'" font-size="7.8277">More than 45 GYU</tspan><tspan x="0" y="65.753" font-family="'MyriadPro-BoldIt'" font-size="7.8277"> Initially diarrhoea then obstruction</tspan></text>
+<text transform="matrix(1.0021 0 0 1 239.7832 283.5234)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="15.6223">Carbohydrate absorption problem</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 292.8965)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112">Sucrase, Trehalase</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 321.0166)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="15.6223">Lymphangiectasia </text>
+<text transform="matrix(1.0021 0 0 1 239.7832 330.3906)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112">Primary: Milroy&apos;s   </text>
+<text transform="matrix(1.0021 0 0 1 239.7832 339.7637)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112"> Secondary: CA/RPF/TB/sarcoid/CHF/Crohn&apos;s/all cause lymphangiectasia</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 349.1367)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112"> Presentation: lymphopaenia + anergy + increase alpha-1 antitripsin in stool</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 386.6309)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="15.6223">Eosinophilic <a xlink:href="/StomachGastritis.php" xlink:show="new"> Gastritis</a></text>
+<text transform="matrix(1.0021 0 0 1 239.7832 396.0039)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112"> Associated with Sharcot-leyden crystals in stool</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 405.3779)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112"> Barium: Cobble stoning</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 414.751)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112"> Treatment: Prednisolone</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 442.8711)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="15.6223"> Abeta lipoproteinaemia</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 452.2441)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112"> AR</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 489.7383)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="15.6223"><a xlink:href="/StomachNSAID.php" xlink:show="new" style="fill:orange"> NSAID</a> enteropathy</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 499.1113)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112"> Complications: strictures (5 %)/intestinal bleeding/protein loss (70 %)/</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 508.4844)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112">                            ileal dysfunction/malabsorption/ulcers (10 %)</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 517.8584)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112"> Associated with</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 527.2314)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112"> Collagenous colitis</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 536.6045)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112"> <a xlink:href="/SBCoeliac.php" xlink:show="new">Coeliac</a></text>
+<text transform="matrix(1.0021 0 0 1 239.7832 545.9785)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112"> Non-<a xlink:href="/SBCoeliac.php" xlink:show="new">Coeliac</a> atrophy</text>
+<text transform="matrix(1.0027 0 0 1 239.7832 583.5508)" font-family="'MyriadPro-BoldIt'" font-size="15.6554">G</text>
+<text transform="matrix(1 0 0 1 239.7832 602.3379)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="15.6554"><a xlink:href="/SBTropicalSprue.php" xlink:show="new">Tropical Sprue</a></text>
+<text transform="matrix(1 0 0 1 239.7832 611.7314)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8277"> Rare infection</text>
+<text transform="matrix(1 0 0 1 239.7832 621.124)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8277">Affects the whole small bowel</text>
+<text transform="matrix(1 0 0 1 239.7832 630.5176)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8277"> Due to toxigenic coliforms in small bowel</text>
+<text transform="matrix(1 0 0 1 239.7832 639.9111)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8277"> Presentation: malabsorption in tropics</text>
+<text transform="matrix(1 0 0 1 239.7832 649.3037)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8277"> Diagnosis: history/villus atrophy/Tetracycline response</text>
+<text transform="matrix(1 0 0 1 239.7832 658.6973)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8277"> Treatment: Folic Acid + Tetracycline for four months</text>
+<text transform="matrix(1.0027 0 0 1 239.7832 677.4834)" font-family="'MyriadPro-BoldIt'" font-size="15.6554">W</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 694.7051)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="14.3508"> Bile Salt Malabsorption</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 704.0781)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112">Can&apos;t make chylomicrons + VDLD as abnormal apoprotein B</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 713.4512)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112"> Causes: Crohn&apos;s/ileal resection/cholecystectomy/</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 722.8252)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112">                 post-infectious primary bowel acid malabsorption</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 732.1982)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112"> Diagnosis: SEHCAT</text>
+<text transform="matrix(1.0021 0 0 1 239.7832 741.5918)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8112"> Treatment: Cholecystyramin</text>
+<text transform="matrix(1.0021 0 0 1 333.4014 741.5918)" stroke="#000000" stroke-width="0.5" font-family="'MyriadPro-Regular'" font-size="7.8277">e</text>
+<text transform="matrix(1.0027 0 0 1 239.7832 760.3779)" font-family="'MyriadPro-BoldIt'" font-size="15.6554">Short bowel syndrome</text>
+<text transform="matrix(1 0 0 1 126.3838 208.2148)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Intestinal helminths</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8">Enterobias</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8">Ascariasis</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8">Clonorchis</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8">Strongyloides</tspan></text>
+<rect x="57.956" y="44.678" fill="none" width="458.938" height="45"/>
+<text transform="matrix(1 0 0 1 57.9561 78.7573)" font-family="'MyriadPro-Regular'" font-size="48"><a xlink:href="/Spontaneous Bacterial PeritonitisathologyNew.php" xlink:show="new">Small Bowel Pathology</a></text>
+<text transform="matrix(1 0 0 1 239.7676 125.6885)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="15.6554">Lymphoma</tspan><tspan x="0" y="18.787" font-family="'MyriadPro-BoldIt'" font-size="15.6554">Infections</tspan><tspan x="0" y="37.573" font-family="'MyriadPro-BoldIt'" font-size="15.6554"><a xlink:href="/SBCoeliac.php" xlink:show="new">Coeliac</a>, Crohn&apos;s, Cancer</tspan></text>
+<text transform="matrix(1.0047 0 0 1 116.208 106.4121)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="8">Infections</tspan><tspan x="0" y="9.6" font-family="'MyriadPro-Regular'" font-size="8"> TB (of all GI SB most common</tspan><tspan x="0" y="19.2" font-family="'MyriadPro-Regular'" font-size="8"> Hystoplasmosis</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="8"> Candidiasis</tspan><tspan x="0" y="38.4" font-family="'MyriadPro-Regular'" font-size="8"> Clostridium Perfingens</tspan><tspan x="0" y="48" font-family="'MyriadPro-Regular'" font-size="8"> MAI, C. Botulinum</tspan></text>
+<line fill="none" stroke="#000000" stroke-width="0.5" x1="221.227" y1="190.344" x2="183.216" y2="187.081"/>
+<rect x="240.768" y="769.236" fill="none" width="163.251" height="21.56"/>
+<text transform="matrix(1 0 0 1 240.7676 780.3516)" font-family="'MyriadPro-BoldIt'" font-size="15.6554"><a xlink:href="/SBBacterialOvergrowth2.php" xlink:show="new">Bacterial Overgrowth</a></text>
+<rect x="0.894" fill="none" stroke="#1A171B" stroke-width="3" width="595.275" height="841.89"/>
+ </g>
+</svg>
+

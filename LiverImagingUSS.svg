@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1915.441px" height="1450.063px" viewBox="0 0 1915.441 1450.063"
+	 enable-background="new 0 0 1915.441 1450.063" xml:space="preserve">
+<script  type="text/ecmascript">
+	<![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    
+		
+		
+		]]>
+</script>
+<g>
+	<a id="map-matrix" xlink:href="/LiverImaging.php"  transform="matrix(1.5 0 0 1.5 0 0)" xlink:show="new">
+		<g>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 42.5407)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5032">USS Types</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 60.5407)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">Color flow Doppler ultrasound</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 78.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Uses: Tumour-induced occlusion of major hepatic vessels</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 96.5407)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">Duplex Doppler ultrasonography</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 114.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Calculates frequency, amplitude, and flow direction.</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 132.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">These features is important in the following circumstances:</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 150.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">-Flow rate important post TIPS insertion.</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 168.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">-Flow characteristics, eg inc flow resistance in rejecting </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 186.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">livers (systolic wave peaking and no antegrade diastolic </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 204.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">flow), or Tardus-Parvus waveform pattern assoc.with </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 222.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">hepatic artery stenosis to evaluate the newly transplanted </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 240.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">liver.</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 258.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">-The duplex to-and-fro waveform has a characteristic </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 276.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">diagnostic pattern in suspected arteriovenous </text>
+			<a xlink:href="/NutritionFistulae.php"  xlink:show="new">
+			</a>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 1183.0214 276.5407)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="22.5022">Fistulae</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 1230.9016 276.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022"> </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 294.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">following liver biopsies.</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 312.5407)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">Contrast agents</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 330.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">3 contrast phases:</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 348.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">-Arterial phase (hepatic artery) starts 10-20s post ivi; lasts </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 366.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">for 10-15s.</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 384.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">-Venous phase (portal vein) extends from 30-35s to 120s.</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 402.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">-Late phase starts at 120s; lasts up to 5m post-ivi with the </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 420.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">disappearance of bubbles.</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 438.5407)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">CO2 microbubbles</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 1011.3794 438.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022"> injected into the hepatic art of patients </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 456.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">with small (&lt;3 cm) HCCs enhance most tumors, with a </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 474.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">greater sensitivity for hypervascular lesions than conven</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 1243.0044 474.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">-</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 492.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">tional USS, </text>
+			<a xlink:href="/MiscBleedAngiography.php"  xlink:show="new">
+			</a>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 962.7192 492.5407)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="22.5022">Angiography</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 1044.3038 492.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">, or CT.</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 510.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Normally phagocytosed by the reticuloendothelial system </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 528.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">and remain in the spleen and liver for a least two days, </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 546.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">resulting in a rim-like region of increased echogenicity </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 564.5414)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">around tumors.</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 582.5414)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">Patterns seen with common hepatic lesions include the </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 600.5414)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">following:</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 618.5414)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">-Hemangiomas: peripheral globular contrast pooling in the </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 636.5414)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">early phase (cotton wool appearance);globules get larger </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 654.5414)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">and more numerous (centripetal fill-in).</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 672.5414)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">-Focal nodular hyperplasia: centrifugal stellate branching </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 690.5414)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">in early arterial phase then intense homogenous uptake </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 708.5414)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">(spoke wheel pattern). Rapid washout occurs thereafter </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 726.5414)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">with iso-/hyperechoic lesion is seen in portal venous phase.</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 744.5414)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">-HCC: Strong enhancement in arterial phase with +1 </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 762.5414)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">feeding arteries at periph; Intense global pooling in late </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 780.5414)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">arterial phase is followed by a rapid washout in the portal </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 798.5414)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">venous phase.</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 816.5414)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Contrast US detects more liver mets than conventional US </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 834.5414)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">esp &lt;1 cm lesions/ subcapsular or ventral locations/around </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 852.5414)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">ligamentum teres.</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 870.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Utility of contrast US reduced in severe steatosis/deep </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 892.9562 888.5407)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">lesions</text>
+			<rect x="328.337" y="501.016" fill="none" width="412.744" height="452.359"/>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 511.667)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">6. Screening for HCC</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 529.6671)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">7. Evaluation before and after </text>
+			<a xlink:href="/LiverTransplantation.php"  xlink:show="new">
+			</a>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 523.3325 529.6671)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="22.5022">Liver Transplantation</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 547.6671)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Portal vein patency</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 565.6671)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Detects portosystemic shunts- can affect transplant outcome </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 583.6671)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">+predicts hepatic artery thrombosis based upon Doppler wave </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 601.6671)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">form.</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 619.6671)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">8. Follow-up of TIPS</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 637.6671)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Doppler USS v. se and sp for blood flow velocity in </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 655.6671)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">stent+predicting stent stenosis</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 673.6671)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Sonographic criteria for stent stenosis include :</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 691.6671)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">-Low velocity flow (&lt; 60 cm/sec) within any portion of the stent</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 709.6671)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">-Low flow velocity with focal velocity increase, usually at hepatic </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 727.6671)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">v. end of stent</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 745.6671)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">-Flow gradient inc &gt;100 % from portal to hepatic v. ends</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 763.6671)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">-A temporal change in peak flow velocity of &gt;50 cm/sec from the </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 781.6671)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">post TIPS baseline sonogram</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 799.6671)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Identification of new hepatopedal flow in the left portal vein or a </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 817.6671)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">newly recanalized periumbilical vein are indirect evidence for </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 835.6671)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">stent malfunction since left portal venous flow usually reverses </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 328.3364 853.6671)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">towards the stent</text>
+			<path fill="#FFFFFF" stroke="#000000" d="M873.781,437.833c0,9.941-8.059,18-18,18h-612c-9.94,0-18-8.059-18-18v-184.5
+				c0-9.94,8.06-18,18-18h612c9.941,0,18,8.06,18,18V437.833z"/>
+			<path fill="none" stroke="#010101" stroke-width="2" d="M634.372,326.558c-15.552,21.576-59.686,12.883-80.654,6.039
+				c-13.801-4.505-27.085-13.766-40.95-15.816c-9.559-1.415-26.482-2.633-34.969,1.867c-14.846,7.874-22.684,38.403-27.544,53.075
+				c-6.774,20.442-10.117,47.773,12.395,60.171c20.875,11.496,47.488,0.78,67.114-7.429c15.279-6.39,25.157-22.83,34.832-36.834
+				c9.279-13.433,11.793-15.569,26.8-18.099c10.247-1.727,19.372-4.423,26.451-11.975c5.124-5.465,10.971-15.533,18.527-16.997"/>
+			<rect x="250.699" y="314.989" fill="none" width="177.582" height="133.344"/>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 250.6997 325.639)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">The gallbladder wall should </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 250.6997 343.639)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">be &lt; or equal to 2 mm (in a </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 250.6997 361.639)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">distended or fasting </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 250.6997 379.639)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">gallbladder). </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 250.6997 397.639)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Collapsed gallbladders, </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 250.6997 415.639)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">seen when the subject has </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 250.6997 433.639)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">eaten, typically appear</text>
+			<line fill="none" stroke="#010101" x1="431.374" y1="394.558" x2="451.372" y2="391.558"/>
+			<line fill="none" stroke="#010101" x1="451.372" y1="391.558" x2="450.374" y2="399.559"/>
+			<line fill="none" stroke="#010101" x1="439.372" y1="392.957" x2="439.372" y2="399.559"/>
+			<rect x="423.191" y="264.075" fill="none" width="211.639" height="54.053"/>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 423.1906 274.7237)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">The maximum dimension of the </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 423.1906 292.7237)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">gallbladder is 5 X 10 cm.</text>
+			<line fill="none" stroke="#ED2224" x1="471.329" y1="303.957" x2="580.828" y2="303.957"/>
+			<line fill="none" stroke="#ED2224" x1="580.828" y1="303.957" x2="580.828" y2="427.707"/>
+			<path fill="none" stroke="#010101" stroke-width="2" d="M634.079,327.394c2.346-20.326,6.75-39.695,6.75-60.75"/>
+			<path fill="none" stroke="#010101" stroke-width="2" d="M648.329,269.456c-3.659,37.374-6.75,73.395-6.75,111"/>
+			<line fill="none" stroke="#010101" stroke-width="2" x1="633.329" y1="340.707" x2="631.829" y2="389.457"/>
+			<rect x="681.329" y="255.96" fill="none" width="183.451" height="145.873"/>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 681.3299 266.611)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Common hepatic duct (inner </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 681.3299 284.611)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">wall to inner wall) is usually </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 681.3299 302.611)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">measured at the level of </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 681.3299 320.611)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">hepatic artery.</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 681.3299 338.611)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">In the normal fasting state it </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 681.3299 356.611)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">should be &lt;7 mm in patients </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 681.3299 374.611)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">&lt;60 years, and &lt;10 mm in </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 681.3299 392.611)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">patients older than 60.</text>
+			<rect x="573.328" y="390.207" fill="none" width="141.452" height="37.126"/>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 573.3299 400.8571)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">CBD up to10 mm post </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 573.3299 418.8571)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">cholecystectomy.</text>
+			<line fill="none" stroke="#010101" x1="652.079" y1="386.457" x2="643.829" y2="372.957"/>
+			<line fill="none" stroke="#010101" x1="684.329" y1="258.956" x2="643.829" y2="309.957"/>
+			<ellipse fill="#010101" cx="511.906" cy="175.333" rx="31.875" ry="37.5"/>
+			<ellipse fill="none" stroke="#010101" cx="637.156" cy="177.583" rx="31.875" ry="37.5"/>
+			<path fill="none" stroke="#010101" d="M627.781,142.333c-0.121,2.187-1.041,4.725-0.747,6.753c0.695,4.8,4.473,6.189,6.632,10.38
+				c2.317,4.503,2.731,12.99,0.865,17.367"/>
+			<path fill="none" stroke="#010101" d="M633.781,176.083c-5.085-0.207-7.821-8.829-12.054-8.714
+				c-4.497,0.123-2.749,3.649-4.594,7.25c-2.914,5.685-9.01,8.596-11.852,14.214"/>
+			<path fill="none" stroke="#010101" d="M633.781,176.083c3.468,3.93,6.321,11.795,7.663,17.244
+				c5.303,0.213,10.311-4.607,14.852-0.573c2.532,2.249,1.87,8.118,2.984,11.081"/>
+			<line fill="none" stroke="#010101" x1="552.781" y1="173.083" x2="594.781" y2="173.083"/>
+			<path fill="#010101" d="M603.834,173.083c-4.26,1.581-9.545,4.278-12.82,7.132l2.58-7.132l-2.58-7.132
+				C594.29,168.805,599.574,171.504,603.834,173.083z"/>
+			<path fill="#010101" d="M543.729,173.083c4.26-1.581,9.544-4.278,12.82-7.132l-2.58,7.132l2.58,7.132
+				C553.275,177.361,547.988,174.662,543.729,173.083z"/>
+			<ellipse fill="none" stroke="#010101" cx="632.656" cy="67.333" rx="31.875" ry="37.5"/>
+			<ellipse fill="#010101" cx="511.156" cy="64.333" rx="31.875" ry="37.5"/>
+			<line fill="none" stroke="#010101" x1="513.436" y1="109.343" x2="514.126" y2="131.823"/>
+			<path fill="#010101" d="M514.404,140.87c-1.71-4.209-4.567-9.408-7.522-12.595l7.209,2.359l7.05-2.798
+				C518.387,131.2,515.853,136.564,514.404,140.87z"/>
+			<path fill="#010101" d="M513.159,100.296c1.71,4.209,4.568,9.408,7.523,12.595l-7.209-2.359l-7.05,2.798
+				C509.176,109.967,511.71,104.602,513.159,100.296z"/>
+			<line fill="none" stroke="#010101" x1="633.042" y1="111.605" x2="633.572" y2="128.812"/>
+			<path fill="#010101" d="M633.849,137.862c-1.71-4.209-4.569-9.408-7.523-12.594l7.209,2.359l7.049-2.798
+				C637.831,128.189,635.296,133.553,633.849,137.862z"/>
+			<path fill="#010101" d="M632.763,102.558c1.71,4.209,4.568,9.408,7.521,12.594l-7.209-2.359l-7.048,2.798
+				C628.782,112.229,631.316,106.864,632.763,102.558z"/>
+			<rect x="523.531" y="94.779" fill="none" width="100.049" height="74.109"/>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 523.5317 105.4287)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">1. Differentiate </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 523.5317 123.4287)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">cystic from </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 523.5317 141.4287)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">solid lesions</text>
+			<rect x="669.031" y="96.583" fill="none" width="148.5" height="74.993"/>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 669.0317 107.2334)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">2. Delineating septa</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 798.2401 107.2334)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">-</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 669.0317 125.2334)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">tions within cystic </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 669.0317 143.2334)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">lesions such as biliary </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 669.0317 161.2334)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">cystadenomas.</text>
+			<rect x="353.281" y="107.083" fill="none" width="134.25" height="107.25"/>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 353.2817 117.7334)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">3. Can identify </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 353.2817 135.7334)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">certain solid lesions </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 353.2817 153.7334)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">eg fatty infiltration </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 353.2817 171.7334)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">or haemangiomas</text>
+			<rect x="15.081" y="113.621" fill="none" width="198.202" height="412.124"/>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 124.2718)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">4. Evaluation of right upper </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 142.2718)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">quadrant pain</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 160.2718)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Se for gallstones &gt;95 % (better </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 178.2718)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">than CT)</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 196.2718)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Se for cholecystitis (gallbladder </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 214.2718)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">wall thickening and localized </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 232.2718)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">tenderness over the gallblad</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 193.1574 232.2718)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">-</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 250.2718)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">der (Murphy&apos;s sign)).</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 268.2719)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Se for CBD stone= CT (75 % if </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 286.2719)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">dilated ducts, 50 % for nondi</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 193.758 286.2719)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">-</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 304.2719)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">lated) so if inconclusive, MRCP </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 322.2719)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">preferred</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 340.2719)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">5. Evaluation of obstructive </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 358.2719)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">jaundice</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 376.2719)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Se for dilated bile ducts and </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 394.2719)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">biliary obstruction up to 91 %. </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 412.2719)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">(length of bilirubin and concen</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 208.2166 412.2719)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">-</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 430.2719)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">tration increase sensitivity)</text>
+			<rect x="17.103" y="26.228" fill="none" width="299.178" height="30.825"/>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 17.1024 51.7881)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="54.0054">Liver </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 100.2264 51.7881)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="54.0054">Imaging</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 229.9315 51.7881)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="54.0054">- USS</text>
+			<rect x="65.784" y="64.377" fill="none" width="108" height="22.999"/>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 65.784 79.2868)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5032">Clinical Use</text>
+			<rect x="15.081" y="501.75" fill="none" width="250.001" height="333"/>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 512.3981)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">9. Liver tumor staging and treatment</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 530.3981)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Assess portal vein patency and whether </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 548.3981)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">is tumour ingrowth (has an arterial </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 566.3988)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">signal) or a thrombus</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 584.3988)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Assess size, number, and exact location </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 602.3988)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">and extracapsular spread of liver </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 620.3988)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">tumors.</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 638.3988)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">The sensitivity for mets to liver is 85 %.</text>
+			<a xlink:href="/LiverAscites.php"  xlink:show="new">
+				
+					<text transform="matrix(0.6667 0 0 0.6667 15.0802 656.3988)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">10. Diagnosis of </text>
+				
+					<text transform="matrix(0.6667 0 0 0.6667 121.008 656.3988)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="22.5022">Ascites</text>
+			</a>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 674.3988)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Can be used to guide paracentesis</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 692.3988)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">11. Intraoperative and laparoscopic </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 710.3988)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="22.5022">ultrasound</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 728.3988)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">Good for small (2 to 5 mm) mets in </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 746.3988)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">segmental liver resections.</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 764.3988)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">It is particularly well suited for </text>
+			<a xlink:href="/LiverImaging.php"  xlink:show="new">
+			</a>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 204.6024 764.3988)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="22.5022">Imaging</text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 256.5916 764.3988)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022"> </text>
+			
+				<text transform="matrix(0.6667 0 0 0.6667 15.0802 782.3988)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="22.5022">the biliary system.</text>
+			<line fill="none" stroke="#010101" x1="882.781" y1="13.333" x2="882.781" y2="906.253"/>
+		</g>
+		<path onclick="pan(0,50)" d="M53.324,23.333l12,20c-7.813-4.299-16.189-4.299-24,0L53.324,23.333z"/>
+		<path onclick="pan(50,0)" d="M13.324,63.333l20-12c-4.299,7.811-4.299,16.189,0,24L13.324,63.333z"/>
+		<path onclick="pan(0,-50)" d="M53.324,103.333l12-20c-7.813,4.299-16.189,4.299-24,0L53.324,103.333z"/>
+		<path onclick="pan(-50,0)" d="M93.324,63.333l-20-12c4.298,7.811,4.298,16.189,0,24L93.324,63.333z"/>
+		<circle cx="53.324" cy="63.333" r="20"/>
+		<circle onclick="zoom(0.8)" cx="53.324" cy="54.333" r="8"/>
+		<circle onclick="zoom(1.25)" cx="53.324" cy="72.333" r="8"/>
+		<rect x="49.324" y="52.833" width="8" height="3"/>
+		<rect x="49.324" y="70.833" width="8" height="3"/>
+		<rect x="51.824" y="68.333" width="3" height="8"/>
+	</a>
+</g>
+</svg>

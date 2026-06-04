@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript">
+    <![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    ]]>
+  </script>
+   <g id="map-matrix" transform="matrix(1.5 0 0 1.5 0 0)">
+
+<rect x="149.938" y="126.559" fill="none" width="581.458" height="353.985"/>
+<text transform="matrix(1 0 0 1 149.9385 143.5986)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="24"><a xlink:href="/PancreasIsletCellCaInsulinoma.php" xlink:show="new" style="fill:orange">Insulinoma</a> (60% of all pancreatic endocrine neoplasms) </tspan><tspan x="0" y="7.2" font-family="'MyriadPro-Regular'" font-size="6"> </tspan><tspan x="0" y="31.2" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Clinical Features</tspan><tspan x="0" y="38.399" font-family="'MyriadPro-Regular'" font-size="6">Fasting hypoglycemia, with discrete episodes of neuroglycopenic symptoms which may or may not be preceded by sympathoadrenal (autonomic) symptoms. </tspan><tspan x="0" y="45.6" font-family="'MyriadPro-Regular'" font-size="6">The hypoglycemia in persons with <a xlink:href="/PancreasIsletCellCaInsulinoma.php" xlink:show="new" style="fill:orange">Insulinoma</a> is primarily due to reduced hepatic glucose output rather than increased glucose utilization .</tspan><tspan x="0" y="60" font-family="'MyriadPro-Regular'" font-size="6">Evidence suggests that <a xlink:href="/PancreasIsletCellCaInsulinoma.php" xlink:show="new" style="fill:orange">Insulinoma</a>s arise from cells of the ductular/acinar system of the pancreas rather than from neoplastic proliferation of islet cells </tspan><tspan x="0" y="67.2" font-family="'MyriadPro-Regular'" font-size="6">Increased insulin in presence of hypoglycaemia possibly related to a variant of insulin mRNA with increased translation efficiency.</tspan><tspan x="0" y="81.6" font-family="'MyriadPro-Regular'" font-size="6">Incidence — 4 cases per million per year. </tspan><tspan x="0" y="88.8" font-family="'MyriadPro-Regular'" font-size="6">Age - 40-50</tspan><tspan x="0" y="96" font-family="'MyriadPro-Regular'" font-size="6">Sex- M=F</tspan><tspan x="0" y="110.399" font-family="'MyriadPro-Regular'" font-size="6">Symptoms — Amnesia for hypoglycemia is common.</tspan><tspan x="0" y="117.6" font-family="'MyriadPro-Regular'" font-size="6">The median duration of symptoms before diagnosis was less than 1.5 years, but may be symptomatic for years. Usually misdiagnosed</tspan><tspan x="0" y="124.8" font-family="'MyriadPro-Regular'" font-size="6">20% have  MEN1 </tspan><tspan x="0" y="132" font-family="'MyriadPro-Regular'" font-size="6">Tumor distribution — <a xlink:href="/PancreasIsletCellCaInsulinoma.php" xlink:show="new" style="fill:orange">Insulinoma</a>s can be single or multiple, and benign or malignant (15%)</tspan><tspan x="0" y="156" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Diagnosis and Tumour Localization</tspan><tspan x="0" y="163.2" font-family="'MyriadPro-Regular'" font-size="6">High insulin levels after 72 hour fast</tspan><tspan x="0" y="170.399" font-family="'MyriadPro-Regular'" font-size="6">Do MRI/ CT (CT sensitivity 40%) first</tspan><tspan x="0" y="177.6" font-family="'MyriadPro-Regular'" font-size="6">If nothing found, do EUS (sensitivity 85%)</tspan><tspan x="0" y="184.8" font-family="'MyriadPro-Regular'" font-size="6">Spiral CT 111-In-pentetreotide <a xlink:href="/LiverImaging.php" xlink:show="new" style="fill:orange"> Imaging</a> (misses 40% <a xlink:href="/PancreasIsletCellCaInsulinoma.php" xlink:show="new" style="fill:orange">Insulinoma</a>s), and 18F-DOPA PET -  </tspan><tspan x="217.683" y="184.8" font-family="'MyriadPro-Regular'" font-size="6">Difficult to pick up with ocreotide scan (scant somatostatin receptors)</tspan><tspan x="0" y="192" font-family="'MyriadPro-Regular'" font-size="6">Arterial stimulation (with calcium- this stimulates <a xlink:href="/PancreasIsletCellCaInsulinoma.php" xlink:show="new" style="fill:orange">Insulinoma</a>s rather than B cells) with hepatic venous sampling are alternatives when an <a xlink:href="/PancreasIsletCellCaInsulinoma.php" xlink:show="new" style="fill:orange">Insulinoma</a> cannot be localized by noninvasive means.</tspan><tspan x="0" y="199.199" font-family="'MyriadPro-Regular'" font-size="6">May need to rely on intraoperative localisation</tspan><tspan x="0" y="206.399" font-family="'MyriadPro-Regular'" font-size="6">Can improve accuracy with addition of single photon emission computed tomography (SPECT)</tspan><tspan x="0" y="213.6" font-family="'MyriadPro-Regular'" font-size="6">Malignant potential — Malignant <a xlink:href="/PancreasIsletCellCaInsulinoma.php" xlink:show="new" style="fill:orange">Insulinoma</a>s are rare, and behaviour may not correspond to histology</tspan><tspan x="0" y="244.8" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Treatment</tspan><tspan x="63.601" y="244.8" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="14"> </tspan><tspan x="66.569" y="244.8" font-family="'MyriadPro-Regular'" font-size="6">In addition to general treatment for islet cells</tspan><tspan x="0" y="252" font-family="'MyriadPro-Regular'" font-size="6">Surgical removal of the <a xlink:href="/PancreasIsletCellCaInsulinoma.php" xlink:show="new" style="fill:orange">Insulinoma</a> is the treatment of choice. </tspan><tspan x="0" y="259.199" font-family="'MyriadPro-Regular'" font-size="6">Diazoxide (which diminishes insulin secretion and is given in divided doses of up to 1200 mg/day) sometimes used for controlling hypoglycemia. SE’s: Oedema and hirsutism</tspan><tspan x="0" y="266.399" font-family="'MyriadPro-Regular'" font-size="6">Verapamil and phenytoin are alternatives.</tspan><tspan x="0" y="290.399" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Patient survival —</tspan><tspan x="0" y="297.6" font-family="'MyriadPro-Regular'" font-size="6">Overall survival= general population survival. but was significantly worse in the patients with malignant <a xlink:href="/PancreasIsletCellCaInsulinoma.php" xlink:show="new" style="fill:orange">Insulinoma</a>s although they can have a prolonged survival</tspan><tspan x="0" y="304.8" font-family="'MyriadPro-Regular'" font-size="6">Risk of recurrence —6%</tspan></text>
+<path fill="none" stroke="#000000" d="M739.668,483.543c0,6.627-3.825,12-8.545,12h-583.14c-4.719,0-8.544-5.373-8.544-12v-356.98
+	c0-6.627,3.825-12,8.544-12h583.14c4.72,0,8.545,5.373,8.545,12V483.543z"/>
+
+ </g>
+</svg>
+

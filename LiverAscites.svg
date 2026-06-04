@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="635.273px" height="863.639px" viewBox="0 0 635.273 863.639" enable-background="new 0 0 635.273 863.639"
+	 xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<a id="map-matrix" xlink:href="/LiverCirrhosis.php"  transform="matrix(1 0 0 1 0 0)" xlink:show="new">
+	<g>
+		<text transform="matrix(1.1413 0 0 1 264.0154 26.4287)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="24">Ascites</text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+			<text transform="matrix(1.1413 0 0 1 75.3093 88.6494)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Most common </text>
+			<text transform="matrix(1.1413 0 0 1 175.6511 88.6494)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="14">Cirrhosis</text>
+		</a>
+		<text transform="matrix(1.1413 0 0 1 236.4792 88.6494)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14"> causes</text>
+		<text transform="matrix(1.1413 0 0 1 75.3093 100.4053)" font-family="'MyriadPro-Regular'" font-size="9.7971"> </text>
+		<a xlink:href="/LIVERNAFLD.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1.1413 0 0 1 77.6804 100.4053)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="9.7971">NAFLD</text>
+		<text transform="matrix(1.1413 0 0 1 75.3093 112.1611)" font-family="'MyriadPro-Regular'" font-size="9.7971"> Hep C</text>
+		<text transform="matrix(1.1413 0 0 1 75.3093 123.918)" font-family="'MyriadPro-Regular'" font-size="9.7971"> ETOH</text>
+		<text transform="matrix(1.1413 0 0 1 75.3093 135.6748)" font-family="'MyriadPro-Regular'" font-size="9.7971"> Carcinomatosis with peritoneal seedlings</text>
+		<text transform="matrix(1.1413 0 0 1 236.3279 107.6143)" font-family="'MyriadPro-Regular'" font-size="9.7971">10% over</text>
+		<text transform="matrix(1.1413 0 0 1 236.3279 119.3701)" font-family="'MyriadPro-Regular'" font-size="9.7971"> 10 years</text>
+		<rect x="285.003" y="95.287" fill="none" width="16.554" height="5.397"/>
+		<text transform="matrix(1.1413 0 0 1 285.0037 98.5352)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="4.5735">Ascites</text>
+		<path fill="none" d="M226.878,106.08c14.346-13.448,32.629-11.588,51.582-9.781"/>
+		<text transform="matrix(1.1413 0 0 1 215.1912 54.5791)" font-family="'MyriadPro-Regular'" font-size="9.7971">Death</text>
+		<text transform="matrix(1.1413 0 0 1 215.1912 66.335)" font-family="'MyriadPro-Regular'" font-size="9.7971"> Death 50% at 2 years</text>
+		<rect x="216.5" y="46.057" fill="none" stroke="#000000" width="98.58" height="22.15"/>
+		<rect x="284.234" y="94.275" fill="none" stroke="#000000" width="17.322" height="6.408"/>
+		<line fill="none" stroke="#000000" x1="388.967" y1="98.435" x2="394.655" y2="98.435"/>
+		<path d="M400.69,98.435c-2.84,1.054-6.363,2.852-8.547,4.755l1.719-4.755l-1.719-4.755
+			C394.324,95.583,397.852,97.381,400.69,98.435z"/>
+		<line fill="none" stroke="#000000" x1="288.853" y1="92.588" x2="281.541" y2="74.039"/>
+		<path d="M279.327,68.423c2.021,2.256,4.984,4.874,7.559,6.208l-5.055,0.144l-3.792,3.344
+			C279.008,75.39,279.388,71.453,279.327,68.423z"/>
+		<text transform="matrix(1.3607 0 0 1 401.1819 103.5947)" font-family="'MyriadPro-Regular'" font-size="9.7971">15% SBP</text>
+		<line fill="none" stroke="#000000" x1="422.895" y1="103.775" x2="467.75" y2="135.711"/>
+		<path d="M472.662,139.212c-2.924-0.789-6.836-1.368-9.719-1.084l4.158-2.876l1.357-4.871
+			C469.137,133.198,470.965,136.708,472.662,139.212z"/>
+		<line fill="none" stroke="#000000" x1="452.237" y1="100.067" x2="460.401" y2="100.067"/>
+		<path d="M466.438,100.067c-2.84,1.054-6.363,2.852-8.547,4.755l1.721-4.755l-1.721-4.755
+			C460.073,97.215,463.598,99.015,466.438,100.067z"/>
+		<line fill="none" stroke="#000000" x1="497.502" y1="104.279" x2="510.201" y2="104.279"/>
+		<path d="M516.239,104.279c-2.84,1.054-6.359,2.852-8.547,4.755l1.719-4.755l-1.719-4.755
+			C509.877,101.429,513.399,103.227,516.239,104.279z"/>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1.1413 0 0 1 284.5466 290.9873)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Refractory </text>
+			<text transform="matrix(1.1413 0 0 1 360.2991 290.9873)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="14">Ascites</text>
+		</a>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1.1413 0 0 1 284.5466 302.7236)" font-family="'MyriadPro-Regular'" font-size="9.7804"> 10% of </text>
+			<text transform="matrix(1.1413 0 0 1 321.3264 302.7236)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="9.7804">Ascites</text>
+		</a>
+		<text transform="matrix(1.1413 0 0 1 284.5466 314.46)" font-family="'MyriadPro-Regular'" font-size="9.7804"> -Measure urinary sodium </text>
+		<text transform="matrix(1.1413 0 0 1 284.5466 326.1982)" font-family="'MyriadPro-Regular'" font-size="9.7804">to check compliance.</text>
+		<text transform="matrix(1.1413 0 0 1 284.5466 337.9346)" font-family="'MyriadPro-Regular'" font-size="9.7804"> -If more than 90mmol/day </text>
+		<text transform="matrix(1.1413 0 0 1 284.5466 349.6709)" font-family="'MyriadPro-Regular'" font-size="9.7804">then not compliant</text>
+		<text transform="matrix(1.1413 0 0 1 428.6536 292.0752)" font-family="'MyriadPro-Regular'" font-size="9.7804">Diuretic resistant</text>
+		<text transform="matrix(1.1413 0 0 1 428.6536 327.2852)" font-family="'MyriadPro-Regular'" font-size="9.7804"> Diuretic intractable</text>
+		<line fill="none" stroke="#000000" x1="387.231" y1="299.554" x2="423.721" y2="289.458"/>
+		<path d="M429.535,287.848c-2.457,1.773-5.373,4.445-6.969,6.861l0.389-5.041l-2.926-4.125
+			C422.645,286.796,426.52,287.589,429.535,287.848z"/>
+		<line fill="none" stroke="#000000" x1="387.231" y1="299.554" x2="425.16" y2="319.028"/>
+		<path d="M430.53,321.786c-3.008-0.359-6.963-0.371-9.771,0.325l3.701-3.444l0.643-5.015
+			C426.174,316.342,428.485,319.551,430.53,321.786z"/>
+		<text transform="matrix(1.1413 0 0 1 531.7161 292.2725)" font-family="'MyriadPro-Regular'" font-size="9.7804">Death</text>
+		<text transform="matrix(1.1413 0 0 1 531.7161 304.0088)" font-family="'MyriadPro-Regular'" font-size="9.7804"> 50% at 6 months</text>
+		<line fill="none" stroke="#000000" x1="524.272" y1="325.163" x2="542.698" y2="312.18"/>
+		<path d="M547.633,308.704c-1.715,2.498-3.563,5.996-4.248,8.811l-1.332-4.877l-4.146-2.896
+			C540.785,310.038,544.703,309.479,547.633,308.704z"/>
+		<text transform="matrix(1.1413 0 0 1 356.3459 25.999)" font-family="'MyriadPro-BoldIt'" font-size="9.7971">SA-AG</text>
+		<text transform="matrix(1.1413 0 0 1 356.3459 37.7559)" font-family="'MyriadPro-Regular'" font-size="9.7971"> &gt;/=11g/l</text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+			<text transform="matrix(1.1413 0 0 1 356.3459 49.5127)" font-family="'MyriadPro-Regular'" font-size="9.7971"> </text>
+			<text transform="matrix(1.1413 0 0 1 358.718 49.5127)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="9.7971">Cirrhosis</text>
+		</a>
+		<text transform="matrix(1.1413 0 0 1 356.3459 61.2705)" font-family="'MyriadPro-Regular'" font-size="9.7971"> Cardiac failure</text>
+		<text transform="matrix(1.1413 0 0 1 356.3459 73.0264)" font-family="'MyriadPro-Regular'" font-size="9.7971"> Nephrotic syndrome</text>
+		<text transform="matrix(1.1413 0 0 1 456.8928 25.999)" font-family="'MyriadPro-BoldIt'" font-size="9.7971">SA-AG</text>
+		<text transform="matrix(1.1413 0 0 1 456.8928 37.7559)" font-family="'MyriadPro-Regular'" font-size="9.7971"> &lt;11g/l</text>
+		<text transform="matrix(1.1413 0 0 1 456.8928 49.5127)" font-family="'MyriadPro-Regular'" font-size="9.7971"> Malignancy</text>
+		<text transform="matrix(1.1413 0 0 1 456.8928 61.2705)" font-family="'MyriadPro-Regular'" font-size="9.7971"> Pancreatitis</text>
+		<text transform="matrix(1.1413 0 0 1 456.8928 73.0264)" font-family="'MyriadPro-Regular'" font-size="9.7971"> TB&gt;</text>
+		<rect x="355.229" y="16.669" fill="none" stroke="#000000" width="158.771" height="59.035"/>
+		<rect x="29" y="575.884" fill="none" width="255.211" height="190.428"/>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 28.9993 592.9219)" font-family="'MyriadPro-BoldIt'" font-size="24">Pancreatic </text>
+			<text transform="matrix(1 0 0 1 143.3328 592.9219)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="24">Ascites</text>
+		</a>
+		<text transform="matrix(1 0 0 1 28.9993 604.6826)" font-family="'MyriadPro-Regular'" font-size="9.8">-The level of amylase in the ascitic fluid is &gt; 1,000 IU/L</text>
+		<text transform="matrix(1 0 0 1 28.9993 616.4424)" font-family="'MyriadPro-Regular'" font-size="9.8">-Ascitic fluid to serum amylase ratio is 6.0.</text>
+		<text transform="matrix(1 0 0 1 28.9993 633.2412)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Cause:</text>
+		<text transform="matrix(1 0 0 1 28.9993 645.001)" font-family="'MyriadPro-Regular'" font-size="9.8">-Most common= alcoholic </text>
+		<a xlink:href="/PancChronicPanUNFINISHED.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 137.9631 645.001)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="9.8">Chronic Pancreatitis</text>
+		<text transform="matrix(1 0 0 1 218.9407 645.001)" font-family="'MyriadPro-Regular'" font-size="9.8">.</text>
+		<a xlink:href="/PancreasPseudocysts.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 28.9993 656.7627)" font-family="'MyriadPro-Regular'" font-size="9.8">-Also with pancreatic </text>
+			<text transform="matrix(1 0 0 1 116.6873 656.7627)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="9.8">Pseudocysts</text>
+		</a>
+		<text transform="matrix(1 0 0 1 166.9119 656.7627)" font-family="'MyriadPro-Regular'" font-size="9.8">, and acute pancreatitis</text>
+		<text transform="matrix(1 0 0 1 28.9993 673.5615)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Evaluation</text>
+		<text transform="matrix(1 0 0 1 94.7561 673.5615)" font-family="'MyriadPro-BoldIt'" font-size="9.8"> —</text>
+		<text transform="matrix(1 0 0 1 28.9993 685.3223)" font-family="'MyriadPro-Regular'" font-size="9.8">-In some cases the fluid is serosanguineous or opalescent.</text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 28.9993 697.0811)" font-family="'MyriadPro-Regular'" font-size="9.8">-The combination of a serum-albumin </text>
+			<text transform="matrix(1 0 0 1 184.7488 697.0811)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="9.8">Ascites</text>
+		</a>
+		<text transform="matrix(1 0 0 1 213.2273 697.0811)" font-family="'MyriadPro-Regular'" font-size="9.8"> gradient below </text>
+		<text transform="matrix(1 0 0 1 28.9993 708.8428)" font-family="'MyriadPro-Regular'" font-size="9.8">1.1 g/dL, a total protein level &gt;3 gm/L, and elevated ascitic </text>
+		<text transform="matrix(1 0 0 1 28.9993 720.6016)" font-family="'MyriadPro-Regular'" font-size="9.8">amylase is diagnostic of this condition.</text>
+		<text transform="matrix(1 0 0 1 28.9993 732.3623)" font-family="'MyriadPro-Regular'" font-size="9.8">-ERCP/ MRCP should be performed to localize the site of </text>
+		<text transform="matrix(1 0 0 1 28.9993 744.1221)" font-family="'MyriadPro-Regular'" font-size="9.8">leakage and to perform endoscopic therapy (stenting of </text>
+		<text transform="matrix(1 0 0 1 28.9993 755.8818)" font-family="'MyriadPro-Regular'" font-size="9.8">pancreatic duct) if possible</text>
+		<rect x="350.567" y="94.597" fill="none" width="44.088" height="15.716"/>
+		<text transform="matrix(1 0 0 1 350.5667 101.5518)" font-family="'MyriadPro-BoldIt'" font-size="9.7971">Cirrhotic</text>
+		<line fill="none" stroke="#000000" x1="305.36" y1="97.619" x2="342.551" y2="97.619"/>
+		<path d="M348.586,97.619c-2.844,1.054-6.363,2.852-8.551,4.755l1.723-4.755l-1.723-4.755
+			C342.223,94.767,345.742,96.564,348.586,97.619z"/>
+		<line fill="none" stroke="#000000" x1="294.34" y1="92.928" x2="332.305" y2="63.128"/>
+		<path d="M337.051,59.402c-1.582,2.582-3.244,6.172-3.787,9.017l-1.582-4.802l-4.289-2.678
+			C330.281,61.087,334.168,60.328,337.051,59.402z"/>
+		<rect x="469.647" y="79.368" fill="none" width="31.432" height="35.106"/>
+		<text transform="matrix(1.1413 0 0 1 469.6477 86.3223)" font-family="'MyriadPro-Regular'" font-size="9.7971">Death </text>
+		<text transform="matrix(1.1413 0 0 1 469.6477 98.0791)" font-family="'MyriadPro-Regular'" font-size="9.7971">20% is </text>
+		<text transform="matrix(1.1413 0 0 1 469.6477 109.8369)" font-family="'MyriadPro-Regular'" font-size="9.7971">inpt</text>
+		<rect x="519.448" y="77.734" fill="none" width="33.066" height="44.087"/>
+		<text transform="matrix(1.1413 0 0 1 519.4504 84.6904)" font-family="'MyriadPro-Regular'" font-size="9.7971">Death </text>
+		<text transform="matrix(1.1413 0 0 1 519.4504 96.4473)" font-family="'MyriadPro-Regular'" font-size="9.7971">at 1 yr</text>
+		<text transform="matrix(1.1413 0 0 1 519.4504 108.2041)" font-family="'MyriadPro-Regular'" font-size="9.7971">50-70</text>
+		<text transform="matrix(1.1413 0 0 1 519.4504 119.96)" font-family="'MyriadPro-Regular'" font-size="9.7971">%</text>
+		<rect x="395.09" y="141.019" fill="none" width="128.994" height="55.517"/>
+		<text transform="matrix(1.1413 0 0 1 395.0881 147.9756)" font-family="'MyriadPro-Regular'" font-size="9.7971">Recurrence at 1 year=70%.</text>
+		<text transform="matrix(1.1413 0 0 1 395.0881 159.7305)" font-family="'MyriadPro-Regular'" font-size="9.7971">Therefore consider for liver </text>
+		<text transform="matrix(1.1413 0 0 1 395.0881 171.4873)" font-family="'MyriadPro-Regular'" font-size="9.7971">transplantation</text>
+		<rect x="397.561" y="181.884" fill="none" width="211.439" height="87.095"/>
+		<text transform="matrix(1.1413 0 0 1 397.5598 188.8389)" font-family="'MyriadPro-BoldIt'" font-size="9.7971">If Na</text>
+		<text transform="matrix(1.1413 0 0 1 420.0002 188.8389)" font-family="'MyriadPro-Regular'" font-size="9.7971">=126-135 with normal creatinine-no </text>
+		<text transform="matrix(1.1413 0 0 1 397.5598 200.5947)" font-family="'MyriadPro-Regular'" font-size="9.7971">action</text>
+		<text transform="matrix(1.1413 0 0 1 397.5598 212.3525)" font-family="'MyriadPro-Regular'" font-size="9.7971"> 121-125, normal creatine-stop diuretics</text>
+		<text transform="matrix(1.1413 0 0 1 397.5598 224.1084)" font-family="'MyriadPro-Regular'" font-size="9.7971"> 121-125, increase creatinine- stop diuretic </text>
+		<text transform="matrix(1.1413 0 0 1 397.5598 235.8643)" font-family="'MyriadPro-Regular'" font-size="9.7971">and expand volume</text>
+		<text transform="matrix(1.1413 0 0 1 397.5598 247.6201)" font-family="'MyriadPro-Regular'" font-size="9.7971"> Less than 120-stop diuretic, saline, avoid </text>
+		<text transform="matrix(1.1413 0 0 1 397.5598 259.3779)" font-family="'MyriadPro-Regular'" font-size="9.7971">increasing Na by &gt; 12mmol/l/24 hours</text>
+		<rect x="27" y="147.328" fill="none" width="297.637" height="422.651"/>
+		<text transform="matrix(1.1413 0 0 1 26.9988 155.4434)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="11.4299">Cirrhotic </text>
+		<text transform="matrix(1.1413 0 0 1 78.4216 155.4434)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="11.4299">Ascites</text>
+		<text transform="matrix(1.1413 0 0 1 117.5164 155.4434)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="11.4299"> treatment</text>
+		<text transform="matrix(1.1413 0 0 1 26.9988 167.1982)" font-family="'MyriadPro-Regular'" font-size="9.7971">Na-restrict to 90mmol/day</text>
+		<text transform="matrix(1.1413 0 0 1 26.9988 178.9561)" font-family="'MyriadPro-Regular'" font-size="9.7971">Fluid-Role for fluid restriction unclear</text>
+		<text transform="matrix(1.1413 0 0 1 26.9988 190.7119)" font-family="'MyriadPro-Regular'" font-size="9.7971">Diuretics-Sp</text>
+		<text transform="matrix(1.1413 0 0 1 83.4314 190.7119)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="9.7971"> Iron</text>
+		<text transform="matrix(1.1413 0 0 1 104.4744 190.7119)" font-family="'MyriadPro-Regular'" font-size="9.7971">olactone (or Amiloride)</text>
+		<text transform="matrix(1.1413 0 0 1 26.9988 202.4678)" font-family="'MyriadPro-Regular'" font-size="9.7971">3-5 day lag</text>
+		<text transform="matrix(1.1413 0 0 1 26.9988 214.2256)" font-family="'MyriadPro-Regular'" font-size="9.7971">Start at 100mg up to 400mg</text>
+		<text transform="matrix(1.1413 0 0 1 26.9988 225.9805)" font-family="'MyriadPro-Regular'" font-size="9.7971">Gynaecomastia-treat with Tamoxifen 20mg once a day</text>
+		<text transform="matrix(1.1413 0 0 1 26.9988 237.7373)" font-family="'MyriadPro-Regular'" font-size="9.7971">Furosemide-start at 40mg to 160mg per day once topped Spiro</text>
+		<text transform="matrix(1.1413 0 0 1 26.9988 249.4951)" font-family="'MyriadPro-Regular'" font-size="9.7971">Medications:stop fluid retention medications of </text>
+		<text transform="matrix(1.1413 0 0 1 249.6404 249.4951)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="9.7971">NSAID</text>
+		<text transform="matrix(1.1413 0 0 1 279.4724 249.4951)" font-family="'MyriadPro-Regular'" font-size="9.7971">&apos;s</text>
+		<text transform="matrix(1.1413 0 0 1 26.9988 261.251)" font-family="'MyriadPro-Regular'" font-size="9.7971">...To cause weight loss of around 0.5kg/day</text>
+		<text transform="matrix(1.1413 0 0 1 29.3699 273.0068)" font-family="'MyriadPro-BoldIt'" font-size="9.7971">Therapeutic paracentesis</text>
+		<text transform="matrix(1.1413 0 0 1 26.9988 284.7627)" font-family="'MyriadPro-Regular'" font-size="9.7971">-Large volume</text>
+		<text transform="matrix(1.1413 0 0 1 26.9988 296.5205)" font-family="'MyriadPro-Regular'" font-size="9.7971">Give 20% HAS for every 3 litres removed at the end</text>
+		<text transform="matrix(1.1413 0 0 1 26.9988 308.2764)" font-family="'MyriadPro-Regular'" font-size="9.7971">Drain within 1.4 hours</text>
+		<text transform="matrix(1.1413 0 0 1 26.9988 320.0322)" font-family="'MyriadPro-Regular'" font-size="9.7971">Put stitch in if any leakage</text>
+		<text transform="matrix(1.1413 0 0 1 29.3699 331.79)" font-family="'MyriadPro-BoldIt'" font-size="9.7971">TIPS</text>
+		<text transform="matrix(1.1413 0 0 1 26.9988 343.5459)" font-family="'MyriadPro-Regular'" font-size="9.7971">Causes HE in 25%/worse outcome in child QC</text>
+		<text transform="matrix(1.1413 0 0 1 26.9988 355.3018)" font-family="'MyriadPro-Regular'" font-size="9.7971">And can precipitate CCF</text>
+		<text transform="matrix(1 0 0 1 26.9993 372.1016)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Bloody </text>
+		<text transform="matrix(1 0 0 1 72.0784 372.1016)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="14">Ascites</text>
+		<text transform="matrix(1 0 0 1 26.9993 383.8594)" font-family="'MyriadPro-Regular'" font-size="9.7971">= Ascitic fluid with a red blood cell count &gt;50,000 mm3.</text>
+		<text transform="matrix(1 0 0 1 26.9993 395.6143)" font-family="'MyriadPro-Regular'" font-size="9.7971">The RBC count of ascitic fluid is usually &lt; 1000 mm3.</text>
+		<text transform="matrix(1 0 0 1 26.9993 407.3721)" font-family="'MyriadPro-Regular'" font-size="9.7971">Ascitic fluid will be pink colored at a level of 10,000 RBC cells.</text>
+		<text transform="matrix(1 0 0 1 26.9993 424.1719)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Aetiology</text>
+		<text transform="matrix(1 0 0 1 85.3782 424.1719)" font-family="'MyriadPro-BoldIt'" font-size="9.7971">—</text>
+		<text transform="matrix(1.1413 0 0 1 26.9988 435.9287)" font-family="'MyriadPro-Regular'" font-size="9.7971">30%=HCC</text>
+		<text transform="matrix(1.1413 0 0 1 26.9988 447.6846)" font-family="'MyriadPro-Regular'" font-size="9.7971">50%=no cause found</text>
+		<text transform="matrix(1 0 0 1 26.9993 459.4404)" font-family="'MyriadPro-Regular'" font-size="9.7971">Occurs in 5 % of patients with </text>
+		<text transform="matrix(1 0 0 1 149.6863 459.4404)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="9.7971">Cirrhosis</text>
+		<text transform="matrix(1 0 0 1 184.9836 459.4404)" font-family="'MyriadPro-Regular'" font-size="9.7971">.- either spontaneous or, usually,</text>
+		<text transform="matrix(1 0 0 1 26.9993 471.1973)" font-family="'MyriadPro-Regular'" font-size="9.7971">traumatic paracentesis.</text>
+		<text transform="matrix(1 0 0 1 26.9993 482.9541)" font-family="'MyriadPro-Regular'" font-size="9.7971">20 % of malignant </text>
+		<text transform="matrix(1 0 0 1 103.0715 482.9541)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="9.7971">Ascites</text>
+		<text transform="matrix(1 0 0 1 131.5417 482.9541)" font-family="'MyriadPro-Regular'" font-size="9.7971"> samples are bloody- 50% of these are HCC’s</text>
+		<text transform="matrix(1 0 0 1 26.9993 494.71)" font-family="'MyriadPro-Regular'" font-size="9.7971">Of samples of peritoneal carcinomatosis, only about 10 % are bloody.</text>
+		<text transform="matrix(1.1514 0 0 1 26.9998 508.4268)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="11.4299">Rapid on onset </text>
+		<text transform="matrix(1.1514 0 0 1 113.5007 508.4268)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="11.4299">Ascites</text>
+		<text transform="matrix(1.1514 0 0 1 26.9998 520.1826)" font-family="'MyriadPro-Regular'" font-size="9.7971">Causes</text>
+		<text transform="matrix(1.1514 0 0 1 26.9998 531.9385)" font-family="'MyriadPro-Regular'" font-size="9.7971">A) Decompensated </text>
+		<text transform="matrix(1.1514 0 0 1 119.4519 531.9385)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="9.7971">Cirrhosis</text>
+		<text transform="matrix(1.1514 0 0 1 26.9998 543.6963)" font-family="'MyriadPro-Regular'" font-size="9.7971">B) Malignancy</text>
+		<text transform="matrix(1.1514 0 0 1 26.9998 555.4512)" font-family="'MyriadPro-Regular'" font-size="9.7971">C) Vascular problems (Budd-Chiari/PV or splenic vein thrombo</text>
+		<text transform="matrix(1.1514 0 0 1 320.0393 555.4512)" font-family="'MyriadPro-Regular'" font-size="9.7971">-</text>
+		<text transform="matrix(1.1514 0 0 1 26.9998 567.208)" font-family="'MyriadPro-Regular'" font-size="9.7971">sis)</text>
+		<rect x="325" y="578.277" fill="none" width="286" height="251.701"/>
+		<text transform="matrix(1 0 0 1 324.9993 588.2178)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Management</text>
+		<text transform="matrix(1 0 0 1 406.1135 588.2178)" font-family="'MyriadPro-BoldIt'" font-size="9.8"> —</text>
+		<text transform="matrix(1 0 0 1 324.9993 599.9775)" font-family="'MyriadPro-Regular'" font-size="9.8">-Conservative medical treatment improves 1/3rd of patients</text>
+		<text transform="matrix(1 0 0 1 324.9993 611.7393)" font-family="'MyriadPro-Regular'" font-size="9.8">-Start TPN</text>
+		<text transform="matrix(1 0 0 1 324.9993 623.4971)" font-family="'MyriadPro-Regular'" font-size="9.8">-Treatment with somatostatin or octreotide together with diuretics </text>
+		<text transform="matrix(1 0 0 1 324.9993 635.2568)" font-family="'MyriadPro-Regular'" font-size="9.8">and repeated paracentesis is beneficial for some patients.</text>
+		<text transform="matrix(1 0 0 1 324.9993 647.0186)" font-family="'MyriadPro-Regular'" font-size="9.8">-Transpapillary pancreatic duct stenting can be attempted in patients </text>
+		<text transform="matrix(1 0 0 1 324.9993 658.7783)" font-family="'MyriadPro-Regular'" font-size="9.8">with pancreatic </text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 390.0999 658.7783)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="9.8">Ascites</text>
+		<text transform="matrix(1 0 0 1 418.5784 658.7783)" font-family="'MyriadPro-Regular'" font-size="9.8"> and evidence of ductal disruption by ERCP.</text>
+		<text transform="matrix(1 0 0 1 324.9993 670.5381)" font-family="'MyriadPro-Regular'" font-size="9.8">-The stent can facilitate healing of ductal disruptions by partially </text>
+		<text transform="matrix(1 0 0 1 324.9993 682.2969)" font-family="'MyriadPro-Regular'" font-size="9.8">occluding the leaking duct or bypassing the pancreatic sphincter, </text>
+		<text transform="matrix(1 0 0 1 324.9993 694.0576)" font-family="'MyriadPro-Regular'" font-size="9.8">thereby decreasing the intrapancreatic duct pressure.</text>
+		<text transform="matrix(1 0 0 1 324.9993 710.8584)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Indications for surgery:</text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 324.9993 722.6182)" font-family="'MyriadPro-Regular'" font-size="9.8">-Persistent or recurrent accumulation of </text>
+			<text transform="matrix(1 0 0 1 488.5793 722.6182)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="9.8">Ascites</text>
+		</a>
+		<text transform="matrix(1 0 0 1 517.0579 722.6182)" font-family="'MyriadPro-Regular'" font-size="9.8"> and/or sudden </text>
+		<text transform="matrix(1 0 0 1 324.9993 734.3779)" font-family="'MyriadPro-Regular'" font-size="9.8">deterioration of clinical status.</text>
+		<text transform="matrix(1 0 0 1 324.9993 746.1387)" font-family="'MyriadPro-Regular'" font-size="9.8">-When the pancreatic duct is dilated, the ideal procedure is a wide </text>
+		<text transform="matrix(1 0 0 1 324.9993 757.8975)" font-family="'MyriadPro-Regular'" font-size="9.8">anastomosis between the ruptured duct and a Roux-en-Y jejunal loop.</text>
+		<text transform="matrix(1 0 0 1 324.9993 769.6572)" font-family="'MyriadPro-Regular'" font-size="9.8">-Patients with a pseudocyst and a mature lining can undergo internal </text>
+		<text transform="matrix(1 0 0 1 324.9993 781.418)" font-family="'MyriadPro-Regular'" font-size="9.8">cyst drainage into a jejunal loop.</text>
+		<text transform="matrix(1 0 0 1 324.9993 793.1768)" font-family="'MyriadPro-Regular'" font-size="9.8">-Distal pancreatic resection followed by duct ligation is an acceptable </text>
+		<text transform="matrix(1 0 0 1 324.9993 804.9385)" font-family="'MyriadPro-Regular'" font-size="9.8">alternative if the pancreatic duct is of normal caliber or the abnormal</text>
+		<text transform="matrix(1 0 0 1 604.5334 804.9385)" font-family="'MyriadPro-Regular'" font-size="9.8">-</text>
+		<text transform="matrix(1 0 0 1 324.9993 816.6973)" font-family="'MyriadPro-Regular'" font-size="9.8">ity is localized in the tail of the pancreas</text>
+		<line fill="none" stroke="#000000" x1="20" y1="571.979" x2="615.274" y2="571.979"/>
+	</g>
+	
+</a>
+</svg>

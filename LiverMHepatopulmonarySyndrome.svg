@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xlink:show="new"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="1900.057px"
+	 height="2690.844px" viewBox="0 0 1900.057 2690.844" enable-background="new 0 0 1900.057 2690.844" xml:space="preserve">
+<script  type="text/ecmascript">
+	<![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    
+		
+		
+		
+		]]>
+</script>
+<g transform="matrix(0.6832 0 0 -0.6832 359.2744 192.9102)">
+</g>
+<g>
+	<line fill="none" stroke="#010101" x1="229.308" y1="829.588" x2="273.292" y2="790.174"/>
+	<path fill="#010101" d="M289.626,775.536c-5.131,9.74-10.307,23.154-11.601,33.601l-6.878-17.038l-16.188-8.699
+		C265.483,783.251,279.385,779.574,289.626,775.536z"/>
+	
+		<path opacity="0.3" fill="#412312" stroke="#1A171B" stroke-width="0.6412" stroke-miterlimit="3.8637" enable-background="new    " d="
+		M129.003,1188.517c10.878-6.252,18.153-13.635,28.995-21c4.295-2.466,8.653-4.915,13.055-7.319
+		c17.607-9.646,35.955-18.604,53.971-27.934c26.279-13.604,48.854-28.772,58.856-52.177c6.739-15.789,7.669-32.146,12.646-48.168
+		c4.521-14.531,12.045-28.832,23.754-41.016c22.673-23.594,55.5-39.059,87.858-54.356c4.458-2.112,8.927-4.189,13.364-6.311
+		c4.438-2.11,8.839-4.262,13.154-6.495c34.531-13.729,61.37-62.692,52.688-73.124c1.587-8.025-48.147-24.08-80.602-20.523
+		c-4.321,0-8.701,0-13.131,0c-119.549,0-274.26,0-274.26,0c-12.43,0-22.508,7.518-22.508,16.794c0,0,0,167.875,0,276.996
+		c0,4.036,0,7.996,0,11.859c-0.202,21.479-5.726,47.963-0.991,68.826c3.155-1.601,12.709-2.561,15.782-4.814
+		C115.184,1197.753,125.021,1190.48,129.003,1188.517z"/>
+	<path fill="none" stroke="#1A171B" d="M867.92,918.504c13.39-25.124,44.781-19.865,63.313-28.557"/>
+	<path fill="none" stroke="#1A171B" d="M855.506,877.535c13.416-22.125,44.857-15.901,57.705-34.268
+		c15.061-21.522-2.535-58.521,19.265-83.664"/>
+	<path fill="none" stroke="#1A171B" d="M933.716,846.501c8.229-19.56,14.943-37.736,21.104-57.104"/>
+	<path fill="none" stroke="#1A171B" d="M933.716,846.501c12.571,1.075,23.997,3.044,35.998,6.204"/>
+	<path fill="none" stroke="#1A171B" d="M931.234,889.95c13.857-7.282,29.265-5.665,42.202,3.724"/>
+	<path fill="none" stroke="#1A171B" d="M833.161,949.535c-44.25,8.107-51.276-51.833-68.274-81.932"/>
+	<path fill="#1A171B" d="M754.101,848.505c8.412,7.104,20.396,15.035,30.319,18.549l-18.116,3.053l-11.979,13.94
+		C756.449,873.737,755.845,859.374,754.101,848.505z"/>
+	<line fill="none" stroke="#010101" x1="772.333" y1="829.95" x2="739.235" y2="687.604"/>
+	<path fill="#010101" d="M734.271,666.239c6.063,9.188,15.327,20.178,23.868,26.341l-18.25-2.172l-15.418,10.001
+		C729.409,691.112,732.876,677.159,734.271,666.239z"/>
+	<rect x="267.266" y="1924.498" fill="none" stroke="#010101" width="799.445" height="746.096"/>
+	<rect x="1084.271" y="1926.805" fill="none" stroke="#010101" width="412.629" height="743.781"/>
+	<rect x="249.596" y="31.329" fill="none" width="1187.708" height="87.906"/>
+	<text transform="matrix(1 0 0 1 249.5955 93.2549)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="87.2225">Hepatopulmonary Syndrome</text>
+	<rect x="201.294" y="106.554" fill="none" width="1430.068" height="331.478"/>
+	<text transform="matrix(1 0 0 1 201.2942 127.708)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="29.793">Hepatopulmonary Syndrome</text>
+	<text transform="matrix(1 0 0 1 563.6033 127.708)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793"> (HPS) is considered to be present in patients with the following triad :</text>
+	<text transform="matrix(1 0 0 1 201.2942 163.46)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">1. Liver disease</text>
+	<text transform="matrix(1 0 0 1 201.2942 199.2119)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">2. Increased alveolar-arterial gradient while breathing room air</text>
+	<text transform="matrix(1 0 0 1 201.2942 234.9619)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">3. Evidence for intrapulmonary vascular abnormalities, referred to as intrapulmonary vascular dilatations (IPVDs)</text>
+	<text transform="matrix(1 0 0 1 201.2942 270.7158)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Prevalence of HPS is 4 to 47 %, depending upon the diagnostic criteria and methods used.</text>
+	<text transform="matrix(1 0 0 1 201.2942 306.4678)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Severe hypoxemia (PaO2 &lt;60 mmHg) is uncommon and, in the absence of associated cardiopulmonary disease,</text>
+	<text transform="matrix(1 0 0 1 201.2942 342.2178)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">should strongly suggest HPS.</text>
+	<rect x="1094.924" y="1939.396" fill="none" width="401.977" height="338.303"/>
+	<text transform="matrix(1 0 0 1 1094.9255 1975.5195)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="50.8798">Treatment</text>
+	<text transform="matrix(1 0 0 1 1094.9255 2011.2734)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="29.793">Medical therapy —</text>
+	<text transform="matrix(1 0 0 1 1094.9255 2047.0254)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">No successful current medical</text>
+	<text transform="matrix(1 0 0 1 1094.9255 2082.7793)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">therapy</text>
+	<text transform="matrix(1 0 0 1 1094.9255 2118.5273)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="29.793">Liver Transplantation</text>
+	<text transform="matrix(1 0 0 1 1371.0427 2118.5273)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="29.793"> —</text>
+	<text transform="matrix(1 0 0 1 1094.9255 2154.2832)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">HPS can improve following liver</text>
+	<text transform="matrix(1 0 0 1 1094.9255 2190.0273)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">transplant within days to 14</text>
+	<text transform="matrix(1 0 0 1 1094.9255 2225.7832)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">months- this used to be a</text>
+	<text transform="matrix(1 0 0 1 1094.9255 2261.5352)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">contraindication</text>
+	<rect x="533.58" y="600.71" fill="none" width="225.103" height="259.151"/>
+	<text transform="matrix(1 0 0 1 533.5759 621.8623)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Results in</text>
+	<text transform="matrix(1 0 0 1 533.5759 657.6143)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Intrapulmonary</text>
+	<text transform="matrix(1 0 0 1 533.5759 693.3643)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">shunt as blood</text>
+	<text transform="matrix(1 0 0 1 533.5759 729.1162)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">passes through</text>
+	<text transform="matrix(1 0 0 1 533.5759 764.8643)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">but oxygen</text>
+	<text transform="matrix(1 0 0 1 533.5759 800.626)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">doesnt diffuse</text>
+	<text transform="matrix(1 0 0 1 533.5759 836.3701)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">through to centre</text>
+	<rect x="281.91" y="1939.756" fill="none" width="733.654" height="691.76"/>
+	<text transform="matrix(1 0 0 1 281.908 1975.877)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="50.8798">Diagnosis:</text>
+	<text transform="matrix(1 0 0 1 281.908 2011.6309)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="29.793">Based on trying to detect IPVD&apos;s</text>
+	<text transform="matrix(1 0 0 1 281.908 2047.3828)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="29.793">Contrast Enhanced (Microbubble) Echocardiography —</text>
+	<text transform="matrix(1 0 0 1 281.908 2083.1367)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">If right to left shunt, contrast will opacify right and left</text>
+	<text transform="matrix(1 0 0 1 281.908 2118.8867)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">heart chambers.</text>
+	<text transform="matrix(1 0 0 1 281.908 2154.6426)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Also inc L atrial volume (&gt;50ml).</text>
+	<text transform="matrix(1 0 0 1 281.908 2190.3887)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="29.793">Nuclear scanning —</text>
+	<text transform="matrix(1 0 0 1 281.908 2226.1426)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Technetium-labeled macroaggregated albumin in &gt;20um</text>
+	<text transform="matrix(1 0 0 1 281.908 2261.8906)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">so gets trapped in pulmonary bed ; if found in kidney or</text>
+	<text transform="matrix(1 0 0 1 281.908 2297.6445)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">brain, then shunt must exist.</text>
+	<text transform="matrix(1 0 0 1 281.908 2333.3965)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="29.793">Pulmonary </text>
+	<text transform="matrix(1 0 0 1 429.8279 2333.3965)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="29.793">Angiography</text>
+	<text transform="matrix(1 0 0 1 598.5427 2333.3965)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="29.793"> —</text>
+	<text transform="matrix(1 0 0 1 631.3494 2333.3965)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Alternative but invasive</text>
+	<text transform="matrix(1 0 0 1 281.908 2369.1504)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="29.793">Chest </text>
+	<text transform="matrix(1 0 0 1 359.2195 2369.1504)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="29.793">Imaging</text>
+	<text transform="matrix(1 0 0 1 466.5623 2369.1504)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="29.793"> —</text>
+	<text transform="matrix(1 0 0 1 501.5671 2369.1504)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Usually normal</text>
+	<text transform="matrix(1 0 0 1 281.908 2404.9004)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="29.793">Pulmonary function tests —</text>
+	<text transform="matrix(1 0 0 1 638.2605 2404.9004)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Non-specific PFT changes</text>
+	<text transform="matrix(1 0 0 1 281.908 2440.6523)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="29.793">Spirometry —</text>
+	<text transform="matrix(1 0 0 1 460.573 2440.6523)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Normal FEV1 and FVC</text>
+	<text transform="matrix(1 0 0 1 281.908 2476.4023)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="29.793">Diffusing capacity for carbon monoxide—</text>
+	<text transform="matrix(1 0 0 1 817.0085 2476.4023)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">mildly to</text>
+	<text transform="matrix(1 0 0 1 281.908 2512.1602)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">severely impaired.</text>
+	<text transform="matrix(1 0 0 1 281.908 2547.9063)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="29.793">Shunt fraction —</text>
+	<text transform="matrix(1 0 0 1 500.4324 2547.9063)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Increased</text>
+	<text transform="matrix(1 0 0 1 281.908 2583.6582)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="29.793">Arterial blood gases —</text>
+	<text transform="matrix(1 0 0 1 573.6052 2583.6582)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">PaO2 &lt;8 on room air with A-a</text>
+	<text transform="matrix(1 0 0 1 281.908 2619.4082)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">gradient &gt;20 mmHg</text>
+	<rect x="639.054" y="909.505" fill="none" width="136.397" height="108.465"/>
+	<text transform="matrix(1 0 0 1 639.0535 930.6592)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="29.793">Dilatation</text>
+	<rect x="901.24" y="996.058" fill="none" width="409.318" height="171.479"/>
+	<text transform="matrix(1 0 0 1 901.24 1017.2119)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Upregulation of endothelial</text>
+	<text transform="matrix(1 0 0 1 901.24 1052.9639)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">nitric oxide synthase (eNOS) in</text>
+	<text transform="matrix(1 0 0 1 901.24 1088.7139)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">the intralobar pulmonary</text>
+	<text transform="matrix(1 0 0 1 901.24 1124.4678)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">arteries</text>
+	<rect x="108.615" y="844.681" fill="none" width="194.895" height="258.801"/>
+	<text transform="matrix(1 0 0 1 108.6155 865.8311)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Less endotoxin</text>
+	<text transform="matrix(1 0 0 1 108.6155 901.585)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">cleared due to</text>
+	<text transform="matrix(1 0 0 1 108.6155 937.3369)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">portal systemic</text>
+	<text transform="matrix(1 0 0 1 108.6155 973.0889)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">shunting and</text>
+	<text transform="matrix(1 0 0 1 108.6155 1008.8408)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">immunocom</text>
+	<text transform="matrix(1 0 0 1 269.136 1008.8408)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">-</text>
+	<text transform="matrix(1 0 0 1 108.6155 1044.5967)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">promised state</text>
+	<rect x="269.517" y="1239.873" fill="none" width="540.252" height="552.993"/>
+	<text transform="matrix(1 0 0 1 269.5173 1275.9956)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="50.8798">Clincal Manifestations:</text>
+	<text transform="matrix(1 0 0 1 269.5173 1311.7495)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">80% present with CLD, 20% with dyspnoea</text>
+	<text transform="matrix(1 0 0 1 269.5173 1347.5)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">No correlation between Child-Pugh score</text>
+	<text transform="matrix(1 0 0 1 269.5173 1383.252)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">and shunt presence</text>
+	<text transform="matrix(1 0 0 1 269.5173 1419.0059)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">The presence of HPS independently</text>
+	<text transform="matrix(1 0 0 1 269.5173 1454.7539)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">worsens the prognosis of patients with</text>
+	<text transform="matrix(1 0 0 1 269.5173 1490.5039)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="29.793">Cirrhosis</text>
+	<text transform="matrix(1 0 0 1 376.8601 1490.5039)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">.</text>
+	<text transform="matrix(1 0 0 1 269.5173 1562.0098)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="29.793">Hepatic findings</text>
+	<text transform="matrix(1 0 0 1 269.5173 1597.7637)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Two hemodynamic complications of liver</text>
+	<text transform="matrix(1 0 0 1 269.5173 1633.5176)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">dysfunction are frequently seen in HPS:</text>
+	<text transform="matrix(1 0 0 1 269.5173 1705.0156)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Spider nevi —(Is a marker of IPVDs</text>
+	<text transform="matrix(1 0 0 1 269.5173 1740.7676)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">associated with HPS)</text>
+	<text transform="matrix(1 0 0 1 269.5173 1776.5215)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Hyperdynamic circulation —</text>
+	<text transform="matrix(1 0 0 1 101.0022 417.5283)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">The hepatopulmonary</text>
+	<text transform="matrix(1 0 0 1 101.0022 453.2842)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">syndrome (HPS) encom</text>
+	<text transform="matrix(1 0 0 1 391.5808 453.2842)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">-</text>
+	<text transform="matrix(1 0 0 1 101.0022 489.0342)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">passes a spectrum of gas</text>
+	<text transform="matrix(1 0 0 1 101.0022 524.791)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">exchange abnormalities</text>
+	<text transform="matrix(1 0 0 1 101.0022 560.5381)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">that have been partitioned</text>
+	<text transform="matrix(1 0 0 1 101.0022 596.2949)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">into three components :</text>
+	<text transform="matrix(1 0 0 1 101.0022 632.041)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">-Ventilation-perfusion</text>
+	<text transform="matrix(1 0 0 1 101.0022 667.792)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">mismatch</text>
+	<text transform="matrix(1 0 0 1 101.0022 703.542)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">-Intrapulmonary shunting</text>
+	<text transform="matrix(1 0 0 1 101.0022 739.2959)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">-Limitation of oxygen</text>
+	<text transform="matrix(1 0 0 1 101.0022 775.0498)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">diffusion</text>
+	<rect x="1318.875" y="525.93" fill="none" width="536.172" height="331.668"/>
+	<text transform="matrix(1 0 0 1 1318.8777 547.085)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">A number of factors have been postulated</text>
+	<text transform="matrix(1 0 0 1 1318.8777 582.8428)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">to cause IPVDs :</text>
+	<text transform="matrix(1 0 0 1 1318.8777 654.3447)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">-Failure of the damaged liver to clear</text>
+	<text transform="matrix(1 0 0 1 1318.8777 690.0947)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">circulating pulmonary vasodilators</text>
+	<text transform="matrix(1 0 0 1 1318.8777 725.8496)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">-Production of a circulating vasodilator by</text>
+	<text transform="matrix(1 0 0 1 1318.8777 761.5947)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">the damaged liver</text>
+	<text transform="matrix(1 0 0 1 1318.8777 797.3506)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">-Inhibition of a circulating vasoconstrictive</text>
+	<text transform="matrix(1 0 0 1 1318.8777 833.0996)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">substance by the damaged liver</text>
+	<rect x="822.918" y="1248.921" fill="none" width="644.478" height="652.969"/>
+	<text transform="matrix(1 0 0 1 822.9187 1270.0732)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="29.793">Pulmonary findings</text>
+	<text transform="matrix(1 0 0 1 822.9187 1305.8267)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Get dyspnea, sometimes accompanied by</text>
+	<text transform="matrix(1 0 0 1 822.9187 1341.5796)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">platypnea(worse dyspnoea when standing) and</text>
+	<text transform="matrix(1 0 0 1 822.9187 1377.3301)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">orthodeoxia (upright desaturation)= (platypnea-</text>
+	<text transform="matrix(1 0 0 1 822.9187 1413.084)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">orthodeoxia syndrome).</text>
+	<text transform="matrix(1 0 0 1 822.9187 1448.8359)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Hypoxemia can be life threatening, and can</text>
+	<text transform="matrix(1 0 0 1 822.9187 1484.5859)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">progress without an associated decline in liver</text>
+	<text transform="matrix(1 0 0 1 822.9187 1520.3379)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">function.</text>
+	<text transform="matrix(1 0 0 1 822.9187 1556.0879)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">It is hypothesized that orthodeoxia in HPS is caused</text>
+	<text transform="matrix(1 0 0 1 822.9187 1591.8418)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">by preferential perfusion of IPVDs in the lung bases</text>
+	<text transform="matrix(1 0 0 1 822.9187 1627.5938)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">when the patient is upright.</text>
+	<text transform="matrix(1 0 0 1 822.9187 1699.0957)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="29.793">Orthodeoxia also seen in:</text>
+	<text transform="matrix(1 0 0 1 822.9187 1734.8496)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Post-pneumonectomy</text>
+	<text transform="matrix(1 0 0 1 822.9187 1770.6035)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Recurrent pulmonary emboli</text>
+	<text transform="matrix(1 0 0 1 822.9187 1806.3477)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Atrial septal defects (including patent foramen</text>
+	<text transform="matrix(1 0 0 1 822.9187 1842.1016)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">ovale)</text>
+	<text transform="matrix(1 0 0 1 822.9187 1877.8555)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">Chronic </text>
+	<text transform="matrix(1 0 0 1 925.7039 1877.8555)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="29.793">Lung Disease</text>
+	<text transform="matrix(1 0 0 1 1089.8601 1877.8555)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="29.793">.</text>
+	<path fill="none" stroke="#1A171B" d="M411.828,935.493c0,0,242.055,149.373,407.059,145.838"/>
+	<path fill="#1A171B" d="M812.363,1081.422l-8.867-12.5l0.424-0.328l21.898,6.954c7.535,1.106,15.068,2.214,22.607,3.318
+		c-7.309,2.16-14.609,4.317-21.914,6.477l-20.701,9.969l-0.463-0.189L812.363,1081.422z"/>
+	<rect x="379.732" y="1222.261" fill="none" width="1117.167" height="723.245"/>
+	<rect x="261.25" y="1222.261" fill="none" stroke="#010101" width="1235.649" height="679.633"/>
+	<rect x="20.911" y="380.985" fill="none" stroke="#010101" width="1858.234" height="817.998"/>
+	<rect x="1433.67" y="1029.643" fill="none" width="377.967" height="141.735"/>
+	<text transform="matrix(1 0 0 1 1433.6697 1065.7705)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="50.8798">Pathogenesis</text>
+</g>
+</svg>

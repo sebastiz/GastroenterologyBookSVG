@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+	<line fill="none" stroke="#000000" stroke-miterlimit="10" x1="1.625" y1="11.666" x2="-7.042" y2="-8.001"/>
+	<line fill="none" stroke="#000000" stroke-miterlimit="10" x1="5.958" y1="11.666" x2="-2.708" y2="-8.001"/>
+	<line fill="none" stroke="#000000" stroke-miterlimit="10" x1="9.625" y1="8.666" x2="1.625" y2="-8.001"/>
+	<line fill="none" stroke="#000000" stroke-miterlimit="10" x1="-7.042" y1="11.666" x2="9.625" y2="-8.001"/>
+	<line fill="none" stroke="#000000" stroke-miterlimit="10" x1="-9.708" y1="5.332" x2="5.958" y2="-11.668"/>
+	<line fill="none" stroke="#000000" stroke-miterlimit="10" x1="-2.708" y1="11.666" x2="9.625" y2="-1.668"/>
+</symbol>
+<text transform="matrix(1 0 0 1 1685.8652 147.3174)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="12">Colonic granulomatous DDX</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12"> Yersinia</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12"> TB></tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12"> Crohn&apos;s</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="12"> Schistosomiasis</tspan></text>
+<line fill="none" stroke="#000000" stroke-width="48.9353" x1="1749.348" y1="227" x2="1749.348" y2="2098.454"/>
+<rect x="1282.031" y="758.485" fill="none" width="417.5" height="102.471"/>
+<text transform="matrix(1 0 0 1 1282.0313 784.0444)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="36">CD AND PSYCHOSOMATICS</tspan><tspan x="0" y="21.6" font-family="'MyriadPro-BoldIt'" font-size="6">Psychosocial factors</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="6">CD- 50% have psychological disturbances- worse with disease severity and in children/ teenagers</tspan><tspan x="0" y="36" font-family="'MyriadPro-Regular'" font-size="6">Can have effect of disease course.</tspan><tspan x="0" y="50.4" font-family="'MyriadPro-BoldIt'" font-size="6">For assessment of quality of life:</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="6">The inflammatory bowel disease questionnaire (IBDQ)</tspan><tspan x="0" y="64.8" font-family="'MyriadPro-Regular'" font-size="6">Rating form of inflammatory bowel disease patient concerns (RFIPC)</tspan></text>
+<rect x="75" y="227" fill="none" stroke="#000000" stroke-width="0.5065" width="3152" height="1871.454"/>
+<g>
+	<rect x="1307.307" y="619.373" fill="none" width="394.043" height="122.063"/>
+	<text transform="matrix(1 0 0 1 1307.3066 653.4521)"><tspan x="0" y="0" font-family="'MyriadPro-BoldIt'" font-size="48">Prognostic Factors</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">Worse prognosis if....</tspan><tspan x="0" y="50.4" font-family="'MyriadPro-Regular'" font-size="6">Age&lt;40</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-Regular'" font-size="6">Smokers</tspan><tspan x="0" y="64.8" font-family="'MyriadPro-Regular'" font-size="6"><a xlink:href="/IBDCrohnsPerianalDisease.php" xlink:show="new" style="fill:orange">Perianal Disease</a></tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="6">Eim’s</tspan><tspan x="0" y="79.2" font-family="'MyriadPro-Regular'" font-size="6">Extensive Disease</tspan></text>
+	<rect x="1299.531" y="612.633" fill="none" stroke="#000000" width="395" height="130"/>
+</g>
+<line fill="none" stroke="#000000" stroke-width="1.0808" x1="75" y1="227" x2="3227" y2="227"/>
+ 
+</g></svg>
+

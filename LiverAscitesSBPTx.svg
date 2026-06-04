@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="915px" height="1372.29px" viewBox="0 0 915 1372.29" enable-background="new 0 0 915 1372.29"
+	 xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<g>
+	<g id="map-matrix" transform="matrix(1 0 0 1 0 0)">
+		<path fill="none" stroke="#010101" d="M390.424,1163.399c0,5.721-3.979,10.357-8.892,10.357H37.675
+			c-4.91,0-8.892-4.643-8.892-10.357V762.842c0-5.721,3.979-10.357,8.892-10.357h343.855c4.911,0,8.893,4.641,8.893,10.357
+			L390.424,1163.399L390.424,1163.399z"/>
+		<g>
+			<g>
+				<path fill="none" stroke="#010101" d="M475.625,577.666c0,3.197,0.056,6.465-0.021,9.642c-1.178,1.133-3.903-1.311-4.699,1.211
+					c-0.767,2.418-0.111,10.854-0.056,13.771c0.104,4.962,0.006,9.981,0.026,14.962c0.03,6.39,1.594,6.091,3.822,6.091"/>
+				<line fill="none" stroke="#010101" x1="474.698" y1="623.338" x2="478.636" y2="623.338"/>
+			</g>
+			<g>
+				<path fill="none" stroke="#010101" d="M481.075,577.666c0,3.197-0.062,6.465,0.021,9.642c1.175,1.133,3.906-1.311,4.703,1.211
+					c0.766,2.418,0.11,10.854,0.049,13.771c-0.099,4.962-0.003,9.981-0.022,14.962c-0.028,6.39-1.591,6.091-3.822,6.091"/>
+				<line fill="none" stroke="#010101" x1="482" y1="623.338" x2="478.06" y2="623.338"/>
+			</g>
+		</g>
+		<g>
+			<path fill="none" stroke="#010101" d="M590.425,578.955c0.021,1.846-0.015,3.689,0.103,5.532
+				c7.962-0.634,4.903,25.396,4.957,28.874"/>
+			<path fill="none" stroke="#010101" d="M609.065,578.955c-0.021,1.846,0.016,3.689-0.101,5.532
+				c-7.965-0.634-4.907,25.396-4.961,28.874"/>
+			<path fill="none" stroke="#010101" d="M594.992,612.632c0,2.317-0.104,17.146,8.348,12.145
+				c2.753-1.631,1.929-15.154,0.784-17.246"/>
+		</g>
+		<path fill="none" stroke="#010101" d="M441.46,913.432c-3.828,0-7.424-1.129-10.505-3.039c-0.782,1.379-1.238,2.971-1.238,4.67
+			v31.969c0,5.227,4.235,9.459,9.46,9.459c5.227,0,9.459-4.23,9.459-9.459v-31.969c0-0.99-0.149-1.945-0.435-2.844
+			C446.08,912.991,443.819,913.432,441.46,913.432z"/>
+		<path fill="none" stroke="#010101" d="M729.161,575.819c-3.827,0-7.423-1.128-10.504-3.039c-0.785,1.381-1.237,2.975-1.237,4.674
+			v31.969c0,5.225,4.234,9.459,9.459,9.459s9.46-4.234,9.46-9.459v-31.969c0-0.991-0.153-1.945-0.435-2.847
+			C733.783,575.378,731.517,575.819,729.161,575.819z"/>
+		<path fill="none" stroke="#010101" d="M538.829,856.042c0,4.455-7.011,8.063-15.656,8.063h-80.239
+			c-8.646,0-15.654-3.607-15.654-8.063V572.755c0-4.455,7.011-8.065,15.654-8.065h80.238c8.647,0,15.656,3.61,15.656,8.065
+			L538.829,856.042L538.829,856.042z"/>
+		<path fill="none" stroke="#010101" d="M691.476,862.418c0,4.535-7.011,8.213-15.654,8.213H570.137
+			c-8.646,0-15.653-3.676-15.653-8.213V570.941c0-4.533,7.009-8.211,15.653-8.211h105.686c8.646,0,15.654,3.678,15.654,8.211
+			L691.476,862.418L691.476,862.418z"/>
+		<path fill="none" stroke="#010101" d="M867.815,1255.901c0,5.816-12.973,10.529-28.978,10.529h-394.77
+			c-16.003,0-28.979-4.713-28.979-10.529V888.815c0-5.813,12.977-10.525,28.979-10.525h394.771c16.005,0,28.977,4.713,28.977,10.525
+			V1255.901L867.815,1255.901z"/>
+		<path fill="none" stroke="#010101" d="M802.047,757.985c0,2.98-2.894,5.398-6.463,5.398h-88.027c-3.568,0-6.465-2.416-6.465-5.398
+			V569.797c0-2.98,2.896-5.396,6.465-5.396h88.027c3.569,0,6.463,2.415,6.463,5.396V757.985z"/>
+		<rect x="557.052" y="627.755" fill="none" width="126.017" height="57.002"/>
+		<text transform="matrix(1 0 0 1 557.051 638.8696)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Cell Count: </text>
+		<text transform="matrix(1 0 0 1 633.0667 638.8696)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">1 mL </text>
+		<text transform="matrix(1 0 0 1 557.051 657.6567)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">into EDTA tube for </text>
+		<text transform="matrix(1 0 0 1 557.051 676.4478)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">cell count</text>
+		<rect x="498.949" y="541.781" fill="none" width="258.333" height="16.314"/>
+		<text transform="matrix(1 0 0 1 498.9475 556.6919)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Ascitic Fluid Analysis</text>
+		<rect x="556.935" y="682.772" fill="none" width="127.22" height="184.634"/>
+		<text transform="matrix(1 0 0 1 556.9368 693.8892)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Cell count —</text>
+		<text transform="matrix(1 0 0 1 556.9368 712.6753)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">SBP=&gt;250 </text>
+		<text transform="matrix(1 0 0 1 556.9368 731.4653)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">PMN’s/mm3- </text>
+		<text transform="matrix(1 0 0 1 556.9368 750.2544)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">counted manually)</text>
+		<text transform="matrix(1 0 0 1 556.9368 769.0435)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Subtract 1 PMN for </text>
+		<text transform="matrix(1 0 0 1 556.9368 787.8325)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">every 250 red </text>
+		<text transform="matrix(1 0 0 1 556.9368 806.6216)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">cells/mm3- PMN’s </text>
+		<text transform="matrix(1 0 0 1 556.9368 825.4087)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">lyse faster than </text>
+		<text transform="matrix(1 0 0 1 556.9368 844.1978)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">RBC’s so can get a </text>
+		<text transform="matrix(1 0 0 1 556.9368 862.9868)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">-ve PMN count</text>
+		<rect x="710.896" y="623.771" fill="none" width="93.941" height="139.149"/>
+		<text transform="matrix(1 0 0 1 710.8948 634.8872)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Gram Stain</text>
+		<text transform="matrix(1 0 0 1 786.8625 634.8872)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573"> A </text>
+		<text transform="matrix(1 0 0 1 710.8948 653.6753)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">separate </text>
+		<text transform="matrix(1 0 0 1 710.8948 672.4653)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">syringe or </text>
+		<text transform="matrix(1 0 0 1 710.8948 691.2544)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">tube of fluid </text>
+		<text transform="matrix(1 0 0 1 710.8948 710.0415)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">should be </text>
+		<text transform="matrix(1 0 0 1 710.8948 728.8306)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">sent for Gram </text>
+		<text transform="matrix(1 0 0 1 710.8948 747.6196)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">stain</text>
+		<rect x="459.087" y="880.897" fill="none" width="350.013" height="76.896"/>
+		<text transform="matrix(1 0 0 1 459.0852 892.0142)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Chemistries </text>
+		<text transform="matrix(1 0 0 1 541.176 892.0142)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">should include albumin, so that the </text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 459.0852 910.8003)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">serum-</text>
+			<text transform="matrix(1 0 0 1 504.7415 910.8003)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15.6573"> Ascites</text>
+		</a>
+		<text transform="matrix(1 0 0 1 553.5608 910.8003)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573"> albumin gradient can be determined, </text>
+		<text transform="matrix(1 0 0 1 459.0852 929.5923)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">total protein concentration, glucose, lactate dehydro</text>
+		<text transform="matrix(1 0 0 1 802.2239 929.5923)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">-</text>
+		<text transform="matrix(1 0 0 1 459.0852 948.3794)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">genase, and amylase</text>
+		<rect x="437.766" y="627.755" fill="none" width="97.104" height="172.384"/>
+		<text transform="matrix(1 0 0 1 437.7659 638.8696)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="15.6573">Blood culture </text>
+		<text transform="matrix(1 0 0 1 437.7659 657.6567)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="15.6573">bottle- </text>
+		<text transform="matrix(1 0 0 1 488.4319 657.6567)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">at </text>
+		<text transform="matrix(1 0 0 1 437.7659 676.4478)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">least 10 mL of </text>
+		<text transform="matrix(1 0 0 1 437.7659 695.2349)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">fluid- the </text>
+		<text transform="matrix(1 0 0 1 437.7659 714.0259)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">higher volume </text>
+		<text transform="matrix(1 0 0 1 437.7659 732.813)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">increases </text>
+		<text transform="matrix(1 0 0 1 437.7659 751.6021)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">sensitivty to </text>
+		<text transform="matrix(1 0 0 1 437.7659 770.3911)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">93 % (53% for </text>
+		<text transform="matrix(1 0 0 1 437.7659 789.1792)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">1ml)</text>
+		<rect x="417.538" y="962.227" fill="none" width="441.276" height="393.586"/>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 417.5383 973.3442)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Serum-</text>
+			<text transform="matrix(1 0 0 1 466.0901 973.3442)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="15.6573"> Ascites</text>
+		</a>
+		<text transform="matrix(1 0 0 1 515.8967 973.3442)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573"> albumin gradient </text>
+		<text transform="matrix(1 0 0 1 417.5383 992.1313)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">SAAG &gt;1.1 g/dL = </text>
+		<a xlink:href="/LiverVascularProbsPortalHypertension.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 535.8889 992.1313)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15.6573">Portal Hypertension</text>
+		<text transform="matrix(1 0 0 1 666.4055 992.1313)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573"> (97 % accuracy) Most SBP </text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 417.5383 1010.9224)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">have PHTN secondary to </text>
+			<text transform="matrix(1 0 0 1 579.9641 1010.9224)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15.6573">Cirrhosis</text>
+		</a>
+		<a xlink:href="/LiverVascularProbsPortalHypertension.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 417.5383 1029.7095)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">SAAG &lt; 1.1 g/dL =</text>
+			<text transform="matrix(1 0 0 1 535.8889 1029.7095)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15.6573"> Portal Hypertension</text>
+		</a>
+		<text transform="matrix(1 0 0 1 669.7249 1029.7095)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573"> is not present- rarely develop </text>
+		<text transform="matrix(1 0 0 1 417.5383 1048.5005)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">SBP unless nephrotic</text>
+		<text transform="matrix(1 0 0 1 417.5383 1067.2876)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Ascitic fluid [glucose] </text>
+		<text transform="matrix(1 0 0 1 417.5383 1086.0767)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Low glucose with high PMN’s</text>
+		<text transform="matrix(1 0 0 1 417.5383 1104.8657)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Ascitic fluid LDH—</text>
+		<text transform="matrix(1 0 0 1 417.5383 1123.6548)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Released from lysed PMNs</text>
+		<text transform="matrix(1 0 0 1 417.5383 1142.4419)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Ascitic fluid amylase —</text>
+		<text transform="matrix(1 0 0 1 417.5383 1161.231)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Increased in pancreatitis and gut perforation- only gallbladder perfs </text>
+		<text transform="matrix(1 0 0 1 417.5383 1180.02)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">dont leak amylase</text>
+		<text transform="matrix(1 0 0 1 417.5383 1198.8091)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Ascitic fluid [bilirubin] —</text>
+		<text transform="matrix(1 0 0 1 417.5383 1217.5981)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">If &gt; serum and &gt; 6 mg/dL and normal ascitic amylase can assume </text>
+		<text transform="matrix(1 0 0 1 417.5383 1236.3853)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">that the gallbladder has perforated into the peritoneum </text>
+		<text transform="matrix(1 0 0 1 417.5383 1255.1763)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">(choleperitoneum)</text>
+		<rect x="33.066" y="140.596" fill="none" width="386.762" height="268.482"/>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 33.0642 151.7114)" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Culture Negative Neutrocytic </text>
+			<text transform="matrix(1 0 0 1 230.8142 151.7114)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Ascites</text>
+		</a>
+		<text transform="matrix(1 0 0 1 277.7375 151.7114)" font-family="'MyriadPro-BoldIt'" font-size="15.6573"> (neuts but no bugs)</text>
+		<text transform="matrix(1 0 0 1 409.8167 151.7114)" font-family="'MyriadPro-Regular'" font-size="15.6573"> </text>
+		<text transform="matrix(1 0 0 1 33.0642 170.5005)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Definition </text>
+		<text transform="matrix(1 0 0 1 103.4099 170.5005)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">= PMN count (&gt;250 cells/mm3) with -ve ascitic </text>
+		<text transform="matrix(1 0 0 1 33.0642 189.2876)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">fluid culture (in absence of antibiotics or pancreatitis) and </text>
+		<text transform="matrix(1 0 0 1 33.0642 208.0767)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">not secondary</text>
+		<text transform="matrix(1 0 0 1 33.0642 226.8657)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Course </text>
+		<text transform="matrix(1 0 0 1 82.7434 226.8657)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">—50% will resolve spontaneously, 50% will go on </text>
+		<text transform="matrix(1 0 0 1 33.0642 245.6567)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">to develop culture positive SBP</text>
+		<text transform="matrix(1 0 0 1 33.0642 264.4419)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Treatment-</text>
+		<text transform="matrix(1 0 0 1 109.2351 264.4419)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Empirical as per SBP</text>
+		<text transform="matrix(1 0 0 1 33.0642 283.2329)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Due to</text>
+		<text transform="matrix(1 0 0 1 33.0642 302.022)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">1. Unrecognized previous treatment.</text>
+		<text transform="matrix(1 0 0 1 33.0642 320.8091)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">2. Culture technique inadequate- inadequate fluid vol. in </text>
+		<text transform="matrix(1 0 0 1 33.0642 339.5981)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">inoculum</text>
+		<text transform="matrix(1 0 0 1 33.0642 358.3882)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">3. One of the other causes of culture-neg neutrocytic </text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 33.0642 377.1753)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15.6573">Ascites</text>
+		<text transform="matrix(1 0 0 1 78.5642 377.1753)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573"> took place, eg, hemorrhage into the fluid, tuberc</text>
+		<text transform="matrix(1 0 0 1 404.0588 377.1753)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">-</text>
+		<text transform="matrix(1 0 0 1 33.0642 395.9653)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">lous peritonitis, pancreatitis, and malignancy</text>
+		<rect x="33.066" y="404.796" fill="none" width="369.749" height="155.207"/>
+		<text transform="matrix(1 0 0 1 33.0642 415.9126)" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Monomicrobial non-neutrocytic </text>
+		<text transform="matrix(1 0 0 1 250.1008 415.9126)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">bacteri</text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 297.7297 415.9126)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="15.6573"> Ascites</text>
+		<text transform="matrix(1 0 0 1 347.5349 415.9126)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573"> (bugs </text>
+		<text transform="matrix(1 0 0 1 33.0642 434.7007)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">but no neuts)</text>
+		<text transform="matrix(1 0 0 1 33.0642 453.4907)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Usually represents the colonization phase of ascitic fluid </text>
+		<text transform="matrix(1 0 0 1 33.0642 472.2778)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">infection</text>
+		<text transform="matrix(1 0 0 1 33.0642 491.0669)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Usually get fever if will develop SBP, otherwise asympto</text>
+		<text transform="matrix(1 0 0 1 394.9456 491.0669)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">-</text>
+		<text transform="matrix(1 0 0 1 33.0642 509.855)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">matic </text>
+		<text transform="matrix(1 0 0 1 33.0642 528.645)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Progression to SBP can occur very rapidly (ie witihn the </text>
+		<text transform="matrix(1 0 0 1 33.0642 547.4341)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">hour)</text>
+		<rect x="33.066" y="560.544" fill="none" width="324.612" height="192.837"/>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 33.0642 571.6606)" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Polymicrobial bacteri</text>
+			<text transform="matrix(1 0 0 1 177.2043 571.6606)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="15.6573"> Ascites</text>
+		</a>
+		<text transform="matrix(1 0 0 1 223.0779 571.6606)" font-family="'MyriadPro-Regular'" font-size="15.6573">—</text>
+		<text transform="matrix(1 0 0 1 33.0642 590.4497)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Usually due to traumatic paracentesis in which </text>
+		<text transform="matrix(1 0 0 1 33.0642 609.2378)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">the bowel is entered by the paracentesis needle </text>
+		<text transform="matrix(1 0 0 1 33.0642 628.0249)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">and bacteria leak, usually transiently, from the gut </text>
+		<text transform="matrix(1 0 0 1 33.0642 646.8169)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">into the fluid </text>
+		<text transform="matrix(1 0 0 1 33.0642 665.604)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Detected when stain or grow on culture of </text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 33.0642 684.3911)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">non-neutrocytic </text>
+			<text transform="matrix(1 0 0 1 141.5999 684.3911)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15.6573">Ascites</text>
+		</a>
+		<text transform="matrix(1 0 0 1 187.0974 684.3911)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573"> (ie, PMN count &lt;250 </text>
+		<text transform="matrix(1 0 0 1 33.0642 703.1821)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">cells/mm3)</text>
+		<text transform="matrix(1 0 0 1 33.0642 721.9712)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Occurs 1/1000</text>
+		<text transform="matrix(1 0 0 1 33.0642 740.7583)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Only rarely needs surgery</text>
+		<rect x="31.912" y="759.403" fill="none" width="359.381" height="527.027"/>
+		<text transform="matrix(1 0 0 1 31.9099 774.313)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Distinction of secondary from sponta</text>
+		<text transform="matrix(1 0 0 1 365.3396 774.313)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">-</text>
+		<text transform="matrix(1 0 0 1 31.9099 799.5142)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">neous bacterial peritonitis—</text>
+		<text transform="matrix(1 0 0 1 31.9099 837.0923)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">The mortality of secondary bacterial peritonitis = 100 </text>
+		<text transform="matrix(1 0 0 1 31.9099 855.8794)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">% if antibiotics with no surgery</text>
+		<text transform="matrix(1 0 0 1 31.9099 874.6665)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">The mortality is approximately 80 % if a patient with </text>
+		<text transform="matrix(1 0 0 1 31.9099 893.4575)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">SBP receives an unnecessary exploratory laparotomy </text>
+		<text transform="matrix(1 0 0 1 31.9099 912.2446)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Clinical signs and symptoms </text>
+		<text transform="matrix(1 0 0 1 224.2717 912.2446)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">—</text>
+		<text transform="matrix(1 0 0 1 31.9099 931.0337)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">No peritonitis as acsites seperates visceral from parietal </text>
+		<text transform="matrix(1 0 0 1 31.9099 949.8228)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">peritomeum</text>
+		<text transform="matrix(1 0 0 1 31.9099 968.6118)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Ascitic fluid analysis</text>
+		<text transform="matrix(1 0 0 1 167.0139 968.6118)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573"> —</text>
+		<text transform="matrix(1 0 0 1 31.9099 987.4009)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">[Protein] &gt;1 g/dL (10 g/L) </text>
+		<text transform="matrix(1 0 0 1 31.9099 1006.1899)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">[Glucose] &lt;50 mg/dL (2.8 mmol/L) </text>
+		<text transform="matrix(1 0 0 1 31.9099 1024.9771)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">LDH &gt; ULN for serum </text>
+		<text transform="matrix(1 0 0 1 31.9099 1043.7681)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Response to treatment </text>
+		<text transform="matrix(1 0 0 1 187.2893 1043.7681)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">—</text>
+		<text transform="matrix(1 0 0 1 31.9099 1062.5552)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">If no free air/ extravasation of contrast, emergency </text>
+		<text transform="matrix(1 0 0 1 31.9099 1081.3442)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">laparotomy cant be justified</text>
+		<text transform="matrix(1 0 0 1 31.9099 1100.1333)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Repeat the ascitic tap- if sterile after antibiotics, </text>
+		<text transform="matrix(1 0 0 1 31.9099 1118.9204)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">confirms SBP</text>
+		<text transform="matrix(1 0 0 1 31.9099 1137.7114)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">If rising PMN’s and polymicrobial culture (esp. with </text>
+		<text transform="matrix(1 0 0 1 31.9099 1156.4985)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">enterococcus /fungi ), then probable nonperforation </text>
+		<a xlink:href="/LiverAbscesses.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 31.9099 1175.2876)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">secondary peritonitis due to </text>
+			<text transform="matrix(1 0 0 1 218.3704 1175.2876)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15.6573">Abscesses</text>
+		</a>
+		<text transform="matrix(1 0 0 1 284.2234 1175.2876)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">.</text>
+		<rect x="42.815" y="77.596" fill="none" width="305.77" height="41.249"/>
+		<text transform="matrix(1 0 0 1 42.8137 92.5044)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Spontaneous bacterial peritonitis </text>
+		<text transform="matrix(1 0 0 1 42.8137 117.7056)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">variants</text>
+		<rect x="435.81" y="81.737" fill="none" width="423.005" height="483.845"/>
+		<text transform="matrix(1 0 0 1 435.8118 96.645)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">SBP Prophylaxis</text>
+		<text transform="matrix(1 0 0 1 435.8118 134.2231)" font-family="'MyriadPro-BoldIt'" font-size="15.6573">For </text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 460.8625 134.2231)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Cirrhosis</text>
+		<text transform="matrix(1 0 0 1 520.469 134.2231)" font-family="'MyriadPro-BoldIt'" font-size="15.6573"> and Transudative </text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 644.1594 134.2231)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Ascites</text>
+		<text transform="matrix(1 0 0 1 691.0833 134.2231)" font-family="'MyriadPro-BoldIt'" font-size="15.6573"> As An Inpatient </text>
+		<text transform="matrix(1 0 0 1 435.8118 153.0122)" font-family="'MyriadPro-BoldIt'" font-size="15.6573">(Discontinue on Discharge)</text>
+		<text transform="matrix(1 0 0 1 617.7004 153.0122)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="15.6573">:</text>
+		<text transform="matrix(1 0 0 1 435.8118 171.7993)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Dose: </text>
+		<text transform="matrix(1 0 0 1 476.5354 171.7993)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">750 mg ciprofloxacin o.w as outpatient</text>
+		<text transform="matrix(1 0 0 1 435.8118 190.5903)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Results:</text>
+		<text transform="matrix(1 0 0 1 488.2473 190.5903)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573"> If </text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 503.3557 190.5903)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15.6573">Cirrhosis</text>
+		<text transform="matrix(1 0 0 1 559.7678 190.5903)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573"> and transudative </text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 676.4602 190.5903)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="15.6573">Ascites</text>
+		<text transform="matrix(1 0 0 1 721.9602 190.5903)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">: decrease incidence </text>
+		<text transform="matrix(1 0 0 1 435.8118 209.3774)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">of SBP with ciprofloxacin (3.6 versus 22 %) without resistance</text>
+		<text transform="matrix(1 0 0 1 435.8118 228.1665)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Dose: </text>
+		<text transform="matrix(1 0 0 1 476.5354 228.1665)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">1 double-strength tablet of trimethoprim-</text>
+		<text transform="matrix(1 0 0 1 435.8118 246.9556)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">sulfamethoxazole as outpatient (TMP-SMX) 5d/wk </text>
+		<text transform="matrix(1 0 0 1 435.8118 265.7446)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Results</text>
+		<text transform="matrix(1 0 0 1 484.176 265.7446)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">: Decreased incidence SBP (3 versus 27 % TMP-SMX vs </text>
+		<text transform="matrix(1 0 0 1 435.8118 284.5337)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">placebo respec.)</text>
+		<text transform="matrix(1 0 0 1 435.8118 303.3228)" font-family="'MyriadPro-BoldIt'" font-size="15.6573">For History of SBP As An Oupatient</text>
+		<text transform="matrix(1 0 0 1 435.8118 322.1099)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Dose: </text>
+		<text transform="matrix(1 0 0 1 476.5354 322.1099)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Norfloxacin</text>
+		<text transform="matrix(1 0 0 1 435.8118 340.8989)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Patients also had to fulfil following criteria</text>
+		<text transform="matrix(1 0 0 1 435.8118 359.688)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Child-Pugh &gt;9 points + bilirubin &gt;3 mg/dL;</text>
+		<text transform="matrix(1 0 0 1 435.8118 378.4751)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Serum creat &gt;1.2 mg/dL or BUN &gt;20 mg/dL or serum Na&lt;130 </text>
+		<text transform="matrix(1 0 0 1 435.8118 397.2661)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">meq/L </text>
+		<text transform="matrix(1 0 0 1 435.8118 416.0542)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Results: </text>
+		<text transform="matrix(1 0 0 1 491.1292 416.0542)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Fewer episodes of SBP (7 v 61 %), Lower rate of hepato</text>
+		<text transform="matrix(1 0 0 1 845.6506 416.0542)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">-</text>
+		<text transform="matrix(1 0 0 1 435.8118 434.8423)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">renal syndrome (28 v 41 %)+ improved survival at 3 months (94 v </text>
+		<text transform="matrix(1 0 0 1 435.8118 453.6313)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">62 %) and 12 months (60 v 48%)</text>
+		<text transform="matrix(1 0 0 1 435.8118 472.4204)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="15.6573">Cost effectiveness</text>
+		<text transform="matrix(1 0 0 1 556.0725 472.4204)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573"> —Only if had SBP history</text>
+		<text transform="matrix(1 0 0 1 435.8118 491.2085)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">In the setting of bleeding —</text>
+		<text transform="matrix(1 0 0 1 435.8118 509.9985)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">Give antibiotic prophylaxis- eg ix ceftriaxone initially, then </text>
+		<text transform="matrix(1 0 0 1 435.8118 528.7876)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="15.6573">complete 7 days on norfloxacin once eating</text>
+		<rect x="150.087" y="28.096" fill="none" width="563.999" height="102"/>
+		<text transform="matrix(1 0 0 1 150.0852 53.6548)" font-family="'MyriadPro-BoldIt'" font-size="36">Spontaneous Bacterial Peritonitis</text>
+	</g>
+	
+</g>
+</svg>

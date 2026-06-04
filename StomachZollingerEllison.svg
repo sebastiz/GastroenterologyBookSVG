@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1302.496px" height="942.039px" viewBox="0 0 1302.496 942.039"
+	 enable-background="new 0 0 1302.496 942.039" xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<g>
+	<g id="map-matrix" transform="matrix(1 0 0 1 0 0)">
+		<rect x="22.161" y="492.214" opacity="0.12" enable-background="new    " width="1252.283" height="275.469"/>
+		<rect x="21.5" y="20.75" opacity="0.12" enable-background="new    " width="1252.282" height="222.738"/>
+		<rect x="503.443" y="788.031" fill="none" width="323.181" height="133.258"/>
+		<text transform="matrix(1 0 0 1 503.4392 796.5483)" font-family="'MyriadPro-BoldIt'" font-size="12">Prognosis</text>
+		<text transform="matrix(1 0 0 1 554.6213 796.5483)" font-family="'MyriadPro-Regular'" font-size="12">—</text>
+		<text transform="matrix(1 0 0 1 503.4392 810.9487)" font-family="'MyriadPro-Regular'" font-size="12">The level of fasting serum gastrin (FSG) at the time of initial </text>
+		<text transform="matrix(1 0 0 1 503.4392 825.3481)" font-family="'MyriadPro-Regular'" font-size="12">diagnosis may provide an indication of disease extent and </text>
+		<text transform="matrix(1 0 0 1 503.4392 839.7495)" font-family="'MyriadPro-Regular'" font-size="12">estimated prognosis in patients with sporadic ZES.</text>
+		<text transform="matrix(1 0 0 1 503.4392 854.1479)" font-family="'MyriadPro-Regular'" font-size="12">The five-year survival rates for patients based on their FSG are</text>
+		<text transform="matrix(1 0 0 1 503.4392 868.5483)" font-family="'MyriadPro-Regular'" font-size="12">Mild (0 to 499 pg/mL)</text>
+		<text transform="matrix(1 0 0 1 610.9944 868.5483)" font-family="'MyriadPro-Regular'" font-size="12"> </text>
+		<text transform="matrix(1 0 0 1 665.4397 868.5483)" font-family="'MyriadPro-Regular'" font-size="12">94%</text>
+		<text transform="matrix(1 0 0 1 503.4392 882.9487)" font-family="'MyriadPro-Regular'" font-size="12">Moderate (500 to 1000 pg/mL)</text>
+		<text transform="matrix(1 0 0 1 656.1135 882.9487)" font-family="'MyriadPro-Regular'" font-size="12" letter-spacing="6"> </text>
+		<text transform="matrix(1 0 0 1 665.4417 882.9487)" font-family="'MyriadPro-Regular'" font-size="12">92%</text>
+		<text transform="matrix(1 0 0 1 503.4392 897.3481)" font-family="'MyriadPro-Regular'" font-size="12">Severe elevations (&gt;1000 pg/mL)</text>
+		<text transform="matrix(1 0 0 1 667.8235 897.3481)" font-family="'MyriadPro-Regular'" font-size="12" letter-spacing="48"> </text>
+		<text transform="matrix(1 0 0 1 719.4397 897.3481)" font-family="'MyriadPro-Regular'" font-size="12">86%</text>
+		<rect x="24.18" y="774.322" fill="none" stroke="#000000" width="1249.436" height="129.969"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.6788" x1="604.109" y1="230.067" x2="380.712" y2="314.221"/>
+				<path d="M374.961,316.388c2.328-2.024,5.04-5.001,6.437-7.599l0.067,5.148l3.346,3.914
+					C382.047,316.82,378.045,316.373,374.961,316.388z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.6788" x1="611.656" y1="230.067" x2="863.734" y2="312.134"/>
+				<path d="M869.573,314.036c-3.083,0.125-7.061,0.754-9.773,1.909l3.164-4.062l-0.167-5.145
+					C864.314,309.271,867.158,312.121,869.573,314.036z"/>
+			</g>
+		</g>
+		<rect x="855.431" y="336.108" fill="none" width="75.471" height="21.134"/>
+		<text transform="matrix(1 0 0 1 855.428 345.7554)" font-family="'MyriadPro-Bold'" font-size="13.5849">Liver mets</text>
+		<rect x="339.201" y="331.58" fill="none" width="84.528" height="19.625"/>
+		<text transform="matrix(1 0 0 1 339.2034 341.2241)" font-family="'MyriadPro-Bold'" font-size="13.5849">No liver mets</text>
+		<rect x="298.449" y="467.801" fill="none" width="159.245" height="62.644"/>
+		<text transform="matrix(1 0 0 1 298.4495 477.4468)" font-family="'MyriadPro-Bold'" font-size="13.5849">Surgical exploration</text>
+		<rect x="453.545" y="511.953" fill="none" width="92.073" height="33.963"/>
+		<text transform="matrix(1 0 0 1 453.5442 521.5972)" font-family="'MyriadPro-Bold'" font-size="13.5849">? if pancreatic </text>
+		<text transform="matrix(1 0 0 1 453.5442 537.8979)" font-family="'MyriadPro-Bold'" font-size="13.5849">tumour &gt; 2cm</text>
+		<rect x="290.903" y="413.462" fill="none" width="76.604" height="29.057"/>
+		<text transform="matrix(1 0 0 1 290.9026 423.1069)" font-family="'MyriadPro-Bold'" font-size="13.5849">Negative for </text>
+		<text transform="matrix(1 0 0 1 290.9026 439.4097)" font-family="'MyriadPro-Bold'" font-size="13.5849">MEN1</text>
+		<rect x="433.544" y="415.726" fill="none" width="78.867" height="30.188"/>
+		<text transform="matrix(1 0 0 1 433.5432 425.3706)" font-family="'MyriadPro-Bold'" font-size="13.5849">Positive for </text>
+		<text transform="matrix(1 0 0 1 433.5432 441.6733)" font-family="'MyriadPro-Bold'" font-size="13.5849">MEN1</text>
+		<rect x="851.282" y="428.933" fill="none" width="69.436" height="33.208"/>
+		<text transform="matrix(1 0 0 1 851.2805 438.5776)" font-family="'MyriadPro-Bold'" font-size="13.5849">Medical </text>
+		<text transform="matrix(1 0 0 1 851.2805 454.8784)" font-family="'MyriadPro-Bold'" font-size="13.5849">treatment</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="378.824" y1="359.876" x2="378.824" y2="456.103"/>
+				<path d="M378.824,465.156c-1.581-4.261-4.277-9.546-7.133-12.82l7.133,2.58l7.134-2.58
+					C383.104,455.61,380.406,460.895,378.824,465.156z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="399.201" y1="356.48" x2="448.448" y2="405.725"/>
+				<path d="M454.852,412.125c-4.13-1.895-9.774-3.725-14.109-4.021l6.867-3.219l3.219-6.867
+					C451.125,402.352,452.955,407.996,454.852,412.125z"/>
+			</g>
+		</g>
+		<rect x="327.054" y="38.27" fill="none" width="455.354" height="152.052"/>
+		<a xlink:href="/LiverImaging.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 327.0549 46.7886)" font-family="'MyriadPro-BoldIt'" font-size="12">Somatostatin receptor </text>
+			<text transform="matrix(1 0 0 1 445.4084 46.7886)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="12">Imaging</text>
+		</a>
+		<text transform="matrix(1 0 0 1 488.6428 46.7886)" font-family="'MyriadPro-BoldIt'" font-size="12"> with 111-Indium-penetreotide (Octreoscan) and SPECT- </text>
+		<text transform="matrix(1 0 0 1 327.0549 61.1899)" font-family="'MyriadPro-Regular'" font-size="12">Best sensitivity. Good for mets</text>
+		<text transform="matrix(1 0 0 1 327.0549 75.5894)" font-family="'MyriadPro-BoldIt'" font-size="12">EUS </text>
+		<text transform="matrix(1 0 0 1 349.4456 75.5894)" font-family="'MyriadPro-Regular'" font-size="12">for small pancreatic endocrine tumors- can also get histology.</text>
+		<text transform="matrix(1 0 0 1 327.0549 104.3882)" font-family="'MyriadPro-BoldIt'" font-size="12">Dual phase helical CT scan</text>
+		<text transform="matrix(1 0 0 1 327.0549 118.7886)" font-family="'MyriadPro-BoldIt'" font-size="12">MRI</text>
+		<a xlink:href="/MiscBleedAngiography.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 327.0549 133.1899)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="12">Angiography</text>
+		<text transform="matrix(1 0 0 1 327.0549 147.5894)" font-family="'MyriadPro-BoldIt'" font-size="12">Arterial stimulation and venous sampling (ASVS)</text>
+		<text transform="matrix(1 0 0 1 577.4153 147.5894)" font-family="'MyriadPro-Regular'" font-size="12"> </text>
+		<text transform="matrix(1 0 0 1 327.0549 176.3882)" font-family="'MyriadPro-Regular'" font-size="12">Sometimes tumor localization can only be achieved at laparotomy.</text>
+		<rect x="324.054" y="29.282" fill="none" stroke="#000000" stroke-width="0.8837" width="558.571" height="162.486"/>
+		<rect x="99.902" y="587.818" fill="none" width="552.75" height="109.5"/>
+		<text transform="matrix(1 0 0 1 99.9011 596.3394)" font-family="'MyriadPro-BoldIt'" font-size="12">Therapy of Metastatic Disease</text>
+		<text transform="matrix(1 0 0 1 255.1526 596.3394)" font-family="'MyriadPro-Regular'" font-size="12">— </text>
+		<text transform="matrix(1 0 0 1 99.9011 610.7397)" font-family="'MyriadPro-Regular'" font-size="12">Mets go to liver and axial skeleton.</text>
+		<text transform="matrix(1 0 0 1 99.9011 639.5386)" font-family="'MyriadPro-BoldIt'" font-size="12">Somatostatin analogs —</text>
+		<text transform="matrix(1 0 0 1 99.9011 653.938)" font-family="'MyriadPro-Regular'" font-size="12">Octreotide can reduce gastrin levels, and may slow tumor growth; objective evidence of antitumor activity is </text>
+		<text transform="matrix(1 0 0 1 99.9011 668.3394)" font-family="'MyriadPro-Regular'" font-size="12">rare . Its effect is unpredictable</text>
+		<text transform="matrix(1 0 0 1 99.9011 682.7397)" font-family="'MyriadPro-Regular'" font-size="12">Lanreotide is the alternative and can be used in a depot form</text>
+		<rect x="455.735" y="294.215" fill="none" width="371.387" height="98.396"/>
+		<text transform="matrix(1 0 0 1 455.7336 303.8589)" font-family="'MyriadPro-BoldIt'" font-size="13.5849">Medical Management</text>
+		<text transform="matrix(1 0 0 1 583.1448 303.8589)" font-family="'MyriadPro-Regular'" font-size="13.5849">—</text>
+		<text transform="matrix(1 0 0 1 455.7336 320.1616)" font-family="'MyriadPro-Regular'" font-size="13.5849">Aim to reduce gastric acid secretion to &lt; 10 meq/h prior to the </text>
+		<text transform="matrix(1 0 0 1 455.7336 336.4644)" font-family="'MyriadPro-Regular'" font-size="13.5849">next dose.</text>
+		<text transform="matrix(1 0 0 1 455.7336 352.7651)" font-family="'MyriadPro-Regular'" font-size="13.5849">Most places just give 60mg/day of omeprazole</text>
+		<text transform="matrix(1 0 0 1 455.7336 369.0679)" font-family="'MyriadPro-Regular'" font-size="13.5849">Can reduce once control of gastric output achieved unless have </text>
+		<text transform="matrix(1 0 0 1 455.7336 385.3687)" font-family="'MyriadPro-Regular'" font-size="13.5849">MEN1</text>
+		<rect x="95.627" y="336.284" fill="none" width="181.999" height="153"/>
+		<text transform="matrix(1 0 0 1 95.6267 344.8042)" font-family="'MyriadPro-BoldIt'" font-size="12">Surgery</text>
+		<text transform="matrix(1 0 0 1 136.0178 344.8042)" font-family="'MyriadPro-Regular'" font-size="12"> — </text>
+		<a xlink:href="/PancreasIsletCellCaGastrinoma+Glucagonoma.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 95.6267 359.2065)" font-family="'MyriadPro-Regular'" font-size="12">50% cure rate esp if extrapancreatic </text>
+			<text transform="matrix(1 0 0 1 95.6267 373.605)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Gastrinoma</text>
+		</a>
+		<text transform="matrix(1 0 0 1 153.801 373.605)" font-family="'MyriadPro-Regular'" font-size="12">s </text>
+		<text transform="matrix(1 0 0 1 95.6267 388.0034)" font-family="'MyriadPro-Regular'" font-size="12">Resection not recommended if </text>
+		<text transform="matrix(1 0 0 1 95.6267 402.4038)" font-family="'MyriadPro-Regular'" font-size="12">MEN1 as wont be curative</text>
+		<text transform="matrix(1 0 0 1 95.6267 416.8032)" font-family="'MyriadPro-Regular'" font-size="12">Post resection gastric secretion may </text>
+		<text transform="matrix(1 0 0 1 95.6267 431.2065)" font-family="'MyriadPro-Regular'" font-size="12">stay elevated due to a residual </text>
+		<text transform="matrix(1 0 0 1 95.6267 445.605)" font-family="'MyriadPro-Regular'" font-size="12">excess of gastric parietal cells due to </text>
+		<text transform="matrix(1 0 0 1 95.6267 460.0034)" font-family="'MyriadPro-Regular'" font-size="12">chronically elevated gastrin levels.</text>
+		<text transform="matrix(1 0 0 1 95.6267 474.4038)" font-family="'MyriadPro-Regular'" font-size="12">40 % need prolonged PPI</text>
+		<g>
+			<g>
+				<path fill="none" d="M778.629,35.759c12,0.66,16.998,9.254,13.998,16.524c1.002,0.66,4.002,1.321,6,1.321
+					c-13.998,4.627,5.001,19.829-19.998,19.167"/>
+				<path d="M778.629,36.521c7.292,0.744,14.108,4.068,14.848,12.078c0-0.5-0.004-0.999-0.005-1.497
+					c0.021,1.541-0.263,3.013-0.845,4.419c-0.049,0.144-0.079,1.486,0,1.524c1.944,0.876,3.882,1.175,6,1.322
+					c0-0.509,0-1.016,0-1.524c-4.775,1.837-5.896,4.996-5.896,9.699c0,8.87-6.293,9.516-14.104,9.469c-0.01,0-0.016,1.524,0,1.524
+					c6.021,0.036,14.045-0.129,14.13-7.824c0.058-5.284,0.255-9.185,5.868-11.344c0.084-0.032-0.027-1.527,0-1.524
+					c-2.118-0.147-4.056-0.447-6-1.321c0,0.508,0,1.016,0,1.524c3.315-9.867-3.999-17.028-13.998-18.046
+					C778.667,35.001,778.565,36.515,778.629,36.521L778.629,36.521z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<path d="M770.645,108.76c11.985,1.756,16.404,13.933,14.001,24.816c-0.04,0.188-0.126,1.434,0,1.524
+					c1.869,1.342,3.729,1.857,6,2.106c0-0.507,0-1.016,0-1.524c-5.578,3.346-5.896,9.132-5.896,15.007
+					c-0.005,10.701-2.704,15.711-14.105,15.546c-0.004,0-0.018,1.524,0,1.526c23.717,0.342,5.83-22.052,20.001-30.555
+					c0.092-0.054-0.025-1.527,0-1.524c-2.271-0.25-4.131-0.765-6-2.106c0,0.507,0,1.015,0,1.524
+					c2.505-11.339-0.516-25.886-14.001-27.863C770.705,107.245,770.561,108.748,770.645,108.76L770.645,108.76z"/>
+			</g>
+		</g>
+		<rect x="804.629" y="53.438" fill="none" width="55" height="32.844"/>
+		<text transform="matrix(1 0 0 1 804.6282 61.9585)" font-family="'MyriadPro-BoldIt'" font-size="12">Main </text>
+		<text transform="matrix(1 0 0 1 804.6282 76.3589)" font-family="'MyriadPro-BoldIt'" font-size="12">methods</text>
+		<rect x="792.906" y="110.322" fill="none" width="86.001" height="57"/>
+		<text transform="matrix(1 0 0 1 792.9075 118.8413)" font-family="'MyriadPro-BoldIt'" font-size="12">Other methods </text>
+		<text transform="matrix(1 0 0 1 792.9075 133.2437)" font-family="'MyriadPro-BoldIt'" font-size="12">if still suspicious </text>
+		<text transform="matrix(1 0 0 1 792.9075 147.6421)" font-family="'MyriadPro-BoldIt'" font-size="12">despite negative </text>
+		<text transform="matrix(1 0 0 1 792.9075 162.0425)" font-family="'MyriadPro-BoldIt'" font-size="12">results</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="472.787" y1="453.839" x2="472.787" y2="492.33"/>
+				<path d="M472.787,501.382c-1.58-4.262-4.277-9.545-7.133-12.822l7.133,2.58l7.134-2.58
+					C477.067,491.837,474.368,497.121,472.787,501.382z"/>
+			</g>
+		</g>
+		<line fill="none" stroke="#000000" x1="384.403" y1="424.817" x2="350.903" y2="424.817"/>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="257.645" y1="469.743" x2="283.292" y2="470.652"/>
+				<path d="M292.338,470.972c-4.313,1.43-9.689,3.938-13.063,6.674l2.831-7.036l-2.325-7.221
+					C282.95,466.359,288.137,469.242,292.338,470.972z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.9921" x1="506.751" y1="434.971" x2="835.052" y2="434.971"/>
+				<path d="M844.032,434.971c-4.227,1.567-9.469,4.243-12.72,7.075l2.561-7.075l-2.561-7.076
+					C834.566,430.727,839.807,433.403,844.032,434.971z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="871.279" y1="350.442" x2="871.279" y2="418.369"/>
+				<path d="M871.279,427.421c-1.582-4.26-4.276-9.544-7.134-12.82l7.134,2.58l7.131-2.58
+					C875.558,417.875,872.86,423.161,871.279,427.421z"/>
+			</g>
+		</g>
+		<g>
+			
+				<text transform="matrix(1 0 0 1 42.4006 34.2495)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="27" glyph-orientation-vertical="0" writing-mode="tb">Locali</text>
+			<rect x="55.901" y="38.749" fill="none" width="26.999" height="227.239"/>
+			
+				<text transform="matrix(1 0 0 1 72.8284 38.7485)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="27" glyph-orientation-vertical="0" writing-mode="tb">sation</text>
+		</g>
+		
+			<text transform="matrix(1 0 0 1 50.6389 242.6792)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="27" glyph-orientation-vertical="0" writing-mode="tb">Treatment</text>
+		<rect x="695.628" y="498.281" fill="none" width="546" height="280.998"/>
+		<text transform="matrix(1 0 0 1 695.6272 506.8022)" font-family="'MyriadPro-BoldIt'" font-size="12">Liver-directed therapy</text>
+		<text transform="matrix(1 0 0 1 810.5344 506.8022)" font-family="'MyriadPro-Regular'" font-size="12"> </text>
+		<text transform="matrix(1 0 0 1 695.6272 535.6011)" font-family="'MyriadPro-It'" font-size="12">Resection</text>
+		<text transform="matrix(1 0 0 1 741.4993 535.6011)" font-family="'MyriadPro-Regular'" font-size="12"> — </text>
+		<text transform="matrix(1 0 0 1 695.6272 550.0034)" font-family="'MyriadPro-Regular'" font-size="12">Indication: For mets in absence of diffuse bilobar involvement, compromised liver function, or extensive </text>
+		<text transform="matrix(1 0 0 1 695.6272 564.4019)" font-family="'MyriadPro-Regular'" font-size="12">extrahepatic metastases</text>
+		<text transform="matrix(1 0 0 1 695.6272 578.8022)" font-family="'MyriadPro-Regular'" font-size="12">Not curative, but prolongs life as slow growing tumours</text>
+		<text transform="matrix(1 0 0 1 695.6272 593.2026)" font-family="'MyriadPro-It'" font-size="12">Hepatic artery embolization</text>
+		<text transform="matrix(1 0 0 1 829.0891 593.2026)" font-family="'MyriadPro-Regular'" font-size="12"> —</text>
+		<text transform="matrix(1 0 0 1 695.6272 607.6021)" font-family="'MyriadPro-Regular'" font-size="12">Response rates &gt; 50%</text>
+		<text transform="matrix(1 0 0 1 695.6272 622.0034)" font-family="'MyriadPro-It'" font-size="12">RFA and cryoablation</text>
+		<text transform="matrix(1 0 0 1 798.8342 622.0034)" font-family="'MyriadPro-Regular'" font-size="12"> — </text>
+		<a xlink:href="/LiverTransplantation.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 695.6272 636.4009)" font-family="'MyriadPro-Regular'" font-size="12">Indication: Usually for smaller lesions and effects not predictable</text>
+			<text transform="matrix(1 0 0 1 695.6272 650.8022)" fill="#FFA500" font-family="'MyriadPro-It'" font-size="12"> Liver Transplantation</text>
+		</a>
+		<text transform="matrix(1 0 0 1 796.2092 650.8022)" font-family="'MyriadPro-Regular'" font-size="12"> — Only rarely done. Unknown if effective</text>
+		<text transform="matrix(1 0 0 1 695.6272 665.2026)" font-family="'MyriadPro-It'" font-size="12">Chemotherapy and novel treatment approaches </text>
+		<text transform="matrix(1 0 0 1 928.4954 665.2026)" font-family="'MyriadPro-Regular'" font-size="12">— </text>
+		<text transform="matrix(1 0 0 1 695.6272 679.6021)" font-family="'MyriadPro-Regular'" font-size="12">Streptozocin and doxorubicin. </text>
+		<text transform="matrix(1 0 0 1 695.6272 694.0034)" font-family="'MyriadPro-Regular'" font-size="12">Radiologic response rate: 25%. </text>
+		<text transform="matrix(1 0 0 1 695.6272 708.4009)" font-family="'MyriadPro-Regular'" font-size="12">Uncertainty as to efficacy, as well as the toxicity of this regimen</text>
+		<text transform="matrix(1 0 0 1 695.6272 722.8022)" font-family="'MyriadPro-Regular'" font-size="12">Antitumor activity has also been shown for regimens containing the orally active alkylating agent temozolo</text>
+		<text transform="matrix(1 0 0 1 1229.8459 722.8022)" font-family="'MyriadPro-Regular'" font-size="12">-</text>
+		<text transform="matrix(1 0 0 1 695.6272 737.2026)" font-family="'MyriadPro-Regular'" font-size="12">mide. </text>
+		<text transform="matrix(1 0 0 1 695.6272 751.6021)" font-family="'MyriadPro-Regular'" font-size="12">Other approaches include radiotherapy, inhibitors of angiogenesis and small molecule tyrosine kinase </text>
+		<text transform="matrix(1 0 0 1 695.6272 766.0034)" font-family="'MyriadPro-Regular'" font-size="12">inhibitors</text>
+		<rect x="276.624" y="782.289" fill="none" width="214.001" height="115"/>
+		<text transform="matrix(1 0 0 1 276.6233 790.8101)" font-family="'MyriadPro-Regular'" font-size="12">Patients with lymph node metastases had </text>
+		<text transform="matrix(1 0 0 1 276.6233 805.2104)" font-family="'MyriadPro-Regular'" font-size="12">the same mortality as those who were free </text>
+		<text transform="matrix(1 0 0 1 276.6233 819.6089)" font-family="'MyriadPro-Regular'" font-size="12">of visceral metastases. </text>
+		<text transform="matrix(1 0 0 1 276.6233 834.0093)" font-family="'MyriadPro-Regular'" font-size="12">Patients with MEN 1 had a significantly </text>
+		<text transform="matrix(1 0 0 1 276.6233 848.4097)" font-family="'MyriadPro-Regular'" font-size="12">lower rate of metastasis at the time of </text>
+		<text transform="matrix(1 0 0 1 276.6233 862.8101)" font-family="'MyriadPro-Regular'" font-size="12">initial diagnosis (6%); their high overall </text>
+		<text transform="matrix(1 0 0 1 276.6233 877.2104)" font-family="'MyriadPro-Regular'" font-size="12">survival rate (100% at 20 years) reflected </text>
+		<text transform="matrix(1 0 0 1 276.6233 891.6089)" font-family="'MyriadPro-Regular'" font-size="12">this fact.</text>
+		<rect x="32.624" y="779.289" fill="none" width="233.999" height="129.873"/>
+		<text transform="matrix(1 0 0 1 32.6228 787.8101)" font-family="'MyriadPro-Regular'" font-size="12">Liver metastases were found in 24 % of </text>
+		<text transform="matrix(1 0 0 1 32.6228 802.2104)" font-family="'MyriadPro-Regular'" font-size="12">patients at the time of diagnosis; the majority </text>
+		<text transform="matrix(1 0 0 1 32.6228 816.6089)" font-family="'MyriadPro-Regular'" font-size="12">of these patients had a primary pancreatic </text>
+		<text transform="matrix(1 0 0 1 32.6228 831.0093)" font-family="'MyriadPro-Regular'" font-size="12">neoplasm, and 67% had primary tumors that </text>
+		<text transform="matrix(1 0 0 1 32.6228 845.4097)" font-family="'MyriadPro-Regular'" font-size="12">were greater than 3 cm in size. </text>
+		<text transform="matrix(1 0 0 1 32.6228 859.8101)" font-family="'MyriadPro-Regular'" font-size="12">Patients with liver metastases had a 10-year </text>
+		<text transform="matrix(1 0 0 1 32.6228 874.2104)" font-family="'MyriadPro-Regular'" font-size="12">survival of only 30%compared to a 15-year </text>
+		<text transform="matrix(1 0 0 1 32.6228 888.6089)" font-family="'MyriadPro-Regular'" font-size="12">survival of 83% in those without liver </text>
+		<text transform="matrix(1 0 0 1 32.6228 903.0093)" font-family="'MyriadPro-Regular'" font-size="12">metastases</text>
+		<rect x="819.623" y="795.289" fill="none" width="245.002" height="44"/>
+		<text transform="matrix(1 0 0 1 819.6223 803.8081)" font-family="'MyriadPro-BoldIt'" font-size="12">Posttreatment Surveillance</text>
+		<text transform="matrix(1 0 0 1 819.6223 818.2104)" font-family="'MyriadPro-Regular'" font-size="12">3+6m post op— Serum gastrin, and CT/MRI. </text>
+		<text transform="matrix(1 0 0 1 819.6223 832.6079)" font-family="'MyriadPro-Regular'" font-size="12">Long-term — Yearly tumour markers for 3 years.</text>
+		<rect x="918.164" y="35.751" fill="none" width="262.998" height="134"/>
+		<a xlink:href="/StomachZollingerEllison.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 918.1633 61.311)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="36">Zollinger Ellison</text>
+		<text transform="matrix(1 0 0 1 1167.3518 61.311)" font-family="'MyriadPro-BoldIt'" font-size="36"> </text>
+		<text transform="matrix(1 0 0 1 918.1633 104.5112)" font-family="'MyriadPro-BoldIt'" font-size="36">Syndrome </text>
+		<text transform="matrix(1 0 0 1 918.1633 147.7124)" font-family="'MyriadPro-BoldIt'" font-size="36">Treatment</text>
+		<rect x="21.5" y="20.75" fill="none" stroke="#1A171B" stroke-width="3" width="1259.496" height="883.539"/>
+	</g>
+	
+</g>
+</svg>

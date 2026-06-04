@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<rect x="10.751" y="58.385" fill="none" width="401.679" height="372.093"/>
+<text transform="matrix(1 0 0 1 10.7515 68.3247)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Pathogenesis</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-BoldIt'" font-size="12">Unknown but associations:</tspan><tspan x="0" y="43.2" font-family="'MyriadPro-BoldIt'" font-size="12">1. Associated with migraines</tspan><tspan x="147.082" y="43.2" font-family="'MyriadPro-Regular'" font-size="12"> (headaches and abdominal).</tspan><tspan x="0" y="57.6" font-family="'MyriadPro-BoldIt'" font-size="12">2. Metabolic disorders: </tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="12">Mitochondrial disorders of fatty acid oxidation (eg, medium-chain acyl coen</tspan><tspan x="376.927" y="72" font-family="'MyriadPro-Regular'" font-size="12">-</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="12">zyme A dehydrogenase deficiency)</tspan><tspan x="0" y="100.8" font-family="'MyriadPro-Regular'" font-size="12">Respiratory chain defects (eg, MELAS)</tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="12">Mitochondrial DNA deletions.</tspan><tspan x="0" y="129.6" font-family="'MyriadPro-Regular'" font-size="12">50% of CVS may have maternal inheritance of a mitochondrial DNA sequence </tspan><tspan x="0" y="144" font-family="'MyriadPro-Regular'" font-size="12">variation</tspan><tspan x="0" y="158.4" font-family="'MyriadPro-BoldIt'" font-size="12">4. Hypothalamic-pituitary-adrenal axis defects </tspan><tspan x="0" y="172.8" font-family="'MyriadPro-Regular'" font-size="12">Corticotropin-releasing factor can induce <a xlink:href="/GastricStasis.php" xlink:show="new" style="fill:orange">Gastric Stasis</a> and vomiting by vagal </tspan><tspan x="0" y="187.2" font-family="'MyriadPro-Regular'" font-size="12">stimulation.</tspan><tspan x="0" y="201.6" font-family="'MyriadPro-BoldIt'" font-size="12">5. Food allergy:</tspan><tspan x="0" y="216" font-family="'MyriadPro-Regular'" font-size="12">Sensitivity to cow&apos;s milk, soy, and egg white protein is related to CVS in children.</tspan><tspan x="0" y="230.4" font-family="'MyriadPro-Regular'" font-size="12">Other food triggers include chocolate, cheese, and monosodium glutamate.</tspan><tspan x="0" y="244.8" font-family="'MyriadPro-BoldIt'" font-size="12">6. Catamenial CVS </tspan><tspan x="0" y="259.2" font-family="'MyriadPro-Regular'" font-size="12">CVS can be related to onset of period</tspan><tspan x="0" y="273.6" font-family="'MyriadPro-Regular'" font-size="12">Can respond or be exacerbated by OCP</tspan><tspan x="0" y="288" font-family="'MyriadPro-BoldIt'" font-size="12">7. Chronic cannabis use</tspan><tspan x="120.934" y="288" font-family="'MyriadPro-Regular'" font-size="12">:</tspan><tspan x="0" y="302.4" font-family="'MyriadPro-Regular'" font-size="12">CVS can be exacerbated by cannabis cessation</tspan><tspan x="0" y="316.8" font-family="'MyriadPro-Regular'" font-size="12">Can also relieve the symptoms</tspan></text>
+<rect x="312.097" y="438.027" fill="none" width="164.799" height="143.884"/>
+<text transform="matrix(1 0 0 1 312.0972 447.9668)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Natural History</tspan><tspan x="0" y="31.2" font-family="'MyriadPro-Regular'" font-size="12">In children:</tspan><tspan x="0" y="45.601" font-family="'MyriadPro-Regular'" font-size="12">75 % of children with CVS will go </tspan><tspan x="0" y="60" font-family="'MyriadPro-Regular'" font-size="12">on to develop migraine head</tspan><tspan x="144.73" y="60" font-family="'MyriadPro-Regular'" font-size="12">-</tspan><tspan x="0" y="74.4" font-family="'MyriadPro-Regular'" font-size="12">aches by age 18.</tspan><tspan x="0" y="88.801" font-family="'MyriadPro-Regular'" font-size="12">In adults, most will respond </tspan><tspan x="0" y="103.2" font-family="'MyriadPro-Regular'" font-size="12">eventually to antidepressants</tspan></text>
+<rect x="454.367" y="96.385" fill="none" width="116.633" height="16.615"/>
+<text transform="matrix(1 0 0 1 454.3672 106.3247)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Diagnostic Criteria</text>
+<rect x="8.339" y="438.027" fill="none" width="311" height="140"/>
+<text transform="matrix(1 0 0 1 8.3394 447.9668)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Work Up</tspan><tspan x="0" y="28.801" font-family="'MyriadPro-Regular'" font-size="12">1. <a xlink:href="/LiverBloods2.php" xlink:show="new" style="fill:orange"> Bloods</a></tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">2. Urinalysis, and (in children)</tspan><tspan x="0" y="57.601" font-family="'MyriadPro-Regular'" font-size="12">3. Evaluation for metabolic disorders (eg, lactate, ammonia, </tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="12">amino acids, urine organic acids) during an acute episode.</tspan><tspan x="0" y="86.4" font-family="'MyriadPro-Regular'" font-size="12">4. UGI endoscopy/ SBFT</tspan><tspan x="0" y="100.801" font-family="'MyriadPro-Regular'" font-size="12">5. CT/MRI of the head</tspan></text>
+<rect x="496.891" y="438.027" fill="none" width="342.999" height="170.006"/>
+<text transform="matrix(1 0 0 1 496.8896 447.9678)"><tspan x="0" y="0" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="14">Treatment</tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">1. If FH migraines try anti- migraine treatment</tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">2. Consider amitryptyline if no family history migraines</tspan><tspan x="0" y="57.601" font-family="'MyriadPro-Regular'" font-size="12">3. Empirically (with variable success) in children include sumatriptan, </tspan><tspan x="0" y="72" font-family="'MyriadPro-Regular'" font-size="12">erythromycin, carnitine, propranolol, cyproheptadine, and TCA’s</tspan><tspan x="0" y="86.399" font-family="'MyriadPro-Regular'" font-size="12">4. Cyproheptadine and propranolol are used as alternatives.</tspan><tspan x="0" y="100.8" font-family="'MyriadPro-Regular'" font-size="12">5. Unproven treatments include topiramate and co-enzyme Q10.</tspan><tspan x="0" y="115.2" font-family="'MyriadPro-Regular'" font-size="12">6. Sumatriptan, ketorolac, prochlorperazine, and TCA’s anecdotally.</tspan><tspan x="0" y="129.601" font-family="'MyriadPro-Regular'" font-size="12">7. Consider OCP in catamenial CVS</tspan></text>
+<g>
+	<g id="XMLID_1_">
+		<g>
+			<radialGradient id="SVGID_6_" cx="656.8359" cy="162.9775" r="14.6299" gradientUnits="userSpaceOnUse">
+				<stop  offset="0" style="stop-color:#FFFFFF"/>
+				<stop  offset="1" style="stop-color:#000000"/>
+			</radialGradient>
+			<path fill="url(#SVGID_6_)" d="M666.449,156.246c3.923,13.495-6.361,23.4-16.508,25.555c5.746-4.382,11.533-11.314,9.521-20.121
+				c-1.719-7.515-7.637-13.584-13.096-17.404l0.013-0.121C654.09,145.736,663.359,146.262,666.449,156.246z"/>
+		</g>
+		<g>
+			<path fill="none" stroke="#000000" stroke-width="0.2674" d="M646.367,144.275c5.459,3.82,11.377,9.89,13.096,17.404
+				c2.012,8.807-3.775,15.739-9.521,20.121c-0.128,0.095-0.252,0.189-0.379,0.284"/>
+			<path fill="none" stroke="#000000" stroke-width="0.2408" d="M646.38,144.155c7.71,1.582,16.979,2.107,20.069,12.091
+				c3.923,13.495-6.361,23.4-16.508,25.555c-0.128,0.026-0.256,0.053-0.383,0.079"/>
+		</g>
+	</g>
+</g>
+<rect x="583.367" y="105.385" fill="none" width="113" height="31"/>
+<text transform="matrix(1 0 0 1 583.3672 113.9048)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="12">Begins in the early </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">morning hours </tspan></text>
+<rect x="501.367" y="154.385" fill="none" width="81" height="55"/>
+<text transform="matrix(1 0 0 1 501.3672 162.9048)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="12">Prodromal </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">pallor, anorexia, </tspan><tspan x="0" y="28.8" font-family="'MyriadPro-Regular'" font-size="12">nausea, abdo </tspan><tspan x="0" y="43.2" font-family="'MyriadPro-Regular'" font-size="12">pain</tspan></text>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" x1="671.367" y1="209.385" x2="779.367" y2="209.385"/>
+		<path d="M785.401,209.385c-2.839,1.054-6.362,2.852-8.546,4.755l1.719-4.755l-1.719-4.755
+			C779.039,206.533,782.563,208.331,785.401,209.385z"/>
+	</g>
+</g>
+<rect x="703.367" y="192.385" fill="none" width="45" height="14"/>
+<text transform="matrix(1 0 0 1 703.3672 200.9048)" font-family="'MyriadPro-Regular'" font-size="12">3-6 days </text>
+<g>
+	<g>
+		<path fill="none" stroke="#000000" stroke-width="1.1914" d="M807.367,224.417c0,0-184.54,308.779-349,1.485"/>
+		<path d="M454.975,219.563c2.703,2.391,6.572,5.081,9.798,6.305l-5.96,0.867l-4.029,4.479
+			C455.556,227.85,455.463,223.138,454.975,219.563z"/>
+	</g>
+</g>
+<rect x="598.367" y="320.385" fill="none" width="64" height="28.5"/>
+<text transform="matrix(1 0 0 1 598.3672 328.9043)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="12">3-6 months </tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">of normality</tspan></text>
+<path fill="none" stroke="#000000" stroke-width="1.0285" d="M819.367,400.649c0,8.139-5.403,14.735-12.064,14.735H458.432
+	c-6.663,0-12.064-6.597-12.064-14.735V69.119c0-8.138,5.401-14.734,12.064-14.734h348.871c6.661,0,12.064,6.597,12.064,14.734
+	V400.649z"/>
+<g>
+	<path fill="#FFFFFF" d="M724.367,57.885c0,4.694-3.807,8.5-8.5,8.5h-190c-4.695,0-8.5-3.806-8.5-8.5l0,0c0-4.694,3.805-8.5,8.5-8.5
+		h190C720.561,49.385,724.367,53.19,724.367,57.885L724.367,57.885z"/>
+	<rect x="522.367" y="53.385" fill="none" width="202" height="13"/>
+	<text transform="matrix(1 0 0 1 522.3672 61.9048)" font-family="'MyriadPro-Regular'" font-size="12">Episode is stereotypical for each patient</text>
+</g>
+<rect x="518.367" y="365.385" fill="none" width="239" height="28"/>
+<text transform="matrix(1 0 0 1 518.3672 373.9043)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="12">Supportive criteria include:</tspan><tspan x="0" y="14.4" font-family="'MyriadPro-Regular'" font-size="12">History or family history of migraine headaches.</tspan></text>
+<rect x="8" y="53.999" fill="none" stroke="#000000" width="403.428" height="361.375"/>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" x1="414.428" y1="228.987" x2="436.426" y2="228.987"/>
+		<path d="M442.46,228.987c-2.839,1.054-6.363,2.852-8.546,4.755l1.719-4.755l-1.719-4.755
+			C436.097,226.136,439.621,227.934,442.46,228.987z"/>
+	</g>
+</g>
+<rect x="276.228" y="7.144" fill="none" width="294.03" height="22.502"/>
+<text transform="matrix(1 0 0 1 276.228 24.1836)" font-family="'MyriadPro-BoldIt'" font-size="24">Cyclical Vomiting Syndrome</text>
+<rect x="6.751" y="428.478" fill="none" width="837.249" height="155.522"/>
+<rect y="1.291" fill="none" stroke="#1A171B" stroke-width="3" width="841.89" height="595.276"/>
+<g>
+	<g>
+		<g>
+			<path fill-rule="evenodd" clip-rule="evenodd" d="M609.037,272.116c1.323,0.743,0.754,3.377,2.552,3.645
+				c0.193-2.658-1.205-4.485-2.188-7.655c-0.277-0.895-1.23-1.736-1.457-2.553c-1.703-6.154,1.088-15.084-2.916-20.41
+				c0.06-0.25,0.154-0.465,0.263-0.665c-0.942-0.229-2.042-0.695-2.714-0.324c-0.201,0.11-0.398,0.227-0.594,0.342
+				c0.229,0.307,0.412,0.632,0.492,1.011c-3.316,4.981-2.086,12.688-2.915,19.684c-1.501,3.36-3.131,6.59-4.01,10.571
+				c2.002-0.188,1.882-2.494,2.553-4.011c1.688,3.179,0.524,6.102-0.491,9.064c0.417,0.005,0.837,0.014,1.254,0.024
+				c0.69-1.918,1.486-3.771,1.423-5.809c-0.049-1.614-1.122-3.476-1.093-5.104c0.035-1.986,1.394-3.447,1.822-5.466
+				c1.28-6.026-0.878-13.777,2.553-18.955c4.122,4.92,1.813,12.239,2.916,18.591c0.29,1.675,1.675,3.381,1.821,5.103
+				c0.231,2.773-1.063,5.677-0.73,8.748c0.115,1.042,0.314,2.091,0.56,3.143c0.644,0.023,1.288,0.05,1.933,0.074
+				C609.024,278.385,607.64,275.513,609.037,272.116z"/>
+			<path fill-rule="evenodd" clip-rule="evenodd" d="M620.919,281.573c-0.426,0.063-0.854,0.118-1.281,0.163
+				c-0.693,6.559-2.73,13.186-2.945,17.717c-0.188,3.961,2.979,7.426,4.737,10.934c-0.471,1.229-2.257,1.145-2.915,2.187
+				c-0.271,1.122,1.002,0.701,0.729,1.822c-0.745-0.106-0.715-0.985-1.457-1.092c-0.407,0.357-1.252,2.103-0.366,2.551
+				c-1.193,0.332-2.168-2.683-3.28-3.646c0.314-4.079-0.168-7.364-1.822-9.477c-0.427-3.82,0.824-7.032,0.364-10.206
+				c-0.246-1.714-1.598-3.391-1.821-5.103c-0.161-1.22,0.212-2.504,0-3.645c-0.118-0.627-0.307-1.253-0.525-1.882
+				c-0.676-0.025-1.351-0.054-2.022-0.082c0.961,3.786,2.454,7.623,2.913,11.439c0.344,2.891,0.021,6.735-0.365,9.478
+				c-0.171,1.22-0.936,2.529-0.729,3.646c0.419,2.281,3.98,3.729,2.915,6.559c1.302,1.495,1.986,3.604,4.011,4.374v0.366h1.82
+				c9.637-3.028,0.038-10.688-0.728-16.403C617.382,295.555,620.242,288.632,620.919,281.573z M611.589,304.92
+				c0.773,0.686,1.252,1.663,1.457,2.916C611.695,307.781,610.651,306.124,611.589,304.92z"/>
+			<path fill-rule="evenodd" clip-rule="evenodd" d="M597.381,281.507c-0.325,0.989-0.607,1.984-0.737,3
+				c-0.373,2.95-0.014,5.352-1.822,7.29c-0.408,5.023,1.795,11.228-1.457,13.852v6.197c-1.132,1.298-1.594,3.267-3.28,4.009
+				c0.723-0.689,0.177-1.723,0-2.551c-1.209,0.127-1.582,1.091-2.187,1.821c-0.633-0.305,0.969-1.433,1.092-2.188
+				c-0.205-1.025-2.707-1.639-2.915-1.457c0.485-2.679,2.738-6.737,4.737-9.112c-0.083-7.072-2.142-13.407-2.875-19.872
+				c-0.39,0.058-0.78,0.109-1.173,0.155c0.962,6.55,3.162,12.812,2.591,17.896c-0.527,4.703-5.655,8.562-5.103,12.757
+				c0.282,2.146,2.17,3.409,4.373,4.374h1.094c2.529-0.63,2.938-3.382,4.739-4.74c-0.146-3.302,2.073-4.243,2.916-6.559
+				c-1.235-2.193-0.722-4.048-0.73-6.563c-0.003-1.72-0.806-3.657-0.729-5.103c0.1-1.798,1.4-3.684,1.824-5.833
+				c0.354-1.79,0.022-3.792,0.365-5.466c0.131-0.646,0.316-1.275,0.526-1.893C598.211,281.515,597.796,281.509,597.381,281.507z
+				 M594.458,307.836c0.359-0.856,0.638-1.791,0.729-2.916C596.566,305.313,596.518,308.062,594.458,307.836z"/>
+			<path fill-rule="evenodd" clip-rule="evenodd" d="M581.336,240.041c0.418,3.993,2.595,7.644,5.104,9.839
+				c0.727,5.04,2.878,11.047,2.186,17.497c-0.195,1.822-1.464,3.377-1.822,5.104c-0.654,3.168-0.548,6.377-0.128,9.526
+				c0.398-0.049,0.793-0.103,1.19-0.163c-0.233-2.358-0.277-4.735,0.032-7.177c0.414-3.272,2.1-6.166,2.187-9.114
+				c0.056-1.936-1.743-3.646,0.364-5.102c-0.268-3.983-2.799-5.708-2.551-10.205c1.255,0.898,3.284,0.05,3.644-1.094
+				c-0.284-3.361-2.779-4.509-2.916-8.02c1.616,0.692,2.187,2.433,5.103,1.822c-0.059-0.423,0.082-0.648,0.367-0.729
+				c-1.705-3.035-2.836-6.644-5.47-8.747c0.999-3.26,0.667-6.651,1.459-9.842c0.202-0.813,0.988-1.634,1.093-2.551
+				c0.138-1.205-0.433-2.508-0.365-4.01c0.107-2.32,1.28-4.246,1.096-6.198c-0.119-1.237-1.169-2.127-1.459-3.279
+				c-0.729-2.9-0.062-5.494,0.363-8.384c3.67,0.937,10.073,1.367,12.76-0.729c3.171,2.235,8.825,1.299,13.121,0.729
+				c0.53,2.3,0.909,4.049,0.728,6.196c-0.247,2.969-2.131,5.066-1.82,8.019c0.134,1.288,0.978,2.417,1.093,3.646
+				c0.089,0.927-0.381,2.172-0.363,3.279c0.071,4.701,2.918,9.502,2.186,13.123c-0.378,1.867-3.963,5.807-4.738,8.018
+				c-0.266,0.994,0.725,0.734,0.728,1.458c2.558,0.493,2.653-1.479,4.373-1.822c-0.052,3.592-2.408,4.879-2.548,8.383
+				c0.232,1.226,1.745,1.17,3.277,1.095c-0.318,3.688-1.76,6.258-2.55,9.478c-0.047,1.259,0.713,1.716,1.093,2.55
+				c-1.769,4.932,0.864,7.359,1.457,11.302c0.345,2.272,0.319,4.676,0.103,7.099c0.425-0.045,0.847-0.1,1.272-0.161
+				c0.044-0.611,0.079-1.226,0.084-1.837c0.049-4.72-1.747-7.926-2.188-11.299c-0.514-3.963,0.253-8.718,1.096-12.026
+				c0.474-1.863,0.434-3.943,0.729-4.739c0.896-2.421,3.583-4.126,4.374-6.197c0.872-2.291,0.402-5.155,0.727-8.383
+				c0.692-6.834,4.265-14.594,4.011-20.047c-0.077-1.694-1.536-4.528-1.822-6.563c-0.264-1.875,0.129-3.955,0-6.195
+				c-0.153-2.646-1.179-5.416-1.457-8.021c-0.183-1.685,0.255-3.221,0-4.739c-0.993-5.9-4.141-8.63-9.842-8.747
+				c-1.428-3.888-6.475-3.734-6.926-8.017c-0.417-3.953,4.599-7.768,4.01-12.759c-0.162-1.368-0.697-1.596-1.459-2.916
+				c-0.584-1.014-0.969-2.344-1.457-2.917c-1.147-1.347-3.233-2.147-4.737-3.644v-0.366h-2.552
+				c-3.646,1.459-7.123,3.086-9.477,5.833c0.272,2.502-1.303,3.818-1.095,5.831c0.479,4.645,5.365,8.582,4.738,12.393
+				c-0.575,3.502-5.056,3.613-6.927,6.561c-4.341-0.21-7.818,2.717-9.111,5.832c-0.012,0.029-0.021,0.058-0.032,0.086
+				c0.457-0.25,1.108-0.137,1.382,0.33c0.81-2.292,2.258-4.098,4.482-4.789c4.083-1.267,9.191,1.268,13.486-1.093
+				c-1.599-1.716-5.097,0.317-8.019-0.365c1.073-2.813,5.897-1.878,5.467-6.195c2.816,3.429,7.911,1.687,9.842-1.458
+				c0.971,0.609-0.202,3.36,0.729,4.008c0.534,0.523,1.156,0.28,1.094-0.729c1.183,1.552,4.791,2.415,4.373,4.374
+				c-2.712-0.061-5.555-0.399-8.017,0c2.131,3.081,9.09,0.293,13.485,1.458c4.603,1.22,6.226,7.778,4.738,13.852
+				c3.048,2.72,1.491,6.379,1.823,10.935c0.301,4.138,2.295,7.071,1.457,12.027c-0.337,1.987-1.392,4.305-1.822,6.562
+				c-0.518,2.715-0.233,5.489-0.729,7.289c-0.252,0.915-1.004,1.271-1.095,2.188c-0.256,2.588,1.115,5.636-0.363,8.019
+				c-0.311-1.148-2.019-0.897-2.553-1.823c-2.153,0.76-1.985,3.846-3.28,5.468c-0.624-2.083,4.372-6.299,1.094-8.748
+				c-2.01,0.056-2.24,1.891-3.644,2.552c-0.937-0.723,0.924-1.725,1.457-2.188c-0.026-1.848,1.288-2.355,1.458-4.009
+				c5.897-2.249,2.903-12.437,2.915-18.953c-0.109-1.489,0.505,0.062,1.459-0.364c-2.057-5.289-5.431-12.025-4.739-19.319
+				c0.195-2.058,1.833-3.697,1.094-5.831c-1.953,0.596-1.511,3.589-2.187,5.466c-2.724,2.682-9.125,2.394-12.759,0.729
+				c-3.34,1.11-9.477,1.798-13.121,0.363c-1.336-1.822-1.072-5.246-2.916-6.559c-0.332,0.909-0.235,1.697,0.003,2.457
+				c1.257,2.026,1.54,4.901,1.607,7.073c0.074,2.314,0.094,5.266-0.6,7.825c0.023,0.05,0.054,0.098,0.078,0.148
+				c0.001-0.003,0.003-0.006,0.005-0.01c2.174,2.183,0.189,5.356,0,8.021c-0.112,1.603,0.516,3.192,0.364,4.737
+				c-0.099,1-0.864,1.584-1.094,2.552c-0.626,2.636-0.643,5.548-1.093,8.02c-1.441-2.81-0.429-6.75-0.06-10.601
+				c-0.022-0.052-0.042-0.106-0.058-0.168c-0.665-2.915-0.707-5.892-0.701-8.869c-0.126-0.025-0.246-0.076-0.357-0.153
+				c-0.342,0.608-0.672,1.207-0.966,1.804c-0.008,0.364-0.017,0.729-0.026,1.096c0.094,0.106,0.172,0.237,0.212,0.401
+				c0.085,0.33,0.116,0.663,0.131,1.001c0.056-0.118,0.066-0.295,0.003-0.549c1.445,4.312-1.676,11.575,0.364,16.402
+				c0.833,1.972,2.127,2.582,3.645,4.01c0.6,1.951,1.232,3.872,2.916,4.737c-1.569,1.071-2.229-1.889-4.01-1.822
+				c-2.181,0.394-1.309,3.238-0.728,4.739c-0.492-0.358-0.729-0.973-1.095-1.459c-1.432,0.026-2.01,0.904-2.916,1.459
+				c-1.896-2.345-0.458-5.207-0.728-8.02c-0.146-1.514-0.793-2.627-1.094-5.104c-0.595-4.893-3.292-11.061-2.916-15.309
+				c0.078-0.887,0.43-1.963,0.829-3.144c-0.147-0.034-0.296-0.07-0.443-0.104c-0.165-0.011-0.321-0.057-0.459-0.13
+				c-0.517,1.523-1.063,2.816-1.02,3.378v3.28c0.995,3.935,2.19,9.126,2.916,13.851
+				C581.399,235.533,581.083,237.612,581.336,240.041z M601.747,176.618c-3.279-2.041-3.98-6.655-5.015-10.938
+				c-0.755,0.108-1.563-0.253-1.815-1.154c-0.173-0.619-0.221-1.086-0.243-1.734c0-0.021,0.004-0.039,0.004-0.059
+				c-0.415-0.662-0.39-1.57,0.073-2.101c0.257-5.317,7.291-8.547,12.099-7.343c0.042,0.228,0.079,0.459,0.113,0.69
+				c0.969,0.377,1.744,1.067,2.36,1.938c0.119-0.055,0.259-0.088,0.443-0.077c0.808,3.25,4.688,5.798,1.459,9.113
+				c-0.046-0.016-0.08-0.038-0.125-0.054c-0.445,0.556-1.201,0.863-1.859,0.569c0.175,0.192,0.353,0.383,0.525,0.578
+				C609.069,171.545,607.485,176.158,601.747,176.618z M620.337,232.386c-1.144-2.229-0.848-4.939-1.46-7.655
+				c-0.231-1.05-0.989-2.125-1.091-3.28c-0.115-1.294,0.423-2.636,0.363-4.01c-0.123-2.878-2.23-6.114-0.363-8.748
+				C620.935,212.891,620.661,225.694,620.337,232.386z M590.084,248.423c-1.066-0.999-1.993-2.139-2.187-4.009
+				C588.778,245.595,589.45,246.992,590.084,248.423z"/>
+			<path fill-rule="evenodd" clip-rule="evenodd" d="M582.361,198.727c-2.775,3.204-1.712,7.787-2.313,13.383
+				c-0.033,0.313-0.071,0.622-0.115,0.924c-0.359-0.108-0.734-0.145-1.105-0.156c0.193-2.049,0.088-4.298,0.318-6.677
+				c0.316-3.25,1.379-6.613,1.799-9.808c0.272-2.066,0.009-3.982,0.332-5.836c0.183-1.049,0.404-2.005,0.655-2.888
+				c0.357,0.156,0.717,0.307,1.074,0.462C582.188,191.206,581.95,195.019,582.361,198.727z"/>
+		</g>
+		<path fill-rule="evenodd" clip-rule="evenodd" d="M590.212,200.313c-0.054,0.435-0.101,0.875-0.135,1.334
+			c-0.063,0.886-0.05,1.716,0,2.515c-0.498,0.519-0.959,1.093-1.095,2.012c-0.789,1.639-1.483,4.112-2.085,6.968
+			c-0.727-0.022-1.461,0.366-2.152,0.947c-0.013-0.009-0.024-0.014-0.038-0.027c1.459-4.032,3.411-8.774,4.725-14.046
+			C589.687,200.138,589.945,200.24,590.212,200.313z"/>
+	</g>
+	<polygon fill="none" stroke="#000000" points="611.117,229.138 604.36,227.493 599.176,232.127 598.651,225.192 592.643,221.693 
+		599.075,219.053 600.547,212.256 605.046,217.559 611.965,216.857 608.313,222.774 	"/>
+	<path fill="none" stroke="#000000" d="M621.766,164.515c6.894,1.318,15.804,6.887,18.868,18.681"/>
+	<path fill="none" stroke="#000000" d="M618.895,164.007c7.928-2.714,13.431-2.577,21.792,5.931"/>
+	<path fill="none" stroke="#000000" d="M621.479,169.026c0.567,1.373,0.695,2.4,1.396,3.691c6.132,2.536,12.54,8.903,15.123,18.718"
+		/>
+</g>
+ </g>
+</svg>
+

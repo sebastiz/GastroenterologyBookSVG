@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1190.205px" height="879.539px" viewBox="0 0 1190.205 879.539"
+	 enable-background="new 0 0 1190.205 879.539" xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<g>
+	<g id="map-matrix" transform="matrix(1 0 0 1 0 0)">
+		<text transform="matrix(1.1373 0 0 1 444.1223 94.5674)" font-family="'MyriadPro-Regular'" font-size="18">Median survival 3 months</text>
+		<text transform="matrix(1.1373 0 0 1 444.1223 116.168)" font-family="'MyriadPro-Regular'" font-size="18">5-year survival less than 3 cm - 50%</text>
+		<rect x="118.7" y="274.544" fill="none" width="195.861" height="127.766"/>
+		<text transform="matrix(1 0 0 1 118.7009 287.3232)" font-family="'MyriadPro-Regular'" font-size="18">If AFP very raised (&gt;4,000 </text>
+		<text transform="matrix(1 0 0 1 118.7009 308.9229)" font-family="'MyriadPro-Regular'" font-size="18">and positive HbSAg</text>
+		<text transform="matrix(1 0 0 1 118.7009 330.5225)" font-family="'MyriadPro-Regular'" font-size="18">OR</text>
+		<text transform="matrix(1 0 0 1 118.7009 352.123)" font-family="'MyriadPro-Regular'" font-size="18">AFP &gt;400 and -ve HbSAg </text>
+		<text transform="matrix(1 0 0 1 118.7009 373.7227)" font-family="'MyriadPro-Regular'" font-size="18">AND</text>
+		<text transform="matrix(1 0 0 1 118.7009 395.3232)" font-family="'MyriadPro-Regular'" font-size="18">mass seen</text>
+		<rect x="118.7" y="532.813" fill="none" width="221.16" height="61.14"/>
+		<text transform="matrix(1 0 0 1 118.7009 545.5908)" font-family="'MyriadPro-Regular'" font-size="18">If AFP not conclusive and </text>
+		<text transform="matrix(1 0 0 1 118.7009 567.1904)" font-family="'MyriadPro-Regular'" font-size="18">mass seen, biopsy (up to 30% </text>
+		<text transform="matrix(1 0 0 1 118.7009 588.792)" font-family="'MyriadPro-Regular'" font-size="18">HCC have normal AFP</text>
+		<rect x="349.699" y="255.794" fill="none" width="108.421" height="41.106"/>
+		<text transform="matrix(1 0 0 1 349.7 268.5732)" font-family="'MyriadPro-Regular'" font-size="18">If resectable</text>
+		<rect x="496.061" y="403.247" fill="none" width="294.708" height="65.52"/>
+		<text transform="matrix(1 0 0 1 496.0593 416.0273)" font-family="'MyriadPro-Regular'" font-size="18">If non resectable due to hepatic </text>
+		<text transform="matrix(1 0 0 1 496.0593 437.626)" font-family="'MyriadPro-Regular'" font-size="18">reserve or tumour location </text>
+		<text transform="matrix(1 0 0 1 699.1843 437.626)" font-family="'MyriadPro-BoldIt'" font-size="18">then </text>
+		<text transform="matrix(1 0 0 1 496.0593 459.2275)" font-family="'MyriadPro-BoldIt'" font-size="18">consider for tranplantation</text>
+		<rect x="496.061" y="492.383" fill="none" width="298.887" height="236.274"/>
+		<text transform="matrix(1 0 0 1 496.0593 505.1611)" font-family="'MyriadPro-Regular'" font-size="18">If due to extensive disease or poor </text>
+		<text transform="matrix(1 0 0 1 496.0593 526.7607)" font-family="'MyriadPro-Regular'" font-size="18">candidate </text>
+		<text transform="matrix(1 0 0 1 574.7737 526.7607)" font-family="'MyriadPro-BoldIt'" font-size="18">consider localised therapy if </text>
+		<text transform="matrix(1 0 0 1 496.0593 548.3623)" font-family="'MyriadPro-BoldIt'" font-size="18">single lesion &lt;5cm or systemic if </text>
+		<text transform="matrix(1 0 0 1 496.0593 569.96)" font-family="'MyriadPro-BoldIt'" font-size="18">multiple and &lt;4 lesions</text>
+		<text transform="matrix(1 0 0 1 496.0593 613.1611)" font-family="'MyriadPro-Regular'" font-size="18">Chemoembolization</text>
+		<text transform="matrix(1 0 0 1 496.0593 634.7607)" font-family="'MyriadPro-Regular'" font-size="18">Ablation</text>
+		<text transform="matrix(1 0 0 1 496.0593 656.3623)" font-family="'MyriadPro-Regular'" font-size="18">Chemotherapy with radio</text>
+		<text transform="matrix(1 0 0 1 496.0593 677.96)" font-family="'MyriadPro-Regular'" font-size="18">Radiotherapy alone </text>
+		<text transform="matrix(1 0 0 1 496.0593 699.5615)" font-family="'MyriadPro-BoldIt'" font-size="18">Otherwise consider systemic therapy</text>
+		<text transform="matrix(1 0 0 1 779.1394 699.5615)" font-family="'MyriadPro-Regular'" font-size="18">:</text>
+		<text transform="matrix(1 0 0 1 496.0593 721.1611)" font-family="'MyriadPro-Regular'" font-size="18">Sorafenib</text>
+		<rect x="816.225" y="361.201" fill="none" width="353.979" height="213.799"/>
+		<text transform="matrix(1 0 0 1 816.2253 376.1104)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Criteria for transplantation</text>
+		<text transform="matrix(1 0 0 1 816.2253 397.71)" font-family="'MyriadPro-Regular'" font-size="18">-Patient not a resection candidate</text>
+		<text transform="matrix(1 0 0 1 816.2253 419.3105)" font-family="'MyriadPro-Regular'" font-size="18">-Tumour &gt;6cm or 2-3 tumours &gt;3cm each</text>
+		<text transform="matrix(1 0 0 1 816.2253 440.9092)" font-family="'MyriadPro-Regular'" font-size="18">No macrovascular involvement</text>
+		<text transform="matrix(1 0 0 1 816.2253 462.5107)" font-family="'MyriadPro-Regular'" font-size="18">No extrahepatic tumour spread</text>
+		<text transform="matrix(1 0 0 1 816.2253 484.1104)" font-family="'MyriadPro-Regular'" font-size="18">(Child-Pugh C)</text>
+		<text transform="matrix(1 0 0 1 816.2253 505.71)" font-family="'MyriadPro-Regular'" font-size="18">Consider bridging RFA prior to tranplantation</text>
+		<text transform="matrix(1 0 0 1 816.2253 548.9111)" font-family="'MyriadPro-Regular'" font-size="18">Dont give adjuvant chemo as risk of HCC </text>
+		<text transform="matrix(1 0 0 1 816.2253 570.5107)" font-family="'MyriadPro-Regular'" font-size="18">recurrence and HCV proliferation</text>
+		<line fill="none" stroke="#000000" x1="323.317" y1="364.857" x2="465.948" y2="276.346"/>
+		<path d="M473.642,271.572c-2.785,3.59-5.854,8.667-7.133,12.821l-1.568-7.42l-5.952-4.7
+			C463.277,272.971,469.19,272.477,473.642,271.572z"/>
+		<line fill="none" stroke="#000000" x1="322.719" y1="366.779" x2="459.683" y2="403.022"/>
+		<path d="M468.434,405.338c-4.522,0.438-10.321,1.693-14.219,3.615l4.315-6.236l-0.669-7.555
+			C460.302,398.761,464.72,402.721,468.434,405.338z"/>
+		<line fill="none" stroke="#000000" x1="323.886" y1="367.075" x2="474.798" y2="477.657"/>
+		<path d="M482.099,483.008c-4.37-1.242-10.229-2.188-14.559-1.825l6.298-4.228l2.135-7.277
+			C476.928,473.917,479.597,479.218,482.099,483.008z"/>
+		<rect x="118.7" y="437.189" fill="none" width="213.354" height="59.436"/>
+		<text transform="matrix(1 0 0 1 118.7009 449.9678)" font-family="'MyriadPro-Regular'" font-size="18">If AFP very raised and no </text>
+		<text transform="matrix(1 0 0 1 118.7009 471.5674)" font-family="'MyriadPro-Regular'" font-size="18">mass seen 3 monthly </text>
+		<text transform="matrix(1 0 0 1 118.7009 493.1689)" font-family="'MyriadPro-Regular'" font-size="18">surveillance</text>
+		<rect x="491.061" y="254.355" fill="none" width="232.625" height="19.97"/>
+		<text transform="matrix(1 0 0 1 491.0608 267.1357)" font-family="'MyriadPro-Regular'" font-size="18">Resect and monitor every 3/12</text>
+		<rect x="496.061" y="783.626" fill="none" width="236.639" height="20.417"/>
+		<text transform="matrix(1 0 0 1 496.0588 796.4053)" font-family="'MyriadPro-Regular'" font-size="18">If mets then consider sorafenib</text>
+		<rect x="813.95" y="597.043" fill="none" width="286.5" height="116.25"/>
+		<text transform="matrix(1 0 0 1 813.9509 609.8213)" font-family="'MyriadPro-Regular'" font-size="18">Ablation or embolization options:</text>
+		<text transform="matrix(1 0 0 1 813.9509 631.4209)" font-family="'MyriadPro-Regular'" font-size="18">radiofrequency,alcohol,cryotherapy,m</text>
+		<text transform="matrix(1 0 0 1 813.9509 653.0225)" font-family="'MyriadPro-Regular'" font-size="18">icrowave or embolization </text>
+		<text transform="matrix(1 0 0 1 813.9509 674.624)" font-family="'MyriadPro-Regular'" font-size="18">(chemoembolization,radioembolizati</text>
+		<text transform="matrix(1 0 0 1 813.9509 696.2246)" font-family="'MyriadPro-Regular'" font-size="18">on,bland embolization).</text>
+		<rect x="322.699" y="384.044" fill="#FFFFFF" width="133.5" height="22.5"/>
+		<rect x="327.773" y="388.125" fill="none" width="128.429" height="18.418"/>
+		<text transform="matrix(1 0 0 1 327.7717 400.9033)" font-family="'MyriadPro-Regular'" font-size="18">If non-resectable</text>
+		<rect x="439.455" y="38.54" fill="none" width="286.497" height="33.502"/>
+		<text transform="matrix(1 0 0 1 439.4548 64.0986)" font-family="'MyriadPro-BoldIt'" font-size="36">Treatment of HCC</text>
+		<line fill="none" stroke="#000000" stroke-miterlimit="10" x1="799.952" y1="210.541" x2="799.952" y2="859.539"/>
+		<line fill="none" stroke="#000000" stroke-miterlimit="10" x1="470.323" y1="210.541" x2="470.323" y2="859.539"/>
+		<line fill="none" stroke="#000000" x1="344.948" y1="291.032" x2="1149.948" y2="291.032"/>
+	</g>
+	<path onclick="pan(0,50)" d="M83,23l18,30c-11.72-6.448-24.283-6.448-36,0L83,23z"/>
+	<path onclick="pan(50,0)" d="M23,83l30-18c-6.449,11.717-6.449,24.283,0,36L23,83z"/>
+	<path onclick="pan(0,-50)" d="M83,143l18-30c-11.72,6.448-24.283,6.448-36,0L83,143z"/>
+	<path onclick="pan(-50,0)" d="M143,83l-30-18c6.446,11.717,6.446,24.283,0,36L143,83z"/>
+	
+</g>
+</svg>

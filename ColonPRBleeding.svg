@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1044.5px" height="1134.743px" viewBox="0 0 1044.5 1134.743" enable-background="new 0 0 1044.5 1134.743"
+	 xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<a id="map-matrix" xlink:href="/ColonPRBleeding.php"  transform="matrix(1 0 0 1 0 0)" xlink:show="new">
+	<g>
+		<a xlink:href="/ColonDiverticularDisease.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(0.5115 0 0 1 223.176 321.8267)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="49.176">Diverticular Disease</text>
+		<text transform="matrix(0.5115 0 0 1 223.176 439.8511)" font-family="'MyriadPro-Regular'" font-size="49.176"> Colitis </text>
+		<text transform="matrix(0.5115 0 0 1 298.2327 439.8511)" font-family="'MyriadPro-Regular'" font-size="18">(all types)</text>
+		<text transform="matrix(0.5115 0 0 1 223.176 557.8726)" font-family="'MyriadPro-Regular'" font-size="49.176"> Neoplastic</text>
+		<text transform="matrix(0.5115 0 0 1 223.176 675.895)" font-family="'MyriadPro-Regular'" font-size="49.176"> Anorectal</text>
+		<text transform="matrix(0.5115 0 0 1 223.176 793.9185)" font-family="'MyriadPro-Regular'" font-size="49.176"> Colonic ulcers</text>
+		<text transform="matrix(0.5115 0 0 1 223.176 911.939)" font-family="'MyriadPro-Regular'" font-size="49.176"> Vascular/Iatrogenic</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="0.5" x1="326.677" y1="666.233" x2="452.677" y2="721.733"/>
+				<path d="M456.819,723.559c-2.268-0.135-5.229,0.031-7.304,0.68l2.618-2.742l0.256-3.783
+					C453.313,719.676,455.188,721.975,456.819,723.559z"/>
+			</g>
+		</g>
+		<rect x="164.005" y="52.944" fill="none" width="276" height="60"/>
+		<text transform="matrix(1 0 0 1 164.0042 91.2817)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="54">PR Bleeding</text>
+		<g opacity="0.5">
+			<polygon fill="#FF7C5F" points="422.522,1078.508 426.822,1110.245 415.973,1097.043 405.116,1124.879 394.266,1053.221 
+				383.408,1105.874 372.558,1119.1 361.7,1126.924 350.844,1123.122 339.989,1081.768 329.133,1097.243 318.274,1063.252 
+				307.414,1114.258 296.563,1107.165 285.705,1104.25 274.851,1131.743 263.991,1064.645 253.133,1124.454 242.271,1058.758 
+				231.409,1084.01 220.545,1120.719 220.488,1082.842 198.397,1082.95 203.193,1072.167 207.952,1061.389 249.34,1050.612 
+				223.875,1039.836 184.354,1029.057 191.763,1018.28 207.106,1007.499 191.202,996.713 174.963,985.93 249.581,975.149 
+				196.449,964.37 196.824,953.592 172.521,942.813 192.703,932.032 214.104,921.249 241.663,910.463 229.709,899.682 
+				171.826,888.901 189.766,878.124 215.307,867.34 226.428,856.557 224.827,845.772 200.756,834.989 183.544,824.209 
+				246.766,813.426 238.399,802.641 214.497,791.858 167.203,781.077 205.581,770.295 171.765,759.51 197.645,748.723 
+				176.427,737.938 223.818,727.159 177.741,716.375 195.067,705.586 199.491,694.803 226.791,684.018 213.752,673.235 
+				195.013,662.45 228.786,651.665 179.383,640.879 226.428,630.094 235.727,619.309 193.377,608.524 199.215,597.739 
+				246.883,586.954 228.993,576.165 221.615,565.381 172.446,554.594 202.239,543.813 211.539,533.034 251.211,522.253 
+				243.381,511.468 228.885,500.687 244.132,489.905 177.008,479.117 183.643,468.335 185.463,457.547 243.295,446.764 
+				235.545,435.976 204.946,425.19 173.478,414.402 243.506,403.616 175.306,392.826 198.804,382.034 167.097,371.246 
+				181.989,360.456 234.731,349.665 222.809,338.873 219.259,328.088 215.16,317.297 176.341,306.508 239.235,295.718 
+				197.622,284.924 232.843,274.138 251.081,263.341 221.563,252.537 186.44,218.39 220.53,207.766 231.381,202.956 
+				242.235,200.397 253.087,216.369 263.943,280.136 274.795,251.231 285.651,234.769 296.509,204.404 307.365,277.95 
+				318.222,268.34 329.076,243.9 339.938,221.162 350.787,276.5 361.645,215.948 372.502,259.096 383.36,206.221 394.219,278.909 
+				405.08,272.503 415.941,263.948 426.809,236.678 454.443,224.837 435.102,252.518 474.052,263.299 458.735,274.077 
+				466.942,284.856 430.281,295.633 421.409,306.41 472.224,317.188 423.213,327.97 438.013,338.755 436.846,349.536 
+				456.427,360.317 417.307,371.096 428.551,381.875 471.334,392.655 470.089,403.437 442.758,414.22 412.527,425.003 
+				452.842,435.785 432.073,446.563 449.908,457.345 402.329,468.126 461.864,478.911 398.053,489.695 421.033,500.477 
+				434.937,511.258 443.158,522.039 468.555,532.823 398.336,543.608 403.164,554.391 425.561,565.174 437.608,575.956 
+				435.576,586.743 422.297,597.528 475.003,608.309 441.334,619.092 401.436,629.879 456.658,640.663 415.426,651.446 
+				415.211,662.231 457.311,673.018 444.27,683.803 417.177,694.586 471.424,705.374 433.686,716.157 411.024,726.94 
+				442.655,737.729 430.992,748.512 461.364,759.301 449.215,770.084 415.698,780.875 451.776,791.653 400.063,802.432 
+				477.928,813.211 467.658,824 475.692,834.78 420.752,845.563 426.931,856.348 400.219,867.133 436.365,877.92 454.538,888.704 
+				420.738,899.493 444.329,910.276 399.002,921.067 438.52,931.852 411.675,942.641 410.524,953.434 443.479,964.219 
+				434.632,975.01 457.465,985.801 417.558,996.594 399.856,1007.381 421.887,1018.17 410.568,1028.961 465.066,1039.75 
+				440.067,1050.543 456.813,1061.331 470.315,1072.127 430.186,1065.139 			"/>
+		</g>
+		<rect x="534.348" y="349.523" fill="none" width="489" height="462.001"/>
+		<text transform="matrix(1 0 0 1 534.3459 362.3013)" font-family="'MyriadPro-Regular'" font-size="18">ETIOLOGY —</text>
+		<text transform="matrix(1 0 0 1 534.3459 405.5015)" font-family="'MyriadPro-Regular'" font-size="18">Angiodysplasia may be the most frequent cause in patients over </text>
+		<text transform="matrix(1 0 0 1 534.3459 427.1011)" font-family="'MyriadPro-Regular'" font-size="18">the age of 65</text>
+		<text transform="matrix(1 0 0 1 534.3459 448.7007)" font-family="'MyriadPro-Regular'" font-size="18">These overall statistics do not apply to subjects under age 50 in </text>
+		<text transform="matrix(1 0 0 1 534.3459 470.3013)" font-family="'MyriadPro-Regular'" font-size="18">whom hemorrhoids are the most common cause of rectal bleed</text>
+		<text transform="matrix(1 0 0 1 1010.6907 470.3013)" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 534.3459 491.9009)" font-family="'MyriadPro-Regular'" font-size="18">ing</text>
+		<text transform="matrix(1 0 0 1 534.3459 535.1001)" font-family="'MyriadPro-Regular'" font-size="18">In a review of seven series that included 1333 patients with acute </text>
+		<text transform="matrix(1 0 0 1 534.3459 556.6997)" font-family="'MyriadPro-Regular'" font-size="18">LGIB, the following bleeding sources were identified :</text>
+		<text transform="matrix(1 0 0 1 534.3459 578.3013)" font-family="'MyriadPro-Regular'" font-size="18">..Diverticulosis —33 %</text>
+		<a xlink:href="/ColonPolyp.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 534.3459 599.9009)" font-family="'MyriadPro-Regular'" font-size="18">..Cancers/</text>
+			<text transform="matrix(1 0 0 1 606.9377 599.9009)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18"> Polyp</text>
+		</a>
+		<text transform="matrix(1 0 0 1 652.7307 599.9009)" font-family="'MyriadPro-Regular'" font-size="18">s —19 %</text>
+		<text transform="matrix(1 0 0 1 534.3459 621.5015)" font-family="'MyriadPro-Regular'" font-size="18">..Colitis/ulcers (including inflammatory bowel disease, infectious, </text>
+		<a xlink:href="/ColonRadiation.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 534.3459 643.1001)" font-family="'MyriadPro-Regular'" font-size="18">ischemic, and </text>
+			<text transform="matrix(1 0 0 1 640.0413 643.1001)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Radiation</text>
+		</a>
+		<a xlink:href="/MiscRheumVasculitis.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 711.6252 643.1001)" font-family="'MyriadPro-Regular'" font-size="18"> colitis, </text>
+			<text transform="matrix(1 0 0 1 766.3811 643.1001)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">vasculitis</text>
+		</a>
+		<text transform="matrix(1 0 0 1 834.51 643.1001)" font-family="'MyriadPro-Regular'" font-size="18">, and inflammation of </text>
+		<text transform="matrix(1 0 0 1 534.3459 664.6997)" font-family="'MyriadPro-Regular'" font-size="18">unknown cause) — 18 % ..Unknown —16 %</text>
+		<text transform="matrix(1 0 0 1 534.3459 686.3013)" font-family="'MyriadPro-Regular'" font-size="18">..Angiodysplasia —8 %</text>
+		<text transform="matrix(1 0 0 1 534.3459 707.9009)" font-family="'MyriadPro-Regular'" font-size="18">..</text>
+		<a xlink:href="/LiverMisc.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 541.7981 707.9009)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18"> Misc</text>
+		<text transform="matrix(1 0 0 1 579.7053 707.9009)" font-family="'MyriadPro-Regular'" font-size="18">ellaneous (post</text>
+		<a xlink:href="/ColonPolyp.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 693.967 707.9009)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18"> Polyp</text>
+		<text transform="matrix(1 0 0 1 739.7581 707.9009)" font-family="'MyriadPro-Regular'" font-size="18">ectomy, aortocolonic fistula, stercoral </text>
+		<text transform="matrix(1 0 0 1 534.3459 729.5015)" font-family="'MyriadPro-Regular'" font-size="18">ulcer, anastomotic bleeding) — 8 % ..Anorectal (hemorrhoids, </text>
+		<text transform="matrix(1 0 0 1 534.3459 751.1001)" font-family="'MyriadPro-Regular'" font-size="18">fissures, and idiopathic rectal ulcers) — 4 % </text>
+		<text transform="matrix(1 0 0 1 534.3459 772.6997)" font-family="'MyriadPro-Regular'" font-size="18">..Diverticulosis —v</text>
+	</g>
+	
+</a>
+</svg>

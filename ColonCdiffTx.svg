@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1646.709px" height="913.043px" viewBox="0 0 1646.709 913.043"
+	 enable-background="new 0 0 1646.709 913.043" xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<g>
+	<g id="map-matrix" transform="matrix(1 0 0 1 0 0)">
+		<rect x="1503.459" y="116.44" fill="none" width="123" height="85.5"/>
+		<rect x="27.459" y="-70.31" fill="none" width="275.248" height="179.496"/>
+		<text transform="matrix(1 0 0 1 27.4573 -55.3994)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Avoidance of infection</text>
+		<text transform="matrix(1 0 0 1 27.4573 -33.7998)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">1. Use least c. diff assoc antibiotics</text>
+		<text transform="matrix(1 0 0 1 27.4573 -12.2002)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">2. Use soap and water.</text>
+		<text transform="matrix(1 0 0 1 27.4573 9.3994)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">3. Contact precautions</text>
+		<text transform="matrix(1 0 0 1 27.4573 56.2002)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Indications for Treatment</text>
+		<text transform="matrix(1 0 0 1 257.845 56.2002)" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="21"> </text>
+		<text transform="matrix(1 0 0 1 27.4573 77.7998)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Must be symptomatic AND have </text>
+		<text transform="matrix(1 0 0 1 27.4573 99.3994)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">positive toxin.</text>
+		<rect x="544.959" y="679.689" fill="none" width="744" height="94.5"/>
+		<text transform="matrix(1 0 0 1 544.9573 705.249)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="36">Treatment of antibiotic-associated diarrhea </text>
+		<text transform="matrix(1 0 0 1 544.9573 748.4482)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="36">caused by </text>
+		<a xlink:href="/ColonCDiff.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 704.5789 748.4482)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="36">Clostridium difficile</text>
+		<rect x="740.906" y="472.354" fill="none" width="495.013" height="172.847"/>
+		<text transform="matrix(1 0 0 1 740.9055 485.1318)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="18">Management of subsequent relapse</text>
+		<text transform="matrix(1 0 0 1 1017.8801 485.1318)" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="18"> —</text>
+		<text transform="matrix(1 0 0 1 740.9055 528.333)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Tapering dose and intermittent antibiotic therapy +/- probiotics.</text>
+		<text transform="matrix(1 0 0 1 740.9055 549.9307)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Rifaximin — Vancomycin followed by rifaximin may be effective.</text>
+		<text transform="matrix(1 0 0 1 740.9055 571.5322)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">NB:- exposure to rifamycins before development CDAD is risk </text>
+		<text transform="matrix(1 0 0 1 740.9055 593.1318)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">factor for rifampin resistant C. difficile infection.</text>
+		<rect x="735.807" y="464.838" fill="none" stroke="#010101" stroke-width="1.6749" width="489.609" height="176.361"/>
+		<text transform="matrix(1.0441 0 0 1 27.8186 450.71)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="18">Variant strain</text>
+		<text transform="matrix(1.0441 0 0 1 27.8186 472.3076)" font-family="'MyriadPro-Regular'" font-size="18">-Truncated TXA </text>
+		<text transform="matrix(1.0441 0 0 1 153.1155 472.3076)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">gene - TXA0/TXB positive</text>
+		<text transform="matrix(1.0441 0 0 1 27.8186 493.9092)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Resistant to multiple antibiotics</text>
+		<text transform="matrix(1.0441 0 0 1 27.8186 515.5098)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Increased severe disease/death</text>
+		<text transform="matrix(1.0441 0 0 1 27.8186 537.1113)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Accounts for 10-50%</text>
+		<text transform="matrix(1.0441 0 0 1 27.8186 558.71)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Associated with ouTBreaks</text>
+		<rect x="27.819" y="569.356" fill="none" width="351.885" height="212.325"/>
+		<text transform="matrix(1 0 0 1 27.8196 584.2666)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">NAP1/BI/027</text>
+		<text transform="matrix(1 0 0 1 143.6335 584.2666)" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="21"> </text>
+		<text transform="matrix(1 0 0 1 148.0862 584.2666)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">hypervirulent strain</text>
+		<text transform="matrix(1 0 0 1 27.8196 605.8643)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Produces binary toxin related to the iota </text>
+		<text transform="matrix(1 0 0 1 27.8196 627.4639)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">strain in c. perfringens.</text>
+		<text transform="matrix(1 0 0 1 27.8196 649.0654)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Produces large quantities of toxin A and B</text>
+		<text transform="matrix(1 0 0 1 27.8196 670.666)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Has a partial deletion of tcdC gene which </text>
+		<text transform="matrix(1 0 0 1 27.8196 692.2666)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">normally downregulates toxin production </text>
+		<text transform="matrix(1 0 0 1 27.8196 713.8643)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Associated with cipro and increased </text>
+		<text transform="matrix(1 0 0 1 27.8196 735.4639)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">ouTBreaks in 2000-2003</text>
+		<text transform="matrix(1 0 0 1 27.8196 757.0654)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Resitant to treatment/ More severe disease/ </text>
+		<text transform="matrix(1 0 0 1 27.8196 778.666)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Produces more toxin</text>
+		<rect x="27.819" y="351.103" fill="none" width="366.887" height="95.495"/>
+		<text transform="matrix(1 0 0 1 27.8196 366.0107)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Type 078</text>
+		<text transform="matrix(1 0 0 1 109.5955 366.0107)" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="21"> </text>
+		<text transform="matrix(1 0 0 1 27.8196 387.6104)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Affects younger ages group/ Community </text>
+		<text transform="matrix(1 0 0 1 27.8196 409.2119)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">associated/ Genetically similar to porcine </text>
+		<text transform="matrix(1 0 0 1 27.8196 430.8096)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">isolates.</text>
+		<rect x="726.204" y="-73.301" fill="none" width="536.503" height="529.49"/>
+		<text transform="matrix(1 0 0 1 726.2034 -60.5205)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Metronidazole po for 10 days</text>
+		<text transform="matrix(1 0 0 1 726.2034 -38.9209)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">If ongoing diarrhoea give 125mg vancomycin qds for 10 days</text>
+		<text transform="matrix(1 0 0 1 726.2034 -17.3213)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">If ongoing: Increase vanc dose to 250mg qds/ add rifampicin</text>
+		<text transform="matrix(1 0 0 1 726.2034 29.4795)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Alternatives</text>
+		<text transform="matrix(1 0 0 1 726.2034 51.0791)" fill="#010101" font-family="'MyriadPro-It'" font-size="18">1. Probiotics </text>
+		<text transform="matrix(1 0 0 1 816.7043 51.0791)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">— Only indicated for recurrent disease that is not severe; </text>
+		<text transform="matrix(1 0 0 1 726.2034 72.6787)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">not for prevention. Mechanisms: Alters intestinal flora; Has antimicr</text>
+		<text transform="matrix(1 0 0 1 1237.2297 72.6787)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 726.2034 94.2803)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">bial activity; Increases intestinal barrier protection; Immunomodulation </text>
+		<text transform="matrix(1 0 0 1 726.2034 115.8799)" fill="#010101" font-family="'MyriadPro-It'" font-size="18">2. Alternative antibiotics</text>
+		<text transform="matrix(1 0 0 1 900.1887 115.8799)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> —Consider: fusidic acid, nitazoxanide, teicopla</text>
+		<text transform="matrix(1 0 0 1 1252.2942 115.8799)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 726.2034 137.4795)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">nin, rifampin, rifaximin, and bacitracin.</text>
+		<text transform="matrix(1 0 0 1 726.2034 159.0791)" fill="#010101" font-family="'MyriadPro-It'" font-size="18">3.Anion-binding resins</text>
+		<text transform="matrix(1 0 0 1 887.4641 159.0791)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> (eg cholestyramine)— Binds toxins without </text>
+		<text transform="matrix(1 0 0 1 726.2034 180.6787)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">altering flora. Not effective but useful as adjunct in relapse. Also binds </text>
+		<text transform="matrix(1 0 0 1 726.2034 202.2803)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">vancomycin so take 2-3hrs apart</text>
+		<text transform="matrix(1 0 0 1 726.2034 223.8799)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Tolevamer resin specifically for c. diff- showing promise</text>
+		<text transform="matrix(1 0 0 1 726.2034 245.4795)" fill="#010101" font-family="'MyriadPro-It'" font-size="18">4.Intravenous immunoglobulin</text>
+		<text transform="matrix(1 0 0 1 949.635 245.4795)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> — Not proven</text>
+		<text transform="matrix(1 0 0 1 726.2034 267.0791)" fill="#010101" font-family="'MyriadPro-It'" font-size="18">5.Fecal bacteriotherapy</text>
+		<text transform="matrix(1 0 0 1 895.1819 267.0791)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> — If severe and recurrent CDAD.</text>
+		<text transform="matrix(1 0 0 1 726.2034 288.6787)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Surgery</text>
+		<text transform="matrix(1 0 0 1 786.7903 288.6787)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> — Colectomy+ ileostomy.</text>
+		<text transform="matrix(1 0 0 1 726.2034 310.2803)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Indications for surgery</text>
+		<text transform="matrix(1 0 0 1 900.802 310.2803)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> — </text>
+		<text transform="matrix(1 0 0 1 726.2034 331.8799)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Severe disease unresponsive to medical therapy within 48 hours, </text>
+		<text transform="matrix(1 0 0 1 726.2034 353.4795)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Bowel perf. or MOF, peritonism, severe ileus, or </text>
+		<a xlink:href="/ColonToxicMegacolon.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 1077.5217 353.4795)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Toxic Megacolon</text>
+		<text transform="matrix(1 0 0 1 1203.5383 353.4795)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">.</text>
+		<text transform="matrix(1 0 0 1 726.2034 375.0791)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Colectomy outcome best if WBC&gt; 20, lactate 2.2-4.9 and immunocom</text>
+		<text transform="matrix(1 0 0 1 1245.7307 375.0791)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 726.2034 396.6787)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">petent aged ≥65 years</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#010101" x1="335.913" y1="96.199" x2="689.686" y2="96.199"/>
+				<g>
+					<path fill="#010101" d="M686.992,96.199l-3.286-5.404l0.186-0.123l8.813,3.5c3.07,0.676,6.142,1.351,9.211,2.027
+						c-3.069,0.675-6.141,1.35-9.211,2.026l-8.813,3.5l-0.186-0.094L686.992,96.199z"/>
+				</g>
+			</g>
+		</g>
+		<rect x="341.205" y="109.188" fill="none" width="349.5" height="194.002"/>
+		<text transform="matrix(1.0441 0 0 1 341.2063 121.9668)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="18">Tests ...</text>
+		<text transform="matrix(1.0441 0 0 1 341.2063 143.5674)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">1)Culture-most sensitive</text>
+		<text transform="matrix(1.0441 0 0 1 341.2063 165.167)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">2)Cytotoxic assay-most specific</text>
+		<text transform="matrix(1.0441 0 0 1 341.2063 186.7666)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">3)ELISA-A or B/A and B (specific but as</text>
+		<text transform="matrix(1.0441 0 0 1 341.2063 208.3672)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">sensitive as cytotoxin)-</text>
+		<text transform="matrix(1 0 0 1 518.8582 208.3662)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Don’t repeat following</text>
+		<text transform="matrix(1 0 0 1 341.2053 229.9658)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">treatment (50% stay +ve after 6 wks)</text>
+		<text transform="matrix(1.0441 0 0 1 341.2063 251.5674)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">4)Latex-test for glutamate dehydrogenase</text>
+		<text transform="matrix(1.0441 0 0 1 341.2063 273.167)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">5)AXR</text>
+		<text transform="matrix(1.0441 0 0 1 341.2063 294.7666)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">6)Flexible sigmoidoscopy</text>
+		<rect x="20.25" y="340.689" fill="none" stroke="#000000" stroke-miterlimit="10" width="374.454" height="446.999"/>
+	</g>
+	
+</g>
+</svg>

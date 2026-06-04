@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="913.939px" height="1119.323px" viewBox="292 -17.073 913.939 1119.323"
+	 enable-background="new 292 -17.073 913.939 1119.323" xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<a id="map-matrix" xlink:href="/LiverBloods2.php"  transform="matrix(1 0 0 1 0 0)" xlink:show="new">
+	<g>
+		<text transform="matrix(1.2843 0 0 1 788.8904 172.127)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Raised </text>
+		<text transform="matrix(1.2843 0 0 1 783.1736 197.3271)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">ALP levels</text>
+		<text transform="matrix(1.1752 0 0 1 588.5911 77.5713)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="21">Alkaline phosphatase</text>
+		<text transform="matrix(1.1752 0 0 1 542.1179 172.127)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Low alkaline </text>
+		<text transform="matrix(1.1752 0 0 1 542.1179 197.3271)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">phosphatase level</text>
+		<text transform="matrix(1.1752 0 0 1 542.1179 211.7275)" font-family="'MyriadPro-Regular'" font-size="12"> Hypothyroidism</text>
+		<text transform="matrix(1.1752 0 0 1 542.1179 226.127)" font-family="'MyriadPro-Regular'" font-size="12"> Pernicious </text>
+		<a xlink:href="/MiscAnaemia.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1.1752 0 0 1 608.823 226.127)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Anaemia</text>
+		<text transform="matrix(1.1752 0 0 1 542.1179 240.5273)" font-family="'MyriadPro-Regular'" font-size="12"> </text>
+		<a xlink:href="/NutritionZinc.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1.1752 0 0 1 545.1082 240.5273)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Zinc</text>
+		<text transform="matrix(1.1752 0 0 1 570.3503 240.5273)" font-family="'MyriadPro-Regular'" font-size="12"> deficiency</text>
+		<text transform="matrix(1.1752 0 0 1 542.1179 254.9268)" font-family="'MyriadPro-Regular'" font-size="12"> Congenital hypophosphataemia</text>
+		<text transform="matrix(1.1752 0 0 1 542.1179 269.3271)" font-family="'MyriadPro-Regular'" font-size="12"> Acute haemolytic </text>
+		<a xlink:href="/MiscAnaemia.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1.1752 0 0 1 650.7336 269.3271)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Anaemia</text>
+		<text transform="matrix(1.1752 0 0 1 702.8704 269.3271)" font-family="'MyriadPro-Regular'" font-size="12"> Wilson&apos;s</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="2" x1="715.857" y1="84.263" x2="629.337" y2="124.71"/>
+				<path d="M612.936,132.376c6.38-6.471,13.671-15.834,17.187-23.781l1.368,15.106l10.715,10.738
+					C633.852,132.042,621.991,131.631,612.936,132.376z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" stroke-width="2" x1="728.371" y1="85.084" x2="796.755" y2="133.656"/>
+				<path d="M811.516,144.14c-8.776-2.356-20.519-4.08-29.164-3.219l12.468-8.642l4.053-14.617
+					C800.906,126.111,806.4,136.63,811.516,144.14z"/>
+			</g>
+		</g>
+		<text transform="matrix(1.1705 0 0 1 454.3889 636.3799)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Cholestasis causes</text>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="524.498" y1="645.513" x2="430.121" y2="698.496"/>
+				<path d="M422.227,702.929c2.94-3.464,6.229-8.403,7.688-12.495l1.242,7.481l5.742,4.958
+					C432.645,701.985,426.715,702.219,422.227,702.929z"/>
+			</g>
+		</g>
+		<g>
+			<g>
+				<line fill="none" stroke="#000000" x1="552.919" y1="644.2" x2="952.5" y2="698.918"/>
+				<path d="M961.468,700.146c-4.436,0.986-10.036,2.941-13.669,5.326l3.523-6.716l-1.589-7.417
+					C952.593,694.611,957.463,698.001,961.468,700.146z"/>
+			</g>
+		</g>
+		<path fill="none" d="z"/>
+		<rect x="961.5" y="713.918" fill="none" width="195" height="129"/>
+		<text transform="matrix(1.1705 0 0 1 961.4993 722.4365)" font-family="'MyriadPro-BoldIt'" font-size="12">Extra hepatic</text>
+		<text transform="matrix(1.1705 0 0 1 961.4993 736.8369)" font-family="'MyriadPro-Regular'" font-size="12"> Duct: stones/parasites</text>
+		<text transform="matrix(1.1705 0 0 1 961.4993 751.2354)" font-family="'MyriadPro-Regular'" font-size="12"> Wall: </text>
+		<text transform="matrix(1.1705 0 0 1 961.4993 765.6377)" font-family="'MyriadPro-Regular'" font-size="12">stricture/cholangitis/PSC/choled</text>
+		<text transform="matrix(1.1705 0 0 1 961.4993 780.0361)" font-family="'MyriadPro-Regular'" font-size="12">ochal cysts</text>
+		<text transform="matrix(1.1705 0 0 1 961.4993 794.4365)" font-family="'MyriadPro-Regular'" font-size="12"> Outside: porta </text>
+		<text transform="matrix(1.1705 0 0 1 961.4993 808.8369)" font-family="'MyriadPro-Regular'" font-size="12">hepatis/pancreatic </text>
+		<text transform="matrix(1.1705 0 0 1 961.4993 823.2354)" font-family="'MyriadPro-Regular'" font-size="12">head/pancreatitis either acute or </text>
+		<text transform="matrix(1.1705 0 0 1 961.4993 837.6377)" font-family="'MyriadPro-Regular'" font-size="12">chronic</text>
+		<rect x="345" y="730.418" fill="none" width="213" height="172.5"/>
+		<text transform="matrix(1.1705 0 0 1 344.9993 738.9365)" font-family="'MyriadPro-Regular'" font-size="12">Familial and congenital</text>
+		<text transform="matrix(1.1705 0 0 1 344.9993 753.3369)" font-family="'MyriadPro-Regular'" font-size="12">-PFIC 1,2 and 3</text>
+		<text transform="matrix(1.1705 0 0 1 344.9993 767.7354)" font-family="'MyriadPro-Regular'" font-size="12">-MRPL</text>
+		<text transform="matrix(1.1705 0 0 1 344.9993 782.1377)" font-family="'MyriadPro-Regular'" font-size="12">-ABCG5/8</text>
+		<text transform="matrix(1.1705 0 0 1 344.9993 796.5361)" font-family="'MyriadPro-Regular'" font-size="12">-BRIC (FIC1 gene)</text>
+		<text transform="matrix(1.1705 0 0 1 344.9993 810.9365)" font-family="'MyriadPro-Regular'" font-size="12">-Cholestasis at </text>
+		<a xlink:href="/NutritionPregnancy.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1.1705 0 0 1 432.2239 810.9365)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Pregnancy</text>
+		<text transform="matrix(1.1705 0 0 1 344.9993 825.3369)" font-family="'MyriadPro-Regular'" font-size="12">-Choledochal cysts/caroli&apos;s disease</text>
+		<text transform="matrix(1.1705 0 0 1 344.9993 839.7354)" font-family="'MyriadPro-Regular'" font-size="12">-Congenital biliary atresia</text>
+		<text transform="matrix(1.1705 0 0 1 344.9993 854.1377)" font-family="'MyriadPro-Regular'" font-size="12">-Dubin Johnson (MRP2 gene)</text>
+		<rect x="502.5" y="734.918" fill="none" width="186" height="90"/>
+		<text transform="matrix(1.1705 0 0 1 502.4993 743.4365)" font-family="'MyriadPro-Regular'" font-size="12">Hepatocellular</text>
+		<text transform="matrix(1.1705 0 0 1 502.4993 757.8369)" font-family="'MyriadPro-Regular'" font-size="12">-ETOH related</text>
+		<text transform="matrix(1.1705 0 0 1 502.4993 772.2354)" font-family="'MyriadPro-Regular'" font-size="12">-Viral hepatitis</text>
+		<text transform="matrix(1.1705 0 0 1 502.4993 786.6377)" font-family="'MyriadPro-Regular'" font-size="12">-</text>
+		<a xlink:href="/LiverCirrhosis.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1.1705 0 0 1 506.8108 786.6377)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12"> Cirrhosis</text>
+		<text transform="matrix(1.1705 0 0 1 502.4993 801.0361)" font-family="'MyriadPro-Regular'" font-size="12">-Medication:-Wilson&apos;s</text>
+		<a xlink:href="/LiverHaemochromatosis.php"  xlink:show="new">
+			<text transform="matrix(1.1705 0 0 1 502.4993 815.4365)" font-family="'MyriadPro-Regular'" font-size="12">-Hereditary </text>
+			<text transform="matrix(1.1705 0 0 1 571.6604 815.4365)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Haemochromatosis</text>
+		</a>
+		<rect x="699" y="737.918" fill="none" width="109.5" height="142.5"/>
+		<text transform="matrix(1.1705 0 0 1 698.9993 746.4365)" font-family="'MyriadPro-Regular'" font-size="12">Infiltrative</text>
+		<text transform="matrix(1.1705 0 0 1 698.9993 760.8369)" font-family="'MyriadPro-Regular'" font-size="12">-Granulomatous</text>
+		<text transform="matrix(1.1705 0 0 1 698.9993 775.2354)" font-family="'MyriadPro-Regular'" font-size="12">-Cancer</text>
+		<text transform="matrix(1.1705 0 0 1 698.9993 789.6377)" font-family="'MyriadPro-Regular'" font-size="12">-Amyloidosis</text>
+		<rect x="795" y="730.418" fill="none" width="151.5" height="163.5"/>
+		<text transform="matrix(1.1705 0 0 1 794.9993 738.9365)" font-family="'MyriadPro-Regular'" font-size="12">Infective-</text>
+		<text transform="matrix(1.1705 0 0 1 794.9993 753.3369)" font-family="'MyriadPro-Regular'" font-size="12">viral/bacterial/fungal/HIV</text>
+		<a xlink:href="/LiverMisc.php"  xlink:show="new">
+			<text transform="matrix(1.1705 0 0 1 794.9993 767.7354)" font-family="'MyriadPro-Regular'" font-size="12"> </text>
+			<text transform="matrix(1.1705 0 0 1 797.9768 767.7354)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Misc</text>
+		</a>
+		<text transform="matrix(1.1705 0 0 1 824.5793 767.7354)" font-family="'MyriadPro-Regular'" font-size="12">ellaneous-post </text>
+		<text transform="matrix(1.1705 0 0 1 794.9993 782.1377)" font-family="'MyriadPro-Regular'" font-size="12">operative </text>
+		<a xlink:href="/NutritionPregnancy.php"  xlink:show="new">
+			<text transform="matrix(1.1705 0 0 1 794.9993 796.5361)" font-family="'MyriadPro-Regular'" font-size="12">sepsis/TPN/</text>
+			<text transform="matrix(1.1705 0 0 1 863.3323 796.5361)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12"> Pregnancy</text>
+		</a>
+		<text transform="matrix(1.1705 0 0 1 928.3362 796.5361)" font-family="'MyriadPro-Regular'" font-size="12">/liv</text>
+		<text transform="matrix(1.1705 0 0 1 794.9993 810.9365)" font-family="'MyriadPro-Regular'" font-size="12">er transplantation/benign </text>
+		<text transform="matrix(1.1705 0 0 1 794.9993 825.3369)" font-family="'MyriadPro-Regular'" font-size="12">post op cholestasis</text>
+		<text transform="matrix(1.1705 0 0 1 794.9993 839.7354)" font-family="'MyriadPro-Regular'" font-size="12"> Cholangiopathies-</text>
+		<text transform="matrix(1.1705 0 0 1 794.9993 854.1377)" font-family="'MyriadPro-Regular'" font-size="12">PBC/idiopathic adult </text>
+		<text transform="matrix(1.1705 0 0 1 794.9993 868.5361)" font-family="'MyriadPro-Regular'" font-size="12">ductopenia. Sclerosing </text>
+		<text transform="matrix(1.1705 0 0 1 794.9993 882.9365)" font-family="'MyriadPro-Regular'" font-size="12">cholangitis</text>
+		<rect x="325.5" y="715.418" fill="none" stroke="#000000" width="621" height="178.5"/>
+		<g>
+			<rect x="345.034" y="708.999" fill="#FFFFFF" width="82" height="14.416"/>
+			<rect x="349.532" y="712.418" fill="none" width="85.5" height="10.997"/>
+			<text transform="matrix(1.1705 0 0 1 349.532 720.9365)" font-family="'MyriadPro-BoldIt'" font-size="12">Intrahepatic</text>
+		</g>
+		<line fill="none" stroke="#000000" x1="319.5" y1="605.25" x2="1161" y2="605.25"/>
+		<rect x="536.25" y="7.5" fill="none" width="405" height="30"/>
+		<text transform="matrix(1 0 0 1 536.2493 33.0591)" font-family="'MyriadPro-BoldIt'" font-size="36">Liver </text>
+		<text transform="matrix(1 0 0 1 619.3733 33.0591)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="36">Bloods</text>
+		<text transform="matrix(1 0 0 1 725.6057 33.0591)" font-family="'MyriadPro-BoldIt'" font-size="36">- Cholestasis</text>
+		<rect x="314.248" y="150.42" fill="none" width="186.392" height="291.034"/>
+		<text transform="matrix(1 0 0 1 314.2463 165.3286)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Measurement</text>
+		<text transform="matrix(1 0 0 1 439.5295 165.3286)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="10.5"> </text>
+		<text transform="matrix(1 0 0 1 314.2463 177.9292)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5">Measure release of p-nitrophenol or </text>
+		<text transform="matrix(1 0 0 1 314.2463 190.5288)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5">phosphate from p-nitrophenylphosphate </text>
+		<text transform="matrix(1 0 0 1 314.2463 203.1294)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5">under specified conditions. Expressed as </text>
+		<text transform="matrix(1 0 0 1 314.2463 215.729)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5">international units (IU/L) (= activity of </text>
+		<a xlink:href="/LiverBloodsAlkPhos.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 314.2463 228.3286)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="10.5">Alkaline phosphatase</text>
+		<text transform="matrix(1 0 0 1 408.0413 228.3286)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5"> that releases 1 mmol </text>
+		<text transform="matrix(1 0 0 1 314.2463 240.9292)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5">of chromogen or Pi/min)</text>
+		<text transform="matrix(1 0 0 1 314.2463 253.5288)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5">Polyacrylamide gel slab separation the </text>
+		<text transform="matrix(1 0 0 1 314.2463 266.1294)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5">best way to seperate liver, bone intestinal, </text>
+		<text transform="matrix(1 0 0 1 314.2463 278.729)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5">and placental isoenzymes</text>
+		<text transform="matrix(1 0 0 1 314.2463 303.9292)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="10.5">Clinical significance </text>
+		<text transform="matrix(1 0 0 1 405.4065 303.9292)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5">—</text>
+		<text transform="matrix(1 0 0 1 314.2463 316.5288)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5">Male alk phos higher in mn than women </text>
+		<text transform="matrix(1 0 0 1 314.2463 329.1294)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5">in 15-50 age group.</text>
+		<text transform="matrix(1 0 0 1 314.2463 341.729)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5">In children- related to rate of bone </text>
+		<text transform="matrix(1 0 0 1 314.2463 354.3286)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5">growth- can get transient elevation in </text>
+		<text transform="matrix(1 0 0 1 314.2463 366.9292)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5">absence of bone or liver disease</text>
+		<text transform="matrix(1 0 0 1 314.2463 379.5288)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5">Enzyme activity in serum may double late </text>
+		<a xlink:href="/NutritionPregnancy.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 314.2463 392.1294)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5">in normal </text>
+			<text transform="matrix(1 0 0 1 358.3459 392.1294)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="10.5">Pregnancy</text>
+		</a>
+		<text transform="matrix(1 0 0 1 404.7131 392.1294)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5">, primarily because of </text>
+		<text transform="matrix(1 0 0 1 314.2463 404.729)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="10.5">influx from the placenta</text>
+		<rect x="336.782" y="916.5" fill="none" width="609.718" height="165.75"/>
+		<text transform="matrix(1 0 0 1 336.7815 925.0186)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Gamma-glutamyl transpeptidase (GGT)</text>
+		<text transform="matrix(1 0 0 1 336.7815 939.4209)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Catalyzes transfer of GG group from GG peptides (eg glutathione) to other peptides and to L-amino acids</text>
+		<text transform="matrix(1 0 0 1 336.7815 953.8184)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Present in cell membranes of kidneys, pancreas, liver, spleen, heart, brain, and seminal vesicles</text>
+		<text transform="matrix(1 0 0 1 336.7815 968.2197)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Measurement done </text>
+		<text transform="matrix(1 0 0 1 438.9827 968.2197)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">spectrophotometrically using liberated product of enzyme on substrate gamma-L-glutamyl-r-</text>
+		<text transform="matrix(1 0 0 1 336.7815 982.6182)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">nitroanalide </text>
+		<text transform="matrix(1 0 0 1 336.7815 997.0186)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Clinical significance —</text>
+		<text transform="matrix(1 0 0 1 336.7815 1011.4209)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Present in the serum of healthy individuals (NR 0 30 IU/L (0 to 0.5 mkat/L))</text>
+		<a xlink:href="/LiverBloodsAlkPhos.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 336.7815 1025.8184)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Major role is to source </text>
+			<text transform="matrix(1 0 0 1 448.7893 1025.8184)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Alkaline phosphatase</text>
+		</a>
+		<text transform="matrix(1 0 0 1 555.9827 1025.8184)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> as GGT not elevated in bone disease.</text>
+		<text transform="matrix(1 0 0 1 336.7815 1040.2197)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Isolated GGT elevation may reflect alcohol abuse or alcoholic liver disease</text>
+		<rect x="544.224" y="273.271" fill="none" width="184.147" height="189.748"/>
+		<text transform="matrix(1 0 0 1 544.2229 281.7905)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Subnormal values —</text>
+		<text transform="matrix(1 0 0 1 544.2229 310.5903)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Extremely low serum alkaline </text>
+		<text transform="matrix(1 0 0 1 544.2229 324.9897)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">phosphatase concentrations can be </text>
+		<text transform="matrix(1 0 0 1 544.2229 339.3901)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">seen in patients with fulminant </text>
+		<text transform="matrix(1 0 0 1 544.2229 353.7905)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Wilson&apos;s disease complicated by </text>
+		<text transform="matrix(1 0 0 1 544.2229 368.1899)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">hemolysis</text>
+		<text transform="matrix(1 0 0 1 544.2229 382.5903)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Low values can also occur in patients </text>
+		<text transform="matrix(1 0 0 1 544.2229 396.9897)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">with hypothyroidism, pernicious </text>
+		<a xlink:href="/NutritionZinc.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 544.2229 411.3901)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">anemia, </text>
+			<text transform="matrix(1 0 0 1 586.3059 411.3901)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Zinc</text>
+		</a>
+		<text transform="matrix(1 0 0 1 607.7854 411.3901)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> deficiency, congenital </text>
+		<text transform="matrix(1 0 0 1 544.2229 425.79)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">hypophosphatemia, and certain </text>
+		<text transform="matrix(1 0 0 1 544.2229 440.1904)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">types of progressive familial </text>
+		<text transform="matrix(1 0 0 1 544.2229 454.5908)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">intrahepatic cholestasis in children</text>
+		<rect x="941.973" y="162.376" fill="none" width="242.422" height="429.374"/>
+		<text transform="matrix(1 0 0 1 941.9719 177.2866)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Isolated or disproportion</text>
+		<text transform="matrix(1 0 0 1 1167.344 177.2866)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">-</text>
+		<text transform="matrix(1 0 0 1 941.9719 202.4868)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">ate elevation</text>
+		<text transform="matrix(1 0 0 1 1060.7258 202.4868)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="9"> —</text>
+		<text transform="matrix(1 0 0 1 941.9719 231.2866)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Partial bile duct obstruction</text>
+		<text transform="matrix(1 0 0 1 1085.2991 231.2866)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> eg. gallstones or </text>
+		<text transform="matrix(1 0 0 1 941.9719 245.687)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">tumor</text>
+		<text transform="matrix(1 0 0 1 941.9719 260.0864)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Early in the course of cholestatic liver diseases</text>
+		<text transform="matrix(1 0 0 1 1180.4631 260.0864)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> </text>
+		<text transform="matrix(1 0 0 1 941.9719 274.4868)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">eg PSC and PBC</text>
+		<text transform="matrix(1 0 0 1 941.9719 288.8862)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Infiltrative diseases</text>
+		<text transform="matrix(1 0 0 1 1042.4963 288.8862)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> eg amyloidosis, sarcoidosis, </text>
+		<a xlink:href="/LiverAbscesses.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 941.9719 303.2866)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">hepatic </text>
+			<text transform="matrix(1 0 0 1 981.9075 303.2866)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Abscesses</text>
+		</a>
+		<text transform="matrix(1 0 0 1 1032.3792 303.2866)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">, tuberculosis, and metastatic </text>
+		<text transform="matrix(1 0 0 1 941.9719 317.687)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">carcinoma</text>
+		<text transform="matrix(1 0 0 1 941.9719 332.0864)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Extrahepatic diseases</text>
+		<text transform="matrix(1 0 0 1 1053.9065 332.0864)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> such as myeloid </text>
+		<a xlink:href="/NutritionDiabetes.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 941.9719 346.4868)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">metaplasia, peritonitis, </text>
+			<text transform="matrix(1 0 0 1 1057.5667 346.4868)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Diabetes</text>
+		</a>
+		<text transform="matrix(1 0 0 1 1101.6536 346.4868)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> mellitus, </text>
+		<text transform="matrix(1 0 0 1 941.9719 360.8862)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">subacute thyroiditis, and uncomplicated gastric </text>
+		<text transform="matrix(1 0 0 1 941.9719 375.2866)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">ulcer (thought to be related to hepatic </text>
+		<text transform="matrix(1 0 0 1 941.9719 389.687)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">dysfunction despite the absence of overt liver </text>
+		<text transform="matrix(1 0 0 1 941.9719 404.0864)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">disease</text>
+		<text transform="matrix(1 0 0 1 941.9719 432.8857)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Extrahepatic tumors</text>
+		<text transform="matrix(1 0 0 1 1047.3704 432.8857)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">, including osteosarcomas, </text>
+		<text transform="matrix(1 0 0 1 941.9719 447.2861)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">lung, gastric, head and neck, renal cell </text>
+		<text transform="matrix(1 0 0 1 941.9719 461.6865)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">carcinoma, ovarian, uterine cancer, and Hodgkin </text>
+		<text transform="matrix(1 0 0 1 941.9719 476.0869)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">lymphoma, that secrete </text>
+		<a xlink:href="/LiverBloodsAlkPhos.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 1062.6545 476.0869)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Alkaline phosphatase</text>
+		<text transform="matrix(1 0 0 1 1169.8489 476.0869)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> </text>
+		<text transform="matrix(1 0 0 1 941.9719 490.4873)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">(often a form known as the Regan isoenzyme) or </text>
+		<text transform="matrix(1 0 0 1 941.9719 504.8857)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">cause leakage of hepatic </text>
+		<a xlink:href="/LiverBloodsAlkPhos.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 1067.1418 504.8857)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Alkaline phosphatase</text>
+		<text transform="matrix(1 0 0 1 1174.3362 504.8857)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> </text>
+		<text transform="matrix(1 0 0 1 941.9719 519.2861)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">into serum by an unknown mechanism</text>
+		<text transform="matrix(1 0 0 1 941.9719 533.6865)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Certain drugs</text>
+		<text transform="matrix(1 0 0 1 1011.9534 533.6865)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> eg phenytoin</text>
+		<text transform="matrix(1 0 0 1 941.9719 548.0859)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Infants and young children</text>
+		<text transform="matrix(1 0 0 1 1080.3879 548.0859)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12"> occasionally display </text>
+		<text transform="matrix(1 0 0 1 941.9719 562.4873)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">marked transient elevation of serum alkaline </text>
+		<text transform="matrix(1 0 0 1 941.9719 576.8857)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">phosphatase activity in the absence of </text>
+		<text transform="matrix(1 0 0 1 941.9719 591.2861)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">detectable liver or bone disease</text>
+		<rect x="538.5" y="44.25" fill="none" width="334.5" height="12.75"/>
+		<text transform="matrix(1 0 0 1 538.4993 50.6392)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="9">Primarily derived from three sources: liver, bone, and the intestinal tract in some patients</text>
+	</g>
+</a>
+
+</svg>

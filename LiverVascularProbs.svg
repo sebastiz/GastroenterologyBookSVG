@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1106.219px" height="793.49px" viewBox="0 0 1106.219 793.49" enable-background="new 0 0 1106.219 793.49"
+	 xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<g>
+	<a id="map-matrix" xlink:href="/LiverVascularProbsPylephlebitis.php"  transform="matrix(1 0 0 1 0 0)" xlink:show="new">
+		<g>
+			<polygon fill="#FFFF00" stroke="#C69C6D" points="56.586,24.362 35.268,20.269 20.294,33.395 26.64,50.614 47.958,54.708 
+				62.933,41.582 			"/>
+			<polygon fill="#FF0000" stroke="#C69C6D" points="47.799,33.437 39.117,30.925 32.13,35.847 33.823,43.281 42.504,45.794 
+				49.492,40.872 			"/>
+			<text transform="matrix(1.0225 0 0 1 541.3147 100.4346)" font-family="'MyriadPro-Regular'" font-size="16.0266">Vascular liver disease Overview</text>
+			<path fill="#C69C6D" d="M964.682,350.652c-48.536-21.355-114.542-21.355-166.961-25.237c-25.237,0-48.535-3.882-67.95,13.59
+				c-40.77,38.829-44.649,132.015-48.533,186.372c0,15.531-11.646,75.718,1.94,89.308c33.005,31.061,130.074-54.359,151.428-71.832
+				c36.891-33.004,77.657-71.832,106.777-112.6c11.65-13.593,40.771-46.596,42.713-64.068c1.939-25.239-19.413-25.239-42.713-27.18"
+				/>
+			<path fill="none" stroke="#0000FF" stroke-width="2" d="M733.655,650.994c2.108-7.404,11.169-13.826,16.467-20.469
+				c12.538-15.729,21.627-34.428,26.721-51.697c6.979-23.649,12.912-46.856,13.104-70.979c0.084-10.15,3.523-26.488-1.932-34.892"/>
+			<path fill="none" stroke="#FF0000" stroke-width="2" d="M918.087,545.017c-22.424-10.129-35.001-23.414-46.505-36.263
+				c-21.971-24.536-51.801-54.198-54.448-80.446"/>
+			<path fill="none" stroke="#0000FF" stroke-width="2" d="M809.967,393.363c0-17.433-9.781-37.22,1.472-53.991
+				c9.745-14.527,20.302-26.16,40.438-37.482"/>
+			<path fill="none" stroke="#0000FF" stroke-width="2" d="M729.77,648.468c-11.382,20.225-63.896,29.575-89.002,40.063
+				c-23.438,9.789-50.007,41.133-46.894,59.687"/>
+			<path fill="none" stroke="#0000FF" stroke-width="2" d="M735.596,648.468c9.472,6.016,26.537,8.096,38.818,11.969
+				c22.929,7.227,44.469,15.104,61.74,27.479c23.428,16.789,35.526,42.802,46.983,64.09"/>
+			<path fill="none" stroke="#FF0000" stroke-width="2" d="M896.732,576.496c0.035-8.75,9.276-25.352,19.803-32.863
+				c9.594-6.846,29.354-12.334,43.876-17.641c14.894-5.445,30.344-13.498,50.863-14.762"/>
+			<rect x="759.852" y="292.162" fill="none" width="68.317" height="14.616"/>
+			<text transform="matrix(1 0 0 1 759.8518 300.4307)" font-family="'MyriadPro-BoldIt'" font-size="11.6437">Hepatic Vein</text>
+			<rect x="721.621" y="537.487" fill="none" width="59.176" height="12.611"/>
+			<text transform="matrix(1 0 0 1 721.6184 545.7549)" font-family="'MyriadPro-BoldIt'" font-size="11.6437">Portal vein</text>
+			<rect x="806.51" y="541.769" fill="none" width="79.548" height="17.463"/>
+			<text transform="matrix(1 0 0 1 806.5081 550.0342)" font-family="'MyriadPro-BoldIt'" font-size="11.6437">Hepatic artery</text>
+			<rect x="625.478" y="646.653" fill="none" width="29.104" height="13.582"/>
+			<text transform="matrix(1 0 0 1 625.4778 654.9209)" font-family="'MyriadPro-BoldIt'" font-size="11.6437">SMV</text>
+			<rect x="889.434" y="758.668" fill="none" width="26.193" height="14.554"/>
+			<text transform="matrix(1 0 0 1 889.4329 766.9365)" font-family="'MyriadPro-BoldIt'" font-size="11.6437">IMV</text>
+			<line fill="none" stroke="#FF0000" stroke-width="2" x1="757.78" y1="411.945" x2="491.269" y2="199.771"/>
+			<line fill="none" stroke="#FF0000" stroke-width="2" x1="757.78" y1="411.945" x2="486.093" y2="479.22"/>
+			<polygon fill="none" stroke="#FF0000" stroke-width="2" points="499.03,357.608 445.76,356.729 419.885,310.154 447.283,264.458 
+				500.553,265.337 526.428,311.911 			"/>
+			<polygon fill="none" stroke="#FF0000" stroke-width="2" points="497.737,452.052 444.465,451.173 418.59,404.597 
+				445.987,358.901 499.26,359.78 525.135,406.355 			"/>
+			<polygon fill="none" stroke="#FF0000" stroke-width="2" points="417.524,405.476 364.252,404.597 338.377,358.022 
+				365.774,312.327 419.049,313.206 444.922,359.78 			"/>
+			<ellipse fill="none" stroke="#FF0000" stroke-width="2" cx="390.437" cy="361.65" rx="10.353" ry="7.762"/>
+			<path fill="none" stroke="#FF0000" stroke-width="2" d="M382.676,356.475c-13.205-6.487-31.575,11.301-38.813-5.173"/>
+			<path fill="none" stroke="#FF0000" stroke-width="2" d="M383.483,368.928c-13.203-6.487-31.572,11.301-38.813-5.175"/>
+			<ellipse fill="none" stroke="#FF0000" stroke-width="2" cx="338.687" cy="355.182" rx="10.353" ry="9.057"/>
+			<rect x="258.519" y="346.326" fill="none" width="63.188" height="29.661"/>
+			<text transform="matrix(1 0 0 1 258.5173 351.835)" font-family="'MyriadPro-Regular'" font-size="7.7625">Portal triad(protal </text>
+			<text transform="matrix(1 0 0 1 258.5173 361.1514)" font-family="'MyriadPro-Regular'" font-size="7.7625">vain, hepatic artery </text>
+			<text transform="matrix(1 0 0 1 258.5173 370.4658)" font-family="'MyriadPro-Regular'" font-size="7.7625">and...)</text>
+			<rect x="383.625" y="357.451" fill="none" width="43.213" height="9.855"/>
+			<text transform="matrix(1 0 0 1 383.6243 362.96)" font-family="'MyriadPro-Regular'" font-size="7.7625">Central vein</text>
+			<line fill="none" stroke="#FF0000" stroke-width="2" x1="377.015" y1="350.652" x2="266.354" y2="49.737"/>
+			<line fill="none" stroke="#FF0000" stroke-width="2" x1="380.896" y1="350.652" x2="215.878" y2="144.865"/>
+			
+				<ellipse fill="none" stroke="#FF0000" stroke-width="2" stroke-dasharray="12" cx="470.201" cy="359.39" rx="27.18" ry="30.093"/>
+			<rect x="461.582" y="344.273" fill="none" width="27.725" height="7.426"/>
+			<text transform="matrix(1 0 0 1 461.5813 349.7842)" font-family="'MyriadPro-Regular'" font-size="7.7625">Acinus</text>
+			<line fill="none" stroke="#FF0000" stroke-width="0.5" x1="357.371" y1="365.207" x2="375.803" y2="363.267"/>
+			<path fill="#FF0000" d="M380.304,362.793c-2.035,1.009-4.521,2.626-6.001,4.218l0.908-3.681l-1.655-3.411
+				C375.334,361.166,378.103,362.231,380.304,362.793z"/>
+			<path fill="none" stroke="#0000FF" stroke-width="2" d="M889.587,343.815c3.079-16.571-32.485-28.734-43.461-42.687
+				c-10.373-13.185-6.212-33.543-6.212-48.024"/>
+			<rect x="833.53" y="225.945" fill="none" width="34.945" height="25.237"/>
+			<text transform="matrix(1 0 0 1 833.5305 234.21)" font-family="'MyriadPro-Regular'" font-size="11.6437">IVC</text>
+			<rect x="1017.723" y="518.985" fill="none" width="43.664" height="25.227"/>
+			<text transform="matrix(1 0 0 1 1017.7219 525.874)" font-family="'MyriadPro-Regular'" font-size="9.703">Hepatic </text>
+			<text transform="matrix(1 0 0 1 1017.7219 537.5186)" font-family="'MyriadPro-Regular'" font-size="9.703">Infarction</text>
+			<rect x="1018.985" y="360.356" fill="none" width="66.94" height="27.162"/>
+			<text transform="matrix(1 0 0 1 1018.9846 367.2432)" font-family="'MyriadPro-Regular'" font-size="9.703">Ischaemic </text>
+			<text transform="matrix(1 0 0 1 1018.9846 378.8896)" font-family="'MyriadPro-Regular'" font-size="9.703">cholangiopathy</text>
+			<rect x="610.273" y="741.358" fill="none" width="59.515" height="16.172"/>
+			<text transform="matrix(1 0 0 1 610.2737 748.2471)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="9.703">Pylephlebitis</text>
+			<rect x="259.389" y="649.451" fill="none" width="110.594" height="19.402"/>
+			<text transform="matrix(1 0 0 1 259.3879 656.3389)" font-family="'MyriadPro-Regular'" font-size="9.703">Congestive Hepatopthy</text>
+			<rect x="259.389" y="703.774" fill="none" width="88.281" height="26.193"/>
+			<text transform="matrix(1 0 0 1 259.3884 710.665)" font-family="'MyriadPro-Regular'" font-size="9.703">Extrahepatic Portal </text>
+			<text transform="matrix(1 0 0 1 259.3884 722.3096)" font-family="'MyriadPro-Regular'" font-size="9.703">Vein Obstructon</text>
+		</g>
+	</a>
+	
+</g>
+</svg>

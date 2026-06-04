@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1356px" height="1773.563px" viewBox="0 0 1356 1773.563" enable-background="new 0 0 1356 1773.563"
+	 xml:space="preserve">
+<script  type="text/ecmascript">
+	<![CDATA[
+		var transMatrix = [2,0,0,2,0,0];
+        
+        function init(evt)
+        {
+            if ( window.svgDocument == null )
+            {
+                svgDoc = evt.target.ownerDocument;
+
+            }
+            mapMatrix = svgDoc.getElementById("map-matrix");
+            width  = evt.target.getAttributeNS(null, "width");
+            height = evt.target.getAttributeNS(null, "height");
+        }
+        
+        function pan(dx, dy)
+        {
+        	
+			transMatrix[4] += dx;
+			transMatrix[5] += dy;
+            
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+        
+		function zoom(scale)
+		{
+			for (var i=0; i<transMatrix.length; i++)
+			{
+				transMatrix[i] *= scale;
+			}
+			transMatrix[4] += (1-scale)*width/2;
+			transMatrix[5] += (1-scale)*height/2;
+		        
+			newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+		newMatrix = "matrix(" +  transMatrix.join(' ') + ")";
+			mapMatrix.setAttributeNS(null, "transform", newMatrix);
+        }
+    
+		
+		
+		
+		]]>
+</script>
+<g>
+	<g id="map-matrix" transform="matrix(1.5 0 0 1.5 0 0)">
+		<ellipse opacity="0.12" fill="#010101" enable-background="new    " cx="296.125" cy="423.564" rx="55.875" ry="89.563"/>
+		<rect x="47.215" y="25" fill="none" width="837.285" height="139.782"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 47.214 50.5602)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="54.0081">Gilbert&apos;s syndrome</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 337.9823 50.5602)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="54.0081"> </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 47.214 75.7601)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5048">Histology—</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 155.0057 75.7601)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042"> Normal except for centrilobular lipofuscin pigment. Minor abnormalities at electron microscopy.</text>
+		<text transform="matrix(0.6667 0 0 0.6667 47.214 100.96)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5048">Diagnosis —</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 161.8937 100.96)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">If have mild isolated unconjugated hyperbilirubinaemia, can assume its Gilbert’s</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 47.214 126.1579)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5048">Treatment —</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 167.4771 126.1579)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">No specific therapy required.</text>
+		<path fill="none" stroke="#010101" d="M361.782,441.313c0.014,21.27-18.699,46.218-27.762,66.597
+			c-4.818,10.801-7.67,20.396-11.304,30.921"/>
+		<path fill="none" stroke="#010101" d="M344.204,548.584c22.957-27.521,32.593-53.751,39.066-84.588
+			c-1.484,39.197,2.904,78.672-0.104,118.1c-1.458,19.209-8.217,40.75-5.755,59.836"/>
+		<path fill="none" stroke="#010101" d="M550.278,441.313c0,21.27,18.714,46.218,27.777,66.597
+			c4.805,10.801,7.669,20.396,11.289,30.921"/>
+		<path fill="none" stroke="#010101" d="M567.856,548.584c-22.944-27.521-32.581-53.751-39.066-84.588
+			c1.5,39.197-2.904,78.672,0.117,118.1c1.471,19.209,8.219,40.75,5.743,59.836"/>
+		<path fill="none" stroke="#010101" d="M550.55,440.867c2.253-26.656-67.753-13.607-76.18-39.01"/>
+		<path fill="none" stroke="#010101" d="M362.435,441.313c-2.251-26.658,67.754-13.59,76.179-39.01"/>
+		<path fill="none" stroke="#010101" d="M421.346,325.015c-0.39,0.186-0.755,0.372-1.12,0.558
+			c-11.382,6.102-9.742,15.456-14.168,22.683c-1.875-0.743-5.872-1.245-7.708-2.527c-1.589,3.587-2.592,7.989,9.337,7.393
+			c8.607,8.508-1.627,14.945,16.538,22.737c11.85,5.1,21.252,10.803,22.178,18.465"/>
+		<path fill="none" stroke="#010101" d="M419.665,325.684c0.184-0.038,0.378-0.076,0.561-0.113
+			c10.757-2.072,26.187-2.945,37.854-1.226"/>
+		<path fill="none" stroke="#010101" d="M488.722,324.355c0.378,0.177,0.742,0.363,1.094,0.548
+			c11.396,6.084,9.741,15.456,14.181,22.701c1.889-0.751,5.9-1.254,7.723-2.535c1.59,3.585,2.578,7.988-9.349,7.394
+			c-8.608,8.508,1.628,14.944-16.526,22.747c-11.862,5.098-21.267,10.792-22.176,18.456"/>
+		<path fill="none" stroke="#010101" d="M490.388,325.015c-0.194-0.036-0.378-0.074-0.574-0.111
+			c-10.741-2.063-26.159-2.936-37.84-1.217"/>
+		<line fill="none" stroke="#010101" x1="534.65" y1="641.93" x2="377.409" y2="641.93"/>
+		<line fill="none" stroke="#010101" x1="344.204" y1="548.584" x2="322.717" y2="538.831"/>
+		<path fill="none" stroke="#010101" d="M39.157,352.049c0.324,11.335,34.248,17.523,38.523,29.077
+			c4.239,11.456-15.016,17.818-23.962,27.085c-9.308,9.645-5.331,16.189,8.896,24.653c4.536,2.7,5.354,4.614,8.135,7.72
+			c3.51,3.917,11.294,6.975,15.115,10.875c7.188,7.337,2.853,12.027-10.095,17.385c-10.04,4.156-17.472,8.641-23.316,13.9
+			c-7.908,7.116-12.153,19.949-3.861,27.201c5.958,5.211,18.186,9.413,27.227,13.818c7.528,3.667,14.296,7.988,20.449,12.12"/>
+		<path fill="none" stroke="#010101" d="M97.795,353.262c-0.324,11.335-34.247,17.523-38.521,29.079
+			c-4.24,11.456,15.015,17.818,23.961,27.085c9.307,9.645,5.331,16.189-8.895,24.653c-4.538,2.701-5.355,4.612-8.139,7.719
+			c-3.507,3.918-11.292,6.977-15.112,10.876c-7.188,7.337-2.852,12.027,10.095,17.383c10.041,4.157,17.472,8.643,23.317,13.902
+			c7.908,7.116,12.152,19.947,3.861,27.199c-5.958,5.211-18.186,9.415-27.227,13.82c-7.53,3.667-14.295,7.988-20.45,12.12"/>
+		<path fill="#FFFFFF" stroke="#010101" d="M247.7,438.255c0,43.202-13.071,78.207-29.2,78.207h-92.76
+			c-16.131,0-29.202-35.005-29.202-78.207l0,0c0-43.201,13.072-78.201,29.202-78.201h92.76
+			C234.629,360.053,247.7,395.055,247.7,438.255L247.7,438.255z"/>
+		<rect x="103.325" y="403.375" fill="none" width="134.251" height="85.5"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 103.3234 416.1553)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">UGT1A1 </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 103.3234 437.7549)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">promoter TATAA </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 103.3234 459.3552)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">is 7TAA instead of </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 103.3234 480.9548)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">6TAA (in normals)</text>
+		<line fill="none" stroke="#010101" x1="130" y1="442" x2="253" y2="442"/>
+		<path fill="#010101" d="M262.051,442c-4.26,1.583-9.544,4.278-12.82,7.134l2.581-7.134l-2.581-7.131
+			C252.508,437.722,257.792,440.421,262.051,442z"/>
+		<rect x="263.825" y="374.125" fill="none" width="77.25" height="126"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 263.8247 386.9053)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">...Reduced </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 263.8247 408.5049)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">produc</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 317.9666 408.5049)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 263.8247 430.1052)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">tion </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 263.8247 451.7048)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">UGT1A1 </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 263.8247 473.3057)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">to 30% of </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 263.8247 494.9053)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">normal</text>
+		<rect x="14.825" y="175.375" fill="none" width="160.925" height="196.875"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8234 188.1553)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">-9 % homozygous </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8234 209.7549)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">/30 % heterozygous.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8234 231.3545)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">-Not all homozy</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 133.7856 231.3545)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8234 252.9548)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">gotes get hyperbili</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 156.0669 252.9548)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8234 274.5557)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">rubin and in Japan </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8234 296.1553)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">other genes are </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8234 317.7549)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">implicated</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 14.8234 339.3545)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">-Autosomal recessive</text>
+		<rect x="401.825" y="444.625" fill="none" width="123" height="183.75"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 401.8247 457.4053)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">Usually diag</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 493.0842 457.4053)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 401.8247 479.0049)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">nosed in young </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 401.8247 500.6052)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">adult males </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 401.8247 522.2048)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">(higher bilirubin </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 401.8247 543.8057)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">in males and </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 401.8247 565.4053)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">puberty </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 401.8247 587.0049)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">increases </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 401.8247 608.6052)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">bilirubin levels</text>
+		<rect x="32.075" y="690.375" fill="none" width="477.001" height="478.5"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 32.0734 705.2842)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5048">Determinants of plasma [bilirubin] —</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 32.0734 726.8845)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">Bilirubin usually &lt; 3 mg/dL and can be normal.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 32.0734 770.0856)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="27.0042">Can be higher in</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 32.0734 791.6872)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">1. Fasting- Bilirubin inc x3 within 48 hours once daily calories </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 32.0734 813.2842)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">&lt;400kcal/day or normocaloric without lipids</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 32.0734 834.8845)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">Normalises in 24 hours once normal diet</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 32.0734 856.486)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">May be due to release of bilirubin contained within adipocytes, </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 32.0734 878.085)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">decreased conjugation due to depletion of UDP-GA (which </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 32.0734 899.6872)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">serves as a cosubstrate in glucuronidation), and enhanced </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 32.0734 921.2842)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">cycling of bilirubin by the enterohepatic circulation.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 32.0734 942.8845)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">2. Fever, physical exertion or stress.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 32.0734 964.486)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">3. 3 hrs after iv nicotinic acid (inc bilirubin formation in spleen </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 32.0734 986.085)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">and enhanced uptake in liver).</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 32.0734 1007.6865)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">4. A relationship to menses has been reported in two women.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 32.0734 1050.8845)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="27.0042">Can be low in:</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 32.0734 1072.4861)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">Corticosteroids (inc hepatic uptake of bilirubin), or hepatic </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 32.0734 1094.085)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">enzyme inducers (such as phenobarbital and clofibrate)-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 32.0734 1115.6865)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">normalize [plasma bilirubin] within 1-2 wks</text>
+		<line fill="none" stroke="#010101" x1="239.075" y1="678.625" x2="365.075" y2="585.625"/>
+		<path fill="#010101" d="M372.357,580.249c-2.487,3.803-5.139,9.111-6.079,13.354l-2.158-7.271l-6.311-4.208
+			C362.14,582.477,367.993,581.509,372.357,580.249z"/>
+		<rect x="600.418" y="690.375" fill="none" width="277.332" height="368.125"/>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 600.4188 705.2842)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="31.5048">Clinical significance —</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 600.4188 726.8845)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">Benign; No complications.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 600.4188 770.0856)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">Mild, chronic hyperbilirubinemia </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 600.4188 791.6872)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">may be antioxidant (inverse assoc </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 600.4188 813.2842)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">between [bilirubin] and hx of cancer.</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 600.4188 856.486)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">May be more susceptible to toxic </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 600.4188 878.085)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">drugs and inadequate glucuronida</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 860.5894 878.085)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 600.4188 899.6872)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">tion (eg acetaminophen and tolbu</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 857.7065 899.6872)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 600.4188 921.2842)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">tamide) - only reported for irinote</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 851.9833 921.2842)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 600.4188 942.8845)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">can (active metabolite SN-38 glucu</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 861.2528 942.8845)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">-</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 600.4188 964.486)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">ronidated in the liver).</text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 600.4188 1007.6865)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">Get major diarrhoeal episodes as a </text>
+		
+			<text transform="matrix(0.6667 0 0 0.6667 600.4188 1029.2842)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="27.0042">result of non-glucuronidation.</text>
+		<line fill="none" stroke="#010101" x1="533.813" y1="583.915" x2="659.576" y2="669.858"/>
+		<path fill="#010101" d="M667.05,674.968c-4.408-1.098-10.293-1.854-14.609-1.344l6.154-4.434l1.897-7.345
+			C661.581,666.051,664.425,671.259,667.05,674.968z"/>
+		<rect x="23.5" y="678.625" fill="none" stroke="#000000" width="485.576" height="490.25"/>
+		<rect x="589.343" y="678.625" fill="none" stroke="#000000" width="301.158" height="490.25"/>
+	</g>
+	
+</g>
+</svg>

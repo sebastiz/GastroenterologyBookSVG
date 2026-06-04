@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="windows-1252"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   
+<rect x="7.305" y="140.542" fill="none" width="232" height="146.542"/>
+<text transform="matrix(1 0 0 1 7.3047 150.4824)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Causes:</tspan><tspan x="0" y="21.6" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Cryptosporidium parvum- most common</tspan><tspan x="0" y="36" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Microsporidium,</tspan><tspan x="0" y="50.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">CMV</tspan><tspan x="0" y="64.8" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Cyclospora cayetanensis.</tspan><tspan x="0" y="79.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Involvement of large intrahepatic ducts is </tspan><tspan x="0" y="93.6" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">usually associated with C.parvum and CMV </tspan><tspan x="0" y="108" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">infection.</tspan></text>
+<rect x="572.467" y="73.157" fill="none" width="200.838" height="60.042"/>
+<text transform="matrix(1 0 0 1 572.4668 83.0972)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Clincal Manifestations</tspan><tspan x="0" y="14.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Usually CD4 count &lt; 100/mm3.</tspan><tspan x="0" y="28.8" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">RUQ and epigastric pain and diarrhea; </tspan><tspan x="0" y="43.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Fever and jaundice less common.</tspan></text>
+<rect x="572.467" y="345.703" fill="none" width="191.838" height="34.195"/>
+<text transform="matrix(1 0 0 1 572.4668 354.2227)"><tspan x="0" y="0" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Papillary Stenosis</tspan><tspan x="0" y="14.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">-Assoc with severe abdominal pain</tspan></text>
+<rect x="572.467" y="213.101" fill="none" width="134.838" height="34.656"/>
+<text transform="matrix(1 0 0 1 572.4668 221.6211)"><tspan x="0" y="0" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Sclerosing  cholangitis</tspan><tspan x="0" y="14.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Mild abdominal pain</tspan></text>
+<rect x="341.463" y="404.938" fill="none" width="184.283" height="161.757"/>
+<text transform="matrix(1 0 0 1 341.4629 414.8789)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Diagnosis:</tspan><tspan x="0" y="14.399" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Labs</tspan><tspan x="0" y="28.799" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">-Inc Serum GammaGT in 90 %</tspan><tspan x="0" y="43.199" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">-Inc alkaline phosp to &gt;700 in 75 %</tspan><tspan x="0" y="57.6" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">-Mild inc in serum ALT and AST </tspan><tspan x="0" y="72" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">common</tspan><tspan x="0" y="86.399" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">-Inc bilirubin, if present, &lt; twice the </tspan><tspan x="0" y="100.799" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">upper limit of normal</tspan><tspan x="0" y="115.199" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">-Normal LFT&apos;s in 20%</tspan><tspan x="0" y="129.6" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="12">Radiology</tspan><tspan x="0" y="144" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">ERCP. or MRCP</tspan></text>
+<rect x="338.131" y="399.604" fill="none" stroke="#010101" stroke-width="1.1206" width="196.174" height="173.091"/>
+<rect x="562.799" y="59.346" fill="none" stroke="#010101" stroke-width="1.619" width="222.506" height="326.478"/>
+<rect x="572.467" y="405.938" fill="none" width="207.506" height="135.087"/>
+<text transform="matrix(1 0 0 1 572.4668 415.8789)"><tspan x="0" y="0" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Treatment</tspan><tspan x="0" y="14.399" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">-Medical treatment against causative </tspan><tspan x="0" y="28.799" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">organisms doesnt help</tspan><tspan x="0" y="57.6" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Papillary stenosis- Sphincterotomy- gives </tspan><tspan x="0" y="72" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">relief but ALP may remain inc.</tspan><tspan x="0" y="86.399" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Bile duct strictures- stenting- not useful </tspan><tspan x="0" y="100.799" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">for sclerosing cholangitis alone</tspan><tspan x="0" y="115.199" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Sclerosing cholangitis- UDCA 300 mg tds.</tspan></text>
+<rect x="562.799" y="400.366" fill="none" stroke="#010101" stroke-width="1.1206" width="221.629" height="172.329"/>
+
+<rect x="19.305" y="52.199" fill="none" width="230" height="34"/>
+<text transform="matrix(1 0 0 1 19.3047 69.2393)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="24"><a xlink:href="/BiliaryAIDSCholangiopathy.php" xlink:show="new" style="fill:orange">AIDS Cholangiopathy</a></text>
+<rect x="340.719" y="272.439" fill="none" width="178.974" height="41.25"/>
+<text transform="matrix(1 0 0 1 340.7192 280.959)"><tspan x="0" y="0" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Combined papillary stenosis and </tspan><tspan x="0" y="14.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">sclerosing cholangitis 50 to 60 %</tspan></text>
+<rect x="340.719" y="100.131" fill="none" width="201.67" height="54.412"/>
+<text transform="matrix(1 0 0 1 340.7192 108.6514)"><tspan x="0" y="0" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Combined intrahepatic and extrahe</tspan><tspan x="177.982" y="0" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">-</tspan><tspan x="0" y="14.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">patic sclerosing cholangitis without </tspan><tspan x="0" y="28.8" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">papillary stenosis-20 % or less- not </tspan><tspan x="0" y="43.2" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">found in PSC</tspan></text>
+<rect x="347.719" y="362.199" fill="none" width="175.474" height="30.367"/>
+<text transform="matrix(1 0 0 1 347.7192 370.7188)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Papillary stenosis alone-10 %</text>
+<rect x="340.719" y="186.611" fill="none" width="190.417" height="39.49"/>
+<text transform="matrix(1 0 0 1 340.7192 195.1313)"><tspan x="0" y="0" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">Long extrahepatic bile duct stricture </tspan><tspan x="0" y="14.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">with or without intrahepatic scleros</tspan><tspan x="177.225" y="14.4" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">-</tspan><tspan x="0" y="28.8" fill="#010101" font-family="'MyriadPro-Regular'" font-size="12">ing cholangitis is unusual.</tspan></text>
+<path fill="none" stroke="#000000" d="M338.209,25.33c0,0-4.063,22.731-8.118,62.672c-0.271,2.663-0.542,5.402-0.813,8.217
+	c-6.973,27.98-19.973,53.98-9.973,82.98c2,4,1,9,0.919,13.995c-0.92,3.005-0.919,6.005-0.419,8.88s1.5,5.625,2.5,8.125
+	c1,3,1,6.25,0.632,9.442c-0.368,3.192-1.103,6.326-1.574,9.095c-0.481,2.51-0.899,5.025-1.217,7.546
+	c-0.634,5.042-0.864,10.104-0.375,15.198c0.259,3.386,0.618,6.803,0.908,10.219c0.875,10.25,1.125,20.5-1.375,30.5
+	c-0.5,2.5-0.75,5-0.653,7.49s0.542,4.971,1.43,7.431c0.314,3.267,0.671,6.535,1.07,9.808c0.797,6.543,1.759,13.097,2.88,19.662
+	c0.138,2.995,0.286,6.005,0.263,9.027c-7.991,32.582-5.991,63.582,7.685,94.687"/>
+<path fill="none" stroke="#000000" d="M300.209,329.193c0,0,0.125-1.248,0.42-3.591c2.335-6.48,4.123-12.985,5.447-19.513
+	c0.662-3.264,1.208-6.532,1.645-9.808c1.583-5.083,1.583-10.083,0.583-15.083c-0.875-3.625-1.671-7.217-2.224-10.749
+	c-0.078-3.225-0.078-6.448-0.022-9.667c0.05-3.22,0.094-6.437-0.082-9.65c-0.467-2.894-0.928-5.788-1.371-8.683
+	c-0.651-8.125,0.023-16.188,1.111-24.22c0.363-2.677,0.771-5.351,1.191-8.022c0.396-5.009,3.396-11.009,0.396-16.009
+	c-1.3-2.9-2.418-5.801-3.119-8.69c6.383-24.017,7.318-48.372,1.372-71.564c-0.849-3.313-1.839-6.603-2.974-9.864
+	c-11.279-25.881-6.279-56.881-25.843-79.176"/>
+<g>
+	<path fill="none" stroke="#000000" stroke-width="1.1309" d="M300.387,328.158c-3.287-9.738-7.637-19.218-12.606-28.201
+		c-7.874-14.234-18.822-30.4-34.893-36.044c-22.318-7.838-41.253,12.551-52.79,28.956c-2.128,3.026-4.153,6.126-6.095,9.274"/>
+	<path fill="none" stroke="#000000" stroke-width="1.1309" d="M300.387,339.693c-5.001-10.264-10.993-20.148-17.586-29.459
+		c-9.518-13.442-22.781-30.413-40.066-33.506c-19.953-3.571-32.255,17.602-38.938,32.999"/>
+</g>
+<path fill="none" stroke="#000000" stroke-width="1.1309" d="M311.566,437.546c9.738-32.347-1.262-63.347-9.332-94.728
+	c-0.741-2.131-1.544-3.586-2.412-4.186"/>
+<path fill="none" stroke="#000000" stroke-width="0.9667" d="M193.709,301.33c-29.592,0.532-53.609,9.768-74.244,31.736
+	C92.22,362.07,73.604,405.928,80.34,446.107c5.007,29.867,30.882,57.418,62.501,41.898c31.049-15.24,42.1-55.264,47.1-86.568
+	c4.689-29.361,5.587-59.158,10.341-88.534c2.587-0.565,2.916-2.829,3.426-5.073"/>
+<path fill="none" stroke="#000000" stroke-width="1.1309" d="M285.491,26.89c4.814,24.309,21.814,43.309,25.814,67.309
+	c-1-25,20-45,13.602-69.706"/>
+<line fill="none" stroke="#000000" stroke-width="1.1309" x1="335.805" y1="362.199" x2="326.122" y2="386.446"/>
+<line fill="none" stroke="#000000" stroke-width="1.1309" x1="338.209" y1="287.084" x2="326.122" y2="269.699"/>
+<line fill="none" stroke="#000000" stroke-width="1.1309" x1="338.209" y1="289.543" x2="332.165" y2="346.442"/>
+<line fill="none" stroke="#000000" stroke-width="1.1309" x1="338.209" y1="200.199" x2="326.934" y2="200.699"/>
+<line fill="none" stroke="#000000" stroke-width="1.1309" x1="338.209" y1="116.699" x2="330.963" y2="108.699"/>
+<line fill="none" stroke="#000000" stroke-width="1.1309" x1="338.209" y1="116.699" x2="326.122" y2="151.199"/>
+<rect x="338.209" y="59.346" fill="none" stroke="#010101" stroke-width="1.4856" width="195.096" height="326.478"/>
+<g>
+	<g>
+		<path fill="none" stroke="#000000" d="M519.693,145.199c0,0,12.73,41.343,46.584,58.008"/>
+		<g>
+			<path d="M564.675,202.394l-0.574-4.178l0.146-0.025l4.459,4.481c1.698,1.228,3.396,2.457,5.094,3.686
+				c-2.057-0.402-4.113-0.805-6.171-1.207l-6.318-0.201l-0.088-0.105L564.675,202.394z"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" x1="509.305" y1="226.101" x2="565.646" y2="226.101"/>
+		<g>
+			<path d="M563.852,226.101l-2.191-3.603l0.123-0.082l5.875,2.333c2.047,0.45,4.094,0.9,6.141,1.351
+				c-2.047,0.45-4.094,0.9-6.141,1.351l-5.875,2.333l-0.123-0.062L563.852,226.101z"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<path fill="none" stroke="#000000" d="M516.193,287.084c0,0,30.546-34.238,49.609-42.274"/>
+		<g>
+			<path d="M564.118,245.486l-2.961-3.003l0.101-0.107l6.254,0.92c2.096-0.032,4.191-0.064,6.287-0.097
+				c-1.889,0.909-3.777,1.817-5.666,2.727l-5.181,3.622l-0.134-0.031L564.118,245.486z"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<path fill="none" stroke="#000000" d="M516.929,301.631c0,0,12.73,41.343,46.584,58.008"/>
+		<g>
+			<path d="M561.91,358.825l-0.574-4.179l0.146-0.025l4.459,4.481c1.698,1.228,3.396,2.456,5.094,3.686
+				c-2.057-0.402-4.113-0.806-6.171-1.207l-6.318-0.2l-0.088-0.105L561.91,358.825z"/>
+		</g>
+	</g>
+</g>
+<g>
+	<g>
+		<line fill="none" stroke="#000000" x1="505.305" y1="370.641" x2="561.646" y2="370.641"/>
+		<g>
+			<path d="M559.852,370.641l-2.191-3.604l0.123-0.082l5.875,2.334c2.047,0.45,4.094,0.9,6.141,1.352
+				c-2.047,0.449-4.094,0.9-6.141,1.351l-5.875,2.333l-0.123-0.061L559.852,370.641z"/>
+		</g>
+	</g>
+</g>
+<text transform="matrix(1 0 0 1 343.3047 80.6953)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="14">Types</text>
+
+ </g>
+ 
+</svg>
+
+
+

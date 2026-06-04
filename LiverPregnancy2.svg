@@ -1,0 +1,639 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+width="1800" height="1800"  viewBox="0 0 800 1200" 
+	
+    onload="init(evt)">
+   
+  <style>
+  		.territory:hover{
+			fill:           #22aa44;
+		}
+  		.compass{
+  			fill:			#fff;
+  			stroke:			#000;
+  			stroke-width:	1.5;
+  		}
+   		.button{
+		    fill:           	#225EA8;
+			stroke:   			#0C2C84;
+			stroke-miterlimit:	6;
+			stroke-linecap:		round;
+		}
+		.button:hover{
+			stroke-width:   	2;
+		}
+		.plus-minus{
+			fill:	#fff;
+			pointer-events: none;
+		}
+  </style>
+  
+  <script type="text/ecmascript" xlink:href="js/SVGController.js">
+  
+   </script>
+   <g id="map-matrix" transform="matrix(1 0 0 1 0 0)">   <style>
+	
+		
+			<defs>
+				<rect id="SVGID_1_" x="235" y="-330" width="800" height="600"/>
+			</defs>
+			<clipPath id="SVGID_2_">
+				<use xlink:href="#SVGID_1_"  overflow="visible"/>
+			</clipPath>
+		 <style>		
+			
+				<defs>
+					<rect id="SVGID_3_" x="235" y="-330" width="800" height="600"/>
+				</defs>
+				<clipPath id="SVGID_4_">
+					<use xlink:href="#SVGID_3_"  overflow="visible"/>
+				</clipPath>
+				<g clip-path="url(#SVGID_4_)">
+					<defs>
+						<rect id="SVGID_5_" x="235" y="-330" width="800" height="600"/>
+					</defs>
+					<clipPath id="SVGID_6_">
+						<use xlink:href="#SVGID_5_"  overflow="visible"/>
+					</clipPath>
+					<g clip-path="url(#SVGID_6_)">
+						<defs>
+							<rect id="SVGID_7_" x="122.769" y="-409.231" width="696.462" height="696.462"/>
+						</defs>
+						<clipPath id="SVGID_8_">
+							<use xlink:href="#SVGID_7_"  overflow="visible"/>
+						</clipPath>
+						<g opacity="0.15" clip-path="url(#SVGID_8_)">
+							
+								<defs>
+									<rect id="SVGID_9_" x="302.24" y="-229.76" width="337.52" height="337.52"/>
+								</defs>
+								<clipPath id="SVGID_10_">
+									<use xlink:href="#SVGID_9_"  overflow="visible"/>
+								</clipPath>
+								<g clip-path="url(#SVGID_10_)">
+									<defs>
+										<path id="SVGID_11_" d="M302.24-61c0,93.204,75.556,168.76,168.76,168.76S639.76,32.204,639.76-61
+											S564.204-229.76,471-229.76S302.24-154.204,302.24-61"/>
+									</defs>
+									<clipPath id="SVGID_12_">
+										<use xlink:href="#SVGID_11_"  overflow="visible"/>
+									</clipPath>
+									
+										<radialGradient id="SVGID_13_" cx="1.3911" cy="601.9531" r="1" gradientTransform="matrix(168.7598 0 0 -168.7598 236.1967 101524.5703)" gradientUnits="userSpaceOnUse">
+										<stop  offset="0" style="stop-color:#220504"/>
+										<stop  offset="0.73" style="stop-color:#974026"/>
+										<stop  offset="1" style="stop-color:#220504"/>
+									</radialGradient>
+									
+										<rect x="302.24" y="-229.76" clip-path="url(#SVGID_12_)" fill="url(#SVGID_13_)" stroke="#000000" width="337.52" height="337.52"/>
+									<use xlink:href="#SVGID_11_"  overflow="visible" fill="none" stroke="#000000"/>
+								 <style>								<use xlink:href="#SVGID_9_"  overflow="visible" fill="none" stroke="#000000"/>
+							 <style>						 <style>						<g opacity="0.5" clip-path="url(#SVGID_8_)">
+							
+								<defs>
+									<rect id="SVGID_15_" x="386.62" y="-145.38" width="168.76" height="168.76"/>
+								</defs>
+								<clipPath id="SVGID_16_">
+									<use xlink:href="#SVGID_15_"  overflow="visible"/>
+								</clipPath>
+								<g clip-path="url(#SVGID_16_)">
+									<defs>
+										<path id="SVGID_17_" d="M386.62-61c0,46.602,37.778,84.38,84.38,84.38S555.38-14.398,555.38-61
+											c0-46.602-37.778-84.38-84.38-84.38S386.62-107.602,386.62-61"/>
+									</defs>
+									<clipPath id="SVGID_18_">
+										<use xlink:href="#SVGID_17_"  overflow="visible"/>
+									</clipPath>
+									
+										<radialGradient id="SVGID_19_" cx="2.7837" cy="603.9082" r="1" gradientTransform="matrix(84.3799 0 0 -84.3799 236.0984 50896.7852)" gradientUnits="userSpaceOnUse">
+										<stop  offset="0" style="stop-color:#FFFFFF"/>
+										<stop  offset="0.15" style="stop-color:#FFFFFF"/>
+										<stop  offset="0.2112" style="stop-color:#E4D1D1"/>
+										<stop  offset="0.2917" style="stop-color:#C39A9B"/>
+										<stop  offset="0.3612" style="stop-color:#AC7274"/>
+										<stop  offset="0.4163" style="stop-color:#9D5A5C"/>
+										<stop  offset="0.45" style="stop-color:#985153"/>
+										<stop  offset="0.5709" style="stop-color:#6A3434"/>
+										<stop  offset="0.6929" style="stop-color:#431A1A"/>
+										<stop  offset="0.7902" style="stop-color:#2B0B0A"/>
+										<stop  offset="0.85" style="stop-color:#220504"/>
+										<stop  offset="0.8573" style="stop-color:#260705"/>
+										<stop  offset="0.8648" style="stop-color:#330C08"/>
+										<stop  offset="0.8725" style="stop-color:#47150C"/>
+										<stop  offset="0.8803" style="stop-color:#652113"/>
+										<stop  offset="0.8881" style="stop-color:#8A311B"/>
+										<stop  offset="0.8959" style="stop-color:#B74525"/>
+										<stop  offset="0.9" style="stop-color:#D2502B"/>
+										<stop  offset="0.9023" style="stop-color:#C84C29"/>
+										<stop  offset="0.914" style="stop-color:#9D391F"/>
+										<stop  offset="0.9262" style="stop-color:#772917"/>
+										<stop  offset="0.9388" style="stop-color:#581C10"/>
+										<stop  offset="0.9519" style="stop-color:#40120B"/>
+										<stop  offset="0.9659" style="stop-color:#2F0B07"/>
+										<stop  offset="0.9811" style="stop-color:#250605"/>
+										<stop  offset="1" style="stop-color:#220504"/>
+									</radialGradient>
+									
+										<rect x="386.62" y="-145.38" clip-path="url(#SVGID_18_)" fill="url(#SVGID_19_)" stroke="#000000" width="168.76" height="168.76"/>
+									<use xlink:href="#SVGID_17_"  overflow="visible" fill="none" stroke="#000000"/>
+								 <style>								<use xlink:href="#SVGID_15_"  overflow="visible" fill="none" stroke="#000000"/>
+							 <style>						 <style>						<g clip-path="url(#SVGID_8_)">
+							
+								<defs>
+									<rect id="SVGID_21_" x="400.684" y="-131.317" width="140.633" height="140.633"/>
+								</defs>
+								<clipPath id="SVGID_22_">
+									<use xlink:href="#SVGID_21_"  overflow="visible"/>
+								</clipPath>
+								<g clip-path="url(#SVGID_22_)">
+									<defs>
+										<path id="SVGID_23_" d="M400.684-61c0,38.835,31.481,70.316,70.316,70.316S541.316-22.165,541.316-61
+											S509.835-131.317,471-131.317S400.684-99.835,400.684-61"/>
+									</defs>
+									<clipPath id="SVGID_24_">
+										<use xlink:href="#SVGID_23_"  overflow="visible"/>
+									</clipPath>
+									
+										<radialGradient id="SVGID_25_" cx="3.3369" cy="604.6982" r="1" gradientTransform="matrix(70.3167 0 0 -70.3166 236.3798 42459.2969)" gradientUnits="userSpaceOnUse">
+										<stop  offset="0" style="stop-color:#FFFFFF"/>
+										<stop  offset="0.15" style="stop-color:#FFFFFF"/>
+										<stop  offset="0.2823" style="stop-color:#C2C2C2"/>
+										<stop  offset="0.4252" style="stop-color:#888888"/>
+										<stop  offset="0.5636" style="stop-color:#575757"/>
+										<stop  offset="0.6936" style="stop-color:#313131"/>
+										<stop  offset="0.8134" style="stop-color:#161616"/>
+										<stop  offset="0.9192" style="stop-color:#060606"/>
+										<stop  offset="1" style="stop-color:#000000"/>
+									</radialGradient>
+									
+										<rect x="400.684" y="-131.317" clip-path="url(#SVGID_24_)" fill="url(#SVGID_25_)" stroke="#000000" width="140.633" height="140.633"/>
+									<use xlink:href="#SVGID_23_"  overflow="visible" fill="none" stroke="#000000"/>
+								 <style>								<use xlink:href="#SVGID_21_"  overflow="visible" fill="none" stroke="#000000"/>
+							 <style>						 <style>						<g opacity="0.03" clip-path="url(#SVGID_8_)">
+							
+								<defs>
+									<rect id="SVGID_27_" x="122.769" y="-409.231" width="696.462" height="696.462"/>
+								</defs>
+								<clipPath id="SVGID_28_">
+									<use xlink:href="#SVGID_27_"  overflow="visible"/>
+								</clipPath>
+								<use xlink:href="#SVGID_27_"  overflow="visible" fill="none" stroke="#000000"/>
+							 <style>						 <style>						<use xlink:href="#SVGID_7_"  overflow="visible" fill="none" stroke="#000000"/>
+					 <style>					<g opacity="0.25" clip-path="url(#SVGID_6_)">
+						
+							<defs>
+								<rect id="SVGID_29_" x="550.77" y="-428.231" width="696.461" height="696.462"/>
+							</defs>
+							<clipPath id="SVGID_30_">
+								<use xlink:href="#SVGID_29_"  overflow="visible"/>
+							</clipPath>
+							<g opacity="0.15" clip-path="url(#SVGID_30_)">
+								
+									<defs>
+										<rect id="SVGID_31_" x="730.24" y="-248.76" width="337.52" height="337.52"/>
+									</defs>
+									<clipPath id="SVGID_32_">
+										<use xlink:href="#SVGID_31_"  overflow="visible"/>
+									</clipPath>
+									<g clip-path="url(#SVGID_32_)">
+										<defs>
+											<path id="SVGID_33_" d="M730.24-80c0,93.204,75.557,168.76,168.76,168.76S1067.76,13.204,1067.76-80
+												S992.203-248.76,899-248.76S730.24-173.204,730.24-80"/>
+										</defs>
+										<clipPath id="SVGID_34_">
+											<use xlink:href="#SVGID_33_"  overflow="visible"/>
+										</clipPath>
+										
+											<radialGradient id="SVGID_35_" cx="1.3911" cy="601.9531" r="1" gradientTransform="matrix(168.7598 0 0 -168.7598 664.1968 101505.5703)" gradientUnits="userSpaceOnUse">
+											<stop  offset="0" style="stop-color:#220504"/>
+											<stop  offset="0.73" style="stop-color:#974026"/>
+											<stop  offset="1" style="stop-color:#220504"/>
+										</radialGradient>
+										
+											<rect x="730.24" y="-248.76" clip-path="url(#SVGID_34_)" fill="url(#SVGID_35_)" stroke="#000000" width="337.52" height="337.52"/>
+										<use xlink:href="#SVGID_33_"  overflow="visible" fill="none" stroke="#000000"/>
+									 <style>									<use xlink:href="#SVGID_31_"  overflow="visible" fill="none" stroke="#000000"/>
+								 <style>							 <style>							<g opacity="0.5" clip-path="url(#SVGID_30_)">
+								
+									<defs>
+										<rect id="SVGID_37_" x="814.62" y="-164.38" width="168.76" height="168.76"/>
+									</defs>
+									<clipPath id="SVGID_38_">
+										<use xlink:href="#SVGID_37_"  overflow="visible"/>
+									</clipPath>
+									<g clip-path="url(#SVGID_38_)">
+										<defs>
+											<path id="SVGID_39_" d="M814.62-80c0,46.602,37.778,84.38,84.38,84.38S983.38-33.398,983.38-80
+												s-37.778-84.38-84.38-84.38S814.62-126.602,814.62-80"/>
+										</defs>
+										<clipPath id="SVGID_40_">
+											<use xlink:href="#SVGID_39_"  overflow="visible"/>
+										</clipPath>
+										
+											<radialGradient id="SVGID_41_" cx="2.7837" cy="603.9092" r="1" gradientTransform="matrix(84.3799 0 0 -84.3799 664.0984 50877.7852)" gradientUnits="userSpaceOnUse">
+											<stop  offset="0" style="stop-color:#FFFFFF"/>
+											<stop  offset="0.15" style="stop-color:#FFFFFF"/>
+											<stop  offset="0.2112" style="stop-color:#E4D1D1"/>
+											<stop  offset="0.2917" style="stop-color:#C39A9B"/>
+											<stop  offset="0.3612" style="stop-color:#AC7274"/>
+											<stop  offset="0.4163" style="stop-color:#9D5A5C"/>
+											<stop  offset="0.45" style="stop-color:#985153"/>
+											<stop  offset="0.5709" style="stop-color:#6A3434"/>
+											<stop  offset="0.6929" style="stop-color:#431A1A"/>
+											<stop  offset="0.7902" style="stop-color:#2B0B0A"/>
+											<stop  offset="0.85" style="stop-color:#220504"/>
+											<stop  offset="0.8573" style="stop-color:#260705"/>
+											<stop  offset="0.8648" style="stop-color:#330C08"/>
+											<stop  offset="0.8725" style="stop-color:#47150C"/>
+											<stop  offset="0.8803" style="stop-color:#652113"/>
+											<stop  offset="0.8881" style="stop-color:#8A311B"/>
+											<stop  offset="0.8959" style="stop-color:#B74525"/>
+											<stop  offset="0.9" style="stop-color:#D2502B"/>
+											<stop  offset="0.9023" style="stop-color:#C84C29"/>
+											<stop  offset="0.914" style="stop-color:#9D391F"/>
+											<stop  offset="0.9262" style="stop-color:#772917"/>
+											<stop  offset="0.9388" style="stop-color:#581C10"/>
+											<stop  offset="0.9519" style="stop-color:#40120B"/>
+											<stop  offset="0.9659" style="stop-color:#2F0B07"/>
+											<stop  offset="0.9811" style="stop-color:#250605"/>
+											<stop  offset="1" style="stop-color:#220504"/>
+										</radialGradient>
+										
+											<rect x="814.62" y="-164.38" clip-path="url(#SVGID_40_)" fill="url(#SVGID_41_)" stroke="#000000" width="168.76" height="168.76"/>
+										<use xlink:href="#SVGID_39_"  overflow="visible" fill="none" stroke="#000000"/>
+									 <style>									<use xlink:href="#SVGID_37_"  overflow="visible" fill="none" stroke="#000000"/>
+								 <style>							 <style>							<g clip-path="url(#SVGID_30_)">
+								
+									<defs>
+										<rect id="SVGID_43_" x="828.684" y="-150.317" width="140.633" height="140.633"/>
+									</defs>
+									<clipPath id="SVGID_44_">
+										<use xlink:href="#SVGID_43_"  overflow="visible"/>
+									</clipPath>
+									<g clip-path="url(#SVGID_44_)">
+										<defs>
+											<path id="SVGID_45_" d="M828.684-80c0,38.835,31.481,70.316,70.316,70.316S969.316-41.165,969.316-80
+												S937.835-150.317,899-150.317S828.684-118.835,828.684-80"/>
+										</defs>
+										<clipPath id="SVGID_46_">
+											<use xlink:href="#SVGID_45_"  overflow="visible"/>
+										</clipPath>
+										
+											<radialGradient id="SVGID_47_" cx="3.3433" cy="604.6934" r="1" gradientTransform="matrix(70.3164 0 0 -70.3164 663.9366 42439.9219)" gradientUnits="userSpaceOnUse">
+											<stop  offset="0" style="stop-color:#FFFFFF"/>
+											<stop  offset="0.15" style="stop-color:#FFFFFF"/>
+											<stop  offset="0.2823" style="stop-color:#C2C2C2"/>
+											<stop  offset="0.4252" style="stop-color:#888888"/>
+											<stop  offset="0.5636" style="stop-color:#575757"/>
+											<stop  offset="0.6936" style="stop-color:#313131"/>
+											<stop  offset="0.8134" style="stop-color:#161616"/>
+											<stop  offset="0.9192" style="stop-color:#060606"/>
+											<stop  offset="1" style="stop-color:#000000"/>
+										</radialGradient>
+										
+											<rect x="828.684" y="-150.317" clip-path="url(#SVGID_46_)" fill="url(#SVGID_47_)" stroke="#000000" width="140.633" height="140.633"/>
+										<use xlink:href="#SVGID_45_"  overflow="visible" fill="none" stroke="#000000"/>
+									 <style>									<use xlink:href="#SVGID_43_"  overflow="visible" fill="none" stroke="#000000"/>
+								 <style>							 <style>							<g opacity="0.03" clip-path="url(#SVGID_30_)">
+								
+									<defs>
+										<rect id="SVGID_49_" x="550.77" y="-428.231" width="696.461" height="696.462"/>
+									</defs>
+									<clipPath id="SVGID_50_">
+										<use xlink:href="#SVGID_49_"  overflow="visible"/>
+									</clipPath>
+									<use xlink:href="#SVGID_49_"  overflow="visible" fill="none" stroke="#000000"/>
+								 <style>							 <style>							<use xlink:href="#SVGID_29_"  overflow="visible" fill="none" stroke="#000000"/>
+						 <style>						<text transform="matrix(1 0 0 1 365 -63.2002)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">F</tspan><tspan x="16.596" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">irst t</tspan><tspan x="82.512" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">r</tspan><tspan x="94.428" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">imes</tspan><tspan x="165.166" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">t</tspan><tspan x="176.866" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">er                            </tspan><tspan x="420.365" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">S</tspan><tspan x="438.329" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">e</tspan><tspan x="456.365" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">c</tspan><tspan x="472.277" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">ond t</tspan><tspan x="551.872" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">r</tspan><tspan x="563.751" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">imes</tspan><tspan x="634.491" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">t</tspan><tspan x="646.191" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">er                      </tspan><tspan x="843.899" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36" letter-spacing="-1"> </tspan><tspan x="850.092" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">T</tspan><tspan x="867.731" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">hi</tspan><tspan x="896.135" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">r</tspan><tspan x="907.582" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">d t</tspan><tspan x="947.434" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">r</tspan><tspan x="959.349" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">imes</tspan><tspan x="1030.089" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">t</tspan><tspan x="1041.825" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="36">er</tspan></text>
+						<text transform="matrix(1 0 0 1 365 -20)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">U</tspan><tspan x="7.704" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">sually sa</tspan><tspan x="49.246" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">f</tspan><tspan x="52.606" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">e</tspan></text>
+						<text transform="matrix(1 0 0 1 316.9883 -365.0879)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">1 </tspan><tspan x="17.399" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">H</tspan><tspan x="33.263" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">ype</tspan><tspan x="70.247" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">r</tspan><tspan x="77.855" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">emesis </tspan><tspan x="151.631" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">g</tspan><tspan x="164.926" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">r</tspan><tspan x="172.678" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">a</tspan><tspan x="184.078" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">vidarum</tspan></text>
+						<text transform="matrix(1 0 0 1 316.9883 -350.688)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">M</tspan><tspan x="9.792" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">ild solita</tspan><tspan x="51.48" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="55.704" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">y </tspan><tspan x="63.899" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="67.775" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">aise in A</tspan><tspan x="109.031" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12" letter-spacing="-1">L</tspan><tspan x="113.65" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">T</tspan><tspan x="118.895" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">, AS</tspan><tspan x="137.183" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">T</tspan><tspan x="142.427" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">, bilirubin in 50%</tspan></text>
+						<text transform="matrix(1 0 0 1 316.9883 -321.8882)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">A</tspan><tspan x="7.308" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">n</tspan><tspan x="13.824" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">y gest</tspan><tspan x="43.463" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">a</tspan><tspan x="49.2" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">tional age</tspan></text>
+						<text transform="matrix(1 0 0 1 316.9883 -307.4878)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">1)</tspan><tspan x="9.563" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12"> </tspan><tspan x="11.688" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">V</tspan><tspan x="18.191" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">i</tspan><tspan x="21" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="24.863" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">al hep</tspan><tspan x="55.523" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">a</tspan><tspan x="61.258" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">titis (hep</tspan><tspan x="105.021" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">a</tspan><tspan x="110.758" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">titis e - [1] 20%. </tspan><tspan x="188.756" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">D</tspan><tspan x="196.795" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">e</tspan><tspan x="202.807" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">a</tspan><tspan x="208.556" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">th in 20% in thi</tspan><tspan x="283.555" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="287.357" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">d t</tspan><tspan x="300.642" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="304.613" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">imes</tspan><tspan x="328.193" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">t</tspan><tspan x="332.093" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">er)</tspan></text>
+						<text transform="matrix(1 0 0 1 316.9883 -293.0879)" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">2) Cholelithiasis</text>
+						<text transform="matrix(1 0 0 1 316.9883 -278.688)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">3)Cholestasis of p</tspan><tspan x="87.442" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="91.246" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">e</tspan><tspan x="97.258" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">g</tspan><tspan x="103.906" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">nan</tspan><tspan x="123.01" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">c</tspan><tspan x="128.603" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">y</tspan></text>
+						<text transform="matrix(1 0 0 1 316.9883 -249.8877)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">Dia</tspan><tspan x="16.584" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">g</tspan><tspan x="23.232" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">nosis</tspan></text>
+						<text transform="matrix(1 0 0 1 316.9883 -235.4878)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">V</tspan><tspan x="6.312" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">e</tspan><tspan x="12.324" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="16.535" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">y </tspan><tspan x="24.731" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="28.607" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">aised bile acid</tspan></text>
+						<text transform="matrix(1 0 0 1 316.9883 -221.0879)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">V</tspan><tspan x="6.312" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">e</tspan><tspan x="12.324" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="16.535" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">y </tspan><tspan x="24.731" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="28.607" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">aised alk phos</tspan></text>
+						<text transform="matrix(1 0 0 1 316.9883 -206.688)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">R</tspan><tspan x="6.588" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">aised AS</tspan><tspan x="48.516" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">T</tspan><tspan x="53.76" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">, A</tspan><tspan x="66.132" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12" letter-spacing="-1">L</tspan><tspan x="70.752" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">T</tspan><tspan x="75.996" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">, bilirubin</tspan></text>
+						<text transform="matrix(1 0 0 1 316.9883 -192.2881)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">No</tspan><tspan x="14.484" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="18.456" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">mal PT</tspan></text>
+						<text transform="matrix(1 0 0 1 316.9883 -163.4878)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">NB:No </tspan><tspan x="33.912" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">f</tspan><tspan x="37.271" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">e</tspan><tspan x="43.283" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">v</tspan><tspan x="48.947" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">er/hep</tspan><tspan x="82.498" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">a</tspan><tspan x="88.245" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">t</tspan><tspan x="92.145" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">omegaly/jaundi</tspan><tspan x="171.393" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">c</tspan><tspan x="176.708" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">e without pru</tspan><tspan x="244.615" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="248.575" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">itus</tspan></text>
+						<text transform="matrix(1 0 0 1.0182 160 189.3223)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">P</tspan><tspan x="12.408" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">r</tspan><tspan x="20.016" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">e</tspan><tspan x="32.04" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">g</tspan><tspan x="45.335" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">nan</tspan><tspan x="83.543" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">c</tspan><tspan x="94.727" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">y with p</tspan><tspan x="174.405" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">r</tspan><tspan x="182.013" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">e</tspan><tspan x="194.709" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">-</tspan><tspan x="202.509" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">e</tspan><tspan x="214.484" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">xisting li</tspan><tspan x="297.379" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">v</tspan><tspan x="308.707" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">er disease</tspan></text>
+						<g opacity="0.25">
+							<text transform="matrix(1 0 0 1 427 240.7559)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">Li</tspan><tspan x="16.943" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">v</tspan><tspan x="28.271" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">er t</tspan><tspan x="61.176" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">r</tspan><tspan x="68.928" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">anspla</tspan><tspan x="134.206" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">n</tspan><tspan x="147.43" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">t</tspan><tspan x="155.373" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">a</tspan><tspan x="166.846" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">tion</tspan></text>
+							
+								<defs>
+									<rect id="SVGID_51_" x="971.769" y="-423.231" width="696.462" height="696.462"/>
+								</defs>
+								<clipPath id="SVGID_52_">
+									<use xlink:href="#SVGID_51_"  overflow="visible"/>
+								</clipPath>
+								<g opacity="0.15" clip-path="url(#SVGID_52_)">
+									
+										<defs>
+											<rect id="SVGID_53_" x="1151.24" y="-243.76" width="337.52" height="337.52"/>
+										</defs>
+										<clipPath id="SVGID_54_">
+											<use xlink:href="#SVGID_53_"  overflow="visible"/>
+										</clipPath>
+										<g clip-path="url(#SVGID_54_)">
+											<defs>
+												<path id="SVGID_55_" d="M1151.24-75c0,93.204,75.557,168.76,168.76,168.76S1488.76,18.204,1488.76-75
+													S1413.203-243.76,1320-243.76S1151.24-168.204,1151.24-75"/>
+											</defs>
+											<clipPath id="SVGID_56_">
+												<use xlink:href="#SVGID_55_"  overflow="visible"/>
+											</clipPath>
+											
+												<radialGradient id="SVGID_57_" cx="1.3911" cy="601.9531" r="1" gradientTransform="matrix(168.7598 0 0 -168.7598 1085.1968 101510.5703)" gradientUnits="userSpaceOnUse">
+												<stop  offset="0" style="stop-color:#220504"/>
+												<stop  offset="0.73" style="stop-color:#974026"/>
+												<stop  offset="1" style="stop-color:#220504"/>
+											</radialGradient>
+											
+												<rect x="1151.24" y="-243.76" clip-path="url(#SVGID_56_)" fill="url(#SVGID_57_)" stroke="#000000" width="337.52" height="337.52"/>
+											<use xlink:href="#SVGID_55_"  overflow="visible" fill="none" stroke="#000000"/>
+										 <style>										<use xlink:href="#SVGID_53_"  overflow="visible" fill="none" stroke="#000000"/>
+									 <style>								 <style>								<g opacity="0.5" clip-path="url(#SVGID_52_)">
+									
+										<defs>
+											<rect id="SVGID_59_" x="1235.62" y="-159.38" width="168.76" height="168.76"/>
+										</defs>
+										<clipPath id="SVGID_60_">
+											<use xlink:href="#SVGID_59_"  overflow="visible"/>
+										</clipPath>
+										<g clip-path="url(#SVGID_60_)">
+											<defs>
+												<path id="SVGID_61_" d="M1235.62-75c0,46.602,37.778,84.38,84.38,84.38s84.38-37.778,84.38-84.38
+													c0-46.602-37.778-84.38-84.38-84.38S1235.62-121.602,1235.62-75"/>
+											</defs>
+											<clipPath id="SVGID_62_">
+												<use xlink:href="#SVGID_61_"  overflow="visible"/>
+											</clipPath>
+											
+												<radialGradient id="SVGID_63_" cx="2.7837" cy="603.9082" r="1" gradientTransform="matrix(84.3799 0 0 -84.3799 1085.0984 50882.7852)" gradientUnits="userSpaceOnUse">
+												<stop  offset="0" style="stop-color:#FFFFFF"/>
+												<stop  offset="0.15" style="stop-color:#FFFFFF"/>
+												<stop  offset="0.2112" style="stop-color:#E4D1D1"/>
+												<stop  offset="0.2917" style="stop-color:#C39A9B"/>
+												<stop  offset="0.3612" style="stop-color:#AC7274"/>
+												<stop  offset="0.4163" style="stop-color:#9D5A5C"/>
+												<stop  offset="0.45" style="stop-color:#985153"/>
+												<stop  offset="0.5709" style="stop-color:#6A3434"/>
+												<stop  offset="0.6929" style="stop-color:#431A1A"/>
+												<stop  offset="0.7902" style="stop-color:#2B0B0A"/>
+												<stop  offset="0.85" style="stop-color:#220504"/>
+												<stop  offset="0.8573" style="stop-color:#260705"/>
+												<stop  offset="0.8648" style="stop-color:#330C08"/>
+												<stop  offset="0.8725" style="stop-color:#47150C"/>
+												<stop  offset="0.8803" style="stop-color:#652113"/>
+												<stop  offset="0.8881" style="stop-color:#8A311B"/>
+												<stop  offset="0.8959" style="stop-color:#B74525"/>
+												<stop  offset="0.9" style="stop-color:#D2502B"/>
+												<stop  offset="0.9023" style="stop-color:#C84C29"/>
+												<stop  offset="0.914" style="stop-color:#9D391F"/>
+												<stop  offset="0.9262" style="stop-color:#772917"/>
+												<stop  offset="0.9388" style="stop-color:#581C10"/>
+												<stop  offset="0.9519" style="stop-color:#40120B"/>
+												<stop  offset="0.9659" style="stop-color:#2F0B07"/>
+												<stop  offset="0.9811" style="stop-color:#250605"/>
+												<stop  offset="1" style="stop-color:#220504"/>
+											</radialGradient>
+											
+												<rect x="1235.62" y="-159.38" clip-path="url(#SVGID_62_)" fill="url(#SVGID_63_)" stroke="#000000" width="168.76" height="168.76"/>
+											<use xlink:href="#SVGID_61_"  overflow="visible" fill="none" stroke="#000000"/>
+										 <style>										<use xlink:href="#SVGID_59_"  overflow="visible" fill="none" stroke="#000000"/>
+									 <style>								 <style>								<g clip-path="url(#SVGID_52_)">
+									
+										<defs>
+											<rect id="SVGID_65_" x="1249.68" y="-145.317" width="140.641" height="140.633"/>
+										</defs>
+										<clipPath id="SVGID_66_">
+											<use xlink:href="#SVGID_65_"  overflow="visible"/>
+										</clipPath>
+										<g clip-path="url(#SVGID_66_)">
+											<defs>
+												<path id="SVGID_67_" d="M1249.684-75c0,38.835,31.481,70.316,70.316,70.316s70.316-31.481,70.316-70.316
+													s-31.481-70.317-70.316-70.317S1249.684-113.835,1249.684-75"/>
+											</defs>
+											<clipPath id="SVGID_68_">
+												<use xlink:href="#SVGID_67_"  overflow="visible"/>
+											</clipPath>
+											
+												<radialGradient id="SVGID_69_" cx="3.3428" cy="604.6943" r="1" gradientTransform="matrix(70.3164 0 0 -70.3164 1084.9366 42444.9219)" gradientUnits="userSpaceOnUse">
+												<stop  offset="0" style="stop-color:#FFFFFF"/>
+												<stop  offset="0.15" style="stop-color:#FFFFFF"/>
+												<stop  offset="0.2823" style="stop-color:#C2C2C2"/>
+												<stop  offset="0.4252" style="stop-color:#888888"/>
+												<stop  offset="0.5636" style="stop-color:#575757"/>
+												<stop  offset="0.6936" style="stop-color:#313131"/>
+												<stop  offset="0.8134" style="stop-color:#161616"/>
+												<stop  offset="0.9192" style="stop-color:#060606"/>
+												<stop  offset="1" style="stop-color:#000000"/>
+											</radialGradient>
+											
+												<rect x="1249.684" y="-145.317" clip-path="url(#SVGID_68_)" fill="url(#SVGID_69_)" stroke="#000000" width="140.633" height="140.633"/>
+											<use xlink:href="#SVGID_67_"  overflow="visible" fill="none" stroke="#000000"/>
+										 <style>										<use xlink:href="#SVGID_65_"  overflow="visible" fill="none" stroke="#000000"/>
+									 <style>								 <style>								<g opacity="0.03" clip-path="url(#SVGID_52_)">
+									
+										<defs>
+											<rect id="SVGID_71_" x="971.769" y="-423.231" width="696.462" height="696.462"/>
+										</defs>
+										<clipPath id="SVGID_72_">
+											<use xlink:href="#SVGID_71_"  overflow="visible"/>
+										</clipPath>
+										<use xlink:href="#SVGID_71_"  overflow="visible" fill="none" stroke="#000000"/>
+									 <style>								 <style>								<use xlink:href="#SVGID_51_"  overflow="visible" fill="none" stroke="#000000"/>
+							 <style>							<text transform="matrix(1 0 0 1 427 269.5566)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">P</tspan><tspan x="6.084" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">o</tspan><tspan x="12.672" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="16.883" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">tal </tspan><tspan x="32.016" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">h</tspan><tspan x="38.52" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">ype</tspan><tspan x="57.011" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="61.211" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">t</tspan><tspan x="65.122" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">ension</tspan></text>
+							<text transform="matrix(1 0 0 1 427 283.9561)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">M</tspan><tspan x="9.72" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">o</tspan><tspan x="16.308" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="20.268" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">bidi</tspan><tspan x="39.479" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">t</tspan><tspan x="43.56" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">y = 30-50% du </tspan><tspan x="117.73" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">t</tspan><tspan x="121.643" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">o SBP/HE</tspan></text>
+							<path stroke="#000000" d="M427.768,297.085c0.468,0.288,1.151,0.527,1.871,0.527c1.067,0,1.691-0.563,1.691-1.379
+								c0-0.756-0.432-1.188-1.523-1.607c-1.319-0.468-2.135-1.151-2.135-2.29c0-1.26,1.043-2.195,2.614-2.195
+								c0.827,0,1.427,0.192,1.787,0.396l-0.288,0.852c-0.264-0.144-0.803-0.384-1.535-0.384c-1.104,0-1.523,0.66-1.523,1.212
+								c0,0.755,0.492,1.127,1.607,1.559c1.367,0.528,2.063,1.188,2.063,2.375c0,1.247-0.923,2.339-2.83,2.339
+								c-0.779,0-1.631-0.24-2.063-0.528L427.768,297.085z M433.791,294.446c0-0.743-0.023-1.343-0.047-1.895h0.947l0.047,0.995
+								h0.024c0.433-0.708,1.116-1.127,2.063-1.127c1.402,0,2.459,1.187,2.459,2.95c0,2.087-1.271,3.118-2.639,3.118
+								c-0.768,0-1.439-0.336-1.787-0.912h-0.024v3.154h-1.044V294.446z M434.835,295.993c0,0.156,0.024,0.3,0.048,0.432
+								c0.191,0.732,0.828,1.235,1.583,1.235c1.116,0,1.763-0.911,1.763-2.242c0-1.163-0.611-2.159-1.727-2.159
+								c-0.72,0-1.391,0.516-1.596,1.308c-0.035,0.132-0.071,0.288-0.071,0.432V295.993z M445.873,295.406
+								c0,2.146-1.488,3.082-2.891,3.082c-1.571,0-2.783-1.151-2.783-2.986c0-1.943,1.271-3.082,2.879-3.082
+								C444.745,292.42,445.873,293.631,445.873,295.406z M441.268,295.466c0,1.271,0.73,2.23,1.763,2.23
+								c1.007,0,1.763-0.947,1.763-2.255c0-0.983-0.492-2.23-1.738-2.23C441.807,293.211,441.268,294.362,441.268,295.466z
+								 M447.207,294.122c0-0.6-0.012-1.091-0.047-1.57h0.935l0.06,0.959h0.024c0.288-0.552,0.96-1.091,1.919-1.091
+								c0.804,0,2.051,0.479,2.051,2.47v3.467h-1.055v-3.347c0-0.936-0.348-1.715-1.344-1.715c-0.695,0-1.235,0.492-1.415,1.079
+								c-0.048,0.132-0.072,0.313-0.072,0.492v3.49h-1.056V294.122z M455.091,291.16v1.392h1.511v0.803h-1.511v3.131
+								c0,0.72,0.204,1.127,0.792,1.127c0.287,0,0.455-0.023,0.611-0.071l0.048,0.791c-0.204,0.084-0.528,0.156-0.936,0.156
+								c-0.491,0-0.888-0.168-1.14-0.456c-0.3-0.312-0.408-0.827-0.408-1.511v-3.167h-0.898v-0.803h0.898v-1.067L455.091,291.16z
+								 M461.869,296.965c0,0.504,0.023,0.995,0.096,1.392h-0.959l-0.084-0.731h-0.036c-0.324,0.455-0.948,0.863-1.775,0.863
+								c-1.175,0-1.774-0.828-1.774-1.667c0-1.403,1.247-2.171,3.49-2.159v-0.12c0-0.479-0.133-1.343-1.32-1.343
+								c-0.539,0-1.104,0.168-1.511,0.432l-0.239-0.695c0.479-0.313,1.175-0.516,1.906-0.516c1.775,0,2.207,1.211,2.207,2.374
+								V296.965z M460.85,295.394c-1.151-0.023-2.459,0.181-2.459,1.308c0,0.684,0.456,1.008,0.996,1.008
+								c0.756,0,1.234-0.48,1.402-0.972c0.037-0.108,0.061-0.229,0.061-0.336V295.394z M463.575,294.122
+								c0-0.6-0.013-1.091-0.048-1.57h0.936l0.06,0.959h0.024c0.287-0.552,0.959-1.091,1.919-1.091c0.804,0,2.051,0.479,2.051,2.47
+								v3.467h-1.056v-3.347c0-0.936-0.348-1.715-1.344-1.715c-0.695,0-1.234,0.492-1.414,1.079
+								c-0.049,0.132-0.072,0.313-0.072,0.492v3.49h-1.056V294.122z M470.822,295.646c0.024,1.428,0.936,2.015,1.991,2.015
+								c0.756,0,1.212-0.132,1.607-0.3l0.18,0.756c-0.372,0.168-1.007,0.372-1.931,0.372c-1.787,0-2.854-1.188-2.854-2.938
+								s1.031-3.13,2.723-3.13c1.895,0,2.398,1.667,2.398,2.734c0,0.216-0.024,0.384-0.036,0.491H470.822z M473.917,294.89
+								c0.013-0.671-0.276-1.715-1.463-1.715c-1.067,0-1.535,0.983-1.619,1.715H473.917z M481.5,295.406
+								c0,2.146-1.486,3.082-2.891,3.082c-1.57,0-2.781-1.151-2.781-2.986c0-1.943,1.271-3.082,2.878-3.082
+								C480.373,292.42,481.5,293.631,481.5,295.406z M476.895,295.466c0,1.271,0.732,2.23,1.764,2.23
+								c1.008,0,1.763-0.947,1.763-2.255c0-0.983-0.491-2.23-1.739-2.23C477.435,293.211,476.895,294.362,476.895,295.466z
+								 M487.692,296.773c0,0.6,0.013,1.127,0.048,1.583h-0.936l-0.06-0.947h-0.024c-0.275,0.468-0.887,1.079-1.918,1.079
+								c-0.912,0-2.004-0.504-2.004-2.543v-3.394h1.056v3.214c0,1.104,0.336,1.847,1.296,1.847c0.707,0,1.199-0.491,1.391-0.959
+								c0.061-0.156,0.096-0.348,0.096-0.54v-3.562h1.056V296.773z M489.303,297.276c0.313,0.204,0.863,0.42,1.392,0.42
+								c0.768,0,1.128-0.384,1.128-0.863c0-0.504-0.301-0.779-1.08-1.067c-1.043-0.372-1.535-0.947-1.535-1.644
+								c0-0.935,0.756-1.702,2.003-1.702c0.588,0,1.104,0.167,1.427,0.359l-0.264,0.768c-0.228-0.144-0.647-0.336-1.188-0.336
+								c-0.623,0-0.971,0.36-0.971,0.792c0,0.479,0.348,0.695,1.104,0.983c1.008,0.384,1.523,0.888,1.523,1.751
+								c0,1.02-0.792,1.751-2.172,1.751c-0.635,0-1.223-0.168-1.631-0.408L489.303,297.276z M500.82,296.965
+								c0,0.504,0.024,0.995,0.097,1.392h-0.96l-0.084-0.731h-0.035c-0.324,0.455-0.947,0.863-1.775,0.863
+								c-1.176,0-1.775-0.828-1.775-1.667c0-1.403,1.248-2.171,3.49-2.159v-0.12c0-0.479-0.132-1.343-1.319-1.343
+								c-0.54,0-1.103,0.168-1.511,0.432l-0.24-0.695c0.48-0.313,1.176-0.516,1.907-0.516c1.774,0,2.206,1.211,2.206,2.374V296.965z
+								 M499.801,295.394c-1.15-0.023-2.458,0.181-2.458,1.308c0,0.684,0.456,1.008,0.995,1.008c0.756,0,1.236-0.48,1.403-0.972
+								c0.036-0.108,0.06-0.229,0.06-0.336V295.394z M502.527,289.841h1.043v3.646h0.023c0.373-0.648,1.044-1.067,1.979-1.067
+								c1.439,0,2.459,1.199,2.446,2.962c0,2.075-1.307,3.106-2.602,3.106c-0.84,0-1.512-0.324-1.943-1.092h-0.036l-0.048,0.96
+								h-0.912c0.024-0.396,0.049-0.983,0.049-1.499V289.841z M503.57,296.029c0,0.132,0.023,0.264,0.049,0.384
+								c0.203,0.731,0.814,1.235,1.582,1.235c1.104,0,1.764-0.899,1.764-2.23c0-1.163-0.6-2.159-1.728-2.159
+								c-0.72,0-1.392,0.492-1.606,1.296c-0.024,0.119-0.061,0.264-0.061,0.432V296.029z M514.608,295.406
+								c0,2.146-1.487,3.082-2.891,3.082c-1.571,0-2.782-1.151-2.782-2.986c0-1.943,1.271-3.082,2.878-3.082
+								C513.48,292.42,514.608,293.631,514.608,295.406z M510.003,295.466c0,1.271,0.731,2.23,1.763,2.23
+								c1.008,0,1.764-0.947,1.764-2.255c0-0.983-0.492-2.23-1.74-2.23C510.543,293.211,510.003,294.362,510.003,295.466z
+								 M515.943,294.362c0-0.684-0.012-1.271-0.049-1.811h0.924l0.036,1.139h0.048c0.264-0.779,0.899-1.271,1.607-1.271
+								c0.119,0,0.203,0.012,0.3,0.035v0.996c-0.108-0.024-0.216-0.036-0.36-0.036c-0.743,0-1.271,0.563-1.415,1.355
+								c-0.024,0.144-0.048,0.312-0.048,0.491v3.095h-1.043V294.362z M521.426,291.16v1.392h1.512v0.803h-1.512v3.131
+								c0,0.72,0.204,1.127,0.792,1.127c0.288,0,0.456-0.023,0.612-0.071l0.047,0.791c-0.203,0.084-0.527,0.156-0.936,0.156
+								c-0.491,0-0.887-0.168-1.139-0.456c-0.3-0.312-0.408-0.827-0.408-1.511v-3.167h-0.899v-0.803h0.899v-1.067L521.426,291.16z
+								 M525.303,290.92c0.012,0.36-0.252,0.648-0.672,0.648c-0.372,0-0.636-0.288-0.636-0.648c0-0.371,0.276-0.659,0.659-0.659
+								C525.051,290.261,525.303,290.549,525.303,290.92z M524.127,298.356v-5.805h1.055v5.805H524.127z M532.188,295.406
+								c0,2.146-1.486,3.082-2.891,3.082c-1.57,0-2.781-1.151-2.781-2.986c0-1.943,1.271-3.082,2.878-3.082
+								C531.061,292.42,532.188,293.631,532.188,295.406z M527.582,295.466c0,1.271,0.732,2.23,1.764,2.23
+								c1.008,0,1.763-0.947,1.763-2.255c0-0.983-0.491-2.23-1.739-2.23C528.122,293.211,527.582,294.362,527.582,295.466z
+								 M533.523,294.122c0-0.6-0.013-1.091-0.049-1.57h0.936l0.061,0.959h0.023c0.288-0.552,0.959-1.091,1.919-1.091
+								c0.804,0,2.051,0.479,2.051,2.47v3.467h-1.056v-3.347c0-0.936-0.348-1.715-1.343-1.715c-0.696,0-1.235,0.492-1.415,1.079
+								c-0.049,0.132-0.072,0.313-0.072,0.492v3.49h-1.055V294.122z M544.682,291.544h-0.023l-1.355,0.731l-0.204-0.804l1.703-0.911
+								h0.899v7.796h-1.02V291.544z M553.2,291.448h-2.974l-0.301,2.003c0.18-0.024,0.348-0.048,0.637-0.048
+								c0.6,0,1.199,0.132,1.678,0.419c0.612,0.349,1.116,1.02,1.116,2.003c0,1.523-1.212,2.663-2.902,2.663
+								c-0.852,0-1.571-0.24-1.943-0.479l0.265-0.804c0.323,0.191,0.959,0.432,1.666,0.432c0.996,0,1.848-0.647,1.848-1.691
+								c-0.012-1.007-0.684-1.727-2.243-1.727c-0.443,0-0.792,0.048-1.079,0.084l0.504-3.742h3.729V291.448z M557.485,294.723v0.779
+								h-2.962v-0.779H557.485z M558.387,298.356v-0.647l0.828-0.804c1.99-1.896,2.891-2.902,2.902-4.078
+								c0-0.791-0.384-1.523-1.547-1.523c-0.708,0-1.296,0.36-1.656,0.66l-0.335-0.744c0.54-0.455,1.308-0.791,2.206-0.791
+								c1.68,0,2.387,1.151,2.387,2.267c0,1.439-1.043,2.603-2.686,4.186l-0.624,0.576v0.023h3.502v0.876H558.387z M569.725,294.374
+								c0,2.651-0.984,4.114-2.711,4.114c-1.523,0-2.555-1.428-2.578-4.006c0-2.614,1.127-4.054,2.71-4.054
+								C568.789,290.429,569.725,291.892,569.725,294.374z M565.49,294.494c0,2.027,0.624,3.179,1.584,3.179
+								c1.078,0,1.595-1.26,1.595-3.251c0-1.918-0.492-3.178-1.583-3.178C566.162,291.244,565.49,292.371,565.49,294.494z
+								 M572.414,290.429c1.08,0,1.799,0.84,1.799,2.326c0,1.644-0.863,2.459-1.871,2.459c-0.971,0-1.811-0.792-1.822-2.351
+								c0-1.56,0.852-2.435,1.883-2.435H572.414z M572.354,291.064c-0.646,0-0.995,0.779-0.995,1.763
+								c-0.024,0.983,0.349,1.751,1.008,1.751c0.695,0,1.007-0.743,1.007-1.774c0-0.948-0.275-1.739-1.007-1.739H572.354z
+								 M572.27,298.5l4.582-8.083h0.672l-4.594,8.083H572.27z M577.499,293.654c1.079,0,1.787,0.84,1.787,2.327
+								c0,1.644-0.863,2.459-1.858,2.459c-0.972,0-1.812-0.78-1.823-2.339c0-1.571,0.852-2.447,1.883-2.447H577.499z
+								 M577.439,294.29c-0.648,0-1.008,0.78-1.008,1.764c-0.012,0.995,0.372,1.751,1.02,1.751c0.695,0,1.008-0.744,1.008-1.775
+								c0-0.947-0.275-1.739-1.008-1.739H577.439z M585.373,290.033c-0.875,1.175-1.511,2.734-1.511,4.905
+								c0,2.135,0.659,3.67,1.511,4.869h-0.826c-0.756-0.996-1.572-2.531-1.572-4.869c0.012-2.363,0.816-3.898,1.572-4.905H585.373z
+								 M586.599,298.356v-5.002h-0.815v-0.803h0.815v-0.313c0-1.535,0.899-2.53,2.53-2.53c0.54,0,1.176,0.168,1.476,0.384
+								l-0.3,0.804c-0.252-0.18-0.707-0.336-1.223-0.336c-1.115,0-1.439,0.779-1.439,1.703v0.288h3.37v5.805h-1.044v-5.002h-2.326
+								v5.002H586.599z M592.768,294.362c0-0.684-0.013-1.271-0.049-1.811h0.924l0.035,1.139h0.049
+								c0.264-0.779,0.899-1.271,1.607-1.271c0.119,0,0.203,0.012,0.299,0.035v0.996c-0.107-0.024-0.215-0.036-0.359-0.036
+								c-0.744,0-1.271,0.563-1.415,1.355c-0.024,0.144-0.048,0.312-0.048,0.491v3.095h-1.043V294.362z M596.547,297.276
+								c0.313,0.204,0.863,0.42,1.391,0.42c0.768,0,1.128-0.384,1.128-0.863c0-0.504-0.3-0.779-1.079-1.067
+								c-1.043-0.372-1.535-0.947-1.535-1.644c0-0.935,0.756-1.702,2.003-1.702c0.587,0,1.103,0.167,1.427,0.359l-0.264,0.768
+								c-0.229-0.144-0.647-0.336-1.188-0.336c-0.623,0-0.971,0.36-0.971,0.792c0,0.479,0.348,0.695,1.104,0.983
+								c1.007,0.384,1.522,0.888,1.522,1.751c0,1.02-0.792,1.751-2.171,1.751c-0.636,0-1.223-0.168-1.631-0.408L596.547,297.276z
+								 M602.714,291.16v1.392h1.511v0.803h-1.511v3.131c0,0.72,0.204,1.127,0.792,1.127c0.287,0,0.455-0.023,0.611-0.071
+								l0.048,0.791c-0.204,0.084-0.527,0.156-0.935,0.156c-0.492,0-0.889-0.168-1.141-0.456c-0.299-0.312-0.407-0.827-0.407-1.511
+								v-3.167h-0.899v-0.803h0.899v-1.067L602.714,291.16z M609.23,291.16v1.392h1.511v0.803h-1.511v3.131
+								c0,0.72,0.203,1.127,0.791,1.127c0.288,0,0.456-0.023,0.611-0.071l0.049,0.791c-0.204,0.084-0.528,0.156-0.936,0.156
+								c-0.492,0-0.888-0.168-1.14-0.456c-0.3-0.312-0.407-0.827-0.407-1.511v-3.167h-0.9v-0.803h0.9v-1.067L609.23,291.16z
+								 M611.931,294.362c0-0.684-0.012-1.271-0.048-1.811h0.924l0.035,1.139h0.049c0.264-0.779,0.898-1.271,1.606-1.271
+								c0.12,0,0.204,0.012,0.3,0.035v0.996c-0.107-0.024-0.216-0.036-0.359-0.036c-0.744,0-1.271,0.563-1.416,1.355
+								c-0.023,0.144-0.047,0.312-0.047,0.491v3.095h-1.044V294.362z M617.078,290.92c0.012,0.36-0.252,0.648-0.672,0.648
+								c-0.371,0-0.636-0.288-0.636-0.648c0-0.371,0.276-0.659,0.659-0.659C616.826,290.261,617.078,290.549,617.078,290.92z
+								 M615.902,298.356v-5.805h1.056v5.805H615.902z M618.711,294.122c0-0.6-0.012-1.091-0.049-1.57h0.924l0.049,0.936h0.035
+								c0.324-0.552,0.863-1.067,1.823-1.067c0.792,0,1.392,0.479,1.644,1.163h0.023c0.18-0.324,0.408-0.576,0.647-0.756
+								c0.349-0.264,0.731-0.407,1.283-0.407c0.768,0,1.907,0.503,1.907,2.519v3.418h-1.031v-3.286c0-1.115-0.408-1.787-1.26-1.787
+								c-0.6,0-1.067,0.443-1.247,0.959c-0.048,0.145-0.084,0.336-0.084,0.528v3.586h-1.031v-3.479c0-0.923-0.407-1.595-1.212-1.595
+								c-0.659,0-1.139,0.527-1.307,1.056c-0.061,0.155-0.084,0.335-0.084,0.516v3.502h-1.031V294.122z M629.307,295.646
+								c0.023,1.428,0.936,2.015,1.99,2.015c0.756,0,1.211-0.132,1.607-0.3l0.18,0.756c-0.371,0.168-1.008,0.372-1.931,0.372
+								c-1.787,0-2.854-1.188-2.854-2.938s1.031-3.13,2.723-3.13c1.895,0,2.398,1.667,2.398,2.734c0,0.216-0.023,0.384-0.036,0.491
+								H629.307z M632.4,294.89c0.012-0.671-0.275-1.715-1.463-1.715c-1.067,0-1.535,0.983-1.619,1.715H632.4z M634.587,297.276
+								c0.312,0.204,0.863,0.42,1.392,0.42c0.767,0,1.127-0.384,1.127-0.863c0-0.504-0.3-0.779-1.079-1.067
+								c-1.044-0.372-1.536-0.947-1.536-1.644c0-0.935,0.756-1.702,2.004-1.702c0.587,0,1.103,0.167,1.427,0.359l-0.264,0.768
+								c-0.229-0.144-0.647-0.336-1.188-0.336c-0.624,0-0.972,0.36-0.972,0.792c0,0.479,0.348,0.695,1.104,0.983
+								c1.008,0.384,1.523,0.888,1.523,1.751c0,1.02-0.792,1.751-2.171,1.751c-0.636,0-1.224-0.168-1.632-0.408L634.587,297.276z
+								 M640.754,291.16v1.392h1.511v0.803h-1.511v3.131c0,0.72,0.204,1.127,0.792,1.127c0.287,0,0.455-0.023,0.611-0.071
+								l0.048,0.791c-0.204,0.084-0.527,0.156-0.936,0.156c-0.491,0-0.888-0.168-1.14-0.456c-0.3-0.312-0.407-0.827-0.407-1.511
+								v-3.167h-0.899v-0.803h0.899v-1.067L640.754,291.16z M643.971,295.646c0.023,1.428,0.935,2.015,1.99,2.015
+								c0.756,0,1.212-0.132,1.607-0.3l0.18,0.756c-0.372,0.168-1.008,0.372-1.931,0.372c-1.787,0-2.854-1.188-2.854-2.938
+								s1.031-3.13,2.723-3.13c1.895,0,2.398,1.667,2.398,2.734c0,0.216-0.024,0.384-0.036,0.491H643.971z M647.064,294.89
+								c0.012-0.671-0.275-1.715-1.463-1.715c-1.067,0-1.535,0.983-1.619,1.715H647.064z M649.395,294.362
+								c0-0.684-0.012-1.271-0.048-1.811h0.924l0.035,1.139h0.049c0.264-0.779,0.899-1.271,1.606-1.271
+								c0.12,0,0.204,0.012,0.3,0.035v0.996c-0.107-0.024-0.216-0.036-0.359-0.036c-0.744,0-1.271,0.563-1.415,1.355
+								c-0.024,0.144-0.048,0.312-0.048,0.491v3.095h-1.044V294.362z M656.45,295.646c0.024,1.428,0.936,2.015,1.991,2.015
+								c0.756,0,1.211-0.132,1.607-0.3l0.18,0.756c-0.372,0.168-1.008,0.372-1.932,0.372c-1.786,0-2.854-1.188-2.854-2.938
+								s1.031-3.13,2.722-3.13c1.896,0,2.399,1.667,2.399,2.734c0,0.216-0.024,0.384-0.036,0.491H656.45z M659.545,294.89
+								c0.012-0.671-0.276-1.715-1.464-1.715c-1.067,0-1.535,0.983-1.619,1.715H659.545z M661.73,297.276
+								c0.313,0.204,0.864,0.42,1.392,0.42c0.768,0,1.127-0.384,1.127-0.863c0-0.504-0.3-0.779-1.079-1.067
+								c-1.043-0.372-1.535-0.947-1.535-1.644c0-0.935,0.756-1.702,2.003-1.702c0.588,0,1.104,0.167,1.428,0.359l-0.265,0.768
+								c-0.228-0.144-0.647-0.336-1.188-0.336c-0.623,0-0.971,0.36-0.971,0.792c0,0.479,0.348,0.695,1.104,0.983
+								c1.007,0.384,1.522,0.888,1.522,1.751c0,1.02-0.791,1.751-2.171,1.751c-0.635,0-1.223-0.168-1.631-0.408L661.73,297.276z
+								 M666.627,294.446c0-0.743-0.024-1.343-0.048-1.895h0.947l0.048,0.995h0.023c0.433-0.708,1.116-1.127,2.063-1.127
+								c1.403,0,2.459,1.187,2.459,2.95c0,2.087-1.271,3.118-2.639,3.118c-0.768,0-1.439-0.336-1.787-0.912h-0.024v3.154h-1.043
+								V294.446z M667.67,295.993c0,0.156,0.024,0.3,0.048,0.432c0.192,0.732,0.828,1.235,1.583,1.235
+								c1.116,0,1.764-0.911,1.764-2.242c0-1.163-0.612-2.159-1.728-2.159c-0.72,0-1.391,0.516-1.595,1.308
+								c-0.036,0.132-0.072,0.288-0.072,0.432V295.993z M674.042,295.646c0.024,1.428,0.936,2.015,1.991,2.015
+								c0.756,0,1.211-0.132,1.607-0.3l0.18,0.756c-0.372,0.168-1.008,0.372-1.931,0.372c-1.787,0-2.854-1.188-2.854-2.938
+								s1.031-3.13,2.723-3.13c1.895,0,2.398,1.667,2.398,2.734c0,0.216-0.024,0.384-0.036,0.491H674.042z M677.137,294.89
+								c0.012-0.671-0.276-1.715-1.463-1.715c-1.067,0-1.535,0.983-1.619,1.715H677.137z M683.604,298.141
+								c-0.275,0.144-0.888,0.348-1.667,0.348c-1.751,0-2.891-1.199-2.891-2.975c0-1.787,1.224-3.082,3.118-3.082
+								c0.624,0,1.176,0.155,1.464,0.3l-0.24,0.815c-0.252-0.144-0.647-0.275-1.224-0.275c-1.331,0-2.051,0.983-2.051,2.194
+								c0,1.343,0.863,2.171,2.015,2.171c0.6,0,0.996-0.156,1.296-0.288L683.604,298.141z M686.019,290.92
+								c0.012,0.36-0.252,0.648-0.672,0.648c-0.372,0-0.636-0.288-0.636-0.648c0-0.371,0.275-0.659,0.659-0.659
+								C685.767,290.261,686.019,290.549,686.019,290.92z M684.843,298.356v-5.805h1.056v5.805H684.843z M691.729,296.965
+								c0,0.504,0.023,0.995,0.096,1.392h-0.959l-0.084-0.731h-0.036c-0.324,0.455-0.947,0.863-1.775,0.863
+								c-1.175,0-1.774-0.828-1.774-1.667c0-1.403,1.247-2.171,3.489-2.159v-0.12c0-0.479-0.132-1.343-1.319-1.343
+								c-0.539,0-1.103,0.168-1.511,0.432l-0.24-0.695c0.48-0.313,1.176-0.516,1.907-0.516c1.775,0,2.207,1.211,2.207,2.374V296.965
+								z M690.709,295.394c-1.151-0.023-2.459,0.181-2.459,1.308c0,0.684,0.456,1.008,0.996,1.008c0.755,0,1.235-0.48,1.403-0.972
+								c0.035-0.108,0.06-0.229,0.06-0.336V295.394z M693.435,289.841h1.056v8.516h-1.056V289.841z M696.267,289.841h1.056v8.516
+								h-1.056V289.841z M699.482,292.552l1.271,3.43c0.132,0.384,0.275,0.84,0.371,1.188h0.024
+								c0.107-0.348,0.228-0.792,0.372-1.212l1.151-3.405h1.115l-1.583,4.138c-0.756,1.99-1.271,3.01-1.991,3.634
+								c-0.516,0.456-1.031,0.636-1.295,0.684l-0.265-0.888c0.265-0.084,0.612-0.252,0.924-0.516
+								c0.288-0.228,0.647-0.636,0.888-1.176c0.048-0.107,0.084-0.191,0.084-0.251c0-0.061-0.024-0.145-0.072-0.276l-2.146-5.349
+								H699.482z M704.114,299.808c0.852-1.188,1.512-2.747,1.512-4.905c0-2.147-0.647-3.683-1.512-4.869h0.816
+								c0.768,0.983,1.57,2.519,1.57,4.881c0,2.351-0.803,3.874-1.57,4.894H704.114z"/>
+							<text transform="matrix(1 0 0 1 780 255.1563)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">C</tspan><tspan x="6.84" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">o</tspan><tspan x="13.428" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">n</tspan><tspan x="20.052" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">tinue on cu</tspan><tspan x="76.439" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="80.399" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="84.216" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">e</tspan><tspan x="90.228" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">n</tspan><tspan x="96.852" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">t the</tspan><tspan x="120.011" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="123.887" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">a</tspan><tspan x="129.671" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">p</tspan><tspan x="136.427" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">y the</tspan><tspan x="161.267" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="165.082" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">e is no </tspan><tspan x="199.533" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">t</tspan><tspan x="203.433" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">e</tspan><tspan x="209.444" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">ra</tspan><tspan x="219.057" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">t</tspan><tspan x="222.969" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">ogenici</tspan><tspan x="259.928" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">t</tspan><tspan x="263.995" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">y</tspan></text>
+							<text transform="matrix(1 0 0 1 194 242.04)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">I</tspan><tspan x="5.976" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">mmunosupp</tspan><tspan x="135.768" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">r</tspan><tspan x="143.375" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">essi</tspan><tspan x="180.022" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">v</tspan><tspan x="191.351" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">es</tspan></text>
+							<text transform="matrix(1 0 0 1 194 270.8398)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">U</tspan><tspan x="7.704" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">sually sa</tspan><tspan x="49.247" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">f</tspan><tspan x="52.606" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">e in p</tspan><tspan x="80.001" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="83.805" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">e</tspan><tspan x="89.817" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">g</tspan><tspan x="96.465" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">nan</tspan><tspan x="115.569" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">c</tspan><tspan x="121.149" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">y</tspan></text>
+							<rect x="159" y="211" fill="none" stroke="#000000" width="1320" height="105"/>
+							<text transform="matrix(1 0 0 1 737 -581.96)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">A</tspan><tspan x="14.615" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">n</tspan><tspan x="27.647" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">y </tspan><tspan x="44.039" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">G</tspan><tspan x="59.663" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">est</tspan><tspan x="89.135" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">a</tspan><tspan x="100.632" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">tional </tspan><tspan x="163.007" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">A</tspan><tspan x="177.406" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="24">ge</tspan></text>
+							<text transform="matrix(1 0 0 1 737 -553.1602)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">1.</tspan><tspan x="8.64" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12"> </tspan><tspan x="10.764" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">V</tspan><tspan x="17.268" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">i</tspan><tspan x="20.075" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="23.951" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">al Hep</tspan><tspan x="55.775" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">a</tspan><tspan x="61.523" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">titis- Hep E- fulmina</tspan><tspan x="159.609" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">n</tspan><tspan x="166.233" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">t in 20% in 3</tspan><tspan x="227.289" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="231.105" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">d t</tspan><tspan x="244.389" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="248.349" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">imes</tspan><tspan x="271.928" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">t</tspan><tspan x="275.839" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">er</tspan></text>
+							<text transform="matrix(1 0 0 1 737 -524.3604)" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">2. Cholelithiasis</text>
+							<text transform="matrix(1 0 0 1 737 -495.5601)"><tspan x="0" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">3. Cholestasis of </tspan><tspan x="82.234" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">P</tspan><tspan x="88.426" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">r</tspan><tspan x="92.242" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">e</tspan><tspan x="98.254" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">g</tspan><tspan x="104.901" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">nan</tspan><tspan x="124.006" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">c</tspan><tspan x="129.586" y="0" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">y</tspan></text>
+							<text transform="matrix(1 0 0 1 737 -466.7603)" stroke="#000000" font-family="'MyriadPro-Regular'" font-size="12">                     </text>
+							<rect x="733" y="-609" fill="none" stroke="#000000" width="325" height="280"/>
+							<text transform="matrix(1 0 0 1 780 240.7559)"><tspan x="0" y="0" font-family="'MyriadPro-Regular'" font-size="24">W</tspan><tspan x="19.943" y="0" font-family="'MyriadPro-Regular'" font-size="24">ilso</tspan><tspan x="53.903" y="0" font-family="'MyriadPro-Regular'" font-size="24">n</tspan><tspan x="67.08" y="0" font-family="'MyriadPro-Regular'" font-size="24">&apos;s</tspan></text>
+						 <style>					 <style>					<use xlink:href="#SVGID_5_"  overflow="visible" fill="none" stroke="#000000"/>
+				 <style>				<use xlink:href="#SVGID_3_"  overflow="visible" fill="none" stroke="#000000"/>
+			
+ <style>
+  .compass{
+    fill  #fff;
+    stroke  #000;
+    stroke-width  1.5;
+  }
+  .button{
+    fill  #225EA8;
+    stroke  #0C2C84;
+    stroke-miterlimit	6;
+    stroke-linecap  round;
+  }
+  .buttonhover{
+    stroke-width  2;
+  }
+  .plus-minus{
+    fill  #fff;
+    pointer-events none;
+  }
+</style></svg>
+
+
+

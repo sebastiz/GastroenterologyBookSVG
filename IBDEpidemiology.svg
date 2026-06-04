@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="970.248px" height="1601.475px" viewBox="0 0 970.248 1601.475"
+	 enable-background="new 0 0 970.248 1601.475" xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<g>
+	<g id="map-matrix" transform="matrix(1 0 0 1 0 0)">
+		<rect x="578.601" y="271.516" opacity="0.16" stroke="#010101" enable-background="new    " width="431.135" height="215.854"/>
+		<rect x="293.6" y="268.868" opacity="0.16" stroke="#010101" enable-background="new    " width="282.11" height="218.501"/>
+		<rect x="96.598" y="834.212" opacity="0.16" stroke="#010101" enable-background="new    " width="410.739" height="157.511"/>
+		<rect x="100.1" y="270.368" opacity="0.16" stroke="#010101" enable-background="new    " width="186.867" height="136.5"/>
+		<rect x="86.188" y="1328.403" fill="none" width="301.909" height="126.192"/>
+		<text transform="matrix(1 0 0 1 86.1868 1343.3125)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Colitis yet to be classified</text>
+		<text transform="matrix(1 0 0 1 311.4548 1343.3125)" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="21"> </text>
+		<text transform="matrix(1 0 0 1 315.905 1343.3125)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">= Can’t </text>
+		<text transform="matrix(1 0 0 1 86.1868 1364.9131)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">distinguish between UC and Crohn’s </text>
+		<text transform="matrix(1 0 0 1 86.1868 1386.5137)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">using any parameters</text>
+		<text transform="matrix(1 0 0 1 86.1868 1408.1123)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Indeterminat</text>
+		<a xlink:href="/ColonEcoli.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 188.3528 1408.1123)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="18">E coli</text>
+		<text transform="matrix(1 0 0 1 228.2214 1408.1123)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">tis</text>
+		<text transform="matrix(1 0 0 1 246.6677 1408.1123)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">= Overlapping </text>
+		<text transform="matrix(1 0 0 1 86.1868 1429.7139)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">features of UC and Crohn’s on histopath</text>
+		<rect x="289.864" y="219.535" fill="none" width="249.35" height="18.972"/>
+		<text transform="matrix(1 0 0 1 289.865 234.4443)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Other Classification Types</text>
+		<path fill="#010101" d="M548.382,780.98c8.441,0.736,14.723-7.394,19.414-13.318c6.217-7.854,12.146-16.035,16.957-24.825
+			c7.502-13.705,10.23-29.67,18.955-42.729c3.209-4.803,7.063-7.113,11.643-2.777c5.807,5.499,9.582,13.716,13.299,20.673
+			c7.336,13.735,12.281,34.313,26.184,42.842c-1.072-0.657,1.154-6.792,0-7.5c-13.596-8.34-18.441-28.194-25.539-41.627
+			c-3.605-6.823-7.303-13.68-12.068-19.775c-4.313-5.511-8.264-5.888-12.719-0.417c-9.414,11.56-12.021,28.332-18.563,41.535
+			c-4.586,9.255-10.857,17.377-17.006,25.617c-4.756,6.373-11.615,15.589-20.555,14.808
+			C548.542,773.495,548.109,780.958,548.382,780.98L548.382,780.98z"/>
+		<path fill="#010101" d="M653.454,760.403c6.301,8.104,14.158,15.151,25.029,12.372c10.4-2.657,18.578-13.494,24.994-21.344
+			c8.945-10.938,17.033-22.543,23.102-35.335c3.711-7.815,5.908-16.226,9.924-23.912c2.85-5.458,8.578-12.859,15.09-8.325
+			c6.697,4.667,11.121,12.753,16.18,19.003c7.174,8.867,13.137,18.952,23.838,23.962c11.898,5.568,26.627-0.452,39.074-0.179
+			c0.002,0,0.111-7.498,0-7.5c-12.348-0.272-24.461,4.099-36.709,1.015c-11.156-2.812-18.74-14.787-25.172-23.415
+			c-5.002-6.714-9.939-13.838-16.137-19.51c-6.76-6.185-12.82,1.558-16.164,7.449c-3.818,6.733-5.9,14.401-8.859,21.528
+			c-5.4,13.008-13.805,24.66-22.488,35.642c-6.914,8.742-14.594,18.347-25.08,22.873c-10.971,4.738-20.334-3.739-26.619-11.821
+			C654.644,754.434,652.222,758.819,653.454,760.403L653.454,760.403z"/>
+		<rect x="111.375" y="515.655" fill="none" width="363.943" height="356.058"/>
+		<text transform="matrix(1 0 0 1 111.3743 528.4346)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Steroid-refractory colitis</text>
+		<text transform="matrix(1 0 0 1 300.4626 528.4346)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> </text>
+		<text transform="matrix(1 0 0 1 111.3743 550.0342)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Active disease despite prednisolone up to 0.75 </text>
+		<text transform="matrix(1 0 0 1 111.3743 571.6338)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">mg/kg/day over a period of 4 weeks</text>
+		<text transform="matrix(1 0 0 1 111.3743 593.2354)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Steroid-dependent colitis </text>
+		<text transform="matrix(1 0 0 1 111.3743 614.835)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">i) Unable to reduce steroids below the equiva</text>
+		<text transform="matrix(1 0 0 1 450.7029 614.835)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 111.3743 636.4336)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">lent of prednisolone 10 mg/day within 3 months </text>
+		<text transform="matrix(1 0 0 1 111.3743 658.0342)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">of starting steroids, without recurrent active </text>
+		<text transform="matrix(1 0 0 1 111.3743 679.6338)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">disease, or </text>
+		<text transform="matrix(1 0 0 1 111.3743 701.2354)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">ii) Relapse &lt;3 months after stopping steroids</text>
+		<text transform="matrix(1 0 0 1 111.3743 722.835)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Immunomodulator-refractory colitis </text>
+		<text transform="matrix(1 0 0 1 111.3743 744.4336)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Relapse despite 3 months azathioprine</text>
+		<text transform="matrix(1 0 0 1 111.3743 766.0342)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Refractory distal colitis </text>
+		<text transform="matrix(1 0 0 1 111.3743 787.6338)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Relapse despite oral and topical steroids for 6–8 </text>
+		<text transform="matrix(1 0 0 1 111.3743 809.2354)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">weeks</text>
+		<rect x="517.933" y="804.396" fill="none" stroke="#010101" stroke-width="0.8262" width="275.156" height="143.815"/>
+		<rect x="803.652" y="521.646" fill="none" stroke="#010101" stroke-width="0.6651" width="181.449" height="152.076"/>
+		<rect x="802.183" y="787.896" fill="none" stroke="#010101" width="202.418" height="130.326"/>
+		<rect x="492.339" y="508.417" fill="none" stroke="#010101" stroke-width="0.7886" width="274.5" height="183.294"/>
+		<rect x="100.1" y="495.222" opacity="0.16" stroke="#010101" enable-background="new    " width="387" height="318.172"/>
+		<rect x="80.188" y="1322.403" fill="none" stroke="#010101" stroke-width="0.4018" width="316.073" height="127.82"/>
+		<rect x="108.772" y="1024.943" fill="none" width="670.831" height="260.779"/>
+		<a xlink:href="/ColonEcoli.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 108.7698 1039.8525)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Risk factors for ulcerativ</text>
+			<text transform="matrix(1 0 0 1 327.4817 1039.8525)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="21">E coli</text>
+		</a>
+		<text transform="matrix(1 0 0 1 373.9968 1039.8525)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">tis </text>
+		<text transform="matrix(1 0 0 1 108.7698 1061.4521)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="18">Current Smoking</text>
+		<text transform="matrix(1 0 0 1 245.2981 1061.4521)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> (incl those who restart) protects vs developing UC, PSC and pouchitis </text>
+		<text transform="matrix(1 0 0 1 108.7698 1083.0518)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">and with a milder course of disease- </text>
+		<text transform="matrix(1 0 0 1 108.7698 1104.6514)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="18">Ex-smokers</text>
+		<text transform="matrix(1 0 0 1 201.1106 1104.6514)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-70% greater risk of developing the disease, which is often more extensive </text>
+		<text transform="matrix(1 0 0 1 108.7698 1126.2529)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">and refractory than in those who have never smoked</text>
+		<text transform="matrix(1 0 0 1 108.7698 1147.8525)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">A</text>
+		<text transform="matrix(1 0 0 1 119.7864 1147.8525)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="18">ppendicectomy</text>
+		<text transform="matrix(1 0 0 1 244.6487 1147.8525)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> -69% risk reduction vs onset and subsequent severity of UC</text>
+		<text transform="matrix(1 0 0 1 108.7698 1169.4521)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="18">Appendicectomy protection + smoking</text>
+		<text transform="matrix(1 0 0 1 421.2087 1169.4521)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> is additionally protective, but not for PSC</text>
+		<text transform="matrix(1 0 0 1 108.7698 1191.0518)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="18">Appendicectomy after UC onset</text>
+		<text transform="matrix(1 0 0 1 362.783 1191.0518)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">- effect less clear</text>
+		<a xlink:href="/STOMACHNSAID.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 108.7698 1212.6514)" fill="#FFA500" font-family="'MyriadPro-Bold'" font-size="18"> NSAID</text>
+		<text transform="matrix(1 0 0 1 164.011 1212.6514)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="18">s</text>
+		<text transform="matrix(1 0 0 1 168.1882 1212.6514)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> exacerbate UC</text>
+		<text transform="matrix(1 0 0 1 108.7698 1234.2529)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="18">COX-2</text>
+		<text transform="matrix(1 0 0 1 159.2048 1234.2529)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> in the short term are safe</text>
+		<text transform="matrix(1 0 0 1 108.7698 1255.8525)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="18">FDR’s</text>
+		<text transform="matrix(1 0 0 1 153.9509 1255.8525)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> of patients with UC have a 10–15- fold risk of developing the disease</text>
+		<text transform="matrix(1 0 0 1 108.7698 1277.4521)" fill="#010101" font-family="'MyriadPro-Bold'" font-size="18">Life time risk of UC</text>
+		<text transform="matrix(1 0 0 1 258.4563 1277.4521)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> for FDR is 95% chance of not developing the disease</text>
+		<rect x="100.317" y="1019.587" fill="none" stroke="#010101" width="671.782" height="264.636"/>
+		<path fill="none" stroke="#010101" stroke-width="0.228" d="M534.87,249.981c0,0.984-2.619,1.782-5.85,1.782H282.565
+			c-3.229,0-5.853-0.798-5.853-1.782v-41c0-0.984,2.621-1.782,5.853-1.782h246.456c3.229,0,5.85,0.798,5.85,1.782V249.981z"/>
+		<rect x="290.021" y="24.823" fill="none" width="487.332" height="37.65"/>
+		<text transform="matrix(1 0 0 1 290.0212 50.3818)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="36">Epidemiology </text>
+		<text transform="matrix(1 0 0 1 510.4485 50.3818)" font-family="'MyriadPro-BoldIt'" font-size="36">Ulcerativ</text>
+		<a xlink:href="/ColonEcoli.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 650.4504 50.3818)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="36">E coli</text>
+		<text transform="matrix(1 0 0 1 730.1907 50.3818)" font-family="'MyriadPro-BoldIt'" font-size="36">tis</text>
+		<text transform="matrix(1 0 0 1 111.0022 508.417)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Disease Behaviour</text>
+		<rect x="299.711" y="270.368" fill="none" width="277.5" height="217.001"/>
+		<text transform="matrix(1 0 0 1 299.7087 285.2783)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Disease Genotyping </text>
+		<text transform="matrix(1 0 0 1 299.7087 306.8779)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Current genes of interest:</text>
+		<text transform="matrix(1 0 0 1 299.7087 328.4775)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-HLA-most associated with UC,</text>
+		<text transform="matrix(1 0 0 1 299.7087 350.0771)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Interleukin-23 Receptor (IL23R) </text>
+		<text transform="matrix(1 0 0 1 299.7087 371.6777)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">gene on chromosome 1</text>
+		<text transform="matrix(1 0 0 1 299.7087 393.2773)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-DLG5 gene on chromosome 10</text>
+		<text transform="matrix(1 0 0 1 299.7087 414.877)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">- Multidrug Resistance gene (MDR)-1 </text>
+		<text transform="matrix(1 0 0 1 299.7087 436.4775)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">- Toll like Receptor (TLR) genes,</text>
+		<rect x="584.712" y="268.868" fill="none" width="417.25" height="276"/>
+		<text transform="matrix(1 0 0 1 584.7122 283.7783)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Disease severity</text>
+		<text transform="matrix(1 0 0 1 730.1985 283.7783)" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="21"> </text>
+		<text transform="matrix(1 0 0 1 584.7122 305.3779)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Truelove and Witt’s criteria</text>
+		<text transform="matrix(1 0 0 1 584.7122 326.9775)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">CRP &gt;45 mg/L at day 3 if admitted with sever</text>
+		<a xlink:href="/ColonEcoli.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 920.0813 326.9775)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">E coli</text>
+		<text transform="matrix(1 0 0 1 959.05 326.9775)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">tis </text>
+		<text transform="matrix(1 0 0 1 584.7122 348.5771)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">and &gt;8 stools/day is v predictive for need for colec</text>
+		<text transform="matrix(1 0 0 1 960.4524 348.5771)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 584.7122 370.1777)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">tomy.</text>
+		<text transform="matrix(1 0 0 1 584.7122 391.7773)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Of other positive (erythrocyte sedimentation rate, </text>
+		<a xlink:href="/NutritionProteins.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 584.7122 413.377)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">serum procalcitonin) or -ve (albumin) acute phase </text>
+			<text transform="matrix(1 0 0 1 584.7122 434.9775)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Proteins</text>
+		</a>
+		<text transform="matrix(1 0 0 1 645.7844 434.9775)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> none has demonstrated clear superiority. </text>
+		<text transform="matrix(1 0 0 1 584.7122 456.5771)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Faecal calprotectin and lactoferrin, elastase and </text>
+		<text transform="matrix(1 0 0 1 584.7122 478.1787)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">S100A12 may predict colonic inflammation.</text>
+		<text transform="matrix(1 0 0 1 584.7122 499.7783)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Not specific for UC.</text>
+		<rect x="107.711" y="270.368" fill="none" width="181.5" height="128"/>
+		<text transform="matrix(1 0 0 1 107.7087 285.2783)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Disease Extent</text>
+		<text transform="matrix(1 0 0 1 107.7087 306.8779)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Ulcerative proctitis </text>
+		<text transform="matrix(1 0 0 1 107.7087 328.4775)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">(limited to the rectum), </text>
+		<text transform="matrix(1 0 0 1 107.7087 350.0771)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Left-sided colitis (up to </text>
+		<text transform="matrix(1 0 0 1 107.7087 371.6777)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">the splenic flexure) and </text>
+		<text transform="matrix(1 0 0 1 107.7087 393.2773)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-Extensiv</text>
+		<a xlink:href="/ColonEcoli.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 175.5134 393.2773)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">E coli</text>
+		<text transform="matrix(1 0 0 1 214.4841 393.2773)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">tis.</text>
+		<line fill="none" stroke="#010101" x1="633.966" y1="775.33" x2="634.212" y2="750.594"/>
+		<line fill="none" stroke="#010101" x1="499.089" y1="821.462" x2="542.589" y2="780.962"/>
+		<line fill="none" stroke="#010101" stroke-width="0.7886" x1="707.261" y1="723.212" x2="686.167" y2="676.712"/>
+		<line fill="none" stroke="#010101" stroke-width="0.6651" x1="802.206" y1="639.354" x2="776.038" y2="651.493"/>
+		<rect x="524.435" y="813.396" fill="none" width="261.154" height="134.972"/>
+		<text transform="matrix(1 0 0 1 524.4329 826.1748)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Remission</text>
+		<text transform="matrix(1 0 0 1 606.925 826.1748)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> </text>
+		<text transform="matrix(1 0 0 1 524.4329 847.7744)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">= Complete resolution of symp</text>
+		<text transform="matrix(1 0 0 1 756.3567 847.7744)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 524.4329 869.376)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">toms and endoscopic mucosal </text>
+		<text transform="matrix(1 0 0 1 524.4329 890.9756)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">healing </text>
+		<text transform="matrix(1 0 0 1 524.4329 912.5742)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Clinical Remission</text>
+		<text transform="matrix(1 0 0 1 664.4368 912.5742)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">= BO&lt; 3/day </text>
+		<text transform="matrix(1 0 0 1 524.4329 934.1748)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">with no bleeding and no urgency</text>
+		<rect x="498.808" y="518.646" fill="none" width="299.906" height="192.654"/>
+		<text transform="matrix(1 0 0 1 498.8079 531.4248)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Relapse </text>
+		<text transform="matrix(1 0 0 1 562.9934 531.4248)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">= Rectal bleedng and diarrhoea </text>
+		<text transform="matrix(1 0 0 1 498.8079 553.0264)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">and worse endoscopically</text>
+		<text transform="matrix(1 0 0 1 498.8079 574.626)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Early relapse </text>
+		<text transform="matrix(1 0 0 1 498.8079 596.2256)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Relapse at &lt;3 months</text>
+		<text transform="matrix(1 0 0 1 498.8079 617.8252)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Pattern of relapse </text>
+		<text transform="matrix(1 0 0 1 498.8079 639.4248)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Infrequent (&gt;1/year), </text>
+		<text transform="matrix(1 0 0 1 498.8079 661.0254)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Frequent (&gt;2 relapses/ year)</text>
+		<text transform="matrix(1 0 0 1 498.8079 682.626)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Continuous (no remission)</text>
+		<rect x="805.152" y="525.147" fill="none" width="179.949" height="148.575"/>
+		<text transform="matrix(1 0 0 1 805.1516 537.9268)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Active disease </text>
+		<text transform="matrix(1 0 0 1 805.1516 559.5264)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Defined according </text>
+		<text transform="matrix(1 0 0 1 805.1516 581.126)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">toTruelove and Witts </text>
+		<text transform="matrix(1 0 0 1 805.1516 602.7275)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">criteria</text>
+		<text transform="matrix(1 0 0 1 805.1516 624.3271)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Fulminant colitis= 1 </text>
+		<text transform="matrix(1 0 0 1 805.1516 645.9258)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">attack causing death in </text>
+		<text transform="matrix(1 0 0 1 805.1516 667.5264)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">&gt;1 year.</text>
+		<rect x="805.933" y="790.148" fill="none" width="198.668" height="128.074"/>
+		<text transform="matrix(1 0 0 1 805.9329 802.9268)" fill="#010101" font-family="'MyriadPro-BoldIt'" font-size="18">Response </text>
+		<text transform="matrix(1 0 0 1 805.9329 824.5264)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">= Decrease in the activity </text>
+		<text transform="matrix(1 0 0 1 805.9329 846.1279)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">index of &gt;30%, plus a </text>
+		<text transform="matrix(1 0 0 1 805.9329 867.7266)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">decrease in the rectal </text>
+		<text transform="matrix(1 0 0 1 805.9329 889.3271)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">bleeding and endoscopy </text>
+		<text transform="matrix(1 0 0 1 805.9329 910.9268)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">subscores.</text>
+		<line fill="none" stroke="#010101" x1="633.966" y1="775.33" x2="667.089" y2="820.712"/>
+		<line fill="none" stroke="#000000" x1="400.211" y1="240.619" x2="400.211" y2="262.619"/>
+		<line fill="none" stroke="#000000" x1="90.599" y1="261.619" x2="633.212" y2="261.619"/>
+		<line fill="none" stroke="#000000" x1="208.211" y1="261.619" x2="208.211" y2="270.616"/>
+		<line fill="none" stroke="#000000" x1="400.214" y1="261.115" x2="400.214" y2="269.365"/>
+		<line fill="none" stroke="#000000" x1="633.212" y1="261.619" x2="633.212" y2="269.116"/>
+		<line fill="none" stroke="#000000" x1="776.038" y1="651.493" x2="776.038" y2="699.723"/>
+		<rect x="409.845" y="1327.968" fill="none" width="599.892" height="253.257"/>
+		<text transform="matrix(1 0 0 1 409.8455 1342.876)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Clinical features and risk factors</text>
+		<text transform="matrix(1 0 0 1 409.8455 1375.2773)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Bloody diarrhoea, rectal bleeding, and/or rectal urgency</text>
+		<text transform="matrix(1 0 0 1 409.8455 1396.876)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Nocturnal defaecation</text>
+		<text transform="matrix(1 0 0 1 409.8455 1418.4766)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">&gt;6 weeks of loose stool differentiates UC from most infectious diarrhoea</text>
+		<text transform="matrix(1 0 0 1 409.8455 1440.0791)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Colitis: crampy abdominal pain, or ache over LIF before+relieved by defaecation</text>
+		<text transform="matrix(1 0 0 1 409.8455 1461.6768)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Proctitis: rectal bleeding, urgency, tenesmus, and occasionally severe constipa</text>
+		<text transform="matrix(1 0 0 1 992.761 1461.6768)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">-</text>
+		<text transform="matrix(1 0 0 1 409.8455 1483.2773)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">tion</text>
+		<text transform="matrix(1 0 0 1 409.8455 1504.876)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Insidiuos onset</text>
+		<text transform="matrix(1 0 0 1 409.8455 1526.4766)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">15% present with severe attack</text>
+		<text transform="matrix(1 0 0 1 409.8455 1548.0791)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Some get systemic symptoms including LOW, fever and tachycardia, or N+V</text>
+		<text transform="matrix(1 0 0 1 409.8455 1569.6768)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">EIMs can present before diarrrhoea and are presenting feature in 10%</text>
+		<line fill="none" stroke="#010101" x1="82.375" y1="1003.722" x2="990.236" y2="1003.722"/>
+		<rect x="181.54" y="70.472" fill="none" width="362.487" height="294"/>
+		<text transform="matrix(1 0 0 1 181.5403 83.251)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Age of onset Peak: 15-30 </text>
+		<text transform="matrix(1 0 0 1 181.5403 104.8525)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Second Peak 50-80</text>
+		<text transform="matrix(1 0 0 1 181.5403 126.4521)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Sex M = F </text>
+		<text transform="matrix(1 0 0 1 181.5403 148.0518)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Race Whites &gt; Blacks </text>
+		<text transform="matrix(1 0 0 1 181.5403 169.6523)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Ethnic Jewish &gt; Non-Jewish </text>
+		<text transform="matrix(1 0 0 1 181.5403 191.251)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Incidence, per 100,000 (North America) 2-14</text>
+		<rect x="558.587" y="70.472" fill="none" width="387.516" height="106.75"/>
+		<text transform="matrix(1 0 0 1 558.5872 83.251)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Prevalence around 150:100,000</text>
+		<text transform="matrix(1 0 0 1 558.5872 104.8525)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18"> 20% pancolitis; 50% rectal only;1% rectal sparing</text>
+		<text transform="matrix(1 0 0 1 558.5872 126.4521)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">15% backwash ileitis</text>
+		<text transform="matrix(1 0 0 1 558.5872 148.0518)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">pANCA positive more likely </text>
+		<text transform="matrix(1 0 0 1 558.5872 169.6523)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">in procto-colitis patients</text>
+		<rect x="163.1" y="59.722" fill="none" stroke="#000000" width="783" height="139"/>
+		<rect x="399.985" y="1319.224" fill="none" stroke="#010101" width="609.75" height="262.001"/>
+		<line fill="none" stroke="#010101" x1="289.211" y1="261.115" x2="289.211" y2="495.222"/>
+		<rect x="105.599" y="843.866" fill="none" width="377.001" height="147.854"/>
+		<text transform="matrix(1 0 0 1 105.5989 858.7744)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Distribution of disease</text>
+		<text transform="matrix(1 0 0 1 105.5989 880.376)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Use Montreal classification= maximal macroscopic </text>
+		<text transform="matrix(1 0 0 1 105.5989 901.9746)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">disease at colonoscopy</text>
+		<text transform="matrix(1 0 0 1 105.5989 923.5752)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Cumulative probability of a relapsing course after </text>
+		<text transform="matrix(1 0 0 1 105.5989 945.1748)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">25y of follow up amounted to 90%</text>
+		<text transform="matrix(1 0 0 1 105.5989 966.7744)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">Disease activity in the first 2 years predicts the </text>
+		<text transform="matrix(1 0 0 1 105.5989 988.376)" fill="#010101" font-family="'MyriadPro-Regular'" font-size="18">next 5y</text>
+		<line fill="none" stroke="#000000" x1="90.599" y1="261.619" x2="90.599" y2="834.212"/>
+		<line fill="none" stroke="#010101" x1="85.375" y1="1306.722" x2="993.236" y2="1306.722"/>
+	</g>
+	<path onclick="pan(0,50)" d="M148.035,30.217l18,30c-11.719-6.448-24.283-6.448-36,0L148.035,30.217z"/>
+	<path onclick="pan(50,0)" d="M88.035,90.217l30-18c-6.449,11.717-6.449,24.283,0,36L88.035,90.217z"/>
+	<path onclick="pan(0,-50)" d="M148.035,150.217l18-30c-11.719,6.448-24.283,6.448-36,0L148.035,150.217z"/>
+	<path onclick="pan(-50,0)" d="M208.035,90.217l-30-18c6.447,11.717,6.447,24.283,0,36L208.035,90.217z"/>
+	
+</g>
+</svg>

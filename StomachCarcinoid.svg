@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1249.455px" height="889.086px" viewBox="0 0 1249.455 889.086"
+	 enable-background="new 0 0 1249.455 889.086" xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<g>
+	<g id="map-matrix" transform="matrix(1 0 0 1 0 0)">
+		<path fill="none" stroke="#000000" stroke-width="5.3839" d="M586.82,25.292c2.342,32.012,7.399,63.75,9.979,95.744
+			c0.331,4.107,0.624,8.22,0.813,12.339c0.115,2.523-0.851,7.221,0.115,9.579c1.658,4.047,8.538,2.471,12.117,2.646
+			c17.017,0.843,34.214,3.559,51.019,6.259c61.303,9.851,122.107,28.389,175.392,60.849
+			c49.431,30.114,91.268,72.645,114.646,126.095c23.566,53.87,26.528,114.198,10.366,170.563
+			c-16.253,56.686-49.896,107.231-92.289,147.782c-43.626,41.722-96.261,72.984-152.028,95.593
+			c-30.925,12.536-62.986,22.084-96.063,26.801c-33.732,4.813-67.916,5.268-101.916,4.021c-66.427-2.43-133.267-12.096-199.75-6.137
+			c-55.388,4.967-107.699,23.213-148.337,62.221"/>
+		<path fill="none" stroke="#000000" stroke-width="5.3839" d="M476.634,19.327c13.319,64.419,37.319,125.919,58.319,188.919
+			c24,78,39,162,9,238.5c-39,66-100.5,111-166.5,148.5c-113.999,66-230.999,115.5-320.277,207.979"/>
+		<path fill="none" stroke="#000000" stroke-width="2.2837" d="M383.516,100.268c-24.041,3.39-28.833,97.971-32.106,124.121
+			c-4.213,33.662-8.146,68.095-6.753,102.001c38.571,3.06,50.051-50.283,89.249-46.661c18.317,1.691,43.422,49.372,61.145,26.342
+			c15.146-19.692-1.102-72.504-9.455-90.108c-10.067-21.211-24.275-44.886-38.646-62.337c-11.637-14.137-24.793-28.513-37.33-40.717
+			c-9.067-8.828-23.452-15.072-27.963-27.594"/>
+		<rect x="49.315" y="313.061" fill="none" width="409.224" height="141.729"/>
+		<text transform="matrix(1 0 0 1 49.3137 327.9707)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Clinical Features</text>
+		<text transform="matrix(1 0 0 1 49.3137 356.7725)" font-family="'MyriadPro-Regular'" font-size="12">-Gastric </text>
+		<a xlink:href="/ColonCarcinoid.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 90.22 356.7725)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Carcinoid</text>
+		<text transform="matrix(1 0 0 1 137.6941 356.7725)" font-family="'MyriadPro-Regular'" font-size="12">s: may present with peptic ulcer disease, abdominal pain or </text>
+		<a xlink:href="/ColonCarcinoid.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 49.3137 371.1719)" font-family="'MyriadPro-Regular'" font-size="12">bleeding, and occasionally with atypical </text>
+			<text transform="matrix(1 0 0 1 250.5022 371.1719)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Carcinoid</text>
+		</a>
+		<text transform="matrix(1 0 0 1 297.9734 371.1719)" font-family="'MyriadPro-Regular'" font-size="12"> syndrome.</text>
+		<text transform="matrix(1 0 0 1 49.3137 385.5723)" font-family="'MyriadPro-Regular'" font-size="12">-Duodenal </text>
+		<a xlink:href="/ColonCarcinoid.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 104.8245 385.5723)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Carcinoid</text>
+		<text transform="matrix(1 0 0 1 152.2952 385.5723)" font-family="'MyriadPro-Regular'" font-size="12">s may produce duodenal or biliary obstruction or duodenal </text>
+		<text transform="matrix(1 0 0 1 49.3137 399.9717)" font-family="'MyriadPro-Regular'" font-size="12">ulcer.</text>
+		<text transform="matrix(1 0 0 1 49.3137 414.3721)" font-family="'MyriadPro-Regular'" font-size="12">-Bronchial </text>
+		<a xlink:href="/ColonCarcinoid.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 102.5564 414.3721)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Carcinoid</text>
+		<text transform="matrix(1 0 0 1 150.0281 414.3721)" font-family="'MyriadPro-Regular'" font-size="12"> can have a variant </text>
+		<a xlink:href="/ColonCarcinoid.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 245.0193 414.3721)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Carcinoid</text>
+		<text transform="matrix(1 0 0 1 292.49 414.3721)" font-family="'MyriadPro-Regular'" font-size="12"> syndrome with flushes that are </text>
+		<text transform="matrix(1 0 0 1 49.3137 428.7725)" font-family="'MyriadPro-Regular'" font-size="12">severe and prolonged, lasting hours to days.</text>
+		<text transform="matrix(1 0 0 1 49.3137 443.1699)" font-family="'MyriadPro-Regular'" font-size="12" letter-spacing="51"> </text>
+		<text transform="matrix(1 0 0 1 103.3137 443.1699)" font-family="'MyriadPro-Regular'" font-size="12">These flushes is associated with disorientation, anxiety, and tremor.</text>
+		<path fill="none" stroke="#000000" d="M812.861,700.419c-0.929-17.635-9.845-31.894-11.25-49.496"/>
+		<path fill="none" stroke="#000000" d="M853.361,671.173c-16.104-0.25-27.826-9.605-38.25-20.25"/>
+		<path fill="none" stroke="#000000" d="M816.458,648.036c0,2.35-3.916,4.252-8.746,4.252c-4.84,0-8.754-1.902-8.754-4.252
+			c0-2.347,3.914-4.248,8.754-4.248C812.54,643.788,816.458,645.688,816.458,648.036z"/>
+		<path fill="none" stroke="#000000" d="M855.337,668.464c-3.319-17.344-14.096-30.26-17.879-47.51"/>
+		<path fill="none" stroke="#000000" d="M891.479,633.982c-15.987,1.941-28.875-5.733-40.646-14.862"/>
+		
+			<ellipse transform="matrix(0.9907 -0.1358 0.1358 0.9907 -76.0104 120.2116)" fill="none" stroke="#000000" cx="843.038" cy="617.193" rx="8.751" ry="4.251"/>
+		<path fill="none" stroke="#000000" d="M767.228,725.225c1.081-17.625-6.156-32.809-5.549-50.459"/>
+		<path fill="none" stroke="#000000" d="M810.787,700.77c-15.969-2.078-26.555-12.707-35.695-24.471"/>
+		
+			<ellipse transform="matrix(0.9935 0.1136 -0.1136 0.9935 81.3613 -82.8741)" fill="none" stroke="#000000" cx="768.016" cy="672.623" rx="8.749" ry="4.251"/>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" d="M938.458,526.284c0,0,66,81.004-23,52.002"/>
+				<path d="M906.848,575.482c4.543-0.186,10.398-1.11,14.396-2.811l-4.658,5.98l0.242,7.577
+					C914.6,582.505,910.408,578.301,906.848,575.482z"/>
+			</g>
+		</g>
+		<rect x="963.458" y="552.284" fill="none" width="12" height="17.002"/>
+		<text transform="matrix(1 0 0 1 963.4587 558.6738)" font-family="'MyriadPro-Regular'" font-size="9">+</text>
+		<rect x="936.149" y="596.282" fill="none" width="9.624" height="15"/>
+		<text transform="matrix(1 0 0 1 936.1462 602.6738)" font-family="'MyriadPro-Regular'" font-size="9">+</text>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" d="M870.458,577.284c0,0-45-10.998-39,29"/>
+				<path d="M832.801,615.236c-2.194-3.979-5.646-8.803-8.953-11.618l7.433,1.489l6.673-3.606
+					C835.613,605.167,833.729,610.792,832.801,615.236z"/>
+			</g>
+		</g>
+		<rect x="683.212" y="458.534" fill="none" width="169.746" height="75.254"/>
+		<text transform="matrix(1 0 0 1 683.2097 467.0527)" font-family="'MyriadPro-Regular'" font-size="12">Related to mutations in Regl </text>
+		<text transform="matrix(1 0 0 1 683.2097 481.4531)" font-family="'MyriadPro-Regular'" font-size="12">alpha gene, which may normally </text>
+		<text transform="matrix(1 0 0 1 683.2097 495.8555)" font-family="'MyriadPro-Regular'" font-size="12">function as an autocrine or </text>
+		<text transform="matrix(1 0 0 1 683.2097 510.2559)" font-family="'MyriadPro-Regular'" font-size="12">paracrine suppressor of gastrin </text>
+		<text transform="matrix(1 0 0 1 683.2097 524.6523)" font-family="'MyriadPro-Regular'" font-size="12">stimulation of ECL proliferation.</text>
+		<rect x="678.205" y="454.245" opacity="0.19" stroke="#000000" enable-background="new    " width="175.503" height="76.541"/>
+		<line fill="none" stroke="#000000" x1="771.958" y1="534.538" x2="785.458" y2="556.288"/>
+		<rect x="845.458" y="368.786" fill="none" width="109.579" height="99.502"/>
+		<text transform="matrix(1 0 0 1 845.4587 377.3066)" font-family="'MyriadPro-Regular'" font-size="12">Associated with </text>
+		<text transform="matrix(1 0 0 1 845.4587 391.7051)" font-family="'MyriadPro-Regular'" font-size="12">chronic atrophic </text>
+		<a xlink:href="/StomachGastritis.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 845.4587 406.1055)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Gastritis</text>
+		<text transform="matrix(1 0 0 1 886.1267 406.1055)" font-family="'MyriadPro-Regular'" font-size="12"> and </text>
+		<text transform="matrix(1 0 0 1 845.4587 420.5059)" font-family="'MyriadPro-Regular'" font-size="12">pernicious anemia </text>
+		<text transform="matrix(1 0 0 1 845.4587 434.9063)" font-family="'MyriadPro-Regular'" font-size="12">(65 % in one series).</text>
+		<rect x="842.458" y="367.286" opacity="0.19" stroke="#000000" enable-background="new    " width="107.247" height="71.959"/>
+		<rect x="522.287" y="532.04" fill="none" width="257.622" height="117.479"/>
+		<text transform="matrix(1 0 0 1 522.2888 546.9492)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Type 1</text>
+		<text transform="matrix(1 0 0 1 581.3416 546.9492)" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="21"> </text>
+		<a xlink:href="/ColonCarcinoid.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 522.2888 561.3496)" font-family="'MyriadPro-Regular'" font-size="12">70 to 80 % of all gastric </text>
+			<text transform="matrix(1 0 0 1 639.6228 561.3496)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Carcinoid</text>
+		</a>
+		<text transform="matrix(1 0 0 1 687.0945 561.3496)" font-family="'MyriadPro-Regular'" font-size="12">s.</text>
+		<text transform="matrix(1 0 0 1 522.2888 575.748)" font-family="'MyriadPro-Regular'" font-size="12">Age: 60’s</text>
+		<text transform="matrix(1 0 0 1 522.2888 590.1484)" font-family="'MyriadPro-Regular'" font-size="12">F&gt;M</text>
+		<text transform="matrix(1 0 0 1 522.2888 604.5469)" font-family="'MyriadPro-Regular'" font-size="12">Usually benign</text>
+		<a xlink:href="/ColonCarcinoid.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 522.2888 618.9492)" font-family="'MyriadPro-Regular'" font-size="12">These tumors do not give rise to the </text>
+			<text transform="matrix(1 0 0 1 704.1707 618.9492)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Carcinoid</text>
+		</a>
+		<text transform="matrix(1 0 0 1 751.6423 618.9492)" font-family="'MyriadPro-Regular'" font-size="12"> </text>
+		<text transform="matrix(1 0 0 1 522.2888 633.3496)" font-family="'MyriadPro-Regular'" font-size="12">syndrome.</text>
+		<rect x="581.301" y="181.535" fill="none" width="223.5" height="159.25"/>
+		<text transform="matrix(1 0 0 1 581.2981 196.4453)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Type 3</text>
+		<text transform="matrix(1 0 0 1 640.3513 196.4453)" fill="#ED1C24" font-family="'MyriadPro-Regular'" font-size="21"> </text>
+		<a xlink:href="/ColonCarcinoid.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 581.2981 210.8438)" font-family="'MyriadPro-Regular'" font-size="12">Sporadic </text>
+			<text transform="matrix(1 0 0 1 627.7742 210.8438)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Carcinoid</text>
+		</a>
+		<text transform="matrix(1 0 0 1 675.2458 210.8438)" font-family="'MyriadPro-Regular'" font-size="12">s as no disease associa</text>
+		<text transform="matrix(1 0 0 1 785.3679 210.8438)" font-family="'MyriadPro-Regular'" font-size="12">-</text>
+		<text transform="matrix(1 0 0 1 581.2981 225.2441)" font-family="'MyriadPro-Regular'" font-size="12">tions</text>
+		<text transform="matrix(1 0 0 1 581.2981 239.6445)" font-family="'MyriadPro-Regular'" font-size="12">20 % of gastric </text>
+		<a xlink:href="/ColonCarcinoid.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 656.7537 239.6445)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Carcinoid</text>
+		<text transform="matrix(1 0 0 1 704.2244 239.6445)" font-family="'MyriadPro-Regular'" font-size="12">s</text>
+		<text transform="matrix(1 0 0 1 581.2981 254.0449)" font-family="'MyriadPro-Regular'" font-size="12">Are the most aggressive</text>
+		<text transform="matrix(1 0 0 1 581.2981 268.4453)" font-family="'MyriadPro-Regular'" font-size="12">Local or hepatic metastases are present in </text>
+		<text transform="matrix(1 0 0 1 581.2981 282.8438)" font-family="'MyriadPro-Regular'" font-size="12">up to 65 % of patients who come to </text>
+		<text transform="matrix(1 0 0 1 581.2981 297.2441)" font-family="'MyriadPro-Regular'" font-size="12">resection.</text>
+		<a xlink:href="/ColonCarcinoid.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 581.2981 311.6445)" font-family="'MyriadPro-Regular'" font-size="12">Associated with </text>
+			<text transform="matrix(1 0 0 1 662.6218 311.6445)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Carcinoid</text>
+		</a>
+		<text transform="matrix(1 0 0 1 710.0935 311.6445)" font-family="'MyriadPro-Regular'" font-size="12"> syndrome.</text>
+		<text transform="matrix(1 0 0 1 581.2981 326.0449)" font-family="'MyriadPro-Regular'" font-size="12">Produce 5-HT; type 1 and 2 tumors produce </text>
+		<text transform="matrix(1 0 0 1 581.2981 340.4473)" font-family="'MyriadPro-Regular'" font-size="12">serotonin.</text>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" d="M869.458,675.288c0,0,49,46,75-2"/>
+				<path d="M948.773,665.327c-0.642,4.496-0.787,10.43,0.163,14.668l-5.044-5.666l-7.5-1.127
+					C940.465,671.68,945.35,668.316,948.773,665.327z"/>
+			</g>
+		</g>
+		<rect x="628.958" y="653.538" fill="none" width="125.748" height="76.709"/>
+		<text transform="matrix(1 0 0 1 628.9587 662.0566)" font-family="'MyriadPro-Regular'" font-size="12">Endoscopy: Tumours </text>
+		<text transform="matrix(1 0 0 1 628.9587 676.4609)" font-family="'MyriadPro-Regular'" font-size="12">usually &lt;1cm, multiple, </text>
+		<a xlink:href="/ColonPolyp.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 628.9587 690.8574)" font-family="'MyriadPro-Regular'" font-size="12">and can be </text>
+			<text transform="matrix(1 0 0 1 686.4617 690.8574)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Polyp</text>
+		</a>
+		<text transform="matrix(1 0 0 1 714.4451 690.8574)" font-family="'MyriadPro-Regular'" font-size="12">oid </text>
+		<text transform="matrix(1 0 0 1 628.9587 705.2578)" font-family="'MyriadPro-Regular'" font-size="12">with small central </text>
+		<text transform="matrix(1 0 0 1 628.9587 719.6563)" font-family="'MyriadPro-Regular'" font-size="12">ulceration</text>
+		<rect x="624.205" y="649.245" opacity="0.19" stroke="#000000" enable-background="new    " width="126.751" height="75"/>
+		<rect x="577.963" y="352.03" fill="none" width="230.823" height="93.719"/>
+		<text transform="matrix(1 0 0 1 577.9617 366.9385)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Type 2 </text>
+		<text transform="matrix(1 0 0 1 577.9617 381.3398)" font-family="'MyriadPro-Regular'" font-size="12">Indolent</text>
+		<a xlink:href="/PancreasIsletCellCaGastrinoma+Glucagonoma.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 577.9617 395.7383)" font-family="'MyriadPro-Regular'" font-size="12">Associated with </text>
+			<text transform="matrix(1 0 0 1 659.2849 395.7383)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Gastrinoma</text>
+		</a>
+		<text transform="matrix(1 0 0 1 717.4607 395.7383)" font-family="'MyriadPro-Regular'" font-size="12">s or (MEN) type 1. </text>
+		<text transform="matrix(1 0 0 1 577.9617 410.1387)" font-family="'MyriadPro-Regular'" font-size="12">5 % of gastric </text>
+		<a xlink:href="/ColonCarcinoid.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 647.2605 410.1387)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Carcinoid</text>
+		<text transform="matrix(1 0 0 1 694.7312 410.1387)" font-family="'MyriadPro-Regular'" font-size="12">s.</text>
+		<text transform="matrix(1 0 0 1 577.9617 424.5391)" font-family="'MyriadPro-Regular'" font-size="12">Behave similarly to type 1</text>
+		<g>
+			<rect x="55.276" y="446.958" fill="#FFFFFF" stroke="#000000" width="355.739" height="183.051"/>
+			<rect x="68.514" y="565.54" fill="none" width="62.168" height="10.938"/>
+			<text transform="matrix(1 0 0 1 68.5139 572.8945)" font-family="'MyriadPro-BoldIt'" font-size="10.3614">Local Disease</text>
+			<g>
+				<g>
+					<line fill="none" stroke="#000000" x1="135.865" y1="570.717" x2="185.367" y2="525.245"/>
+					<path d="M192.033,519.12c-2.066,4.045-4.135,9.606-4.614,13.926l-2.928-6.998l-6.725-3.508
+						C182.111,522.426,187.827,520.839,192.033,519.12z"/>
+				</g>
+			</g>
+			<g>
+				<g>
+					<line fill="none" stroke="#000000" x1="136.439" y1="573.021" x2="183.641" y2="588.563"/>
+					<path d="M192.239,591.395c-4.54,0.168-10.401,1.078-14.406,2.767l4.684-5.97l-0.22-7.582
+						C184.51,584.348,188.687,588.563,192.239,591.395z"/>
+				</g>
+			</g>
+			<rect x="194" y="504.52" fill="none" width="56.41" height="22.447"/>
+			<text transform="matrix(1 0 0 1 193.9988 511.877)" font-family="'MyriadPro-BoldIt'" font-size="10.3614">High gastrin </text>
+			<text transform="matrix(1 0 0 1 193.9988 524.3096)" font-family="'MyriadPro-BoldIt'" font-size="10.3614">levels</text>
+			<rect x="201.485" y="582.232" fill="none" width="62.169" height="21.873"/>
+			<text transform="matrix(1 0 0 1 201.4822 589.5898)" font-family="'MyriadPro-BoldIt'" font-size="10.3614">Normal </text>
+			<text transform="matrix(1 0 0 1 201.4822 602.0234)" font-family="'MyriadPro-BoldIt'" font-size="10.3614">gastrin levels</text>
+			<rect x="307.402" y="582.807" fill="none" width="82.89" height="40.297"/>
+			<text transform="matrix(1 0 0 1 307.3982 590.1621)" font-family="'MyriadPro-BoldIt'" font-size="10.3614">Radical gastric </text>
+			<text transform="matrix(1 0 0 1 307.3982 602.5957)" font-family="'MyriadPro-BoldIt'" font-size="10.3614">resection + en bloc </text>
+			<text transform="matrix(1 0 0 1 307.3982 615.0303)" font-family="'MyriadPro-BoldIt'" font-size="10.3614">LN removal</text>
+			<g>
+				<g>
+					<line fill="none" stroke="#000000" stroke-width="0.9168" x1="262.502" y1="591.439" x2="295.889" y2="591.439"/>
+					<path d="M304.188,591.439c-3.905,1.449-8.75,3.922-11.754,6.539l2.365-6.539l-2.365-6.537
+						C295.438,587.52,300.282,589.991,304.188,591.439z"/>
+				</g>
+			</g>
+			<rect x="267.106" y="514.307" fill="none" width="28.781" height="10.938"/>
+			<text transform="matrix(1 0 0 1 267.1062 521.6641)" font-family="'MyriadPro-BoldIt'" font-size="10.3614">&lt;2cm</text>
+			<rect x="265.953" y="476.893" fill="none" width="25.903" height="9.211"/>
+			<text transform="matrix(1 0 0 1 265.9524 484.248)" font-family="'MyriadPro-BoldIt'" font-size="10.3614">&gt;2cm</text>
+			<rect x="304.522" y="465.956" fill="none" width="79.438" height="20.721"/>
+			<text transform="matrix(1 0 0 1 304.5222 473.3105)" font-family="'MyriadPro-BoldIt'" font-size="10.3614">Endoscopic/ </text>
+			<text transform="matrix(1 0 0 1 304.5222 485.7441)" font-family="'MyriadPro-BoldIt'" font-size="10.3614">surgical resection</text>
+			<rect x="302.219" y="502.219" fill="none" width="99.01" height="47.203"/>
+			<text transform="matrix(1 0 0 1 302.219 509.5742)" font-family="'MyriadPro-BoldIt'" font-size="10.3614">Observe/</text>
+			<text transform="matrix(1 0 0 1 302.219 522.0078)" font-family="'MyriadPro-BoldIt'" font-size="10.3614">Endoscopic resection/</text>
+			<text transform="matrix(1 0 0 1 302.219 534.4414)" font-family="'MyriadPro-BoldIt'" font-size="10.3614">Octreotide for </text>
+			<text transform="matrix(1 0 0 1 302.219 546.876)" font-family="'MyriadPro-BoldIt'" font-size="10.3614">Zollinger-Ellison</text>
+			<g>
+				<g>
+					<line fill="none" stroke="#000000" x1="242.931" y1="499.921" x2="255.02" y2="488.98"/>
+					<path d="M261.733,482.909c-2.1,4.028-4.208,9.575-4.721,13.889l-2.873-7.021l-6.697-3.559
+						C251.783,486.139,257.513,484.594,261.733,482.909z"/>
+				</g>
+			</g>
+			<g>
+				<g>
+					<line fill="none" stroke="#000000" x1="246.384" y1="516.034" x2="255.594" y2="521.216"/>
+					<path d="M263.485,525.652c-4.487-0.711-10.416-0.95-14.67-0.069l5.744-4.951l1.25-7.479
+						C257.261,517.245,260.546,522.188,263.485,525.652z"/>
+				</g>
+			</g>
+		</g>
+		<rect x="31.925" y="120.961" fill="none" width="1062.104" height="643.564"/>
+		<g>
+			<g>
+				<path fill="none" stroke="#000000" stroke-width="5" d="M831.958,751.288c0,0,99,252,291.002,0"/>
+				<path d="M1150.391,715.284c-6.624,21.729-11.912,50.924-10.482,72.6l-20.551-31.871l-36.182-11.352
+					C1104.451,740.282,1131.198,727.438,1150.391,715.284z"/>
+			</g>
+		</g>
+		<rect x="1106.46" y="659.788" fill="none" width="122.995" height="47.959"/>
+		<text transform="matrix(1 0 0 1 1106.4587 674.6953)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">Metastasises </text>
+		<text transform="matrix(1 0 0 1 1106.4587 699.8984)" fill="#ED1C24" font-family="'MyriadPro-BoldIt'" font-size="21">To The Liver</text>
+		<rect x="954.458" y="657.288" fill="none" width="115.004" height="57.856"/>
+		<text transform="matrix(1 0 0 1 954.4587 665.8066)" font-family="'MyriadPro-Regular'" font-size="12">Metastases occur in &lt; </text>
+		<text transform="matrix(1 0 0 1 954.4587 680.207)" font-family="'MyriadPro-Regular'" font-size="12">10 % of tumors &gt;2 cm, </text>
+		<text transform="matrix(1 0 0 1 954.4587 694.6055)" font-family="'MyriadPro-Regular'" font-size="12">but &gt;20 % of larger </text>
+		<text transform="matrix(1 0 0 1 954.4587 709.0059)" font-family="'MyriadPro-Regular'" font-size="12">tumors.</text>
+		<rect x="763.708" y="561.538" fill="none" width="75" height="43.338"/>
+		<text transform="matrix(1 0 0 1 763.7087 570.0557)" font-family="'MyriadPro-Regular'" font-size="12">Convert into </text>
+		<text transform="matrix(1 0 0 1 763.7087 584.457)" font-family="'MyriadPro-Regular'" font-size="12">Type 1 gastric </text>
+		<a xlink:href="/ColonCarcinoid.php"  xlink:show="new">
+		</a>
+		<text transform="matrix(1 0 0 1 763.7087 598.8555)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Carcinoid</text>
+		<text transform="matrix(1 0 0 1 811.1804 598.8555)" font-family="'MyriadPro-Regular'" font-size="12">s</text>
+		<rect x="878.458" y="514.284" fill="none" width="67" height="31.776"/>
+		<a xlink:href="/StomachGastritis.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 878.4587 522.8027)" font-family="'MyriadPro-Regular'" font-size="12">Chronic </text>
+			<text transform="matrix(1 0 0 1 878.4587 537.2031)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="12">Gastritis</text>
+		</a>
+		<rect x="966.458" y="579.786" fill="none" width="41.25" height="14.123"/>
+		<text transform="matrix(1 0 0 1 966.4587 588.3057)" font-family="'MyriadPro-Regular'" font-size="12">Gastrin</text>
+		<rect x="876.458" y="585.284" fill="none" width="39" height="28.436"/>
+		<text transform="matrix(1 0 0 1 876.4587 593.8027)" font-family="'MyriadPro-Regular'" font-size="12">ECL </text>
+		<text transform="matrix(1 0 0 1 876.4587 608.2051)" font-family="'MyriadPro-Regular'" font-size="12">Cells</text>
+		<rect x="32.456" y="28.244" fill="none" width="157.5" height="79.5"/>
+		<a xlink:href="/ColonCarcinoid.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 32.4563 53.8066)" font-family="'MyriadPro-BoldIt'" font-size="36">Stomach </text>
+			<text transform="matrix(1 0 0 1 32.4563 97.0039)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="36">Carcinoid</text>
+		</a>
+	</g>
+	
+</g>
+</svg>

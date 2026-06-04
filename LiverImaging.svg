@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 15.0.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" onload="init(evt)" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+	 x="0px" y="0px" width="1177.145px" height="928.5px" viewBox="0 0 1177.145 928.5" enable-background="new 0 0 1177.145 928.5"
+	 xml:space="preserve">
+<script  type="text/ecmascript" xlink:href="js/SVGController.js"></script>
+<g>
+	<g id="map-matrix" transform="matrix(1 0 0 1 0 0)">
+		<rect x="36.924" y="88.297" fill="none" width="430.834" height="283.725"/>
+		<text transform="matrix(1 0 0 1 36.9231 103.2061)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">CT Types</text>
+		<text transform="matrix(1 0 0 1 36.9231 146.4063)" font-family="'MyriadPro-BoldIt'" font-size="18">1. Conventional CT scanning</text>
+		<text transform="matrix(1 0 0 1 36.9231 168.0059)" font-family="'MyriadPro-BoldIt'" font-size="18">2. Helical (spiral) CT scanning</text>
+		<text transform="matrix(1 0 0 1 36.9231 189.6064)" font-family="'MyriadPro-Regular'" font-size="18">Helical CT (get arterial and venous phases in one breath </text>
+		<text transform="matrix(1 0 0 1 36.9231 211.2061)" font-family="'MyriadPro-Regular'" font-size="18">hold) is superior to conventional CT in detecting and </text>
+		<text transform="matrix(1 0 0 1 36.9231 232.8066)" font-family="'MyriadPro-Regular'" font-size="18">characterizing the vascularity of liver tumors.</text>
+		<text transform="matrix(1 0 0 1 36.9231 276.0059)" font-family="'MyriadPro-BoldIt'" font-size="18">3. Lipiodol-enganced scan</text>
+		<text transform="matrix(1 0 0 1 36.9231 297.6064)" font-family="'MyriadPro-Regular'" font-size="18">Lipiodol is selectively concentrated in tumor tissue so can </text>
+		<text transform="matrix(1 0 0 1 36.9231 319.2061)" font-family="'MyriadPro-Regular'" font-size="18">enhance HCC after 7-14 days</text>
+		<rect x="37.645" y="336.558" fill="none" width="918.949" height="571.692"/>
+		<text transform="matrix(1 0 0 1 37.6438 351.4658)" fill="#FF0000" font-family="'MyriadPro-BoldIt'" font-size="21">Clinical Use</text>
+		<text transform="matrix(1 0 0 1 37.6438 373.0674)" font-family="'MyriadPro-BoldIt'" font-size="18">1. Obstructive Jaundice:</text>
+		<text transform="matrix(1 0 0 1 37.6438 394.667)" font-family="'MyriadPro-Regular'" font-size="18">CT shows what USS shows as well as extra-biliary structures eg LN/ pancreas</text>
+		<text transform="matrix(1 0 0 1 37.6438 437.8662)" font-family="'MyriadPro-BoldIt'" font-size="18">2. Biliary Tree</text>
+		<a xlink:href="/MiscBleedAngiography.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 37.6438 459.4658)" font-family="'MyriadPro-Regular'" font-size="18">CT chol</text>
+			<text transform="matrix(1 0 0 1 93.5339 459.4658)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Angiography</text>
+		</a>
+		<text transform="matrix(1 0 0 1 191.4348 459.4658)" font-family="'MyriadPro-Regular'" font-size="18"> accurately depicts biliary anatomy and has been used for the workup of living donor candidates for </text>
+		<text transform="matrix(1 0 0 1 37.6438 481.0654)" font-family="'MyriadPro-Regular'" font-size="18">right lobe transplantation.</text>
+		<a xlink:href="/LiverAbscesses.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 37.6438 524.2666)" font-family="'MyriadPro-BoldIt'" font-size="18">3. Liver </text>
+			<text transform="matrix(1 0 0 1 96.9358 524.2666)" fill="#FFA500" font-family="'MyriadPro-BoldIt'" font-size="18">Abscesses</text>
+		</a>
+		<a xlink:href="/LiverAbscesses.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 37.6438 545.8682)" font-family="'MyriadPro-Regular'" font-size="18">Better than ultrasound for identifying small </text>
+			<text transform="matrix(1 0 0 1 363.9441 545.8682)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Abscesses</text>
+		</a>
+		<text transform="matrix(1 0 0 1 439.6501 545.8682)" font-family="'MyriadPro-Regular'" font-size="18">, extrahepatic fluid collections, and air and calcification.</text>
+		<text transform="matrix(1 0 0 1 37.6438 567.4658)" font-family="'MyriadPro-Regular'" font-size="18">Cant differentiate a tumor from abscess; biopsy or aspiration is needed</text>
+		<text transform="matrix(1 0 0 1 37.6438 610.667)" font-family="'MyriadPro-BoldIt'" font-size="18">4. Budd Chiari</text>
+		<text transform="matrix(1 0 0 1 146.2024 610.667)" font-family="'MyriadPro-Regular'" font-size="18"> </text>
+		<a xlink:href="/LiverAscites.php"  xlink:show="new">
+			<text transform="matrix(1 0 0 1 37.6438 632.2666)" font-family="'MyriadPro-Regular'" font-size="18">Most likely to depict changes secondary to venous occlusion such as </text>
+			<text transform="matrix(1 0 0 1 552.2917 632.2666)" fill="#FFA500" font-family="'MyriadPro-Regular'" font-size="18">Ascites</text>
+		</a>
+		<text transform="matrix(1 0 0 1 604.5999 632.2666)" font-family="'MyriadPro-Regular'" font-size="18"> and hepatic enlargement, especially in the </text>
+		<text transform="matrix(1 0 0 1 37.6438 653.8682)" font-family="'MyriadPro-Regular'" font-size="18">caudate lobe.</text>
+		<text transform="matrix(1 0 0 1 37.6438 675.4658)" font-family="'MyriadPro-Regular'" font-size="18">IV contrast will demonstrate the characteristic patchy central enhancement with poor peripheral enhancement, and </text>
+		<text transform="matrix(1 0 0 1 37.6438 697.0654)" font-family="'MyriadPro-Regular'" font-size="18">absence of contrast material in one or more of the hepatic veins.</text>
+		<text transform="matrix(1 0 0 1 37.6438 718.667)" font-family="'MyriadPro-Regular'" font-size="18">In chronic cases, the hepatic veins are usually not visualized, the caudate lobe is enlarged and enhanced, and the portal </text>
+		<text transform="matrix(1 0 0 1 37.6438 740.2666)" font-family="'MyriadPro-Regular'" font-size="18">vein is patent.</text>
+		<text transform="matrix(1 0 0 1 37.6438 761.8682)" font-family="'MyriadPro-Regular'" font-size="18">Portal flow direction is better evaluated on Doppler USS.</text>
+		<text transform="matrix(1 0 0 1 37.6438 805.0654)" font-family="'MyriadPro-BoldIt'" font-size="18">5. Small liver lesions</text>
+		<text transform="matrix(1 0 0 1 37.6438 826.667)" font-family="'MyriadPro-Regular'" font-size="18">USS better than conventional CT for small lesions (1-2cm)</text>
+		<text transform="matrix(1 0 0 1 37.6438 848.2666)" font-family="'MyriadPro-Regular'" font-size="18">Dynamic CT involves the rapid infusion of intravenous contrast-During the vascular phase can identify lesions such as HCC.</text>
+		<text transform="matrix(1 0 0 1 37.6438 869.8682)" font-family="'MyriadPro-Regular'" font-size="18">During portal phase can identify CRC mets</text>
+		<path fill="none" stroke="#000000" d="M1156.645,894.131c0,7.798-5.15,14.119-11.504,14.119H32.007
+			c-6.354,0-11.507-6.321-11.507-14.119V41.765c0-7.797,5.151-14.118,11.507-14.118h1113.134c6.354,0,11.504,6.321,11.504,14.118
+			V894.131L1156.645,894.131z"/>
+		<rect x="39.2" y="32.808" fill="none" width="132" height="82.496"/>
+		<text transform="matrix(1 0 0 1 39.2 58.3662)" font-family="'MyriadPro-BoldIt'" font-size="36">CT</text>
+	</g>
+	
+</g>
+</svg>
